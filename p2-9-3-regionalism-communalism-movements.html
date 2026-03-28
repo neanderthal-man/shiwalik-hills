@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regionalism, Communalism & Movements — Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Regionalism, Communalism & Movements</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Regionalism: Definition, Types & Historical Context</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Statehood Movements — Regional Identity Seeking Political Recognition</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Communalism: Theory & Practice of Religious-Based Conflict</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Northeast Political Movements — Insurgencies & Conflict Resolution</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>New Social Movements — Beyond Class Politics to Identity & Rights</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Regionalism Types</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Communalism</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">NSM Theory</span><div class="freq-bar"><div class="freq-fill" style="width:65%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 9.3</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 2 › Regionalism, Communalism & Movements</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 2 · Unit 9.3</span>
+      <h1 class="chapter-title">Regionalism, Communalism &amp; Political Movements<br><em>Bipan Chandra · Paul Brass · Statehood Movements · NSM Theory</em></h1>
+      <p class="chapter-intro">Indian society is structured by MULTIPLE IDENTITIES — linguistic, religious, caste, regional, occupational. Unit 9.3 examines how these identities mobilize politically: regionalism (linguistic/cultural assertion), communalism (religious competition), and new social movements (identity-based, rights-based activism). This unit connects to India's ETHNIC DIVERSITY — how diversity manifests as conflict OR democratic pluralism depends on management. UPSC tests: Bipan Chandra's communalism theory, regional movements (SRC 1955, statehood demands), communal violence (Babri Masjid, Gujarat riots, institutionalized riot systems), Northeast insurgencies (Naga, Mizo, ULFA), and new social movements (Chipko, Farmers' protests, RTI, Naxalism). Questions range 15–20 marks.</p>
+      <div class="tag-row">
+        <span class="chip">Regionalism</span>
+        <span class="chip">Communalism</span>
+        <span class="chip">Bipan Chandra — Three Stages</span>
+        <span class="chip c-gold">⭐ High Frequency — 70%+</span>
+        <span class="chip">Paul Brass — Riot Systems</span>
+        <span class="chip">Statehood Movements</span>
+        <span class="chip">Northeast Insurgencies</span>
+        <span class="chip">New Social Movements</span>
+        <span class="chip c-coral">20-mark questions asked</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Pillar 1 covers REGIONALISM — definition, types, SRC 1955, Telangana. Pillar 2 covers STATEHOOD MOVEMENTS — Jharkhand, Uttarakhand, Chhattisgarh (achieved), Gorkhaland (pending), Bodoland (resolved via 2020 accord). Pillar 3 covers COMMUNALISM — Bipan Chandra's 3-stage theory (ESSENTIAL), historical roots, major violence, Paul Brass's institutional riots. Pillar 4 covers NORTHEAST MOVEMENTS — Naga &amp; Mizo (contrast), Assam/Bodo conflicts, violence vs negotiated resolution. Pillar 5 covers NEW SOCIAL MOVEMENTS — environmental (Chipko), farmers, Dalit, RTI, and Naxalism as social movement. All 5 pillars together prepare you for any question on identity politics and movements in India.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Regionalism: Definition, Types &amp; Historical Context</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🗺️ Regionalism — Definition &amp; Manifestations in India</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Regionalism is the political assertion of regional identity — based on language, culture, history, geography, economic interest — often against the national state or other regions. It's the sentiment that "we are a distinct people; our region has distinct interests that deserve political recognition."</p>
+
+          <p><strong>KEY INSIGHT:</strong> Regionalism is not necessarily DIVISIVE. When managed democratically, regional autonomy can strengthen federalism and ensure local governance. When poorly managed, regionalism can become separatist or violent. The boundary between "healthy federalism" and "destructive regionalism" is often blurry.</p>
+
+          <p><strong>TYPES OF REGIONALISM IN INDIA:</strong></p>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0;">
+            <div class="callout blue">
+              <strong>SUPRA-STATE REGIONALISM</strong><br>
+              Identity spans multiple states. Example: Dravidian identity across Tamil Nadu, Telangana (formerly), Karnataka, Andhra Pradesh — united by Dravidian linguistic-cultural identity. DMK (Dravida Munnetra Kazhagam) mobilizes Dravidian consciousness. Also: Bengali regionalism across West Bengal &amp; Bangladesh.
+            </div>
+            <div class="callout green">
+              <strong>SUB-STATE REGIONALISM</strong><br>
+              Communities within a state assert identity. Example: Vidarbha within Maharashtra; Gorkhaland within West Bengal; Uttarakhand within (former) UP. Often based on geographical distinctiveness, perceived economic neglect, or cultural difference from state majority.
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0;">
+            <div class="callout coral">
+              <strong>"SON OF THE SOIL" MOVEMENTS</strong><br>
+              Local ethnic groups assert priority for jobs, resources, against migrants. Shiv Sena in Maharashtra (anti-Bhaiyyas); MNS (against North Indians); ILP in Northeast (restrict outsider entry). Economic anxiety fuels these movements.
+            </div>
+            <div class="callout purple">
+              <strong>INTER-STATE RESOURCE DISPUTES</strong><br>
+              River water conflicts (Cauvery, Krishna), border disputes (Maharashtra-Karnataka boundary), language medium disputes. Regional interests conflict over shared resources.
+            </div>
+          </div>
+
+          <p><strong>PAUL BRASS'S THEORY:</strong> Brass argues that regionalism is not "primordial" (ancient, inevitable) but CONSTRUCTED by elites — political leaders, intellectuals, merchants — who mobilize regional identity for power. Elites define what "the region" is (sometimes creating new regional identities). Common people then adopt these elite-constructed identities. This is important: regionalism IS REAL (people identify deeply), but it's politically CONSTRUCTED, not naturally occurring.</p>
+
+          <p><strong>EXAMPLE OF CONSTRUCTED REGIONALISM:</strong> "Vidarbha" — the central region of Maharashtra — was NOT traditionally a distinct political unit. But Vidarbha leaders and intellectuals in the 1950s-60s began asserting Vidarbha identity (distinct Marathi dialect, history of Marathwada kingdom) and demanding a separate state. Today, Vidarbha regionalism is real — people identify as Vidarbhi. But it was constructed through political mobilization.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1b">
+        <div class="acc-head" onclick="acc(this)"><span>📜 States Reorganisation Commission (1953-1955) &amp; Linguistic Reorganization</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>THE SRC (STATES REORGANISATION COMMISSION):</strong> Formed 1953, chaired by Fazlul Haq (Feroz Dastur Commission), submitted recommendations 1955. States Reorganisation Act implemented most recommendations in 1956.</p>
+
+          <p><strong>CORE RECOMMENDATION:</strong> Reorganize states on the basis of LANGUAGE, not geography or colonial administrative boundaries. Each major linguistic group should have its own state.</p>
+
+          <p><strong>BACKGROUND:</strong> Indian states were initially drawn along colonial administrative lines (British Presidencies: Bombay, Madras, Bengal). Post-independence, Indian leaders — especially Nehru — believed linguistic states would be divisive. But pressure from language movements (especially Telugu and Tamil agitations) forced reconsideration. Potti Sriramalu (Telugu activist) fasted unto death in 1952, demanding Andhra state. His death created political momentum.</p>
+
+          <p><strong>KEY OUTCOME — ANDHRA PRADESH (1953):</strong> First linguistic state created as a response to Sriramalu's death. This legitimized the principle of linguistic reorganization. Tamil Nadu, Karnataka (Kannada), Maharashtra (Marathi), Kerala (Malayalam) followed in 1956 reorganization.</p>
+
+          <p><strong>CONSEQUENCES OF LINGUISTIC REORGANIZATION:</strong></p>
+
+          <table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:14px;">
+            <tr style="background:#e8f1f5;border-bottom:2px solid #1a5276;">
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>POSITIVE IMPACTS</strong></th>
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>NEGATIVE/COMPLEX IMPACTS</strong></th>
+            </tr>
+            <tr>
+              <td style="padding:12px;border:1px solid #ccc;">Legitimate regional identities — prevented violent separatism</td>
+              <td style="padding:12px;border:1px solid #ccc;">Created new linguistic minorities within each state</td>
+            </tr>
+            <tr style="background:#f8f9fa;">
+              <td style="padding:12px;border:1px solid #ccc;">Cultural flowering — Malayalam literature, Kannada cinema, Tamil music flourished</td>
+              <td style="padding:12px;border:1px solid #ccc;">Inter-state resource disputes (river water, border)</td>
+            </tr>
+            <tr>
+              <td style="padding:12px;border:1px solid #ccc;">Regional language in education, govt — reduced English dominance</td>
+              <td style="padding:12px;border:1px solid #ccc;">Minorities within dominant linguistic state face discrimination (e.g., Marathi-speaking minorities in Karnataka)</td>
+            </tr>
+            <tr style="background:#f8f9fa;">
+              <td style="padding:12px;border:1px solid #ccc;">Democratic deepening — more states, more participation opportunities</td>
+              <td style="padding:12px;border:1px solid #ccc;">Proliferation of states — now 28 states; governance coordination difficult</td>
+            </tr>
+          </table>
+
+          <p><strong>CRITICAL ASSESSMENT:</strong> The SRC was a PRAGMATIC accommodation of linguistic diversity — better than suppressing regionalism or maintaining colonial boundaries. It prevented the kind of violent separatism seen in post-colonial Africa (Nigeria, Congo). But it also hardened linguistic identities, created within-state minorities, and generated inter-state tensions.</p>
+
+          <div class="callout blue">
+            <strong>⚠️ UPSC FREQUENTLY ASKS:</strong> "How did SRC 1956 address regionalism in India?" Answer: By accommodating linguistic regionalism through linguistic states — prevented separatism but created new tensions. Show balanced assessment: positive (prevented violence, cultural autonomy) AND negative (inter-state disputes, minorities) impacts.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1c">
+        <div class="acc-head" onclick="acc(this)"><span>📍 Telangana Movement — Regionalism Achieving Statehood (2014)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>TELANGANA HISTORY — THE LONG STRUGGLE:</strong> Telangana region (Telugu-speaking) was part of historical Hyderabad State (Nizams' kingdom). In 1956, States Reorganisation Commission MERGED Telangana with Andhra region (also Telugu-speaking) into Andhra Pradesh. Why merge? To create a larger, economically viable Telugu state.</p>
+
+          <p><strong>BUT TELANGANA RESENTED THE MERGER:</strong> Reasons: (1) Economic backwardness — Telangana lagged coastal Andhra in development; Andhra economic elite dominated new state; resources flowed to coast; (2) Cultural distinctiveness — Telangana had different dialects, Nizami heritage, different cuisine/customs; (3) Political marginalization — Andhra domination in state government and bureaucracy.</p>
+
+          <p><strong>TELANGANA MOVEMENT (1969-2014):</strong> Agitations demanding separate statehood began 1969. Telangana Praja Samiti (TPS) led movements. Despite 1974 merger agreement (6 months separate status), Telangana remained marginalized. Movement continued sporadically; major resurgence in 2009-2013.</p>
+
+          <p><strong>KEY ACTOR — K. CHANDRASHEKAR RAO (KCR):</strong> Formed Telangana Rashtra Samiti (TRS) in 2001. Made Telangana statehood the central demand. TRS contested elections on Telangana platform. Public sentiment built as movement showed economic grievances ARE valid — coastal Andhra developed faster; Telangana backward.</p>
+
+          <p><strong>TELANGANA STATEHOOD ACHIEVED — DECEMBER 2013:</strong> Central government accepted Telangana statehood. Hyderabad (capital) went to Telangana (major asset — IT hub). Andhra Pradesh capital shifted to Amaravati (new city under construction). Telangana became India's 29th state (June 2014).</p>
+
+          <p><strong>POST-STATEHOOD ASSESSMENT:</strong> Telangana statehood met regional aspirations for political autonomy. But: (1) Economic outcomes mixed — hoped-for development not automatic; (2) Separate capital creation (Amaravati) remains incomplete, causing AP resentment; (3) Water sharing disputes continue (Krishna, Godavari); (4) KCR's government faced corruption charges.</p>
+
+          <p><strong>SIGNIFICANCE:</strong> Telangana shows that REGIONALISM CAN ACHIEVE STATEHOOD through sustained democratic mobilization — no violence needed. This contrasts with some separatist movements requiring armed struggle. Telangana also shows that linguistic-regional identities remain POTENT political forces even in modern India.</p>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c3aed">PB</div>
+        <div>
+          <div class="scholar-name">Paul Brass</div>
+          <div class="scholar-tag">Anthropologist — University of Washington (1935-2016)</div>
+          <div class="scholar-text"><em>Ethnicity and Nationalism</em> (1991); <em>The Production of Hindu-Muslim Violence in Northern India</em> (2003). Brass's central insight: ethnic identity and communal violence are NOT primordial or inevitable. They are CONSTRUCTED and MOBILIZED by elites for political power. Brass's work on "institutionalized riot systems" shows riots are planned events by political entrepreneurs, not spontaneous. His theory is foundational for understanding regionalism and communal violence in India.</div>
+          <div class="scholar-use">📝 Use for: Regionalism as constructed, ethnic identity formation, elite mobilization, communal violence, institutionalized riots, ethnic conflict as political strategy.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Statehood Movements — Regional Identity Seeking Political Recognition</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⛏️ Jharkhand Movement (1949-2000) — Longest Tribal Statehood Demand</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>JHARKHAND CONTEXT:</strong> Region of south Bihar (Chota Nagpur plateau, Santhal Parganas) — mineral-rich, adivasi-majority, historically important for tribal movements. Home to Santhal, Ho, Munda, Oraon, Khond and other tribal groups.</p>
+
+          <p><strong>JHARKHAND PARTY (1949):</strong> Jaipal Singh Munda (tribal leader) founded Jharkhand Party demanding separate statehood. Argument: "Jharkhand (land of forests) belongs to tribals; mineral wealth benefits non-tribals; separate state necessary for tribal self-determination and development."</p>
+
+          <p><strong>WHY JHARKHAND MOVEMENT PERSISTED 50+ YEARS:</strong></p>
+          <ul>
+            <li><strong>Economic grievance:</strong> Region is resource-rich (coal, iron, mica, copper) but tribals remain poor. Resources extracted, profits go to outside companies and governments; tribals get minimal benefit.</li>
+            <li><strong>Political marginalization:</strong> Adivasis underrepresented in Bihar government; policies made in Patna ignore tribal concerns.</li>
+            <li><strong>Cultural identity:</strong> Distinct tribal languages (Santhali, Ho, Mundari), customs, religions; Hindi/Bengali imposition resented.</li>
+            <li><strong>Land alienation:</strong> Tribal land transferred to non-tribals through colonial and post-colonial laws; tribals becoming landless.</li>
+          </ul>
+
+          <p><strong>STATEHOOD ACHIEVED — NOVEMBER 2000:</strong> Along with Uttarakhand and Chhattisgarh, Jharkhand created as separate state. Outcomes:</p>
+
+          <ul>
+            <li><strong>Political achievements:</strong> Tribal representation increased; tribal languages given some space in education; TSP (Tribal Sub-Plan) now directly benefits Jharkhand tribals.</li>
+            <li><strong>Governance challenges:</strong> 11 chief ministers in first 15 years; corruption; mining displacement continued; NREGA implementation patchy; naxalite presence strong.</li>
+            <li><strong>Assessment:</strong> Statehood addressed political autonomy demands but did NOT automatically solve poverty, land alienation, or tribal rights. Structural issues remain.</li>
+          </ul>
+
+          <div class="acc-eg">🎯 <strong>Key Point:</strong> Jharkhand shows that statehood is NECESSARY but INSUFFICIENT for tribal wellbeing. Creating a state satisfies demand for self-governance but doesn't automatically create just governance. For real change: land rights (implementation of FRA), education, health, political representation of tribals WITHIN the state, and tackling naxalism require sustained commitment.</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2b">
+        <div class="acc-head" onclick="acc(this)"><span>🏔️ Uttarakhand (2000) &amp; Chhattisgarh (2000) — Successful Statehood</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>UTTARAKHAND (FORMERLY UTTAR KHAND):</strong> Hilly regions of north India (Garhwal &amp; Kumaon) felt neglected by UP government seated in Lucknow (lowland plain). Reasons for separation: (1) Geographical distinctiveness — hills; (2) Cultural distinctiveness — Garhwali/Kumaoni languages, hill traditions; (3) Economic distinctiveness — hill economy (tourism, agriculture) different from plains; (4) Ecological distinctiveness — fragile Himalayan ecology needs special protection.</p>
+
+          <p><strong>MOVEMENT LEADERSHIP:</strong> Chipko Movement (1973, Sundarlal Bahuguna) gave environmental voice to hills. Later, statehood demand emerged from frustration with state neglect of hill areas.</p>
+
+          <p><strong>STATEHOOD ACHIEVED (NOVEMBER 2000):</strong> Now India's 27th state. Outcomes: (1) Tourism and horticulture development accelerated; (2) Environmental protection improved (Chipko legacy); (3) BUT migration from hills to cities continued; depopulation of villages; (4) Hydroelectric dams and developmental projects led to more ecological stress.</p>
+
+          <p><strong>CHHATTISGARH (FORMERLY EASTERN MADHYA PRADESH):</strong> Tribal-majority region (45% ST population), mineral-rich (iron, coal, diamonds). Felt exploited by MP government; development benefits flowed to MP heartland. Tribal movements for self-governance and tribal rights.</p>
+
+          <p><strong>STATEHOOD ACHIEVED (NOVEMBER 2000):</strong> Chhattisgarh created as 26th state. Outcomes: (1) Tribal representation in governance increased; (2) ITDP (Integrated Tribal Development Project) implementation; (3) BUT naxalite presence strong (Bastar region, Red Corridor); development programmes hampered by insurgency; (4) Mining expansion increased displacement and tribal land alienation.</p>
+
+          <p><strong>ASSESSMENT — TRIPLE CREATION (2000):</strong> Creation of three states in 2000 (Jharkhand, Uttarakhand, Chhattisgarh) was seen as addressing regionalism through accommodation. SRC principle extended: give distinct regions/groups their own states. Results mixed: political autonomy granted, but structural issues (poverty, land rights, environmental destruction) persist.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2c">
+        <div class="acc-head" onclick="acc(this)"><span>🏹 Gorkhaland Movement (1986-present) — Statehood Still Pending</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>GORKHALAND CONTEXT:</strong> Darjeeling district of West Bengal (foothills of Bengal Himalayas). Majority population: Gorkhas (Nepali-speaking community) who migrated from Nepal in 18th-19th centuries, initially as workers in tea gardens. Darjeeling now has distinct Nepali-speaking culture, economy (tea), and identity.</p>
+
+          <p><strong>MOVEMENT ARGUMENTS:</strong> (1) Linguistic distinctiveness — Nepali language, different from Bengali; (2) Economic distinctiveness — tea industry as mainstay, not agriculture like plains Bengal; (3) Cultural distinctiveness — Nepali traditions, Nepali literature, distinct food, festivals; (4) Governance from Kolkata inadequate for Himalayan region; (5) Discrimination — Gorkhas treated as "outsiders," not real Bengalis.</p>
+
+          <p><strong>GORKHA NATIONAL LIBERATION FRONT (GNLF) AGITATION (1986-1988):</strong> Led by Subash Ghising, GNLF launched violent agitation demanding Gorkhaland (separate state). 1,200+ killed in clashes. State government responded with heavy-handed repression.</p>
+
+          <p><strong>COMPROMISE 1 — DARJEELING GORKHA HILL COUNCIL (DGHC, 1988):</strong> Government created DGHC as autonomous body within West Bengal. Gorkhas got some self-governance, but NOT full statehood. Ghising accepted this (controversial among supporters). DGHC gave: separate budget allocation, Nepali medium schools, Nepali in local administration.</p>
+
+          <p><strong>GORKHA JANMUKTI MORCHA (GJM) &amp; NEW AGITATION (2007-2013):</strong> Bimal Gurung led GJM, renewed demand for statehood. Frustrated that DGHC didn't deliver Gorkha interests. 2013 agitation led to compromise: Gorkhaland Territorial Administration (GTA) created in 2011 (more autonomous than DGHC).</p>
+
+          <p><strong>CURRENT STATUS (2024):</strong> STATEHOOD STILL PENDING. Reasons: (1) West Bengal reluctant to lose Darjeeling (strategically located, tea revenue); (2) Fear of precedent — if Gorkhaland separates, other regions may demand separation, fragmenting Bengal; (3) Political complexity — multiple Gorkha organizations with different agendas.</p>
+
+          <p><strong>SIGNIFICANCE:</strong> Gorkhaland shows that NOT ALL statehood movements succeed, even with sustained agitation. Gorkhas have achieved significant autonomy (GTA), cultural recognition (Nepali in schools), but not separate statehood. This reflects: (a) structural federalism (state unwillingness to fragment); (b) demographic complexity (minority sentiment even within Darjeeling); (c) elite interests (tea industry, landowners prefer status quo).</p>
+
+          <div class="callout blue">
+            <strong>🗳️ CONTRAST OF MOVEMENTS:</strong> Telangana (successful statehood) vs Gorkhaland (unsuccessful, partial autonomy) — what's the difference? (1) Telangana was larger (~35M people) vs Gorkhaland (~2M); (2) Telangana had clear regional identity (coastal Andhra separate); Gorkhaland shares state with Bengali plains; (3) Timing — Telangana achieved in 2014 when NDA government receptive; Gorkhaland pushed in 1980s-2010s under different political contexts.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2d">
+        <div class="acc-head" onclick="acc(this)"><span>📜 Bodoland Accord (2020) — Model for Conflict Resolution</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>BODO MOVEMENT (1966-2020):</strong> Bodos are tribal group in Assam's Brahmaputra Valley. Movement sought statehood; became violent in 1990s-2000s. Bodo Liberation Tiger Force (BLTF) took up arms; terrorism and counter-insurgency killed thousands.</p>
+
+          <p><strong>BODOLAND TERRITORIAL COUNCIL (2003):</strong> Formed as autonomous council within Assam. Provided some self-governance but not full statehood; violence continued.</p>
+
+          <p><strong>BODOLAND ACCORD (FEBRUARY 2020):</strong> Central government negotiated with all major Bodo organizations. Accord provided: (1) Bodoland Territorial Region (BTR) — expanded autonomous territory; (2) Constitutional recognition; (3) 40% reservation in BTR for Bodos; (4) Integration of militant groups into security forces with honor; (5) Withdrawal of cases against surrendered militants.</p>
+
+          <p><strong>SIGNIFICANCE OF ACCORD:</strong> Model of successful conflict resolution — insurgent groups mainstreamed without humiliating surrender. Unlike some agreements that victimize militants, Bodoland Accord brought honor to militants who gave up arms. This increased acceptance among Bodo community. Violence declined significantly post-2020.</p>
+
+          <p><strong>WHY SUCCESSFUL:</strong> (1) Inclusive negotiation — all stakeholders included; (2) Flexible approach — didn't insist on EITHER statehood OR status quo; created something in-between (expanded BTR); (3) Incentives for militants — jobs in security forces, withdrawal of cases.</p>
+
+          <p><strong>LESSON FOR OTHER MOVEMENTS:</strong> Bodoland shows negotiated settlement often better than violent confrontation OR complete rejection of demands. Gorkhaland movement could learn: accept GTA, build autonomous institutions, negotiate for more power incrementally.</p>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#b45309">KCR</div>
+        <div>
+          <div class="scholar-name">K. Chandrashekar Rao (KCR)</div>
+          <div class="scholar-tag">Political Leader — Chief Minister Telangana (2014-2023)</div>
+          <div class="scholar-text">Founder of Telangana Rashtra Samiti (TRS); led sustained Telangana statehood movement (2001-2014). Successfully mobilized Telangana regional identity and transformed regionalism into political power, achieving statehood through democratic means. Though his later rule was marked by corruption charges, KCR's success in achieving Telangana statehood shows how charismatic leadership can consolidate regional movements.</div>
+          <div class="scholar-use">📝 Use for: Statehood movements, elite mobilization of regionalism, political agency in movements, Telangana case study.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Communalism: Theory &amp; Practice of Religious-Based Conflict</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🛕 Bipan Chandra's THREE STAGES OF COMMUNALISM — Essential Theory</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>BIPAN CHANDRA (1928-1994), HISTORIAN:</strong> <em>Communalism in Modern India</em> (1984). Chandra's three-stage framework is THE foundational theory for understanding communalism. UPSC asks about this constantly.</p>
+
+          <p><strong>STAGE 1 — COMMUNAL CONSCIOUSNESS (BENIGN):</strong> People are aware of their religious community identity. They practice their religion, maintain community traditions, have community festivals. This is NORMAL in diverse society. No inherent violence. Many religions coexist peacefully at this stage.</p>
+
+          <p><strong>EXAMPLE:</strong> A Hindu celebrates Diwali, a Muslim celebrates Eid, a Christian celebrates Christmas. Community members maintain their religions. This is COMMUNAL CONSCIOUSNESS but PEACEFUL.</p>
+
+          <p><strong>STAGE 2 — LIBERAL COMMUNALISM:</strong> Communities recognize they have DISTINCT INTERESTS that sometimes conflict. They organize politically to advance their interests: "We need representation in government," "We need protection for our religious sites," "We want our language in schools." But they accept DEMOCRATIC COMPETITION. Liberal communalism believes: each community has interests, communities can negotiate, compromise, and coexist within democratic frameworks.</p>
+
+          <p><strong>EXAMPLE:</strong> Hindu organizations seek government support for temple protection; Muslim organizations seek support for mosque protection and community welfare. Both organize politically, but within democratic rules. Majorities and minorities negotiate. This is COMMUNALISM but compatible with DEMOCRACY.</p>
+
+          <p><strong>STAGE 3 — EXTREME/FASCIST COMMUNALISM (DANGEROUS):</strong> Religious communities are seen as IRRECONCILABLY OPPOSED. One community's gain = other community's loss (zero-sum logic). Violence is seen as legitimate tool. Majority religion should dominate; minority religions should be subordinate or even expelled.</p>
+
+          <p><strong>EXAMPLES:</strong></p>
+          <ul>
+            <li><strong>Two-Nation Theory (pre-Partition 1947):</strong> Muhammad Ali Jinnah argued Hindus and Muslims cannot coexist in one nation; Pakistan (Islamic nation) needed for Muslims. This justified Partition and communal violence killing 1-2 million people.</li>
+            <li><strong>Hindu Nationalism (Hindutva):</strong> Savarkar's ideology that India is a Hindu nation; minorities (Muslims, Christians) are "outsiders" and should accept Hindu cultural dominance. This ideology motivates violence: Gujarat riots (2002), Babri Masjid demolition (1992), anti-Christian violence (Odisha 2008).</li>
+            <li><strong>Hindu-Muslim Riots:</strong> Babri Masjid demolition (1992) — ~2,000 killed; Gujarat riots (2002) — ~1,000 killed. These are NOT spontaneous; they reflect Stage 3 communalism where violence is INSTITUTIONALIZED.</li>
+          </ul>
+
+          <p><strong>CRITICAL INSIGHT:</strong> Bipan Chandra argues that EXTREME COMMUNALISM is NOT religious per se — it's a POLITICAL IDEOLOGY that uses religion to mobilize people for power. Real issue is not religion itself, but communal POLITICS — elites using religious identity to gain electoral support.</p>
+
+          <table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:14px;">
+            <tr style="background:#e8f1f5;border-bottom:2px solid #1a5276;">
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>STAGE</strong></th>
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>CHARACTERISTICS</strong></th>
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>COMPATIBILITY WITH DEMOCRACY</strong></th>
+            </tr>
+            <tr>
+              <td style="padding:12px;border:1px solid #ccc;"><strong>1: Communal Consciousness</strong></td>
+              <td style="padding:12px;border:1px solid #ccc;">Community identity; religious practice; traditions maintained</td>
+              <td style="padding:12px;border:1px solid #ccc;">✓ Fully compatible — this is normal pluralism</td>
+            </tr>
+            <tr style="background:#f8f9fa;">
+              <td style="padding:12px;border:1px solid #ccc;"><strong>2: Liberal Communalism</strong></td>
+              <td style="padding:12px;border:1px solid #ccc;">Community competition for interests; democratic negotiation; minority protection</td>
+              <td style="padding:12px;border:1px solid #ccc;">✓ Compatible with liberal democracy — requires strong institutions &amp; rule of law</td>
+            </tr>
+            <tr>
+              <td style="padding:12px;border:1px solid #ccc;"><strong>3: Extreme Communalism</strong></td>
+              <td style="padding:12px;border:1px solid #ccc;">Communities irreconcilably opposed; zero-sum competition; violence justified; majoritarian dominance</td>
+              <td style="padding:12px;border:1px solid #ccc;">✗ INCOMPATIBLE with democracy — violates rule of law, minority rights, equal citizenship</td>
+            </tr>
+          </table>
+
+          <div class="callout coral">
+            <strong>⚠️ BIPAN CHANDRA ON COLONIAL ROOTS:</strong> Chandra argues that communalism was PARTLY CREATED by British colonial rule. The Morley-Minto Reforms (1909) introduced SEPARATE ELECTORATES for Hindus and Muslims — this institutionalized communal competition. Before, communities coexisted despite tensions. Colonial policy HARDENED communal identities. Post-independence, communalism persisted even without British rule because political elites continued using communalism for power.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3b">
+        <div class="acc-head" onclick="acc(this)"><span>🔥 Major Communal Violence in Post-Independence India</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>PARTITION VIOLENCE (1947):</strong> Largest mass migration in history; 10-20 million people displaced; 1-2 million killed. Hindus moved from Pakistan to India; Muslims from India to Pakistan. Violence was communal genocide — communities targeted for religious identity. Partition represents the EXTREME of Stage 3 communalism — Hindu and Muslim nationalists both accepted that they cannot coexist in one nation.</p>
+
+          <p><strong>BABRI MASJID DEMOLITION (DECEMBER 6, 1992):</strong> A 16th-century mosque in Ayodhya, believed by Hindu nationalists to be built on Ram's birthplace. ~200,000 Hindu nationalist activists stormed the mosque and demolished it over several hours. 2,000 killed in subsequent riots across India (esp. Mumbai 1992-93); Srikrishna Commission found police complicity with Hindu rioters in Mumbai.</p>
+
+          <p><strong>AFTERMATH:</strong> Dawood Ibrahim (criminal, allegedly ISI-backed) organized bomb blasts in Mumbai (March 1993) killing ~250. This tit-for-tat escalation showed communal violence's cycle.</p>
+
+          <p><strong>LEGAL OUTCOME:</strong> Despite clear evidence, no major communal leader convicted for demolition. 20+ year court cases (2020: acquittals of Advani, Joshi, others). Impunity fuels more violence — if demolishing mosque costs nothing, why not demolish temples next?</p>
+
+          <p><strong>SIGNIFICANCE:</strong> Babri demolition was a TURNING POINT — Hindu nationalism (Hindutva) shifted from fringe ideology to mainstream political force. BJP, earlier marginal, became major party partly through Hindutva mobilization after Babri demolition.</p>
+
+          <p><strong>GUJARAT RIOTS (2002):</strong> Post-Godhra train burning. On February 27, 2002, Godhra station train carrying Hindu pilgrims caught fire; 58 people (mostly Hindu pilgrims) died. Hindu nationalist narrative: "Muslims burned Hindu pilgrims." (Alternative: electrical fault caused accidental fire. Post-Godhra riots erupted; state government under Chief Minister Narendra Modi allowed anti-Muslim riots to continue for weeks.</p>
+
+          <p><strong>SCALE OF VIOLENCE:</strong> Official death toll: 790 (but likely 1,000-2,000). Thousands of homes/shops destroyed, mostly Muslim properties. Massive displacement. Mass rape of Muslim women. Many perpetrators still unpunished.</p>
+
+          <p><strong>INTERNATIONAL SCRUTINY:</strong> "Concerned Citizens Tribunal" investigation found state machinery complicit. Modi government criticized for allowing communal violence. Investigations into fake encounter killings (Muslims shot by police under pretext). International pressure; Modi faces travel restrictions to some countries.</p>
+
+          <p><strong>LEGAL OUTCOME:</strong> Supreme Court convictions of some perpetrators (2022), but most accused remain unpunished. Trial delays, witness intimidation, political pressure for acquittals.</p>
+
+          <p><strong>MUZAFFARNAGAR RIOTS (2013):</strong> Uttar Pradesh; inter-communal violence sparked by local incident (alleged insult between Muslim and Hindu youth). Quickly escalated to communal riots; 60+ killed. Similar pattern: police inaction, state involvement allegations, impunity for perpetrators.</p>
+
+          <p><strong>PATTERN IN COMMUNAL VIOLENCE:</strong> (1) Trigger incident (real or manufactured); (2) Elite mobilization — politicians/media inflame sentiments; (3) Mob violence targeting minorities; (4) Police complicity or inaction; (5) Impunity — few convictions; (6) Communal polarization increases — next election, communal issues dominate politics.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3c">
+        <div class="acc-head" onclick="acc(this)"><span>⚙️ Paul Brass: "Institutionalized Riot System" — Communal Violence as Planned</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>PAUL BRASS'S CONTRIBUTION:</strong> <em>The Production of Hindu-Muslim Violence in Northern India</em> (2003). Brass studied riots in cities of northern India (esp. Meerut, Agra). He argues that communal riots are NOT SPONTANEOUS outbursts of religious hatred but are SYSTEMATICALLY PRODUCED by local "riot entrepreneurs."</p>
+
+          <p><strong>KEY ARGUMENT:</strong> Communal riots are ORGANIZED. Local politicians, criminals, police, media figures deliberately incite riots because riots benefit them: (1) Electoral mobilization — communal polarization brings out voters for "their" candidate; (2) Asset control — riots allow seizure of minority-owned property, businesses; (3) Political dominance — after riots, majority community solidifies behind communal leaders.</p>
+
+          <p><strong>HOW RIOTS ARE PRODUCED:</strong></p>
+          <ol>
+            <li><strong>Manufacture of trigger:</strong> Allegations against minority community (false rumor of mosque desecration, minority-initiated violence). Allegations may or may not be true; truth is less important than capacity to inflame.</li>
+            <li><strong>Elite mobilization:</strong> Politicians, media, religious leaders amplify allegations. Political speech: "minorities are threatening our identity." Media headlines sensationalize. Religious leaders give incendiary sermons.</li>
+            <li><strong>Mob mobilization:</strong> Street organizations (Hindu/Muslim youth clubs, religious organizations) rally mobs. Mobs collect weapons; training/organization happens. This is NOT spontaneous.</li>
+            <li><strong>Police inaction/collusion:</strong> Police either don't intervene or actively participate. Police may arrest majority-community perpetrators reluctantly or not at all; arrest minority counter-rioters. This signals impunity for majority.</li>
+            <li><strong>Violence:</strong> Riots proceed; property looted, people killed, women raped. Violence targets minority properties and persons.</li>
+            <li><strong>Electoral payoff:</strong> After riots, communal polarization increases; next elections, communal candidates win; parties institutionalize communal politics.</li>
+          </ol>
+
+          <p><strong>EMPIRICAL EVIDENCE:</strong> Brass studied same locations across multiple years. Same cities experienced riots repeatedly (Meerut 1987, 1989, 1990, 1992, 2005). Same people (politicians, criminals, police officials) appear in multiple riots. Riot "patterns" are similar — suggesting organization rather than spontaneity. This pattern of REPETITION suggests institutionalization.</p>
+
+          <p><strong>CONTRAST — TOWNS WITH NO RIOTS:</strong> Brass also studied towns with similar Hindu-Muslim populations BUT NO RIOTS. What's different? Local leaders are committed to communal harmony; police take strong action against provocateurs; media doesn't sensationalize; civil society counters communal narratives. Same context, different outcomes — showing riots are CONTINGENT on elite choices, not inevitable.</p>
+
+          <p><strong>SIGNIFICANCE:</strong> Brass's work shifts responsibility from "religious hatred" to political STRUCTURE. It shows that: (1) Riots don't happen spontaneously; (2) Elites DELIBERATELY CREATE riots for political power; (3) This implicates: politicians, police, media, bureaucrats — not just "communal mobs"; (4) Solution is not individual-level behavior change but STRUCTURAL — police accountability, media ethics, political party regulation, justice system speedy trials to ensure impunity doesn't persist.</p>
+
+          <div class="callout purple">
+            <strong>📌 BRASS + CHANDRA = COMPLETE ANALYSIS:</strong> Bipan Chandra defines communalism's STAGES (from benign to extreme). Paul Brass shows HOW extreme communalism is PRODUCED through institutionalized systems of elite mobilization, police complicity, and political incentives. Together, they explain: (1) What communalism IS (identity + political competition); (2) How it escalates (through elite strategy); (3) Why it persists (because it's institutionalized and benefits elites).
+          </div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#dc2626">BC</div>
+        <div>
+          <div class="scholar-name">Bipan Chandra</div>
+          <div class="scholar-tag">Historian — Jawaharlal Nehru University (1928-1994)</div>
+          <div class="scholar-text"><em>Communalism in Modern India</em> (1984). Bipan Chandra is THE foundational theorist of communalism for UPSC purposes. His three-stage framework (communal consciousness → liberal communalism → extreme communalism) is essential knowledge. Chandra argues communalism is a POLITICAL IDEOLOGY using religion, NOT inherent to religion itself. His work influenced Indian public discourse on secularism and minority protection.</div>
+          <div class="scholar-use">📝 Use for: Communalism definition and stages, colonial roots of communalism, relationship between communalism and politics, secular values in Indian Constitution.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4 -->
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔬 Anthropological Contributions to Regionalism, Communalism & Ethnic Movements</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Anthropology's Unique Lens</div>
+            <div class="v-def-body">Anthropology's holistic and comparative perspective plays a critical role in understanding social phenomena like regionalism, communalism, and political/ethnic movements. These are closely linked to people's identity — based on region, religion, or ethnicity — and have profound implications for social harmony and national integration.</div>
+          </div>
+
+          <div class="v-table">
+            <div class="v-table-title">Anthropological Approaches to Regionalism</div>
+            <table>
+              <thead><tr><th>Theory / Concept</th><th>Anthropologist</th><th>Application to Regionalism in India</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Ethnic Boundaries</strong></td><td>Fredrik Barth</td><td>Social boundaries persist despite interaction — explains Dravida movement in Tamil Nadu; Sikh identity in Punjab; Naga ethnic identity despite modernisation</td></tr>
+                <tr><td><strong>Cultural Relativism</strong></td><td>Franz Boas</td><td>Beliefs and practices must be viewed in their own cultural context — essential for understanding Khalistan movement's religious-cultural foundation</td></tr>
+                <tr><td><strong>Dominant Caste</strong></td><td>M.N. Srinivas</td><td>Dominant castes' numerical and economic strength shapes regional political dynamics — explains caste-regional nexus in UP, Maharashtra, AP</td></tr>
+                <tr><td><strong>Culture of Poverty</strong></td><td>Oscar Lewis</td><td>Economic disparities create cultures of marginalisation — Telangana movement partly driven by perceived socio-economic neglect of the region</td></tr>
+                <tr><td><strong>Local-Global Dynamics</strong></td><td>Eric Wolf</td><td>Local observations must be linked with broader social forces — ULFA in Assam emerged from local discontent but influenced by external geopolitical factors</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-table">
+            <div class="v-table-title">Anthropological Approaches to Communalism</div>
+            <table>
+              <thead><tr><th>Theory / Concept</th><th>Anthropologist</th><th>Application to Communalism in India</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Symbols & Meanings</strong></td><td>Clifford Geertz</td><td>Communal identities arise from symbol systems — Babri Masjid/Ram Janmabhoomi as contested religious symbols that exacerbated Hindu-Muslim tensions</td></tr>
+                <tr><td><strong>Cultural Relativism</strong></td><td>Franz Boas</td><td>Understanding different religious practices within their cultural contexts promotes mutual respect — important in India's multi-religious diversity</td></tr>
+                <tr><td><strong>Intersectionality of Caste & Religion</strong></td><td>D.N. Dhanagare</td><td>Caste-religion nexus provides comprehensive perspective on communal clashes — understanding Bhagalpur riots (1989) requires both religious AND caste dynamics</td></tr>
+                <tr><td><strong>Economic Systems & Social Relations</strong></td><td>Karl Polanyi</td><td>Economic disparities exacerbate communal tensions — Muzaffarnagar riots (2013) not purely religious; driven by competing economic interests</td></tr>
+                <tr><td><strong>Symbolic Power & Violence</strong></td><td>Pierre Bourdieu</td><td>Symbolic power legitimises social hierarchies — Gujarat riots (2002) understood through competing power dynamics, not just religious difference</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-table">
+            <div class="v-table-title">Anthropological Approaches to Ethno-political Movements</div>
+            <table>
+              <thead><tr><th>Theory / Concept</th><th>Anthropologist</th><th>Application to Tribal Movements</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Ethnic Boundaries & Identity</strong></td><td>Fredrik Barth</td><td>Distinct identities of Nagas, Mizos, Meiteis, Kukis persist despite geographic proximity — social boundaries maintained through cultural practices</td></tr>
+                <tr><td><strong>Concept of Tribe & Tribal Movements</strong></td><td>Christoph von Fürer-Haimendorf</td><td>Studies on Nagas and Mizos provide understanding of socio-cultural dynamics that fuel insurgency; traditional tribal governance as basis for autonomy demands</td></tr>
+                <tr><td><strong>Politics of Recognition</strong></td><td>Charles Taylor</td><td>Many ethno-political movements (Meitei-Kuki conflict in Manipur) rooted in demands for recognition and autonomy — unrecognised identities turn to violence</td></tr>
+                <tr><td><strong>Power, Authority & Movements</strong></td><td>Eric Wolf</td><td>Bodo movement as struggle for power and authority over resources and governance — economic marginalisation as root cause of political insurgency</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-header">Anthropological Solutions to Regionalism & Communalism</div>
+              <ul class="v-compare-list">
+                <li><strong>Cultural Understanding:</strong> Schools and community programs employing anthropological concepts to teach about diverse practices and regional cultures</li>
+                <li><strong>Malinowski's Principle:</strong> Social policies grounded in comprehensive understanding of society's structure and function — regional policies must respect cultural/historical contexts</li>
+                <li><strong>Geertz's Local Knowledge:</strong> Empower local communities in solving their own problems — bottom-up solutions over top-down imposition</li>
+                <li><strong>Integration over Assimilation:</strong> Nation-building must focus on integration; assimilation leads to marginalisation of minority cultures, fuelling communalism</li>
+              </ul>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-header">Secularism, Religiosity & Fundamentalism (2024 UPSC)</div>
+              <ul class="v-compare-list">
+                <li><strong>Secularism:</strong> State neutrality towards all religions — equal treatment, no state religion (India's model: positive secularism)</li>
+                <li><strong>Religiosity:</strong> Personal faith, spiritual practice, and devotion — can coexist with secular state</li>
+                <li><strong>Religious Fundamentalism:</strong> Literal interpretation of scripture; rejection of modernity; often linked to political mobilisation</li>
+                <li><strong>Spiritualism:</strong> Focus on transcendent experience beyond formal religious structures — more personal, less institutional</li>
+                <li><strong>Anthropological View:</strong> All four are distinct phenomena that can coexist — a secular state does not require low religiosity among its citizens</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Northeast Political Movements — Insurgencies &amp; Conflict Resolution</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏔️ Naga Movement (1947-ongoing) — Longest-Running Insurgency</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>NAGA IDENTITY &amp; CONTEXT:</strong> Nagas are tribal group (Nagaland, northeast India + Myanmar border). Distinct language, culture, Christianity (majority Christian, unique in India). Strong sense of national identity: "Nagalim" (Naga nation).</p>
+
+          <p><strong>NAGA CLUB (1918):</strong> Educated Nagas formed Naga Club during British rule; submitted memorandum to British: "When British leave India, Nagas want separate independence, not absorption into India." Colonial legacy: Nagas saw themselves as separate people, not Indian.</p>
+
+          <p><strong>NAGA NATIONAL COUNCIL (NNC, 1947):</strong> A.Z. Phizo (Naga leader) formed NNC demanding Naga independence. Rejected Indian Constitution; demanded sovereign "Nagalim." Declared independence unilaterally (1951).</p>
+
+          <p><strong>NAGA INSURGENCY (1951-1956):</strong> Armed uprising; Indian army sent; tens of thousands killed. Brutal counter-insurgency. Over decades, insurgency became more militarized.</p>
+
+          <p><strong>NAGA SEPARATISM — WHY PERSISTENT?</strong></p>
+          <ul>
+            <li><strong>Colonial legacy:</strong> Unlike other Indians, Nagas have history of refusing Indian absorption — this identity self-reproduces.</li>
+            <li><strong>Religious distinctiveness:</strong> Christian Nagas fear Hindu-majority India will suppress Christianity.</li>
+            <li><strong>Cultural distinctiveness:</strong> Naga languages, customs entirely different from Indian mainstream.</li>
+            <li><strong>Historical injustice:</strong> Indian army brutality (1950s-70s) created revenge motivation.</li>
+            <li><strong>Armed groups as society:</strong> NSCN (National Socialist Council of Nagalim) — broke into factions NSCN-IM and NSCN-K — became shadow governments; collected taxes, administered justice. Insurgency became embedded in Naga society.</li>
+          </ul>
+
+          <p><strong>CEASEFIRE &amp; NEGOTIATIONS (1997 onwards):</strong> Central government started negotiations. Long ceasefire; talks for peace settlement.</p>
+
+          <p><strong>NAGA PEACE FRAMEWORK (2015):</strong> Agreement-in-principle signed between government and NSCN-IM (largest faction). Framework: (1) Recognition of Naga separate political identity; (2) Autonomy for Nagalim (federation of Naga-majority areas); (3) Naga code (cultural laws); (4) Weapons integration — militants incorporated into state/national security forces.</p>
+
+          <p><strong>CURRENT STATUS (2024):</strong> Final settlement still unsigned. NSCN-K (rival faction) remains armed. Disputes over: (1) Exact boundaries of "Nagalim"; (2) Integration of states (Nagaland, Manipur, Arunachal Pradesh have Naga populations); (3) Constitutional status — how much autonomy? How much integration with India?</p>
+
+          <p><strong>SIGNIFICANCE:</strong> Naga movement shows persistence of sub-national identities that reject national identity. 70+ years of insurgency, hundreds of thousands dead. Solution requires: (1) Recognition of Naga distinctiveness; (2) Structural autonomy; (3) Integration of insurgents WITH honor (not forced surrender); (4) Long-term commitment to peace process.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4b">
+        <div class="acc-head" onclick="acc(this)"><span>✨ Mizo Movement (1966-1986) — Model of Conflict Resolution</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>MIZO IDENTITY &amp; CONTEXT:</strong> Mizos are tribal group (Mizoram, northeast India). Distinct language (Mizo), culture, Christian majority. Similar to Nagas in seeking independence from India.</p>
+
+          <p><strong>MIZO NATIONAL FRONT (MNF, 1966):</strong> Led by Laldenga; demanded Mizo independence. Armed insurgency began; Indian army crackdown.</p>
+
+          <p><strong>VIOLENCE (1966-1986):</strong> For 20 years, armed conflict between MNF and Indian security forces. Thousands killed; civilian suffering. Laldenga's leadership was sustained; MNF became formidable force.</p>
+
+          <p><strong>MIZO ACCORD (JUNE 1986):</strong> UNLIKE Naga movement (still ongoing), Mizo insurgency was RESOLVED through Mizo Accord. Key elements:</p>
+
+          <ul>
+            <li><strong>Statehood for Mizoram (1987):</strong> Mizoram granted statehood within Indian Union (not independence). This addressed Mizo demand for self-governance.</li>
+            <li><strong>Amnesty for militants:</strong> MNF members given amnesty; weapons surrendered; Laldenga became Chief Minister (1987-1988).</li>
+            <li><strong>Mizo cultural autonomy:</strong> Mizo language in education/administration; Mizo customs respected.</li>
+            <li><strong>Peaceful transition:</strong> Unlike Naga movement (still conflict), Mizos mainstreamed into democratic politics. Laldenga's MNF contested elections; won. Opposition parties also grew. Democracy replaced insurgency.</li>
+          </ul>
+
+          <p><strong>WHY MIZO ACCORD SUCCEEDED (UNLIKE NAGA):</strong></p>
+
+          <ul>
+            <li><strong>Flexible government approach:</strong> Government offered statehood — significant concession — rather than indefinite counter-insurgency.</li>
+            <li><strong>Pragmatic leadership:</strong> Laldenga accepted statehood as sufficient self-determination; didn't insist on independence. Naga leadership (esp. NSCN) insists on independence.</li>
+            <li><strong>Democratic mainstreaming:</strong> MNF integrated into electoral politics; had incentive to cooperate with government. Naga groups remained partly militant/underground.</li>
+            <li><strong>Economic development:</strong> Post-accord, Mizoram developed rapidly; living standards improved; reduced grievance.</li>
+          </ul>
+
+          <p><strong>CURRENT STATUS:</strong> Mizoram is peaceful; democratic; statehood achieved. Insurgency ended. This makes Mizo Accord a MODEL for other insurgencies. Central government, citing Mizo success, hopes for similar resolution in Naga and other cases.</p>
+
+          <div class="callout green">
+            <strong>📌 COMPARISON — NAGA VS MIZO:</strong> Both had similar origins (tribal, Christian, seeking independence). Naga: 70+ years of ongoing conflict. Mizo: 20-year conflict, resolved via statehood + amnesty + democratic integration. Key difference: Mizo accepted statehood as sufficient self-determination; Naga demanding sovereignty. Lesson: Conflict resolution requires BOTH sides accepting compromise. If one side demands maximalist outcome, conflict perpetuates.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4c">
+        <div class="acc-head" onclick="acc(this)"><span>💥 Assam & Bodo Conflict — Ethnic Competition Over Resources</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>ASSAM MOVEMENT (1979-1985):</strong> Assamese students agitated against Bengali and Pakistani migrants flooding Assam. Fear: demographic change would displace Assamese identity. Central government signed Assam Accord (1985) — key provision: Clause 6 — "Indigenous Assamese" to be protected; migrants after certain date to be excluded from welfare/reservations.</p>
+
+          <p><strong>NATIVIST TENSION:</strong> Assam Accord reflects "son of the soil" anxiety — historically marginalized groups (Assamese) fearing dilution of identity through migration. This created new grievance: migrants (esp. Bengali Hindus, Muslims) feeling discriminated against. Assam's status remains contentious.</p>
+
+          <p><strong>ASSAM NRC (NATIONAL REGISTER OF CITIZENS, 2019):</strong> Government updated NRC — list of Indian citizens. Those not in NRC deemed potentially "illegal migrants." ~1.9 million people dropped from NRC (mostly Bengali-speaking minorities). Massive controversy: (1) Bengali minorities facing citizenship denial despite decades in Assam; (2) NRC process seen as discriminatory; (3) Religious minorities (Muslims) disproportionately affected; (4) Humanitarian crisis of statelessness.</p>
+
+          <p><strong>UNITED LIBERATION FRONT OF ASSAM (ULFA, 1979):</strong> Armed separatist group demanding Assamese independence from India. Militant for 30+ years; hundreds killed. Leadership tensions: some leaders moderated; ULFA (Pro-talk) emerged vs ULFA (Independent). Central government signed agreement with moderates (2011) but hard-liners remain militant.</p>
+
+          <p><strong>BODO CONFLICT (DISCUSSED IN PILLAR 2):</strong> Bodos (tribal group within Assam) feared marginalization by Bengali and Assamese majorities. Bodo Liberation Tiger Force (BLTF) took up arms; violence in 1990s-2000s. Bodoland Accord (2020) resolved conflict — Bodos got expanded territorial autonomy.</p>
+
+          <p><strong>ASSAM ETHNIC COMPLEXITY:</strong> Unlike Mizoram (mostly Mizos) or Nagaland (mostly Nagas), Assam is ethnically complex: Assamese (majority), Bengalis, Bodos, tea tribe laborers, immigrants. Multiple groups with different interests. This complexity makes consensus difficult.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4d">
+        <div class="acc-head" onclick="acc(this)"><span>🕊️ Conflict Resolution Models — Naga Peace Framework, Mizo Accord, Bodoland Accord</span><span class="acc-arrow">▼</div>
+        <div class="acc-body">
+          <p><strong>COMMON ELEMENTS OF SUCCESSFUL RESOLUTION:</strong></p>
+
+          <ul>
+            <li><strong>Recognition of distinct identity:</strong> Government acknowledges group's distinct culture, language, aspirations — not trying to assimilate.</li>
+            <li><strong>Territorial autonomy:</strong> Group gets geographic space for self-governance — statehood, council, or special status within state.</li>
+            <li><strong>Amnesty/integration:</strong> Militants given amnesty (not prosecuted); integrated into security forces or civilian administration WITH HONOR — not humiliating surrender.</li>
+            <li><strong>Political mainstreaming:</strong> Movement leaders become political leaders; insurgency becomes democratic competition.</li>
+            <li><strong>Economic development:</strong> Central government invests in development; improved living standards reduce grievance.</li>
+          </ul>
+
+          <p><strong>MIZO ACCORD EXCELS IN ALL FIVE — MODEL FOR INDIA:</strong> (1) Mizo identity recognized; (2) Mizoram statehood; (3) Amnesty for MNF; (4) MNF became ruling party; (5) Economic growth. Mizo movement succeeded.</p>
+
+          <p><strong>NAGA FRAMEWORK PARTIAL:</strong> (1) Identity recognition — in principle; (2) Autonomy offered but boundaries disputed; (3) Weapons integration pending; (4) Political mainstreaming incomplete (militant factions remain); (5) Economic development slow. Naga settlement incomplete.</p>
+
+          <p><strong>BODOLAND ACCORD IMPROVING:</strong> (1) Bodo identity recognized; (2) Expanded autonomy (BTR); (3) Militant integration (2020); (4) Political mainstreaming (BTR elections); (5) Development initiatives. Post-2020, violence declined significantly.</p>
+
+          <p><strong>LESSON:</strong> Conflict resolution requires genuine accommodation + sustained follow-through. Promises without delivery create cynicism. Central government must show commitment to development and autonomy, not just sign agreement.</p>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#059669">AZ</div>
+        <div>
+          <div class="scholar-name">A.Z. Phizo</div>
+          <div class="scholar-tag">Naga National Leader (1904-1990)</div>
+          <div class="scholar-text">Founded Naga National Council (1947); declared Naga independence unilaterally; led Naga resistance to Indian incorporation. Phizo's legacy: the Naga question — can a people who reject Indian nationality remain within India? His principled stand for Naga sovereignty shaped 70+ years of Naga politics. Died in exile; became martyr figure.</div>
+          <div class="scholar-use">📝 Use for: Naga movement, resistance to nation-state integration, separatist movements, subnational identities.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>New Social Movements — Beyond Class Politics to Identity & Rights</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌿 Environmental Movements — Chipko (1973) &amp; NBA (1980s)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>CHIPKO MOVEMENT (1973, UTTARAKHAND):</strong> Sundarlal Bahuguna, Chandi Prasad Bhatt organized women to hug trees to prevent commercial logging. "Chipko" = embrace/hug. Women literally hugged trees; foresters couldn't cut without harming women.</p>
+
+          <p><strong>SIGNIFICANCE:</strong> (1) Environmental protection (saved forests); (2) Women's agency — women became environmental leaders, not men; inspired "ecofeminism" — linking women's liberation with ecological sustainability; (3) Subaltern resistance — poor tribal/peasant women resisted development imposed by outside elites.</p>
+
+          <p><strong>OUTCOME:</strong> Success — commercial logging halted in many areas; Chipko inspired global environmental movements.</p>
+
+          <p><strong>NARMADA BACHAO ANDOLAN (1980s-2000, NBA):</strong> Medha Patkar, Baba Amte led movement against Sardar Sarovar Dam on Narmada River. Dam would displace 250,000+ tribal and peasant communities. NBA demanded: "Why sacrifice tribals for irrigation that benefits rich farmers elsewhere?"</p>
+
+          <p><strong>ARGUMENTS OF NBA:</strong> (1) Environmental destruction of river ecosystem; (2) Displacement without adequate rehabilitation; (3) Benefits go to upstream states/rich farmers; costs borne by tribal communities; (4) Alternative technologies exist (micro-irrigation, rainwater harvesting) less destructive.</p>
+
+          <p><strong>OUTCOME:</strong> Supreme Court allowed dam to proceed (2000) but required rehabilitation of displaced communities (not yet adequately implemented). NBA continues; remains contested.</p>
+
+          <p><strong>SIGNIFICANCE:</strong> Environmental movements challenge development paradigm. They ask: "Whose development? At what cost? Are poor communities sacrificed for GDP growth?" This is fundamentally POST-DEVELOPMENT critique embedded in activism.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5b">
+        <div class="acc-head" onclick="acc(this)"><span>👨‍🌾 Farmers' Movements — Sharad Joshi, BKU, & 2020-21 Protests</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>SHETKARI SANGHATNA (FARMERS' ORGANIZATION, MAHARASHTRA):</strong> Sharad Joshi (economist-activist) founded in 1980s. Central argument: <em>"India vs Bharat"</em> — the India of cities, industry, English-educated elite exploits rural Bharat (villages, farmers). Farmers produce cheap food; subsidize urban consumption.</p>
+
+          <p><strong>FARMERS' GRIEVANCES:</strong> (1) Low prices for agricultural products (government price controls); (2) High input costs (seeds, fertilizer, water); (3) Debt traps; (4) Land degradation; (5) Water scarcity; (6) Unequal trade — importing cheap agricultural products (US, EU subsidized crops) undermines Indian farmers.</p>
+
+          <p><strong>BKU (BHARATIYA KISAN UNION, NORTH INDIA):</strong> Mahendra Singh Tikait (late 1980s) formed BKU in Uttar Pradesh, Punjab. Similar grievances as Shetkari Sanghatna. Strong presence in Punjab, Haryana — granary of India. BKU mobilizes when government sets low food prices for public distribution.</p>
+
+          <p><strong>2020-21 FARMERS' PROTEST:</strong> Modi government passed Farm Laws (September 2020) — liberalizing agricultural markets, removing price controls, reducing government's role in food procurement. Farmers protested: "This will destroy small farmers; benefit big corporate agribusiness."</p>
+
+          <p><strong>SCALE OF PROTEST:</strong> Largest farmers' protest in Indian history. Lakhs of farmers from Punjab, Haryana, UP camped outside Delhi for 13 months. Massive social media mobilization. International attention. Government-farmer negotiations failed.</p>
+
+          <p><strong>OUTCOME:</strong> Government withdrew Farm Laws (November 2021) — rare reversal. Farmers' movement succeeded through sustained pressure + democratic persistence.</p>
+
+          <p><strong>SIGNIFICANCE OF FARMERS' MOVEMENTS:</strong> (1) Challenge to development model that privileges urban industry over rural agriculture; (2) Class-based organization (farmers as class against agribusiness + government); (3) Subaltern agency — poor/marginal farmers dictating national policy; (4) Demonstrates power of sustained mobilization.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5c">
+        <div class="acc-head" onclick="acc(this)"><span>✍️ RTI Movement & Women's Movements — Rights-Based Activism</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>RIGHT TO INFORMATION (RTI) MOVEMENT:</strong> Mazdoor Kisan Shakti Sangathan (MKSS), led by Aruna Roy (with Nikhil Dey, Shailendra), pioneered RTI struggle in Rajasthan. Core idea: Citizens should have right to know what government is doing — budgets, contracts, decisions.</p>
+
+          <p><strong>MKSS METHOD — JAN SUNWAI (PUBLIC HEARING):</strong> Villagers gathered public meetings where government officials were questioned about development schemes. Citizens asked: "Where did the funds go? Were projects completed as planned? Who benefited?" This transparent questioning forced accountability.</p>
+
+          <p><strong>OUTCOME:</strong> Jan Sunwai exposed corruption; showed villagers could demand accountability. Momentum built for national RTI Act. RTI Act 2005 passed; citizens now have legal right to government information.</p>
+
+          <p><strong>SIGNIFICANCE:</strong> RTI movement shifted from "government knows best, citizens obey" to "citizens have right to know and judge." This is democratic empowerment.</p>
+
+          <p><strong>WOMEN'S MOVEMENTS:</strong> (1) Anti-dowry movements (1980s); (2) Anti-rape movements — esp. Nirbhaya protests (2012) after Delhi gang rape; (3) SEWA (Self-Employed Women's Association) — Ela Bhatt organized informal sector women; (4) Dalit women movements — intersection of caste and gender oppression.</p>
+
+          <p><strong>SIGNIFICANCE:</strong> Women's movements challenge patriarchy AND class exploitation. A Dalit woman faces triple oppression: caste + class + gender. NSM theory recognizes these intersecting identities.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5d">
+        <div class="acc-head" onclick="acc(this)"><span>⚔️ Naxalism (Maoist Movement) — Armed Struggle & Class War</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>NAXALBARI UPRISING (1967, WEST BENGAL):</strong> Charu Mazumdar (communist leader) led peasant uprising in Naxalbari, West Bengal. Peasants attacked landlords' property; police repression killed many. This sparked CPI(ML) — Communist Party of India (Marxist-Leninist) — advocating armed peasant revolution, not electoral politics.</p>
+
+          <p><strong>NAXALISM — CORE BELIEF:</strong> Capitalism cannot be reformed through elections. Armed revolution is necessary to overthrow exploitation. Inspired by Mao Zedong's peasant revolution in China.</p>
+
+          <p><strong>NAXAL SPREAD:</strong> Spread across India's poorest regions — "Red Corridor" (Chhattisgarh, Jharkhand, Odisha, Andhra Pradesh, Maharashtra). Areas with: landlessness, tribal displacement, mineral extraction without benefit to locals, state oppression.</p>
+
+          <p><strong>CPI (MAOIST) — CONTEMPORARY INCARNATION:</strong> Various factions merged into CPI (Maoist) in 2004. Estimated 8,000-10,000 armed cadres. Operates in forested areas; attack government installations, evict landlords, establish "liberated zones" under Maoist control.</p>
+
+          <p><strong>GOVERNMENT RESPONSE:</strong> Counter-insurgency operations; encounter killings (extrajudicial); allegations of human rights abuses. Tribal areas face intense militarization.</p>
+
+          <p><strong>ANTHROPOLOGICAL PERSPECTIVE ON NAXALISM:</strong> Root causes: (1) Land alienation — tribals dispossessed of ancestral land through colonial laws, continued post-independence; (2) Poverty and exploitation — tribal wages severely suppressed; (3) State oppression — police brutality, fake encounter killings; (4) Lack of development — schools, health, infrastructure absent in tribal areas. These structural issues are ROOT CAUSES of Naxalism.</p>
+
+          <p><strong>NAXALISM AS SOCIAL MOVEMENT:</strong> While violent, Naxalism reflects real grievances of poorest, most marginalized communities. Government's counter-insurgency without addressing root causes is likely to perpetuate conflict.</p>
+
+          <p><strong>ONGOING DEBATE:</strong> (1) Government argues: Naxalism is terrorism; must be eliminated through military means. (2) Civil society argues: Naxalism is symptom of state failure to ensure justice and development. Without addressing root causes, military approach will fail. (3) Middle ground: Cease-fire, negotiation, rehabilitation of militants, aggressive development in Naxal-affected areas.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5e">
+        <div class="acc-head" onclick="acc(this)"><span>📚 New Social Movement (NSM) Theory — Habermas, Touraine, Melucci</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>OLD SOCIAL MOVEMENT THEORY:</strong> Traditional Marxist approach: social movements are about CLASS struggle (workers vs capitalists). Goal: overthrow capitalism, achieve socialism. Example: labor movements.</p>
+
+          <p><strong>NEW SOCIAL MOVEMENT THEORY (1970s onwards):</strong> NSM thinkers argued that late-20th century movements are NOT primarily about class. New movements are about: identity, rights, lifestyle, environmental protection, gender, culture.</p>
+
+          <p><strong>KEY NSM THEORISTS:</strong></p>
+
+          <p><strong>JÜRGEN HABERMAS:</strong> Habermas distinguishes between "system" (economy, state — rational, instrumental logic) and "lifeworld" (culture, identity, values — communicative logic). NEW SOCIAL MOVEMENTS defend lifeworld AGAINST system colonization. When state/market encroaches on lifeworld (e.g., commercial logging destroying sacred forests, industrial agriculture destroying food traditions), communities resist. Example: Chipko defends lifeworld (forest as sacred) against system (market logging).</p>
+
+          <p><strong>ALAIN TOURAINE:</strong> NSMs emerge in POST-INDUSTRIAL societies (post-1970s) when basic material needs are met. Movements focus on IDENTITY and AUTONOMY, not redistribution. Example: environmental movement (we have food and jobs, now we want clean environment and control over our development).</p>
+
+          <p><strong>ALBERTO MELUCCI:</strong> NSMs are about IDENTITY POLITICS, not material interests. Movements create new identities (environmental activists, Dalit activists, queer activists) and assert dignity. Movements are spaces where people create alternative identities outside state/market logic.</p>
+
+          <p><strong>APPLYING NSM TO INDIAN MOVEMENTS:</strong></p>
+
+          <ul>
+            <li><strong>Chipko:</strong> Habermasian lifeworld defense — women defending sacred forest against market logic.</li>
+            <li><strong>Regionalism/statehood:</strong> Identity politics — linguistic/cultural groups asserting recognition.</li>
+            <li><strong>Dalit movements:</strong> Identity formation — Dalits create Dalit identity and assert dignity against brahmanical hierarchy.</li>
+            <li><strong>Naxalism:</strong> Old AND new — class struggle (workers/peasants vs landlords) AND identity struggle (tribals asserting autonomy against state).</li>
+          </ul>
+
+          <p><strong>ASSESSMENT:</strong> NSM theory helps understand that modern movements are MULTI-DIMENSIONAL — not just about money/jobs but about identity, rights, autonomy, dignity. This enriches our analysis beyond simple class reductionism.</p>
+
+          <div class="callout purple">
+            <strong>🔄 INTEGRATION — CLASS + IDENTITY:</strong> Best analysis recognizes BOTH class exploitation AND identity subordination. A tribal woman faces economic exploitation (low wages, no land) AND identity subordination (tribal stereotyping, cultural discrimination). Movements that address BOTH dimensions are most effective. NSM theory that ignores class (just focuses on identity) misses material basis of struggle. Marxist theory that ignores identity (just focuses on class) misses cultural/psychological dimensions.
+          </div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#ea580c">MP</div>
+        <div>
+          <div class="scholar-name">Medha Patkar</div>
+          <div class="scholar-tag">Activist-Scholar — Narmada Bachao Andolan</div>
+          <div class="scholar-text">Founded Narmada Bachao Andolan (NBA); led movement against Sardar Sarovar Dam. Medha's contribution: forced national discussion about cost of development — who benefits, who pays, are tribal communities' lives worth dams? NBA became model for rights-based environmental activism. Medha's work bridges: environmental protection, human rights, tribal rights, women's empowerment (NBA led by women activists).</div>
+          <div class="scholar-use">📝 Use for: Environmental movements, tribal rights, development critique, forced displacement, NSM activism, women's leadership in movements.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section>
+      <div class="pillar-divider"><span class="pillar-badge p1c">PYQ PANEL</span><span>Previous Year Questions &amp; Answer Frameworks</span></div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><h3>PYQ Card 1: Northeast Insurgencies & Conflict Resolution</h3><span class="pyq-arrow">▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-year-badge">2022 · 20 marks</div>
+            <p><strong>Question:</strong> "Examine the nature and causes of ethnic conflicts in Northeast India with special reference to Naga and Mizo movements. Analyse approaches to conflict resolution."</p>
+
+            <div class="examiner-pattern">
+              <strong>Examiner Pattern:</strong> This is a COMPREHENSIVE question. They want: (1) Understanding of ethnic conflicts (causes, manifestations); (2) SPECIFIC case studies (Naga, Mizo); (3) COMPARISON between cases; (4) Analysis of resolution strategies. High-value question tests synthesis across multiple topics.
+            </div>
+
+            <div class="pyq-steps">
+              <strong>Answer Structure (20 marks = comprehensive):</strong>
+              <ol style="margin-left:20px;">
+                <li><strong>Define ethnic conflict (2 marks):</strong> Groups competing over identity, territory, resources, based on ethnicity/religion/language. Northeast has multiple ethnic groups; conflicts inevitable without accommodation.</li>
+                <li><strong>Causes of ethnic conflicts in Northeast (3 marks):</strong> (a) Colonial legacy — British separated hill tribes from plains; created distinct tribal identities; (b) Linguistic-cultural distinctiveness — Nagas, Mizos, Assamese, Bodos all distinct; difficult coexistence; (c) Resource competition — land, forest, water; development benefits unequally distributed; (d) Historical injustice — state violence during insurgencies; (e) External actors — Pakistan support to some insurgent groups.</li>
+                <li><strong>Naga Movement (4 marks):</strong> Origins (Naga Club 1918, independence demand); Armed insurgency (1951-ongoing); Why persistent (colonial legacy, religious distinctiveness, state brutality); Naga Peace Framework (2015); Current status (still unresolved).</li>
+                <li><strong>Mizo Movement (3 marks):</strong> Origins (MNF 1966); Armed insurgency (1966-1986); Mizo Accord (1986) — statehood granted; Amnesty for militants; Mizoram now peaceful state; democratic integration.</li>
+                <li><strong>Comparison — Why Mizo succeeded, Naga ongoing (2 marks):</strong> Mizo: accepted statehood as sufficient; Naga: demanding sovereignty; Government: flexible with Mizo; rigid with Naga initially; Laldenga pragmatic; Phizo uncompromising.</li>
+                <li><strong>Broader conflicts — Assam, Bodo (2 marks):</strong> Ethnic competition within Assam (Assamese, Bengali, Bodo); Bodoland Accord (2020) model for resolution.</li>
+                <li><strong>Resolution Approaches (2 marks):</strong> (1) Accommodation — statehood, autonomy; (2) Amnesty + integration of militants; (3) Democratic mainstreaming; (4) Development investment; (5) Dialogue-based (NOT military-only).</li>
+                <li><strong>Assessment (1 mark):</strong> Northeast insurgencies show limits of state repression without accommodation. Successful resolution requires recognizing distinct identities, offering autonomy, integrating militants WITH honor.</li>
+              </ol>
+            </div>
+
+            <div class="pyq-keywords">
+              <strong>Key Terms:</strong> Ethnic conflict, Naga, Mizo, Assamese, Bodo, Naga Club, NNC, A.Z. Phizo, MNF, Laldenga, armed insurgency, statehood, autonomy, Mizo Accord, Naga Peace Framework, amnesty, integration, federal structure, identity.
+            </div>
+
+            <div class="score-tip">
+              <strong>Scoring Tip (20/20):</strong> MUST discuss BOTH Naga and Mizo with equal detail. MUST compare them (this shows synthesis). MUST discuss WHY one succeeded and one ongoing. MUST include broader context (Assam, Bodo). Specific dates, leader names (Phizo, Laldenga) boost score. Show understanding of resolution strategies, not just conflict description.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><h3>PYQ Card 2: Regionalism vs Communalism Analysis</h3><span class="pyq-arrow">▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-year-badge">2019 · 20 marks</div>
+            <p><strong>Question:</strong> "How does communalism differ from regionalism? Analyse the role of political mobilization in ethnic identity formation in modern India."</p>
+
+            <div class="examiner-pattern">
+              <strong>Examiner Pattern:</strong> Testing conceptual clarity (distinguish two phenomena) + understanding of mechanism (political mobilization). They want theoretical grounding + empirical examples.
+            </div>
+
+            <div class="pyq-steps">
+              <strong>Answer Structure:</strong>
+              <ol style="margin-left:20px;">
+                <li><strong>Define communalism (2 marks):</strong> Identity based on RELIGION; in extreme form, treats communities as irreconcilably opposed; political mobilization around religious identity.</li>
+                <li><strong>Define regionalism (2 marks):</strong> Identity based on GEOGRAPHY, LANGUAGE, CULTURE; political assertion of regional distinctiveness; can be compatible with democracy if accommodative.</li>
+                <li><strong>Key Differences (3 marks):</strong> (a) Basis: communalism=religion; regionalism=geography/language; (b) Compatibility: communalism (especially extreme) incompatible with pluralism; regionalism (often) compatible; (c) Historicity: communalism partly colonial creation; regionalism has roots in actual linguistic/cultural diversity; (d) Examples: Communalism=Hindu-Muslim riots; Regionalism=statehood demands, Telangana.</li>
+                <li><strong>BUT OVERLAP (2 marks):</strong> They often INTERSECT. Example: Gujarati regionalism has Hindu-communal dimension; Tamil regionalism has anti-Hindu-nationalism element. A movement can be simultaneously regional AND communal.</li>
+                <li><strong>Political Mobilization in Identity Formation (4 marks):</strong> Paul Brass theory: elites CONSTRUCT ethnic/communal identities for power. They: (a) Frame history to create group boundaries; (b) Manufacture grievances (real or imaginary); (c) Mobilize masses around group identity; (d) Use identity for electoral politics. Examples: Shiv Sena creating "Marathi identity" against "outsiders"; Hindu nationalism using "Hindu identity" against "Muslims."</li>
+                <li><strong>Elite Role (2 marks):</strong> Elites define what "the group" is; ordinary people then adopt. Example: "Telangana" identity was constructed by Telangana elites in 1970s-2000s; earlier people identified as "Andhra Pradesh" or "Telugu." Elite mobilization created distinct Telangana identity.</li>
+                <li><strong>Modern Examples (2 marks):</strong> Communalism: Gujarat riots (2002) — elite political actors mobilized religious identity for electoral gain. Regionalism: Telangana statehood — elites mobilized regional (linguistic, historical) identity for statehood.</li>
+                <li><strong>Assessment (1 mark):</strong> Political mobilization shows identities are NOT primordial/natural but socially constructed. Understanding this allows better policy response: address root causes (inequality, injustice), build cross-cutting identities (class, professional), create inclusive institutions.</li>
+              </ol>
+            </div>
+
+            <div class="pyq-keywords">
+              <strong>Key Terms:</strong> Communalism, regionalism, religion, geography/language, elite mobilization, identity construction, Paul Brass, political economy, electoral politics, grievance, boundaries.
+            </div>
+
+            <div class="score-tip">
+              <strong>Scoring Tip:</strong> Show BOTH similarities (both political mobilization, both identity-based) AND differences (basis, compatibility with democracy). Use Paul Brass explicitly. Give concrete examples for each concept. Discuss overlap/intersection, not just simple dichotomy.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><h3>PYQ Card 3: Naxalism as Social Movement</h3><span class="pyq-arrow">▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-year-badge">2021 · 15 marks</div>
+            <p><strong>Question:</strong> "Discuss Naxalism as a social movement. What are the anthropological explanations for its persistence?"</p>
+
+            <div class="examiner-pattern">
+              <strong>Examiner Pattern:</strong> Testing understanding of Naxalism beyond "terrorism" label. They want structural/anthropological analysis. They want you to engage with ROOT CAUSES, not just government counter-insurgency narrative.
+            </div>
+
+            <div class="pyq-steps">
+              <strong>Answer Structure (15 marks):</strong>
+              <ol style="margin-left:20px;">
+                <li><strong>Define Naxalism (2 marks):</strong> Armed revolutionary movement inspired by Maoism; seeks to overthrow capitalist state; uses armed struggle for peasant/tribal revolution. Originated Naxalbari 1967.</li>
+                <li><strong>Naxalism as Social Movement (2 marks):</strong> Despite violence, Naxalism is a SOCIAL MOVEMENT reflecting genuine grievances of poorest communities. CPI(Maoist) operates in Red Corridor (poorest regions of India). Sees itself as liberatory movement for tribals/peasants.</li>
+                <li><strong>Root Causes — Anthropological Analysis (4 marks):</strong> (a) LAND ALIENATION: Colonial laws dispossessed tribals; post-independence displacement continues for dams, mines, development projects. Tribals are landless, rootless; Naxalism offers resistance framework; (b) EXPLOITATION: Tribal wages severely suppressed (often bonded labor conditions); no land, no jobs except low-wage agricultural labor; (c) STATE VIOLENCE: Police brutality, fake encounter killings, collective punishment in tribal areas; (d) ABSENCE OF STATE DEVELOPMENT: No schools, health, roads in Naxal areas; "development" comes only as mining that displaces tribals; (e) CULTURAL DEGRADATION: Tribal knowledge/culture dismissed as "backward"; state policies impose Hindu/Western models.</li>
+                <li><strong>Why Naxalism Persists (3 marks):</strong> Root causes unaddressed by government. Instead of LAND REFORM, state sends police. Instead of DEVELOPMENT, state sends military. Instead of JUSTICE for state crimes, state commits more crimes. This perpetuates grievance cycle. Young tribal men, facing hopelessness, join Naxal movement as act of dignity (better to die fighting than live as slaves).</li>
+                <li><strong>Government Response & Its Limits (2 marks):</strong> Counter-insurgency (police, para-military, army) = military approach. But military can suppress SYMPTOMS (visible armed groups) but not CAUSES. After encounter killings, new recruits join Naxals (revenge motivation). Without land reform, development, justice, military approach fails.</li>
+                <li><strong>Alternative Approaches (1 mark):</strong> Cease-fire, negotiation, rehabilitation of cadres; massive development investment in Naxal-affected areas; land rights recognition (FRA implementation); police accountability.</li>
+                <li><strong>Conclusion (1 mark):</strong> Naxalism's persistence reflects state's failure to ensure justice and development for poorest. Anthropological analysis shows Naxalism is symptom, not disease. Treating symptom without addressing disease perpetuates problem.</li>
+              </ol>
+            </div>
+
+            <div class="pyq-keywords">
+              <strong>Key Terms:</strong> Naxalism, Maoist, CPI(M), Red Corridor, land alienation, tribal rights, state violence, development, grievance, root causes, anthropological explanation, structural inequality.
+            </div>
+
+            <div class="score-tip">
+              <strong>Scoring Tip (15/15):</strong> AVOID government narrative of "terrorism without justification." Show understanding of ROOT CAUSES (land alienation, exploitation, state violence). Discuss Naxalism as SYMPTOM of structural failure. Anthropological explanation means addressing cultural, social, economic factors — not just security response. Show you can critique state as well as Naxal violence.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHOLARS -->
+    <section>
+      <div class="pillar-divider"><span class="pillar-badge p2c">KEY SCHOLARS</span><span>Regionalism, Communalism & Movements</span></div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#ef4444">SJ</div>
+        <div>
+          <div class="scholar-name">Sharad Joshi</div>
+          <div class="scholar-tag">Economist-Activist — Shetkari Sanghatna (1930-2008)</div>
+          <div class="scholar-text">Founder of Shetkari Sanghatna (Farmers' Organization); articulated "India vs Bharat" thesis — rural India is exploited by urban India. Farmers produce cheap food; subsidize urban consumption. Joshi mobilized farmers against government pricing policies; shifted development discourse to include rural perspective. His work pioneered farmer activism as new social movement.</div>
+          <div class="scholar-use">📝 Use for: Farmers' movements, rural development, class analysis, new social movements, India's agricultural crisis.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+      <h2>Knowledge Self-Check Quiz</h2>
+      <p style="text-align:center;margin:20px 0;"><strong>Question <span id="qctr">1/5</span></strong></p>
+      <div id="qbox" style="background:white;padding:20px;border-radius:8px;margin:20px 0;border:1px solid #e0e0e0;"></div>
+      <div style="text-align:center;margin:20px 0;display:flex;justify-content:center;gap:10px;">
+        <button onclick="showQ(qi-1)" style="padding:10px 20px;background:#9ca3af;color:white;border:none;border-radius:6px;cursor:pointer;font-weight:500;">← Previous</button>
+        <button onclick="showQ(qi+1)" style="padding:10px 20px;background:#3b82f6;color:white;border:none;border-radius:6px;cursor:pointer;font-weight:500;">Next →</button>
+      </div>
+    </section>
+
+    <hr style="margin:40px 0;border:none;height:1px;background:#d1d5db;">
+    <div style="text-align:center;color:#6b7280;font-size:13px;padding:20px;">
+      <p>Paper 2 · Unit 9.3 · Regionalism, Communalism & Movements | SRC 1955, Statehood Demands, Bipan Chandra, Paul Brass, Northeast Insurgencies, NSM Theory</p>
+    </div>
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-9-2-anthropology-tribal-rural-development.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Applied Anthropology: Tribal & Rural</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <span class="chapter-nav-btn next disabled"><span class="chapter-nav-arrow">✓</span><span class="chapter-nav-label">Paper 2 Complete!</span></span>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+const QUIZ=[
+{q:"Bipan Chandra's theory identifies THREE STAGES of communalism. Which stage is COMPATIBLE with liberal democracy?",opts:["Communal consciousness (awareness of religious identity)","Liberal communalism (communities recognize distinct interests; negotiate democratically; protect minorities)","Extreme communalism (communities irreconcilably opposed; violence justified; majoritarian dominance)","None — all stages lead to conflict"],a:1,exp:"Bipan Chandra: Stage 1 (communal consciousness) = awareness, normal in plural society. Stage 2 (liberal communalism) = distinct interests, democratic competition, minority protection — COMPATIBLE with democracy. Stage 3 (extreme communalism) = zero-sum, violence, majoritarian — INCOMPATIBLE. Example: Hindu-Muslim electoral competition = liberal; Hindu nationalist violence = extreme."},
+{q:"The States Reorganisation Commission (1956) reorganized Indian states primarily on the basis of:",opts:["Colonial administrative boundaries","Linguistic identity — each major language group gets its state","Religious majority","Economic development level"],a:1,exp:"SRC 1956 (Fazl Ali Commission): Recommended reorganization on LINGUISTIC basis. Andhra Pradesh (Telugu), Maharashtra (Marathi), Karnataka (Kannada), Kerala (Malayalam). Followed Potti Sriramalu's death demanding Telugu state. Linguistic reorganization legitimized regional identities; prevented violent separatism; but created inter-state tensions."},
+{q:"Mizo Accord (1986) resolved the Mizo insurgency successfully because:",opts:["Indian military defeated MNF armed forces completely","Government offered statehood; Laldenga pragmatically accepted it as sufficient; MNF integrated into democratic politics","MNF voluntarily abandoned demand for autonomy","Mizoram's economy made independence impossible"],a:1,exp:"Mizo Accord: (1) Government offered significant concession (statehood); (2) Laldenga (MNF leader) pragmatically accepted statehood rather than insisting on independence; (3) Amnesty given; weapons surrendered; (4) MNF became ruling party — democracy replaced insurgency. Unlike Naga movement (demanding sovereignty), Mizo accepted self-governance within Indian Union."},
+{q:"Paul Brass's 'institutionalized riot system' argues that communal riots are:",opts:["Spontaneous outbursts of religious hatred between communities","Systematically produced by local 'riot entrepreneurs' (politicians, criminals, police) who benefit electorally or economically from communal violence","Caused by religious preaching from mosques and temples","Inevitable in religiously diverse societies"],a:1,exp:"Brass: Riots are ORGANIZED, not spontaneous. Local elites (politicians, criminals, police) manufacture triggers, mobilize mobs, orchestrate violence. Riots benefit elites: electoral mobilization (communal polarization increases voter turnout for 'their' candidate); economic (asset seizure); political (consolidate communal base). Same cities have REPEATED riots (suggesting organization). Brass studied North India — found same perpetrators in multiple riots."},
+{q:"New Social Movement (NSM) Theory differs from traditional Marxist social movement theory by arguing that modern movements are primarily about:",opts:["Overthrowing capitalism and achieving socialism (class struggle)","Identity, rights, autonomy, lifestyle — NOT primarily material redistribution; defending 'lifeworld' against 'system' colonization (Habermas)","Individual psychological grievances","Ethnic cleansing and racial purity"],a:1,exp:"NSM theory (Habermas, Touraine, Melucci): Old movements = class-based (workers vs capitalists). New movements (1970s+) = identity-based (environmental, women, Dalit, regional, cultural). Habermas: Movements defend lifeworld (culture, identity, values) against system (economy, state) colonization. Examples: Chipko (defending sacred forest against market), Dalit movements (asserting identity, dignity), environmental movements (lifestyle, ecology)."}
+];
+let qi=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div style="font-weight:600;margin-bottom:15px;font-size:15px;">'+Q.q+'</div><div style="display:flex;flex-direction:column;gap:10px;">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')" style="padding:12px;text-align:left;border:2px solid #d1d5db;border-radius:6px;background:white;cursor:pointer;font-size:14px;transition:all 0.2s;">'+o+'</button>').join('')+'</div><div id="qexp" style="display:none;margin-top:15px;padding:15px;background:#fef3c7;border-left:4px solid #f59e0b;border-radius:4px;font-size:14px;line-height:1.6;">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct){b.style.background='#dcfce7';b.style.borderColor='#22c55e'}else if(j===chosen){b.style.background='#fee2e2';b.style.borderColor='#ef4444'}});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

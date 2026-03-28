@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.7B — Heat, Cold Adaptation &amp; PYQs · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;--omid:#d97706;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#b45309,#1d4ed8,#0f766e,#6d28d9,#b45309);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--o)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--obg);border-left-color:var(--o)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--o)}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px 5px 22px;font-size:12px;color:var(--tx3);text-decoration:none}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--o);font-weight:500}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--o),var(--r),var(--b),var(--t));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--o);text-decoration:none}
+.part-nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);margin-bottom:32px}
+.part-btn{padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bdr);color:var(--tx2);background:var(--bg);transition:all .15s}
+.part-btn.active{background:var(--o);color:#fff;border-color:var(--o)}
+.part-btn:hover:not(.active){border-color:var(--o);color:var(--o);background:var(--obg)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:14px}
+.div{height:2px;background:linear-gradient(90deg,var(--obg),var(--bbg),var(--tbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+.sec-pt{display:inline-flex;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase}
+/* master comparison table */
+.env-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:16px 0}
+@media(max-width:620px){.env-grid{grid-template-columns:1fr}}
+.env-card{border-radius:var(--rl);background:var(--white);border:1px solid var(--bdr);padding:14px}
+.env-head{font-size:14px;font-weight:600;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--bdr)}
+.env-row{font-size:12px;color:var(--tx2);margin-bottom:5px;line-height:1.5;display:flex;gap:6px;align-items:flex-start}
+.env-dot{width:5px;height:5px;border-radius:50%;flex-shrink:0;margin-top:7px}
+/* pyq styles */
+.pyq{margin:28px 0 0;border:1.5px solid var(--obdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--obg);border-bottom:1px solid var(--obdr);cursor:pointer;user-select:none}
+.pyq-hdr-t{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-c{font-size:11px;color:var(--tx3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-a{font-size:10px;color:var(--tx3);transition:transform .2s}
+.pyq.open .pyq-hdr-a{transform:rotate(180deg)}
+.pyq-body{display:none}.pyq.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--bdr)}.pyq-card:last-child{border-bottom:none}
+.pyq-ch{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-ch:hover{background:var(--bg)}
+.yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.y21{background:#3b0764;color:#ede9fe}.y20{background:#14532d;color:#dcfce7}.y19{background:#7f1d1d;color:#fee2e2}.y18{background:#1e3a8a;color:#dbeafe}.y17{background:#78350f;color:#fef3c7}.y16{background:#134e4a;color:#ccfbf1}.y15{background:#7f1d1d;color:#fee2e2}.y14{background:#78350f;color:#fef3c7}.y13{background:#1e3a5f;color:#bfdbfe}.y12{background:#374151;color:#f3f4f6}
+.marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--rbg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;line-height:1.5;flex:1}
+.pyq-cv{font-size:10px;color:var(--tx3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-cv{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--bdr);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.en{margin:10px 0 12px;padding:10px 13px;background:var(--obg);border:1px solid var(--obdr);border-radius:8px;font-size:13px;color:#78350f;line-height:1.6}
+.en-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--o);margin-bottom:4px;display:block}
+.pstep{display:flex;gap:10px;margin-bottom:12px}
+.psn{width:22px;height:22px;border-radius:50%;background:var(--o);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.pst{font-size:13px;font-weight:600;margin-bottom:2px}
+.psd{font-size:13px;color:var(--tx2);line-height:1.65}
+.pse{margin-top:6px;padding:7px 11px;background:var(--gbg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;border:1px solid var(--gbdr)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--bbg);color:var(--b);border:1px solid var(--bbdr);font-weight:500}
+.stip{display:inline-flex;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+.qwrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin:22px 0}
+.qq{font-size:15px;font-weight:600;line-height:1.5;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{padding:10px 15px;border-radius:var(--rr);border:1px solid var(--bdr);background:var(--bg);font-size:14px;cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb);color:var(--tx)}
+.qopt:hover{border-color:var(--omid);background:var(--obg);color:var(--o)}
+.qopt.correct{background:#dcfce7;border-color:var(--gbdr);color:var(--g);font-weight:500}
+.qopt.wrong{background:var(--rbg);border-color:var(--rbdr);color:var(--r)}
+.qfb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--rr);font-size:14px;line-height:1.65}
+.qfb.show{display:block}
+.qfb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--gbdr)}
+.qfb.no{background:var(--rbg);color:#881337;border:1px solid var(--rbdr)}
+.qnxt{display:none;margin-top:11px;padding:9px 20px;background:var(--o);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.qnxt:hover{background:var(--omid)}.qnxt.show{display:inline-block}
+.qsbig{font-family:var(--fh);font-size:52px;font-weight:600;color:var(--o)}
+.prog{height:3px;background:var(--bdr);border-radius:2px;margin:10px 0 16px;overflow:hidden}
+.prog-f{height:100%;background:var(--o);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--rr);font-size:13px;font-weight:600;text-decoration:none;background:var(--o);color:#fff;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn.ghost{background:transparent;border:1px solid var(--bdr2);color:var(--tx2)}
+a.btn.ghost:hover{border-color:var(--o);color:var(--o);background:var(--obg)}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}.sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+  .env-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')">☰</button>
+<div class="ovl" id="ovl" onclick="document.getElementById('sb').classList.toggle('open');this.classList.toggle('on')"></div>
+<div class="shell">
+
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Heat, Cold & PYQs</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Topic 9.7 — Ecological Anthropology</div>
+    <div class="tr"><a href="p1-9-7-partA-concepts-altitude.html">Part A — Concepts &amp; High Altitude</a></div>
+    <div class="tr active"><a href="#top">Part B — Heat, Cold &amp; PYQs</a></div>
+    <div class="sb-lbl" style="margin-top:6px">On this page</div>
+    <a class="tch" href="#heat">③ Hot desert adaptation</a>
+    <a class="tch" href="#heat-immediate">Immediate heat responses</a>
+    <a class="tch" href="#heat-accl">Heat acclimatisation</a>
+    <a class="tch" href="#heat-genetic">Genetic heat adaptation</a>
+    <a class="tch" href="#cold">④ Cold climate adaptation</a>
+    <a class="tch" href="#cold-immediate">Immediate cold responses</a>
+    <a class="tch" href="#cold-accl">Cold acclimatisation</a>
+    <a class="tch" href="#cold-genetic">Genetic cold adaptation</a>
+    <a class="tch" href="#master">⑤ Master comparison table</a>
+    <a class="tch" href="#pyqs">All PYQs</a>
+    <a class="tch" href="#quiz">Quiz</a>
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-7-partA-concepts-altitude.html">← Part A</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">9.7 Part B of 2<br>Heat · Cold · PYQs · Quiz</div>
+</nav>
+
+<main class="main" id="top">
+<div class="cbar"></div>
+<div class="bc"><a href="dashboard.html">Neanderthals</a><span>/</span><span>P1</span><span>/</span><span>9.7</span><span>/</span><span>Part B</span></div>
+
+<div class="part-nav">
+  <span style="font-size:12px;font-weight:600;color:var(--tx3);align-self:center">Topic 9.7:</span>
+  <a href="p1-9-7-partA-concepts-altitude.html" class="part-btn">Part A — Concepts &amp; High Altitude</a>
+  <a href="#top" class="part-btn active">Part B — Heat, Cold &amp; PYQs</a>
+</div>
+
+<!-- ═══ SECTION 3: HEAT ═══ -->
+<section id="heat" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--obg),#fde68a);color:#633806">③</div>
+    <div style="flex:1"><h2 class="stitle">Hot Desert Adaptation <span class="sec-pt">📋 2020 · 2016 · 2013</span></h2>
+    <p class="ssub">Thermoregulation under extreme heat — the three-level response to hyperthermia risk</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="call ov">
+    <span class="call-lbl">Hot desert stresses — the environmental challenges</span>
+    Hot desert environments (e.g., Sahara, Arabian, Thar, Australian) pose multiple thermal and physiological stresses:<br><br>
+    <strong>Heat load:</strong> Air temperatures regularly exceed 40–50°C. Solar radiation adds radiant heat directly to the body surface (up to 1,000 W/m²). Core body temperature must be maintained within a narrow range (36.5–37.5°C) — deviation causes enzyme dysfunction, protein denaturation, and death.<br>
+    <strong>Dehydration:</strong> Sweat rates can reach 2–3 litres per hour in severe heat — dehydration reduces blood volume, impairs heat dissipation, and eventually causes circulatory collapse (heat stroke).<br>
+    <strong>UV radiation:</strong> Intense solar UV → skin cancer risk, DNA damage, folate degradation.<br>
+    <strong>Salt loss:</strong> Sweat contains NaCl — excessive sweating → hyponatraemia (low blood sodium), which causes muscle cramps, confusion, and seizures.<br>
+    <strong>Food and water scarcity:</strong> Most hot deserts have limited food and water resources.
+  </div>
+</section>
+
+<section id="heat-immediate" style="scroll-margin-top:20px">
+  <h3 class="sub">Level 1: Immediate physiological responses to heat (within minutes)</h3>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Immediate thermoregulatory responses — the hypothalamic control of body temperature</div>
+    <svg width="100%" viewBox="0 0 680 240" style="display:block">
+      <defs><marker id="arrh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Stimulus -->
+      <rect x="240" y="8" width="200" height="34" rx="8" fill="#78350f"/>
+      <text x="340" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#fff">↑ Core body temperature</text>
+      <text x="340" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#fef3c7">(thermoreceptors → hypothalamus)</text>
+
+      <line x1="340" y1="42" x2="340" y2="60" stroke="#fcd34d" stroke-width="1.5" marker-end="url(#arrh)"/>
+      <rect x="220" y="60" width="240" height="26" rx="6" fill="#fef3c7" stroke="#fcd34d"/>
+      <text x="340" y="77" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#78350f">Hypothalamus activates cooling responses</text>
+
+      <line x1="230" y1="86" x2="110" y2="114" stroke="#b45309" stroke-width="1" marker-end="url(#arrh)"/>
+      <line x1="340" y1="86" x2="340" y2="114" stroke="#b45309" stroke-width="1" marker-end="url(#arrh)"/>
+      <line x1="450" y1="86" x2="570" y2="114" stroke="#b45309" stroke-width="1" marker-end="url(#arrh)"/>
+
+      <!-- Response 1: Sweating -->
+      <rect x="10" y="114" width="200" height="80" rx="8" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="110" y="133" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#be123c">Sweating (evaporative cooling)</text>
+      <text x="110" y="150" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Eccrine sweat glands activated</text>
+      <text x="110" y="165" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Up to 2–3 L/hour possible</text>
+      <text x="110" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Evaporation removes 580 kcal/L</text>
+      <text x="110" y="192" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Most efficient cooling mechanism</text>
+
+      <!-- Response 2: Vasodilation -->
+      <rect x="220" y="114" width="240" height="80" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="0.5"/>
+      <text x="340" y="133" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#78350f">Cutaneous vasodilation</text>
+      <text x="340" y="150" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">Blood vessels in skin dilate widely</text>
+      <text x="340" y="165" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">Skin blood flow ↑ 10–15×</text>
+      <text x="340" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">Core heat transferred to surface</text>
+      <text x="340" y="192" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Skin flushes red; blood pressure ↓ risk</text>
+
+      <!-- Response 3: Behaviour -->
+      <rect x="470" y="114" width="200" height="80" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="570" y="133" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#14532d">Behavioural responses</text>
+      <text x="570" y="150" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Seek shade; reduce activity</text>
+      <text x="570" y="165" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Cultural: loose clothing, siesta</text>
+      <text x="570" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Nocturnal activity patterns</text>
+      <text x="570" y="192" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Most flexible and powerful response</text>
+
+      <!-- Heat disorders -->
+      <rect x="10" y="210" width="660" height="26" rx="8" fill="#881337"/>
+      <text x="340" y="227" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#fff">Heat failure: Heat cramps → Heat exhaustion (↓BP, dizziness) → Heat stroke (core &gt;40°C, no sweating — medical emergency, 20–50% mortality)</text>
+    </svg>
+  </div>
+</section>
+
+<section id="heat-accl" style="scroll-margin-top:20px">
+  <h3 class="sub">Level 2: Heat acclimatisation (10–14 days)</h3>
+  <p class="pr">Full heat acclimatisation develops over 10–14 days of daily heat exposure of 1–2 hours. The changes substantially improve heat tolerance and exercise capacity in hot conditions.</p>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Acclimatisation change</th><th>Timeline</th><th>Mechanism</th><th>Adaptive benefit</th></tr>
+      <tr>
+        <td><strong>Earlier onset of sweating</strong></td>
+        <td>Days 3–5</td>
+        <td>The threshold core temperature at which sweating begins is lowered → sweating starts sooner when heating begins</td>
+        <td>Cooling begins before core temperature rises significantly → prevents dangerous hyperthermia</td>
+      </tr>
+      <tr>
+        <td><strong>Increased sweating rate</strong></td>
+        <td>Days 5–10</td>
+        <td>Eccrine sweat gland hypertrophy (glands enlarge); increased cholinergic sensitivity → more sweat per unit area per unit time</td>
+        <td>More sweat = more evaporative cooling capacity; can handle higher heat loads without temperature rising</td>
+      </tr>
+      <tr>
+        <td><strong>Diluted sweat (lower salt concentration)</strong></td>
+        <td>Days 5–14</td>
+        <td>Aldosterone secretion increases → sodium reabsorption in sweat glands increases → sweat becomes more dilute (less NaCl lost per litre)</td>
+        <td>Reduces electrolyte (salt) loss → reduces risk of heat cramps and hyponatraemia even at high sweat rates</td>
+      </tr>
+      <tr>
+        <td><strong>Expanded plasma volume</strong></td>
+        <td>Days 3–7</td>
+        <td>Aldosterone + ADH increase blood volume by retaining more water → plasma volume expands ~10–12%</td>
+        <td>More blood volume available for skin circulation → better heat transfer from core to surface; lower heart rate at same workload</td>
+      </tr>
+      <tr>
+        <td><strong>Reduced cardiovascular strain</strong></td>
+        <td>Days 7–14</td>
+        <td>Increased plasma volume + more efficient sweating → heart does not need to work as hard to maintain adequate skin blood flow</td>
+        <td>Heart rate at same heat load and exercise intensity drops substantially → improved exercise tolerance in heat</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<section id="heat-genetic" style="scroll-margin-top:20px">
+  <h3 class="sub">Level 3: Genetic adaptations to heat — morphological and physiological</h3>
+
+  <div class="call ov">
+    <span class="call-lbl">Genetic adaptations to hot climates — key evidence</span>
+    Long-term inhabitants of hot desert environments show morphological and physiological differences from cold-climate populations that have a significant genetic component:<br><br>
+    <strong>Sweat gland density:</strong> Populations with long ancestry in hot climates (Sub-Saharan Africans, Australian Aboriginals) tend to have higher eccrine sweat gland density (~2–3 million glands) — more sweat glands = greater evaporative cooling capacity. EDAR gene variation contributes to sweat gland density differences between populations (East Asians have more sweat glands partly due to EDAR V370A variant, but African populations show high functional capacity through different mechanisms).<br><br>
+    <strong>Body proportions — Allen's Rule applied:</strong> Nilotic African populations (Maasai, Dinka, Nuer) have extremely linear body forms — tall, very long limbs, narrow trunks. This maximises surface area-to-volume ratio → greater heat dissipation per unit body mass. These are among the tallest and most linear body forms in humanity — a striking morphological adaptation to extreme heat.<br><br>
+    <strong>Skin pigmentation — Gloger's Rule:</strong> Dark skin (melanin) in high-UV environments protects against UV-induced DNA damage, folate degradation, and skin cancer. Gloger's Rule predicts high pigmentation in warm, humid climates — and Sub-Saharan African populations, which evolved in and near the equatorial zone with the highest historical UV exposure, have the darkest skin.<br><br>
+    <strong>Nasal form:</strong> Platyrrhine (broad, flat) noses are more common in hot, humid populations. In hot dry deserts, populations tend toward mesorrhine noses — wide enough for airflow but with mucosa adapted for evaporative cooling of inspired air.<br><br>
+    <strong>Haemoglobin concentration:</strong> Desert-adapted populations tend to maintain slightly lower haematocrit — thick blood is a liability in heat because it raises cardiovascular strain when skin vasodilation already demands enormous cardiac output.
+  </div>
+
+  <h3 class="sub">Cultural adaptations to hot desert — equally important for UPSC</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--o)"></span><span class="acn">Clothing and shelter design across desert cultures</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Loose, light-coloured clothing:</strong> Worn by most traditional desert populations (Bedouin white robes, Tuareg indigo robes). Functions: (1) Reflects solar radiation (light colour). (2) Allows air circulation next to skin (evaporative cooling continues beneath the robe). (3) Protects against UV and abrasion. Contrary to intuition, studies show that loose robes may keep wearers cooler than nakedness because they allow sweating while blocking radiant heat input.<br><br>
+        <strong>Architecture:</strong> Thick mud/adobe walls (high thermal mass) absorb daytime heat and release it slowly at night when temperatures drop. Small windows to limit solar heat gain. Courtyard houses — central courtyard creates a cool microclimate through shading and convection. Underground/semi-underground structures (yurt, cave houses) in many desert cultures.<br><br>
+        <strong>Thar Desert — Rajasthan:</strong> Havelis (traditional Rajasthani mansions) use jaali (lattice stone screens) to allow air circulation while blocking direct sunlight — a sophisticated passive cooling technology. Stepwells (baoris) provide cool water and microclimate. Traditional village layouts maximise shade.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--o)"></span><span class="acn">Diet, water management, and daily activity patterns</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Dietary adaptations:</strong> High salt intake to replace sweat losses. High-fat diets in some desert populations (camel milk, fermented milk products) — fat is metabolically water-generating (100g fat → 107g metabolic water). Bedouin diet of camel milk, dates, and rice is optimised for desert nutrition and hydration.<br><br>
+        <strong>Water management:</strong> Traditional desert populations have detailed knowledge of water sources (wells, oases, rock catchments). Falaj/aflaj (underground irrigation channels, Oman, UAE) — a 3,000-year-old water management technology. In Rajasthan: johad (check dams), baoris (stepwells), and kund (catchment ponds) maintained by village communities.<br><br>
+        <strong>Activity timing:</strong> Siesta (midday rest) is universal across Mediterranean and hot desert cultures — maximum solar radiation (noon–3 PM) avoided. Primary physical work done in early morning and late afternoon. Nocturnal activity (night markets, social gatherings) in many desert cultures.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 4: COLD ═══ -->
+<section id="cold" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--bbg),#bfdbfe);color:#0C447C">④</div>
+    <div style="flex:1"><h2 class="stitle">Cold Climate Adaptation <span class="sec-pt">📋 2021 · 2015 · 2013</span></h2>
+    <p class="ssub">Thermogenesis vs heat conservation — surviving extreme cold</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="call bv">
+    <span class="call-lbl">Cold climate stresses — the environmental challenges</span>
+    Cold climates (Arctic, Antarctic, high-altitude winters, subarctic) pose life-threatening hypothermia risk:<br><br>
+    <strong>Hypothermia:</strong> Core body temperature below 35°C — shivering stops below 32°C, consciousness lost below 30°C, cardiac arrest risk below 28°C.<br>
+    <strong>Frostbite:</strong> Peripheral tissues (fingers, toes, ears, nose) freeze when blood supply is cut by vasoconstriction.<br>
+    <strong>Cold-induced diuresis:</strong> Cold causes peripheral vasoconstriction → blood shifts to core → kidneys perceive "excess" central blood volume → increase urine output → dehydration paradoxically occurs in cold.<br>
+    <strong>High caloric demand:</strong> Maintaining core temperature in cold requires enormous metabolic energy — basal metabolic rate increases substantially in cold climates.<br>
+    <strong>Limited food availability in winter:</strong> Arctic and subarctic environments have highly seasonal food availability — preservation and fat storage are critical.
+  </div>
+</section>
+
+<section id="cold-immediate" style="scroll-margin-top:20px">
+  <h3 class="sub">Level 1: Immediate physiological responses to cold</h3>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Response</th><th>Mechanism</th><th>Effect</th><th>Limits</th></tr>
+      <tr>
+        <td><strong>Peripheral vasoconstriction</strong></td>
+        <td>Sympathetic nervous system activation → cutaneous blood vessels constrict → blood withdrawn from skin and extremities to core</td>
+        <td>Reduces heat loss from skin surface. Maintains core temperature by sacrificing peripheral temperature. Creates a "shell" of cool skin insulating the warm core.</td>
+        <td>Extreme vasoconstriction → frostbite risk in extremities. Cannot be maintained indefinitely without peripheral tissue damage.</td>
+      </tr>
+      <tr>
+        <td><strong>Shivering thermogenesis</strong></td>
+        <td>Hypothalamus activates involuntary rhythmic muscle contractions (shivering) → mechanical energy generates heat as a byproduct (~4× resting metabolic rate)</td>
+        <td>Powerful short-term heat production. Can maintain core temperature in mild to moderate cold for extended periods.</td>
+        <td>Exhausting — cannot be sustained indefinitely. Depletes glycogen stores within hours. Not sustainable in severe cold without fuel.</td>
+      </tr>
+      <tr>
+        <td><strong>Non-shivering thermogenesis (NST)</strong></td>
+        <td>Brown adipose tissue (BAT) activated by noradrenaline. BAT mitochondria contain uncoupling protein-1 (UCP-1) which uncouples electron transport from ATP synthesis → energy released directly as heat</td>
+        <td>More sustainable than shivering. Infants (who cannot shiver well) rely heavily on BAT. Adults activate BAT in cold — its metabolic contribution is significant though less than shivering.</td>
+        <td>BAT amount is limited in adults. Was thought to be mostly absent in adults until 2009 (PET scan studies) — now known that adults retain metabolically active BAT near the clavicles and neck.</td>
+      </tr>
+      <tr>
+        <td><strong>Piloerection (goosebumps)</strong></td>
+        <td>Arrector pili muscles contract → hair follicles erect → creates a layer of insulating air between hair shafts</td>
+        <td>Effective insulation in mammals with thick fur (dogs, bears). In humans with little body hair — almost vestigial. Mostly cosmetic — the "goosebumps" are essentially a non-functional evolutionary relic.</td>
+        <td>Minimal insulation value in humans. Our evolutionary loss of most body hair means this response is far less useful than it is in our furry relatives.</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<section id="cold-accl" style="scroll-margin-top:20px">
+  <h3 class="sub">Level 2: Cold acclimatisation (weeks)</h3>
+  <p class="pr">Cold acclimatisation is less dramatic than heat acclimatisation — the body has fewer physiological tools to adjust for cold, making cultural adaptations (clothing, shelter, fire) proportionally more important for cold environments than for any other extreme.</p>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Hypothermic acclimatisation — lower shivering threshold</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Repeated cold exposure can lower the core temperature at which shivering begins — the body "gets used to" slightly lower temperatures without activating the shivering response. This saves metabolic energy (shivering is metabolically expensive). Aboriginal Australians who sleep outdoors in desert nights (which can be near-freezing) without clothing showed a dramatic version of this: their core temperature dropped more during sleep than Europeans, yet they did not shiver — a remarkable example of habituated hypothermic acclimatisation. Their peripheral temperatures dropped substantially while core was maintained at a lower but safe level. This is sometimes called "sleeping cold" acclimatisation.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Metabolic acclimatisation — increased basal metabolic rate (BMR)</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Cold-exposed individuals gradually develop a higher BMR — the background rate of heat production increases. This is driven partly by increased thyroid hormone production (T3/T4) which uncouples mitochondria slightly (mimicking BAT thermogenesis) and increases metabolic rate generally.<br><br>
+        In Arctic and cold-adapted populations, BMR can be 15–30% higher than temperate-zone populations when measured in the same neutral thermal environment. This higher BMR generates more heat passively without requiring shivering or active exercise.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Cold-induced vasodilation (CIVD) — the hunting reflex</span><span class="acv">▼</span></div>
+      <div class="acb">
+        When hands or feet are immersed in very cold water (below 15°C), after an initial vasoconstriction, periodic bouts of vasodilation occur — blood flows back into the cold extremities, rewarming them and preventing frostbite. This is the Cold-Induced Vasodilation (CIVD) or "Lewis hunting response."<br><br>
+        Cold-acclimatised populations (Inuit, Norwegian fishermen, Korean Haenyeo divers) show more frequent and larger CIVD responses — their peripheral circulation is better at periodically rewarming extremities. This reduces frostbite risk substantially.<br><br>
+        <strong>Haenyeo diving women (Korea/Jeju Island):</strong> Female divers who dive in cold Pacific waters year-round (pre-wetsuit era) showed remarkable cold tolerance with enhanced CIVD and increased subcutaneous fat as cold insulation. Studied extensively by Rennie (1962, 1965) — a classic study of cold acclimatisation.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cold-genetic" style="scroll-margin-top:20px">
+  <h3 class="sub">Level 3: Genetic adaptations to cold — the Inuit example</h3>
+
+  <div class="call tv">
+    <span class="call-lbl">Inuit genetic adaptations — the most studied cold-adapted population</span>
+    The Inuit and other Arctic peoples (Yupik, Aleut) have lived in the Arctic for ~5,000–10,000 years and show evidence of genetic adaptation to extreme cold:<br><br>
+    <strong>FADS1/FADS2 (Fatty Acid Desaturase genes):</strong> The Inuit diet is extremely high in marine mammal fat — rich in omega-3 polyunsaturated fatty acids (PUFAs) from seal, whale, and fish. This diet would cause metabolic problems in non-Inuit populations. The Inuit FADS1/FADS2 gene variants alter fatty acid metabolism — specifically changing how dietary omega-3 fats are processed, preventing cardiovascular disease from what would otherwise be a dangerously high-fat diet. These variants also affect cold-weather adaptability by optimising fat use for thermogenesis. This is one of the strongest signals of positive selection in Arctic populations.<br><br>
+    <strong>CPT1A (Carnitine Palmitoyl Transferase 1A) — the "Arctic variant":</strong> A specific CPT1A variant (P479L) is found at ~68% frequency in Greenlandic Inuit — extremely high for such a potentially deleterious variant. CPT1A normally regulates fatty acid transport into mitochondria for beta-oxidation (fat burning). The P479L variant reduces this enzyme's activity → normally this would be harmful (hypoketotic hypoglycaemia). But in the Inuit context: it changes energy metabolism to preferentially use fatty acids for direct heat generation rather than ATP synthesis — essentially building-in a metabolic "uncoupling" that generates extra heat from the high-fat diet. Beneficial in extreme cold; potentially harmful in a Western carbohydrate-rich diet.<br><br>
+    <strong>TBX15 (T-box transcription factor 15):</strong> Inuit-specific TBX15 variant — likely derived from Denisovan admixture (like Tibetan EPAS1). Affects brown adipose tissue distribution and limb fat deposition — providing extra insulation in extremities where frostbite risk is highest.
+  </div>
+
+  <h3 class="sub">Morphological cold adaptations — Bergmann and Allen Rules applied</h3>
+  <div class="call bv">
+    <span class="call-lbl">Inuit body form — the canonical cold-adapted body</span>
+    Inuit body morphology exemplifies cold adaptation:<br><br>
+    <strong>Bergmann's Rule:</strong> Large, stocky body — low surface area-to-volume ratio minimises heat loss per unit body mass.<br>
+    <strong>Allen's Rule:</strong> Short limbs, short fingers, small ears, minimal protrusion of extremities — each protrusion is a site of heat loss; minimising them reduces the radiating surface.<br>
+    <strong>Short, broad nose (mesorrhine):</strong> Efficient warming and humidifying of arctic air before it reaches the lungs.<br>
+    <strong>Epicanthal folds:</strong> Protect the eyes from glare off snow (also possible cold/wind protection).<br>
+    <strong>High subcutaneous fat:</strong> Subcutaneous fat is an excellent insulator — Inuit women especially show adapted fat deposition patterns.<br>
+    <strong>Brachycephalic skulls:</strong> Round heads minimise surface area exposed to cold.<br><br>
+    <strong>Cultural amplification of these physical adaptations:</strong> Even the body's best genetic cold adaptations are insufficient without cultural technology. Inuit multi-layered clothing (inner layer of caribou fur, outer layer of waterproof seal skin) creates dead air insulation equivalent to a very warm sleeping bag wrapped around the body. The igloo maintains interior temperatures near 0°C even when outside temperature is −40°C — a 40-degree thermal advantage from an ice structure.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- MASTER COMPARISON TABLE -->
+<section id="master" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">≡</div>
+    <div style="flex:1"><h2 class="stitle">Master Comparison — All Three Environments</h2>
+    <p class="ssub">The complete three-level framework side by side — the ultimate revision table</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="tw">
+    <table class="ct">
+      <tr>
+        <th>Level / Parameter</th>
+        <th style="color:#6d28d9">High Altitude</th>
+        <th style="color:#b45309">Hot Desert</th>
+        <th style="color:#1d4ed8">Cold Climate</th>
+      </tr>
+      <tr><td colspan="4" style="background:var(--bg);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3)">Primary environmental stress</td></tr>
+      <tr><td>Main stress</td><td>Hypobaric hypoxia (low O₂)</td><td>Heat load + dehydration</td><td>Hypothermia + high caloric need</td></tr>
+      <tr><td colspan="4" style="background:var(--bg);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3)">Level 1 — Immediate responses (minutes–hours)</td></tr>
+      <tr><td>Primary immediate response</td><td>Hyperventilation ↑; HR ↑; blood flow redistribution</td><td>Sweating ↑; cutaneous vasodilation; behavioural cooling</td><td>Peripheral vasoconstriction; shivering thermogenesis; piloerection</td></tr>
+      <tr><td>Key molecule/sensor</td><td>Carotid body chemoreceptors → detect ↓PO₂</td><td>Hypothalamic thermoreceptors → detect ↑core temp</td><td>Hypothalamic thermoreceptors → detect ↓core temp</td></tr>
+      <tr><td>Failure of immediate response</td><td>AMS (Acute Mountain Sickness) → HACE/HAPE</td><td>Heat cramps → Heat exhaustion → Heat stroke (core &gt;40°C)</td><td>Hypothermia (core &lt;35°C) → frostbite → cardiac arrest</td></tr>
+      <tr><td colspan="4" style="background:var(--bg);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3)">Level 2 — Acclimatisation (days–weeks)</td></tr>
+      <tr><td>Key acclimatisation</td><td>↑RBC (EPO); ↑2,3-DPG; ↑capillary density; renal HCO₃⁻ excretion</td><td>Earlier sweating onset; ↑sweat rate; diluted sweat (salt saving); ↑plasma volume</td><td>↑BMR; lower shivering threshold; ↑CIVD; metabolic shift to fat burning</td></tr>
+      <tr><td>Time for full acclimatisation</td><td>4–6 weeks</td><td>10–14 days</td><td>Weeks (less defined than heat)</td></tr>
+      <tr><td>Key hormone</td><td>EPO (erythropoietin — ↑RBC)</td><td>Aldosterone (Na⁺ retention → dilute sweat)</td><td>Thyroid hormones T3/T4 (↑BMR); noradrenaline (BAT activation)</td></tr>
+      <tr><td colspan="4" style="background:var(--bg);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3)">Level 3 — Genetic adaptation (generations)</td></tr>
+      <tr><td>Key genes</td><td>EPAS1 (Denisovan-derived, Tibetans); EGLN1; PPARA</td><td>MC1R/SLC24A5 (skin pigmentation); EDAR (sweat gland density)</td><td>FADS1/FADS2 (fat metabolism, Inuit); CPT1A P479L (fat thermogenesis, Inuit); TBX15 (BAT, Inuit)</td></tr>
+      <tr><td>Morphological adaptation</td><td>Large chest (Andeans); high Hb (Andeans); low Hb (Tibetans)</td><td>Linear body (Nilotic Africans); dark skin; platyrrhine nose; high sweat gland density</td><td>Stocky body (Bergmann); short limbs (Allen); subcutaneous fat; brachycephalic; epicanthal fold</td></tr>
+      <tr><td>Best-studied population</td><td>Tibetans (EPAS1) + Quechua Andeans (elevated Hb)</td><td>Nilotic Africans (heat morphology); desert Bedouins (cultural)</td><td>Inuit/Greenlandic Eskimos (FADS1/2, CPT1A); Korean Haenyeo divers</td></tr>
+      <tr><td colspan="4" style="background:var(--bg);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3)">Cultural adaptations</td></tr>
+      <tr><td>Key cultural adaptations</td><td>Yak herding (high-fat diet); monastery food networks; altitude-specific crop varieties; traditional herbal medicine for AMS</td><td>Loose light clothing; thick-walled adobe/mud houses; siesta; nocturnal activity; johad/baori water management (Rajasthan)</td><td>Multi-layered insulating clothing (caribou/seal skin); igloo (−40°C outside → 0°C inside); oil lamp heating; fat-rich diet; food preservation (drying, fermenting, caching)</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- PYQs -->
+<section id="pyqs" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">Q</div>
+    <div style="flex:1"><h2 class="stitle">All PYQs — Topic 9.7</h2><p class="ssub">2012–2021 · Full answer frameworks</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="pyq open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span style="font-size:14px">📋</span>
+      <span class="pyq-hdr-t">PYQs — Environmental Adaptation</span>
+      <span class="pyq-hdr-c">10 questions · 2012–2021</span>
+      <span class="pyq-hdr-a">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <!-- 2021 -->
+      <div class="pyq-card open">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y21">2021</span><span class="marks">20M</span>
+          <div class="pyq-q">Discuss physiological and cultural acclimatisation — adaptive responses of humans to high altitude and cold climate.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Two environments × two types of response (physiological + cultural) = four quadrants. Equal marks across all four. Don't neglect cultural — examiners specifically want bio-cultural integration. 400+ words for 20M.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Define acclimatisation + bio-cultural framework</div><div class="psd">Acclimatisation: reversible physiological adjustments to environmental stress over days to weeks. Bio-cultural adaptation: humans respond to environmental stress through BOTH biological physiology AND cultural technology simultaneously — no discussion of one without the other is complete.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">High altitude — physiological acclimatisation</div><div class="psd">Immediate: hyperventilation → carotid body chemoreceptors detect ↓PO₂ → respiratory rate and depth increase. Cardiac output ↑ 25–30%. Within days: renal bicarbonate excretion corrects respiratory alkalosis. EPO surge from kidneys → bone marrow → RBC production ↑. 2,3-DPG increase in RBCs → haemoglobin releases O₂ more readily to tissues. Weeks: haematocrit rises to 55–60%; capillary density in muscles ↑; mitochondrial density ↑; myoglobin ↑. Full acclimatisation 4–6 weeks.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">High altitude — cultural adaptations</div><div class="psd">Tibetan Plateau populations: yak-based pastoral economy (yak milk/meat provides high-calorie, high-protein, high-fat diet essential for thermogenesis at altitude). Monastery networks ensure food redistribution during harsh winters. Traditional herbal medicine for altitude sickness (e.g., Rhodiola rosea — adaptogen). Housing: thick mud-brick walls for insulation, small windows to retain heat. Ladakhi cultural practices: specific activity schedules, seasonal migration to lower altitudes in winter. India: Indian Army DIBER research at Siachen on acclimatisation protocols for soldiers posted at 5,400m.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Cold climate — physiological acclimatisation</div><div class="psd">Immediate: peripheral vasoconstriction (blood withdrawn to core), shivering thermogenesis (4× resting metabolic rate), brown adipose tissue (BAT/UCP-1) non-shivering thermogenesis. With repeated cold exposure: ↑BMR (thyroid hormone mediated, 15–30% higher in Arctic populations); lower shivering threshold (reduced energy cost); enhanced CIVD (cold-induced vasodilation, "hunting reflex") — periodic rewarming of extremities prevents frostbite; Haenyeo divers (Korea) show extreme CIVD + subcutaneous fat as cold insulation.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Cold climate — cultural adaptations</div><div class="psd">Inuit: multilayer clothing system (inner caribou fur traps air; outer seal skin repels water → thermal resistance equivalent to sleeping bag). Igloo: maintains ~0°C interior even at −40°C outside (40°C thermal advantage from ice construction). Oil lamp (kudlik): sole heat and light source in igloo. High-fat diet (seal blubber, whale oil) provides caloric density for metabolic heat. Food preservation (cache, freeze-drying in Arctic cold). Nomadic lifestyle: following seasonal food sources. Indian tribal populations (Ladakh, Spiti): traditional woolen chuba robes, butter tea (high-fat and caloric), raksi (local spirits), community sleeping arrangements for body heat sharing.</div></div></div>
+          <div class="kws"><span class="kw">Three-level framework</span><span class="kw">EPO → RBC → haematocrit</span><span class="kw">2,3-DPG right shift</span><span class="kw">Renal bicarbonate excretion</span><span class="kw">Shivering + BAT/UCP-1</span><span class="kw">CIVD hunting reflex</span><span class="kw">Haenyeo divers</span><span class="kw">Yak pastoral economy</span><span class="kw">Inuit multilayer clothing</span><span class="kw">Igloo thermal engineering</span></div>
+          <span class="stip">✓ All four quadrants (altitude physiology + altitude culture + cold physiology + cold culture) = full 20M</span>
+        </div>
+      </div>
+
+      <!-- 2019 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y19">2019</span><span class="marks">20M</span>
+          <div class="pyq-q">Human adaptations are always bio-cultural. Substantiate this claim with reference to human adaptations to high altitude.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>"Always bio-cultural" is the thesis — the answer must argue this thesis and use high altitude to prove it. Don't just describe adaptations — ARGUE that they are inseparably biological AND cultural. The Tibetan solution is perfect: EPAS1 (biological) + yak herding + monastery network + traditional medicine (cultural) — neither alone is sufficient. Weight this argument strongly and use it as the red thread throughout.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">State and frame the thesis</div><div class="psd">Human adaptation to any extreme environment is never purely biological or purely cultural — it is always a co-evolutionary interaction of physiological changes, behavioural strategies, technological innovations, and social organisations. This bio-cultural unity is what distinguishes human adaptation from that of other animals, which rely primarily on biological evolution alone.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Biological component at high altitude</div><div class="psd">Immediate: hyperventilation, ↑HR, blood redistribution. Acclimatisation: EPO-driven erythropoiesis, 2,3-DPG increase, bicarbonate excretion, capillary angiogenesis. Genetic: EPAS1 Denisovan-derived allele in Tibetans — blunted EPO response → near-normal haematocrit → avoids polycythaemia. EGLN1 synergy. Andean Quechua: larger chest circumference (developmental acclimatisation), elevated haematocrit as primary strategy.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Cultural component at high altitude — each biological limitation is overcome culturally</div><div class="psd">Where biological adaptation reaches its limit, culture extends it: (1) Genetic adaptation takes thousands of years — newcomers to altitude cannot wait → cultural solutions (oxygen bottles, acetazolamide, slow ascent protocols) bridge the gap immediately. (2) The EPAS1 variant reduces EPO response — but the reduced red cell mass means Tibetans have lower oxygen-carrying capacity than Andeans. Cultural compensation: yak herding provides a high-fat, high-calorie diet that maximises metabolic efficiency. (3) Cold at altitude is met with butter tea (high caloric fat), thick woollen and yak-hide clothing, and monastery granary networks for food security in lean winters.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">The proof — neither biology alone nor culture alone suffices</div><div class="psd">Biological proof: fully acclimatised (biologically adapted) lowlanders performing without any cultural assistance at high altitude will still fail — they cannot sustain the energy demands, avoid the cold, or source food without cultural technology. Cultural proof: a Tibetan without their yak herding, clothing, and traditional food system would be far more vulnerable to altitude pathology despite their superior EPAS1 genetics. The fitness of high-altitude populations is an emergent property of the biological-cultural system — not reducible to either component alone.</div><div class="pse">"The Tibetan EPAS1 gene is one of evolution's most remarkable gifts — but it feeds a body that eats tsampa, wears a chuba, and lives in a mud-brick gompa. Remove the culture and the gene still freezes."</div></div></div>
+          <div class="kws"><span class="kw">Bio-cultural integration</span><span class="kw">EPAS1 + yak herding</span><span class="kw">Three-level framework</span><span class="kw">Developmental acclimatisation</span><span class="kw">Tibetan vs Andean</span><span class="kw">Monastery networks</span></div>
+          <span class="stip">✓ The argument ("always bio-cultural") must be explicit and defended throughout — not just described</span>
+        </div>
+      </div>
+
+      <!-- 2018 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y18">2018</span><span class="marks">20M</span>
+          <div class="pyq-q">Distinguish between adaptation, adaptability, and acclimatisation. Cite suitable examples from hot climate.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>A clear 3-way distinction (not just 2) using a systematic comparison format — mechanism, timescale, reversibility, level of organisation. Then apply all three concepts specifically to hot desert climate with concrete examples for each.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Adaptation (genetic, population-level, permanent)</div><div class="psd">Heritable changes in allele frequencies improving fitness in a specific environment — occurs over generations through natural selection. Not reversible at the individual level. Hot climate examples: Skin pigmentation (SLC24A5, MC1R genes) — dark skin protects against UV damage in equatorial populations; the result of millennia of selection against UV-induced folate degradation. Linear body form in Nilotic Africans (Allen's Rule) — genetically determined maximised surface area-to-volume ratio for heat dissipation. High eccrine sweat gland density in populations with long equatorial ancestry.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Acclimatisation (physiological, individual, reversible)</div><div class="psd">Reversible physiological adjustments by an individual over days–weeks of heat exposure. Hot climate examples: Earlier onset of sweating (threshold lowers after 3–5 days). Increased sweating rate (sweat gland hypertrophy, 5–10 days). Diluted sweat — aldosterone increases, less sodium lost per litre of sweat (reduced risk of heat cramps). Expanded plasma volume (~10%, days 3–7). All fully reversible when individual returns to cool environment.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Adaptability (capacity, potential, inherent)</div><div class="psd">The range and extent of acclimatisation possible — the body's plastic potential to respond to different environments. Hot climate examples: Humans have high adaptability to heat — a sedentary person from a cool climate who undergoes 10–14 days of heat training can develop near-full heat acclimatisation. Compared to non-sweating mammals (dogs, rabbits — they pant; they cannot sweat like humans), human adaptability to heat is exceptional. The human eccrine sweat system is the most sophisticated thermoregulatory system in the animal kingdom — enabling extraordinary activity in heat that no other primate can sustain.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Summary distinction</div><div class="psd">Adaptation: population genetics, generations, natural selection, irreversible. Acclimatisation: individual physiology, weeks, existing mechanisms, reversible. Adaptability: capacity for acclimatisation, present at all times, varies by genotype, not itself a response. A population's adaptation determines the ceiling of its adaptability; an individual's acclimatisation is their realisation of that potential.</div></div></div>
+          <div class="kws"><span class="kw">Adaptation=genetic+generations</span><span class="kw">Acclimatisation=individual+reversible</span><span class="kw">Adaptability=capacity</span><span class="kw">Aldosterone dilute sweat</span><span class="kw">Nilotic linear form</span><span class="kw">Sweat gland hypertrophy</span></div>
+        </div>
+      </div>
+
+      <!-- 2017 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y17">2017</span><span class="marks">15M</span>
+          <div class="pyq-q">Discuss the physiological responses and acclimatisation of humans to high altitude stresses.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Three-level framework applied specifically to altitude. The question says "responses AND acclimatisation" — so both Level 1 (immediate) AND Level 2 (acclimatisation) are required. Add genetic adaptation (Level 3) for full marks even if not explicitly requested. Include AMS/HACE/HAPE as the failure scenario. 250 words for 15M.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">High altitude stresses</div><div class="psd">Primary: hypobaric hypoxia — at 3,500m (Leh, India), PO₂ = ~65% of sea level. Secondary: cold, high UV, low humidity, limited food. At 8,848m (Everest): PO₂ = ~33% of sea level — brain and heart cannot function within minutes without supplemental oxygen.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Immediate responses (Level 1)</div><div class="psd">Carotid body chemoreceptors detect ↓PO₂ → stimulate brainstem respiratory centres → hyperventilation (↑respiratory rate + ↑tidal volume). ↑HR + ↑cardiac output (~25–30%). Blood flow redistributed to vital organs. If responses insufficient: AMS (headache, nausea, dizziness within 6–12 hrs). Dangerous: HACE (cerebral oedema) or HAPE (pulmonary oedema) — require immediate descent + dexamethasone/nifedipine + O₂.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Acclimatisation (Level 2, days–weeks)</div><div class="psd">Days 1–3: renal bicarbonate excretion corrects respiratory alkalosis → sustained hyperventilation possible. Days 2–5: EPO surge from kidneys → bone marrow stimulation → erythropoiesis ↑. Days 3–7: 2,3-DPG ↑ in RBCs → O₂ dissociation curve right-shifted → better O₂ delivery to tissues. Weeks 2–4: haematocrit rises to 55–60%; capillary and mitochondrial density ↑ in muscles; myoglobin ↑. Full acclimatisation: 4–6 weeks. Performance at altitude still inferior to genetic natives even when fully acclimatised.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Genetic adaptation (Level 3)</div><div class="psd">Tibetans: EPAS1 (Denisovan-derived) → blunted EPO → near-normal haematocrit at altitude → avoid polycythaemia. EGLN1 synergy. Andeans: elevated haematocrit + larger chest. Developmental acclimatisation: Andean children raised at altitude develop permanently larger lung volumes and chest circumference.</div></div></div>
+          <div class="kws"><span class="kw">PO₂ = 65% at 3,500m</span><span class="kw">AMS/HACE/HAPE</span><span class="kw">EPO → RBC → haematocrit</span><span class="kw">2,3-DPG right shift</span><span class="kw">EPAS1 Denisovan</span><span class="kw">4–6 weeks full acclimatisation</span></div>
+        </div>
+      </div>
+
+      <!-- 2016 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y16">2016</span><span class="marks">20M</span>
+          <div class="pyq-q">Discuss the genetic and non-genetic factors in bio-cultural adaptations.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Define bio-cultural adaptation → genetic factors (allele-level changes, classic ecological rules, specific gene examples from all three environments) → non-genetic factors (physiological acclimatisation, developmental acclimatisation, phenotypic plasticity, cultural technology, social organisation) → integrate with examples from all three environments. 400+ words.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Define bio-cultural adaptation</div><div class="psd">Bio-cultural adaptation: the interaction of biological evolution and cultural innovation in enabling human populations to survive and reproduce in diverse environments. Neither purely biological (evolution takes too long) nor purely cultural (culture without biology is insufficient for survival) — it is always both.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Genetic factors in bio-cultural adaptation</div><div class="psd"><strong>Altitude:</strong> EPAS1 (Denisovan, Tibetans) — blunted EPO response → normal Hct. EGLN1. Andean EDNRB (↓pulmonary vasoconstriction). <strong>Heat:</strong> Skin pigmentation genes (MC1R, SLC24A5) — dark skin protects vs UV/folate degradation. Allen's Rule morphology (linear body form). EDAR (sweat gland density). <strong>Cold:</strong> FADS1/FADS2 Inuit — optimised fat metabolism for marine diet + thermogenesis. CPT1A P479L Inuit — direct fat-to-heat conversion. TBX15 (Denisovan-derived, Inuit) — BAT distribution. <strong>Ecological rules:</strong> Bergmann (body size ∝ latitude), Allen (shorter appendages in cold), Gloger (darker pigmentation in hot humid), Thomson (nasal form and climate).</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Non-genetic biological factors</div><div class="psd"><strong>Acclimatisation (reversible):</strong> Altitude → EPO/RBC/2,3-DPG/capillaries. Heat → sweat gland hypertrophy/dilute sweat/↑plasma volume/aldosterone. Cold → ↑BMR/CIVD/lower shivering threshold. <strong>Developmental acclimatisation (semi-permanent):</strong> Andean children raised at altitude → permanently larger chest and lung volumes. Aboriginal Australian sleep-cold acclimatisation. <strong>Phenotypic plasticity:</strong> Boas CI study — cephalic index changes in one generation. Secular trend in stature from improved nutrition.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Cultural (non-genetic, non-biological) factors</div><div class="psd"><strong>Technology:</strong> Clothing (Inuit multi-layer; Bedouin loose robes), shelter (igloo; adobe; jaali lattice), tools (fire, heating, cooking). <strong>Subsistence strategies:</strong> Yak herding (altitude); camel herding (desert); seal/whale hunting (Arctic). <strong>Knowledge systems:</strong> Traditional ecological knowledge of water sources, medicinal plants, seasonal resource availability. <strong>Social organisation:</strong> Monastery/community networks for food distribution in altitude; community sleeping for warmth in cold. <strong>Rajasthan example:</strong> Johad/baori water management; havelis with passive cooling — sophisticated traditional cultural technology for hot desert.</div></div></div>
+          <div class="kws"><span class="kw">EPAS1+FADS1/FADS2+SLC24A5</span><span class="kw">Bergmann+Allen+Gloger rules</span><span class="kw">Acclimatisation vs adaptation</span><span class="kw">Developmental acclimatisation</span><span class="kw">Igloo+yak herding+johad</span></div>
+          <span class="stip">✓ Genetic factors must include specific gene names; cultural factors must include specific examples — both are equally marked</span>
+        </div>
+      </div>
+
+      <!-- 2015 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y15">2015</span><span class="marks">15M</span>
+          <div class="pyq-q">Describe the physiological responses and acclimatisation of humans to cold climate.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Three-level framework applied to COLD specifically. Immediate responses (vasoconstriction, shivering, BAT/UCP-1, piloerection) → cold acclimatisation (↑BMR, lower shivering threshold, CIVD, fat adaptation) → genetic (Inuit FADS1/2, CPT1A, TBX15; Bergmann/Allen morphology). Include cultural adaptations for full marks. Include Haenyeo divers as a classic case study.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Cold climate stresses</div><div class="psd">Cold climates impose hypothermia risk (core temperature below 35°C is dangerous; below 28°C is potentially fatal), frostbite, cold-induced diuresis (dehydration), and high caloric demands (thermogenesis requires continuous energy expenditure).</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Immediate responses (Level 1)</div><div class="psd">Peripheral vasoconstriction: sympathetic activation → skin blood vessels constrict → blood withdrawn to core → heat conservation. Shivering thermogenesis: involuntary rhythmic muscle contractions → generate heat (~4× resting metabolic rate) — powerful but exhausting. Non-shivering thermogenesis (BAT): noradrenaline activates brown adipose tissue → UCP-1 uncouples electron transport from ATP synthesis → direct heat release. Piloerection: arrector pili → goosebumps — vestigial in humans (minimal insulation value without thick fur).</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Cold acclimatisation (Level 2)</div><div class="psd">↑BMR (15–30% in Arctic-exposed individuals, thyroid-mediated). Lower shivering threshold — body tolerates slightly lower core temperature without shivering onset, saving metabolic energy. CIVD (Cold-Induced Vasodilation/"hunting reflex"): periodic rewarming of extremities to prevent frostbite — more frequent and larger in cold-acclimatised individuals. Haenyeo divers (Jeju Island, Korea): extraordinary cold acclimatisation — enhanced CIVD + increased subcutaneous fat as insulation from regular cold water diving (studied by Rennie, 1962). Aboriginal Australians: "sleeping cold" acclimatisation — allow core temperature to drop moderately during cold desert nights without shivering.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Genetic adaptation + cultural (Level 3)</div><div class="psd">Inuit: FADS1/FADS2 (optimised metabolism of high-fat marine diet for thermogenesis); CPT1A P479L (~68% in Greenlandic Inuit — fat-to-heat conversion); TBX15 (BAT distribution). Morphology: Bergmann (stocky body) + Allen (short limbs, small ears). Cultural: multi-layer insulating clothing (caribou + seal skin); igloo engineering; high-fat diet; oil lamp (kudlik); nomadic seasonal food following.</div></div></div>
+          <div class="kws"><span class="kw">Peripheral vasoconstriction</span><span class="kw">Shivering + BAT/UCP-1</span><span class="kw">CIVD hunting reflex</span><span class="kw">Haenyeo divers Rennie 1962</span><span class="kw">CPT1A P479L Inuit</span><span class="kw">Bergmann+Allen rules</span><span class="kw">Igloo −40→0°C</span></div>
+        </div>
+      </div>
+
+      <!-- 2013 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y13">2013</span><span class="marks">15M</span>
+          <div class="pyq-q">Discuss physiological adaptations to heat and cold, citing suitable examples.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Both heat AND cold — equal coverage of both. The parallel structure (sweating vs shivering; vasodilation vs vasoconstriction; aldosterone vs thyroid hormones; linear vs stocky body) is the key to a high-scoring comparative answer. Examples: Nilotic Africans (heat) + Inuit (cold).</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Heat adaptations — all three levels</div><div class="psd"><strong>Immediate:</strong> Sweating (evaporative cooling, up to 3L/hr) + cutaneous vasodilation (skin blood flow ↑10×). <strong>Acclimatisation:</strong> Earlier sweating onset; ↑sweat rate (eccrine hypertrophy); dilute sweat (aldosterone → salt conservation); ↑plasma volume. <strong>Genetic:</strong> Melanin (MC1R/SLC24A5) → UV protection. Linear body form in Nilotic Africans (Maasai/Dinka) → maximised surface area for heat dissipation (Allen's Rule). High sweat gland density.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Cold adaptations — all three levels</div><div class="psd"><strong>Immediate:</strong> Peripheral vasoconstriction + shivering (4× BMR) + BAT/UCP-1 non-shivering thermogenesis. <strong>Acclimatisation:</strong> ↑BMR (thyroid hormones); CIVD (hunting reflex prevents frostbite); lower shivering threshold. Haenyeo divers: CIVD + subcutaneous fat insulation. <strong>Genetic:</strong> FADS1/FADS2 (Inuit fat metabolism); CPT1A P479L (fat thermogenesis); Bergmann stocky body + Allen short limbs (Inuit/Arctic peoples).</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Parallel contrast: heat vs cold physiology</div><div class="psd">Heat: vasodilate periphery → lose heat. Cold: vasoconstrict periphery → conserve heat. Heat: sweat → evaporative cooling. Cold: shiver → generate heat. Heat: aldosterone saves salt. Cold: thyroid hormones raise BMR. Heat: linear body (high SA:V ratio). Cold: stocky body (low SA:V ratio). These physiological opposites illustrate the remarkable adaptability of the human thermoregulatory system.</div><div class="pse">"The body is a thermostat with a 40-degree operating range — what moves the set-point up or down are the same mechanisms expressed in opposite directions."</div></div></div>
+          <div class="kws"><span class="kw">Sweating vs shivering</span><span class="kw">Vasodilation vs vasoconstriction</span><span class="kw">Aldosterone vs thyroid</span><span class="kw">Nilotic linear vs Inuit stocky</span><span class="kw">Allen's rule both ways</span></div>
+        </div>
+      </div>
+
+      <!-- 2012 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y12">2012</span><span class="marks">30M</span>
+          <div class="pyq-q">Discuss haemoglobin levels and respiratory functions in relation to different environmental stresses.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>30M = the longest possible answer. Systematic coverage of haemoglobin AND respiratory functions across ALL THREE environments (altitude, heat, cold). Include Hb variants (HbS, HbF vs HbA), EPO axis, 2,3-DPG, oxygen dissociation curve, vital capacity across populations, respiratory acclimatisation. India-specific data (NFHS-5 anaemia, South Asian lung, Tibetan EPAS1) for bonus marks.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Haemoglobin physiology baseline</div><div class="psd">Normal adult Hb: 13.5–17.5 g/dL (male), 12–16 g/dL (female). HbA (adult) replaces HbF (foetal) in first year of life. Hb carries O₂ as oxyhaemoglobin. The oxygen-haemoglobin dissociation curve shows how readily Hb binds/releases O₂ — right shift (↓affinity, ↑O₂ release to tissues): ↑2,3-DPG, ↑temp, ↑CO₂, ↓pH. Left shift (↑affinity, ↓O₂ release): ↓2,3-DPG, ↓temp, ↓CO₂.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">High altitude — Hb and respiratory changes</div><div class="psd">Hypoxia → EPO → ↑RBC production → Hb concentration rises (acclimatised: 17–20 g/dL; Andean natives: ~18 g/dL). ↑2,3-DPG → right-shifted curve → more O₂ delivered per RBC. Hyperventilation → ↓CO₂ → respiratory alkalosis → partially left-shifts curve (opposing 2,3-DPG). Vital capacity: acclimatised individuals maintain/increase VC; Andeans have developmentally increased VC. Tibetans: EPAS1 prevents excess Hb rise (maintains ~15 g/dL) — instead compensate with ↑ventilation and ↑NO-mediated vasodilation of peripheral vessels.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Heat — Hb and respiratory changes</div><div class="psd">Plasma volume expansion (aldosterone + ADH) during heat acclimatisation → dilutes RBC concentration → Hb concentration may drop slightly ("dilutional pseudoanaemia") — not true anaemia. Respiratory: hyperventilation in extreme heat (body tries to lose heat through breathing out hot air + evaporation from airways). Dehydration reduces plasma volume → ↑Hb concentration (haemoconcentration) — dangerous if severe (hyperviscosity).</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Cold — Hb and respiratory changes</div><div class="psd">Cold → peripheral vasoconstriction → blood shifts to core → relative central hypervolaemia → cold diuresis → haemoconcentration. BMR increase → ↑O₂ consumption → slight drop in venous PO₂ → possible mild ↑EPO over time. Respiratory: cold air → bronchoconstriction (airway narrowing in some individuals — cold-induced asthma). Inuit adaptation: higher tolerance to cold air inhalation without bronchoconstriction. Arctic populations show adaptations in mucous membrane thickness and bronchial responses.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Pathological Hb variants and environment</div><div class="psd">HbS: sickle-cell disease — sickling crisis triggered by: dehydration (common in heat), cold (induces vasoconstriction → sickling), hypoxia (altitude — catastrophic for HbSS patients). HbSS patients should NOT ascend to high altitude or travel to cold without precautions. India: National Sickle Cell Elimination Mission (2023) — 1.2 million affected. South Asian lung: 10–15% lower VC in South Asians — relevant for respiratory function at altitude (already starting lower).</div></div></div>
+          <div class="kws"><span class="kw">EPO→RBC→haematocrit</span><span class="kw">2,3-DPG right shift</span><span class="kw">O₂ dissociation curve</span><span class="kw">Dilutional pseudoanaemia in heat</span><span class="kw">Cold diuresis + haemoconcentration</span><span class="kw">HbSS contraindication altitude/cold</span><span class="kw">EPAS1 Tibetan</span></div>
+          <span class="stip">✓ 30M = all 3 environments + Hb physiology + respiratory physiology + pathological variants + India data = cover all sub-topics thoroughly</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- QUIZ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--gbg);color:var(--g)">✓</div>
+    <div style="flex:1"><h2 class="stitle">Quiz — 10 questions · Topic 9.7</h2></div>
+    <div class="sline"></div>
+  </div>
+  <div class="qwrap">
+    <div id="qa">
+      <div class="prog"><div class="prog-f" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--tx3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="qq" id="qt"></div>
+      <div class="qopts" id="qo"></div>
+      <div class="qfb" id="qf"></div>
+      <button class="qnxt" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div style="text-align:center;padding:24px">
+        <div class="qsbig" id="qfin"></div>
+        <div style="font-size:15px;color:var(--tx2);margin-top:6px" id="qpct"></div>
+        <div style="font-size:13px;color:var(--tx3);margin-top:4px" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="qnxt show" onclick="rst()">Retake</button>
+        <a href="p1-9-7-partA-concepts-altitude.html" class="btn ghost">← Part A</a>
+        <a href="dashboard.html" class="btn ghost">Dashboard</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+function acc(h){h.parentElement.classList.toggle('open')}
+function togglePyq(h){h.parentElement.classList.toggle('open')}
+function togglePyqCard(h){h.parentElement.classList.toggle('open')}
+
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+
+const QS=[
+  {q:"Tibetans have lived at ~4,000m for approximately 70,000 years yet maintain near-normal haematocrit (~45%), unlike acclimatised lowlanders who reach ~55–60%. What gene explains this, and what is the remarkable origin of this Tibetan variant?",o:["The EGLN1 gene, which Tibetans inherited from Neanderthals","The EPAS1 gene (encoding HIF-2α), which was inherited from Denisovans through ancient interbreeding. The Tibetan EPAS1 variant causes a blunted EPO response — preventing the dangerous polycythaemia that affects acclimatised newcomers. Under the strongest positive selection signal detected in any human genome. This is the most dramatic example of adaptive introgression from archaic hominins.","The HBB gene (haemoglobin beta chain), giving Tibetans a unique high-affinity haemoglobin variant","The VEGF gene, which Tibetans inherited from early modern humans in Africa"],a:1,e:"EPAS1 (HIF-2α) is the master gene finding. Huerta-Sánchez et al. (2014): the Tibetan EPAS1 haplotype shares 87% identity with the Denisovan genome — not found in any other modern human population except some Han Chinese. The variant causes REDUCED HIF-2α activity → blunted EPO response → Tibetans do NOT elevate haematocrit despite altitude (near-normal ~45%). This prevents viscous blood and clotting risk. The selection signal for this variant is the strongest ever detected in any human genome — meaning it spread from rare to common in Tibetans with extraordinary speed after they settled the Tibetan Plateau."},
+  {q:"What is the critical difference between acclimatisation and developmental acclimatisation (also called developmental plasticity) in the context of high altitude?",o:["There is no difference — both are fully reversible","Acclimatisation is reversible physiological adjustment that occurs in adults over days to weeks and is fully reversed when the stress is removed. Developmental acclimatisation refers to permanent or semi-permanent changes resulting from exposure during the growth period — e.g., Andean children raised at altitude develop permanently larger lung volumes and chest circumferences that are not reversed by moving to sea level in adulthood.","Developmental acclimatisation occurs faster than regular acclimatisation","Developmental acclimatisation only occurs in Tibetan populations, not Andean"],a:1,e:"This distinction is critical for understanding why altitude-native children outperform adults who moved to altitude. Regular acclimatisation: 4–6 weeks, fully reversible on descent. Developmental acclimatisation: Andean children (Quechua) raised at altitude develop: (1) Greater chest circumference and lung volume. (2) Higher haemoglobin. (3) These are largely permanent — an adult Andean who spent childhood at altitude has permanently larger lungs than one raised at sea level, even if they later move to sea level. This is why second-generation altitude residents perform better than first-generation migrants even with identical recent acclimatisation."},
+  {q:"The Inuit (Arctic peoples) carry a CPT1A variant called P479L at ~68% frequency in Greenlandic Inuit — an unusually high frequency for what would normally be considered a deleterious mutation. What adaptive advantage does it confer?",o:["It gives Inuit resistance to polar bear bacteria and viruses","CPT1A (Carnitine Palmitoyl Transferase 1A) regulates fatty acid entry into mitochondria for beta-oxidation. The P479L variant REDUCES this enzyme's activity — normally potentially harmful. But in the Inuit cold environment with a high-fat marine diet, this variant changes energy metabolism to generate heat MORE directly from fat rather than ATP, providing an inherent metabolic heat source. Beneficial in extreme cold; potentially harmful in a Western high-carbohydrate diet.","It increases the Inuit's haemoglobin concentration, helping them dive for food under ice","It prevents frostbite by keeping blood flowing to the extremities"],a:1,e:"CPT1A P479L at ~68% in Greenlandic Inuit is one of the most striking cold-adaptation genetics findings. CPT1A normally transports fatty acids into mitochondria for ATP production. The P479L variant reduces this activity → less conventional beta-oxidation → more of the fatty acid metabolism is 'uncoupled' → energy released as heat rather than ATP. In the context of the Inuit's ~50% fat caloric intake from seal, whale, and fish fat, this essentially turns dietary fat into a direct heater. The same variant in a metabolic context with high carbohydrate intake causes hypoketotic hypoglycaemia — showing that genetic adaptations are fitness-landscape specific."},
+  {q:"During heat acclimatisation over 10–14 days, sweat becomes more dilute (lower NaCl concentration). What hormone is responsible for this, and why is this adaptive?",o:["Cortisol causes sweat dilution by suppressing sweat gland secretion","Aldosterone (secreted by the adrenal cortex in response to heat) increases sodium reabsorption in the sweat gland duct — sodium is reabsorbed BACK into the body as sweat passes through the duct before emerging on the skin surface. Result: the sweat that reaches the skin has less salt. This conserves body sodium, reducing the risk of dangerous hyponatraemia (low blood sodium causing muscle cramps, confusion, and seizures) even at very high sweat rates.","ADH (antidiuretic hormone) reduces sweat production entirely","Thyroid hormone increases the salt content of sweat to improve electrical conductivity"],a:1,e:"Sweat gland anatomy: the secretory coil produces isotonic fluid (similar salt concentration to plasma). As this fluid travels up the sweat duct, aldosterone stimulates Na⁺ reabsorption back into the blood. In unacclimatised individuals, this reabsorption is minimal → sweat is relatively salty → losing ~50–60 mmol Na⁺ per litre. After heat acclimatisation (aldosterone response increases): sweat Na⁺ drops to ~20–30 mmol/L → same volume of sweat → far less salt lost. This allows individuals to sustain high sweat rates in sustained heat without dangerous electrolyte depletion. Practical application: acclimatised athletes/workers don't need as much salt supplementation as unacclimatised ones."},
+  {q:"Brown Adipose Tissue (BAT) provides non-shivering thermogenesis (NST) in cold environments. What molecule is responsible for its heat-generating function, and where is BAT found in adults?",o:["Myoglobin in BAT releases oxygen directly as heat during cold exposure","Uncoupling Protein-1 (UCP-1) in BAT mitochondria uncouples the electron transport chain from ATP synthesis — electrons still flow down the chain, but instead of driving ATP synthase, the energy is released directly as heat. Until 2009 (PET scan studies), BAT was thought to be absent in adults — it is now known to be metabolically active in adults near the clavicles, neck, and around the spine.","Haemoglobin in BAT acts as an oxygen buffer, preventing heat loss","FADS2 enzyme in BAT converts dietary fat directly to thermal energy"],a:1,e:"BAT (Brown Adipose Tissue) vs WAT (White Adipose Tissue): WAT stores fat; BAT burns fat for heat. BAT is brown because it contains densely packed mitochondria. The key protein: UCP-1 (Uncoupling Protein-1) = thermogenin. In normal mitochondria, the proton gradient drives ATP synthase → ATP. UCP-1 creates an alternative channel for protons → they flow back without making ATP → proton gradient energy is released as heat. This is called 'uncoupling.' Adults retain BAT primarily near the neck, clavicles, and paravertebral region. Cold exposure activates BAT via sympathetic nervous system → noradrenaline → beta-3-adrenergic receptors → UCP-1 activation. Infants have more BAT (relatively) because they cannot shiver effectively."},
+  {q:"Bergmann's Rule predicts that body size increases with latitude (larger in cold climates). However, Pygmy populations of Central Africa are small-bodied despite living in hot equatorial rainforests. Does this contradict Bergmann's Rule?",o:["Yes — Pygmies definitively disprove Bergmann's Rule, which should be abandoned","Not entirely — Bergmann's Rule describes a statistical trend, not a universal law. Multiple selection pressures operate simultaneously. The small body size of Central African Pygmies likely reflects selection for efficiency of movement in dense forest vegetation, adaptation to limited food availability in the rainforest (small body = lower caloric requirement), and possibly life history trade-offs (faster maturation). Hot temperature selection would favour larger bodies for fewer predation concerns but smaller bodies for thermal advantage. The point is that ecological rules are predictions based on one variable (temperature); real organisms face multiple variables simultaneously.","Pygmies are actually taller than they appear — measurement error explains the apparent contradiction","Bergmann's Rule only applies to mammals outside Africa"],a:1,e:"Bergmann's Rule and its exceptions: the rule describes a broad statistical tendency across populations and species but is not violated by individual exceptions. Pygmies (Baka, Aka, Twa, etc.) live in hot, humid equatorial rainforests — Bergmann's Rule would predict small body. But why are they so extremely small? Leading hypotheses: (1) Selection for early reproductive maturation under high adult mortality conditions (forest has many parasites, predators). (2) Dense forest ecology favours agility and small size. (3) Limited food availability. The small size MAY be consistent with Bergmann's prediction (hot climate = smaller) but the extreme degree exceeds what the thermal argument alone predicts. Allen's Rule application: Pygmies have relatively long arms (useful for arboreal foraging) — which is the opposite prediction of Allen's Rule for a hot-climate population."},
+  {q:"What is Cold-Induced Vasodilation (CIVD), and why is it particularly well-developed in the Korean Haenyeo divers?",o:["CIVD is a pathological response that causes frostbite in repeated cold exposure","CIVD ('Lewis hunting reflex'): after initial peripheral vasoconstriction in cold, periodic bouts of vasodilation occur in the extremities — blood flows back into cold fingers/toes, periodically rewarming them to prevent frostbite. Haenyeo divers (Jeju Island women who dive in cold Pacific water year-round) showed markedly enhanced CIVD after years of cold water diving — their fingers were periodically rewarmed more frequently and more effectively than non-diving women, dramatically reducing frostbite risk. A classic study by Rennie (1962, 1965).","CIVD is the same as shivering — both are mechanisms of heat production","CIVD only occurs in Arctic populations through genetic adaptation"],a:1,e:"CIVD physiology: When peripheral blood vessels are maximally constricted in cold, periodic sympathetic withdrawal allows brief vasodilation. This creates the characteristic alternating cold-warm cycles. Adaptive value: prevents tissue death in extremities from prolonged ischaemia. More frequent CIVD = better frostbite prevention. Haenyeo (해녀): female divers of Jeju Island (Korea) dive in cold Pacific water (10–12°C in winter) for abalone and seaweed. Before the wetsuit era, they relied entirely on physiological cold tolerance. Rennie's studies (1962–1965) documented: (1) Better CIVD — more frequent, warmer peaks. (2) Increased subcutaneous fat (thermal insulation). (3) Higher BMR in winter. These are classic examples of acquired (non-genetic) cold acclimatisation from occupational cold exposure."},
+  {q:"At high altitude, hyperventilation (increased breathing rate) removes CO₂ from the blood, causing respiratory alkalosis. What mechanism corrects this alkalosis, and how long does it take?",o:["The liver secretes bicarbonate to neutralise the alkalosis within minutes","The kidneys excrete bicarbonate (HCO₃⁻) in the urine, reducing plasma bicarbonate concentration and lowering blood pH back toward normal. This renal compensation takes 2–3 days to develop fully. It allows hyperventilation to continue (necessary for O₂ delivery) without causing dangerous alkalosis. This is why acclimatisation to altitude takes days, not hours — the kidney must biochemically 'reset' the acid-base balance before the body can safely hyperventilate at the higher rate required for altitude.","The lungs retain CO₂ by reducing breathing rate — a negative feedback that stops hyperventilation","Muscles produce more lactic acid to acidify the blood back to normal pH"],a:1,e:"Acid-base physiology at altitude: Hyperventilation blows off CO₂ → CO₂ + H₂O = H₂CO₃ = H⁺ + HCO₃⁻ → less CO₂ → less H⁺ → blood pH rises (alkalosis). The chemoreceptors that drive ventilation detect BOTH low PO₂ (stimulating hyperventilation) AND high pH (which would suppress hyperventilation). This creates a conflict — the body needs to hyperventilate for O₂ but the resulting alkalosis suppresses the drive. Solution: kidneys excrete HCO₃⁻ over 2–3 days → blood pH normalises → the alkalosis-brake on hyperventilation is removed → full hyperventilation can continue without alkalosis feedback inhibition. This is a beautiful example of multi-system physiological coordination."},
+  {q:"Nilotic African populations (Maasai, Dinka, Nuer) have extremely linear body forms — tall, with very long limbs and narrow trunks. What ecological rule explains this morphology, and what is the adaptive mechanism?",o:["Bergmann's Rule — they are larger because they live at higher latitudes than other African populations","Allen's Rule — maximised surface area-to-volume ratio in hot equatorial climates. Long limbs and narrow trunks increase the surface area of skin relative to body mass. More surface area relative to volume means more heat can be dissipated per unit of metabolically-generated heat. In equatorial East Africa where daytime temperatures can reach 35–40°C and physical activity (herding, running) generates internal heat, this linear body form significantly reduces the risk of dangerous hyperthermia.","Gloger's Rule — linear bodies reflect selection for uniform pigmentation","Thomson's Rule — the narrow body is an extension of the nasal adaptation to hot, humid climates"],a:1,e:"Allen's Rule specifically addresses protruding body parts and limb lengths: cold climates → shorter, stouter appendages (Inuit); hot climates → longer, slimmer appendages (Nilotic Africans). The physics: a cylinder's surface area-to-volume ratio decreases as the cylinder gets wider and shorter; it increases as the cylinder gets taller and narrower. Maasai people have a trunk-to-leg ratio that is extreme even by African standards — studied extensively in environmental physiology. When a Maasai herder walks 20km in 40°C heat, their linear body form (high SA:V) disperses metabolic heat so effectively that they maintain near-normal core temperature with significantly less sweating than a stocky-bodied person would require."},
+  {q:"The FADS1/FADS2 gene variants found in Inuit populations affect fatty acid desaturase enzymes. Why are these variants uniquely advantageous for Arctic peoples but potentially disadvantageous for Inuit living on a Western diet?",o:["The variants increase cholesterol production — useful in cold but causing heart disease on a Western diet","FADS1/FADS2 normally convert omega-3 and omega-6 fatty acids from food into longer-chain polyunsaturated fatty acids (PUFAs) needed for cell membrane function, brain development, and inflammation regulation. The Inuit variants alter this conversion pathway to optimise processing of the marine-derived omega-3 PUFAs (EPA, DHA) abundant in their traditional diet (seal, whale, fish). On this diet, the variants are adaptive. However, on a Western diet rich in plant-derived shorter-chain omega-6 fats (linoleic acid), the same variants produce an imbalanced fatty acid profile — higher risk of cardiovascular disease. The genetic adaptation is environment-specific: optimal in the traditional context, potentially harmful in the modern context.","The variants increase sugar metabolism in the cold — harmful when sugar is added to the diet","FADS variants affect blood viscosity — reducing it in cold but increasing it on a Western diet"],a:1,e:"FADS (Fatty Acid Desaturase) enzymes: convert dietary 18-carbon fatty acids (linoleic acid, alpha-linolenic acid) into longer-chain 20- and 22-carbon PUFAs (arachidonic acid, EPA, DHA). The Inuit eat minimal plant foods and enormous amounts of marine fat — their diet provides pre-formed long-chain PUFAs directly. The Inuit FADS variants modify this pathway so it works optimally with the marine-fat input. On a Western diet (high in plant omega-6 linoleic acid, low in marine omega-3), the same variants produce abnormal arachidonic acid:EPA ratios → increased inflammatory markers → cardiovascular risk. This is a perfect case study in gene-environment interaction: the fitness consequence of an allele depends entirely on the nutritional environment in which it is expressed."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw()}
+function draw(){
+  if(qi>=QS.length){done();return}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='qopt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b)});
+  document.getElementById('qf').className='qfb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='qnxt';
+}
+function ans(i,btn){
+  document.querySelectorAll('.qopt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='qfb show ok';fb.textContent='✓ '+q.e;sc++}
+  else{btn.classList.add('wrong');document.querySelectorAll('.qopt')[q.a].classList.add('correct');fb.className='qfb show no';fb.textContent='✗ '+q.e}
+  document.getElementById('qn').className='qnxt show';
+}
+function nxt(){qi++;draw()}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% — '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review the three-level framework basics.','Revisit genetic adaptations for all 3 environments.','Good — core environmental physiology clear.','Strong — ready for any 9.7 question.','Excellent — ecological anthropology mastered.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init()}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

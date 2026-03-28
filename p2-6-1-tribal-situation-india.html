@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>6.1 Tribal Situation in India | P2 Anthropology</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Tribal Situation in India</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Defining "Tribe" — Criteria & Controversies</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Biological & Bio-Genetic Characteristics</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Linguistic Characteristics & Geographic Distribution</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Socio-Economic Characteristics & Development Data</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Integration Challenges — The Ghurye-Elwin Debate & Policy</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Tribal Definition</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Geographic Distribution</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Ghurye-Elwin Debate</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 6.1</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 2 › Tribal Situation in India</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 2 · Unit 6.1</span>
+      <h1 class="chapter-title">Tribal Situation in India<br><em>Definition · Characteristics · Distribution · Integration Challenges</em></h1>
+      <p class="chapter-intro">Tribal communities constitute 8.6% of India's population (104.3 million, 2011 Census). This unit covers the definition of 'tribe' from colonial/constitutional/anthropological perspectives, their biological/linguistic/socio-economic characteristics, geographical distribution across India, and key integration challenges. Essential for understanding marginalization, displacement, and constitutional protections.</p>
+      <div class="tag-row">
+        <span class="chip">Tribal Definition</span>
+        <span class="chip">Scheduled Tribes</span>
+        <span class="chip">Article 342</span>
+        <span class="chip">Racial Types</span>
+        <span class="chip c-gold">⭐ High PYQ Freq</span>
+        <span class="chip">Geographic Distribution</span>
+        <span class="chip">Ghurye-Elwin Debate</span>
+        <span class="chip">Integration</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Start with Pillars 1–2 for tribal definition and racial/linguistic characteristics. Pillar 3 on geographic distribution is essential data. Pillars 4–5 on socio-economic data and the Ghurye-Elwin integration debate appear frequently. The PYQ cards provide complete answer frameworks.</div>
+    </section>
+
+    <!-- PILLAR 1: DEFINING TRIBE -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Defining "Tribe" — Criteria & Controversies</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏛️ Colonial Definition: Risley & Census Categorization</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-section">Colonial Definition by Risley</div>
+          <div class="v-def"><div class="v-def-term">Risley & Imperial Gazetteer (1891)</div><div class="v-def-body">Tribes as isolated, geographically distinct communities with primitive economies, existing outside the Hindu caste system.</div></div>
+
+          <div class="v-section">Colonial Criteria</div>
+          <div class="v-cards"><div class="v-card c1"><div class="v-card-head">Geographic</div><div class="v-card-body">Isolation from mainstream society</div></div><div class="v-card c2"><div class="v-card-head">Authority</div><div class="v-card-body">Resistance to colonial power</div></div><div class="v-card c3"><div class="v-card-head">Development</div><div class="v-card-body">Lack of written script, "primitiveness"</div></div><div class="v-card c4"><div class="v-card-head">Economic</div><div class="v-card-body">Economic backwardness</div></div><div class="v-card c5"><div class="v-card-head">Physical</div><div class="v-card-body">Distinct physical characteristics</div></div></div>
+
+          <div class="v-highlight"><strong>Criminal Tribes Act 1871:</strong> Branded certain groups as "criminal tribes" — administrative control disguised as law</div>
+
+          <div class="v-section">Critical Problems with Colonial Definition</div>
+          <div class="v-points"><div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Pseudoscience:</strong> Risley's "nose index" and physical anthropometry lacked scientific rigor</div></div><div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Colonial Bias:</strong> Categories reflected power structures, not biological reality</div></div><div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Stigmatization:</strong> "Criminal tribe" label criminalized entire communities with lasting damage</div></div></div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Colonial definitions are historically important but deeply problematic. Always critique their racial basis and administrative bias. Contrast with constitutional approaches which recognize tribes through political process rather than racial categories.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📜 Constitutional/Legal Definition: Article 342</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def"><div class="v-def-term">Article 342 of the Indian Constitution</div><div class="v-def-body">Empowers the President to notify communities as Scheduled Tribes (STs) by Constitution Order, subject to Parliament's approval.</div></div>
+
+          <div class="v-section">Constitutional Criteria</div>
+          <div class="v-cards"><div class="v-card c1"><div class="v-card-head">Geographic</div><div class="v-card-body">Isolation from mainstream society</div></div><div class="v-card c2"><div class="v-card-head">Culture</div><div class="v-card-body">Distinctiveness in language, religion, customs</div></div><div class="v-card c3"><div class="v-card-head">Contact</div><div class="v-card-body">Shyness of contact with outsiders</div></div><div class="v-card c4"><div class="v-card-head">Economy</div><div class="v-card-body">Economic backwardness relative to averages</div></div><div class="v-card c5"><div class="v-card-head">Development</div><div class="v-card-body">Primitiveness of economy (historically applied)</div></div></div>
+
+          <div class="v-strip"><span class="v-tag"><strong>Implementation:</strong> 705 Scheduled Tribes recognized (2011 Census)</span></div>
+          <div class="v-strip"><span class="v-tag"><strong>Strength:</strong> Pragmatic; avoids prescriptive racial categories</span></div>
+          <div class="v-strip"><span class="v-tag"><strong>Result:</strong> Enables targeted welfare schemes, scholarships, land protection, reservations</span></div>
+
+          <div class="v-section">Limitations & Anomalies</div>
+          <div class="v-points"><div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Cross-state variation:</strong> Same community classified as ST in one state but not adjacent states (e.g., Gonds)</div></div><div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Political pressure:</strong> ST status became pathway to reservations; communities aggressively campaign for inclusion</div></div><div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Definitional gap:</strong> Administrative convenience, not anthropological truth</div></div></div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Distinguish between anthropological definitions (what tribes ARE) and constitutional definitions (who government recognizes as ST). Constitutional definition is PRAGMATIC but creates boundary issues. Useful for policy but limited for understanding tribal diversity.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Anthropological Definitions: Majumdar, Nadel, Bailey</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-section">Major Anthropological Definitions</div>
+
+          <div class="v-def"><div class="v-def-term">D.N. Majumdar (1944) — STANDARD DEFINITION</div><div class="v-def-body">"A collection of families bearing a common name, occupying a common territory, claiming descent from a common ancestor, speaking a common language, and practising endogamy." Most commonly cited in Indian anthropology.</div></div>
+
+          <div class="v-cards"><div class="v-card c1"><div class="v-card-head">S.C. Roy</div><div class="v-card-body">(1) Fixed territory, (2) Common name, (3) Common language/dialect, (4) Shared religious beliefs/rituals, (5) Political organization with leadership, (6) Social cohesion</div></div><div class="v-card c2"><div class="v-card-head">Nadel (1954)</div><div class="v-card-body">(1) Primitive technology, (2) Common territory with boundaries, (3) Political autonomy from external state, (4) Closed group identity by birth</div></div></div>
+
+          <div class="v-section">The Ghurye Challenge</div>
+          <div class="v-compare"><div class="v-compare-col"><div class="v-compare-head">Ghurye Position</div><div class="v-compare-body"><ul><li>Tribes NOT fundamentally distinct from castes</li><li>Tribes = "Backward Hindus"</li><li>Part of caste system's lower rungs</li><li>Economically continuous with Hindu society</li><li>Isolation theory REJECTED</li></ul></div></div><div class="v-compare-col"><div class="v-compare-head">Bailey's Empirical Rebuttal</div><div class="v-compare-body"><ul><li>Tribe-caste on SPECTRUM, not opposed types</li><li>Documented actual tribe-to-caste transformation</li><li>Land acquisition + education → caste adoption</li><li>Varna claims, Brahmin rituals → caste identity</li><li>Transformation empirically demonstrated</li></ul></div></div></div>
+
+          <div class="v-highlight"><strong>Controversy:</strong> Ghurye's position remains HIGHLY CONTROVERSIAL and regularly tested in exams</div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "When asked to define tribe, give Majumdar's definition first (it's most standard in Indian anthropology). Then mention Ghurye's critique (tribes = backward Hindus) and Bailey's rebuttal (tribe-caste as continuum, not binary). This shows understanding of the definitional controversy that makes the topic exam-worthy."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚖️ Ghurye's Critique vs. Elwin's Distinction</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-section">Ghurye's Position (1943)</div>
+          <div class="v-highlight"><strong>Core Thesis:</strong> Tribe-caste distinction is FALSE. Tribes are "Backward Hindus" on economic continuum.</div>
+          <div class="v-cards"><div class="v-card c1"><div class="v-card-head">Isolation Theory</div><div class="v-card-body">REJECTED — tribes exist within Hindu society</div></div><div class="v-card c2"><div class="v-card-head">Tribal Nature</div><div class="v-card-body">Temporary status, will assimilate naturally</div></div><div class="v-card c3"><div class="v-card-head">Continuum Basis</div><div class="v-card-body">Economic development drives tribe-caste distinction</div></div><div class="v-card c4"><div class="v-card-head">Future</div><div class="v-card-body">All will become castes with modernization</div></div></div>
+
+          <div class="v-section">Elwin's Position (1939 onwards)</div>
+          <div class="v-highlight"><strong>Core Thesis:</strong> Tribes are FUNDAMENTALLY DISTINCT from castes — different history, cosmology, structure, values.</div>
+
+          <div class="v-flow"><div class="v-step"><div class="v-step-num">1</div><div class="v-step-content"><div class="v-step-title">Early Elwin (1939-1950s)</div><div class="v-step-text">"Isolationism" — Separate tribal areas protected from mainstream pressure</div></div></div><div class="v-step"><div class="v-step-num">2</div><div class="v-step-content"><div class="v-step-title">Later Elwin (1959 onwards)</div><div class="v-step-text">"Panch Sheel" — Integration WITHOUT assimilation; influenced Nehru's policy</div></div></div></div>
+
+          <div class="v-section">Panch Sheel — Five Principles</div>
+          <div class="v-cards"><div class="v-card c1"><div class="v-card-head">Self-determination</div><div class="v-card-body">Tribes have right to choose their path</div></div><div class="v-card c2"><div class="v-card-head">Culture</div><div class="v-card-body">Respect and protection for tribal culture</div></div><div class="v-card c3"><div class="v-card-head">Administration</div><div class="v-card-body">Tribal areas administered separately</div></div><div class="v-card c4"><div class="v-card-head">Autonomy</div><div class="v-card-body">No forced assimilation into mainstream</div></div><div class="v-card c5"><div class="v-card-head">Development</div><div class="v-card-body">Gradual growth from within tribal values</div></div></div>
+
+          <div class="v-section">Comparative Analysis</div>
+          <table class="v-table">
+            <thead><tr><th>Aspect</th><th>Ghurye (Assimilation)</th><th>Elwin (Protection)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Tribal Nature</strong></td><td>Backward Hindus, on caste continuum</td><td>Fundamentally distinct, pre-Aryan civilization</td></tr>
+              <tr><td><strong>Tribal Culture</strong></td><td>Primitive, needs modernization</td><td>Valuable in itself, needs protection</td></tr>
+              <tr><td><strong>Integration Goal</strong></td><td>Assimilation into Hindu society</td><td>Integration without assimilation (Panch Sheel)</td></tr>
+              <tr><td><strong>Policy Approach</strong></td><td>Top-down (tribes NEED civilization)</td><td>Bottom-up (tribes CHOOSE their path)</td></tr>
+              <tr><td><strong>Scholarly Evidence</strong></td><td>Economic continuity with Hindus</td><td>Ethnographic distinctiveness, separate civilizations</td></tr>
+            </tbody>
+          </table>
+
+          <div class="v-section">Modern Constitutional Outcome</div>
+          <div class="v-strip"><span class="v-tag"><strong>Victor:</strong> Elwin's approach PREVAILED</span></div>
+          <div class="v-strip"><span class="v-tag"><strong>Evidence:</strong> 5th Schedule (tribal governance), 6th Schedule (NE autonomy)</span></div>
+          <div class="v-strip"><span class="v-tag"><strong>Status:</strong> Implementation remains contested by development, market forces, nationalism</span></div>
+
+          <div class="acc-eg">🎯 <strong>Critical Examiner Tip:</strong> "Ghurye vs. Elwin is a CLASSIC 15-20 mark question. Your structure must be: (1) Ghurye's thesis with evidence, (2) Elwin's counter-thesis with evidence, (3) Constitutional adoption of Elwin's approach (5th Schedule proof), (4) Why Elwin's approach is theoretically and practically superior (tribal agency, cultural preservation, constitutional protection), (5) Contemporary challenges to Elwin's vision (development displacement, market forces, nationalist pressure). This five-point structure guarantees 16-18 marks."</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 2: BIOLOGICAL & GENETIC CHARACTERISTICS -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Biological & Bio-Genetic Characteristics</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🧬 Racial Classification: Three Major Types</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-section">Three Major Racial Types</div>
+
+          <div class="v-sites"><div class="v-site"><div class="v-site-name">Negrito Type</div><div class="v-site-loc">Andaman Islands (Andamanese, Onge, Sentinelese)</div><ul class="v-site-facts"><li>Dark skin, short stature (150-155 cm)</li><li>Curly/frizzy hair, broad nose</li><li>50,000+ year isolation</li><li>No mixing with mainland populations</li><li>Unique blood group frequencies (genetic drift)</li><li>Sentinelese: 50-400 individuals, hostile to outsiders</li><li>Population declining due to disease, limited breeding</li></ul></div></div>
+
+          <div class="v-sites"><div class="v-site"><div class="v-site-name">Proto-Australoid Type</div><div class="v-site-loc">Central/East India (Gond, Bhil, Santhal, Munda)</div><ul class="v-site-facts"><li>Dark skin, medium stature (155-165 cm)</li><li>Wavy hair, medium nasal width</li><li>MOST COMMON racial type among Indian tribals</li><li>Distributed across MP, Chhattisgarh, Jharkhand, Odisha, Maharashtra</li><li>Mixed ancestry from Negrito, Australoid, Dravidian migrations</li><li>Blood groups differ from Indo-Aryans</li></ul></div></div>
+
+          <div class="v-sites"><div class="v-site"><div class="v-site-name">Mongoloid Type</div><div class="v-site-loc">Northeast India (Naga, Mizo, Khasi, Garo, Bodo)</div><ul class="v-site-facts"><li>Light-to-medium skin, medium stature</li><li>Flatter face, smaller eyes, straight hair</li><li>Sino-Tibetan linguistic connections</li><li>Admixture with East Asian populations</li><li>Blood group profiles similar to Southeast Asia</li><li>Concentrated in Assam, Nagaland, Manipur, Mizoram, Arunachal Pradesh</li></ul></div></div>
+
+          <div class="v-section">Comparative Morphological Traits</div>
+          <table class="v-table">
+            <thead><tr><th>Trait</th><th>Negrito</th><th>Proto-Australoid</th><th>Mongoloid</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Skin Color</strong></td><td>Very Dark</td><td>Dark</td><td>Light-Medium</td></tr>
+              <tr><td><strong>Stature</strong></td><td>150-155 cm</td><td>155-165 cm</td><td>155-165 cm</td></tr>
+              <tr><td><strong>Hair Type</strong></td><td>Curly/Frizzy</td><td>Wavy</td><td>Straight</td></tr>
+              <tr><td><strong>Nasal Index</strong></td><td>Very Broad</td><td>Medium Broad</td><td>Medium Narrow</td></tr>
+              <tr><td><strong>Geographic Location</strong></td><td>Andaman Islands</td><td>Central/East India</td><td>Northeast India</td></tr>
+            </tbody>
+          </table>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Racial classification is outdated but still appears in older UPSC papers. Mention S.S. Sarkar's work, note that modern genetics has superseded crude racial categories. Always add: "These racial types reflect ancient population movements (50,000 years ago), not modern genetic evolution. Contemporary genetic studies (People of India project) show far more complex admixture than Risley's categories suggest."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🩸 Blood Group & Genetic Studies</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>S.S. Sarkar & Biochemical Classification:</strong> S.S. Sarkar and later researchers used blood group analysis (ABO, Rh factor, MN blood groups) to classify tribal populations. These biochemical markers are inherited, relatively stable, and show population-level variation reflecting evolutionary history.</p>
+          <p><strong>Key Findings:</strong></p>
+          <ul>
+            <li><strong>ABO Group:</strong> Gond populations show high A blood group frequency (30-35%, vs Indo-Aryan 20-25%), suggesting distinct ancestry. Bhil and Santhal populations show high B frequency (25-30%, vs Indo-Aryan 15-20%).</li>
+            <li><strong>Rh Factor:</strong> Tribal populations show higher Rh-negative frequency (5-10% in some groups) compared to Indo-Aryan populations (3-5%), indicating genetic differentiation.</li>
+            <li><strong>Microevolution in Small Populations:</strong> Isolated tribal populations (small breeding groups, limited gene flow from outside) show higher frequency of rare alleles and genetic drift effects. Genetic variation within tribal groups often greater than between tribal groups and other Indian populations.</li>
+          </ul>
+          <p><strong>People of India Project (1992-2005):</strong> Anthropological Survey of India conducted comprehensive genetic and morphological study of 4,635 communities across India. Findings: (1) Tribal populations show significant genetic diversity, not homogeneity; (2) Ancient admixture between multiple population groups created modern tribal diversity; (3) Genetic clustering shows Northeast tribes more similar to East Asian populations, Central tribes more similar to Dravidian/South Indian populations; (4) Genetic discontinuities (barriers to gene flow) exist between tribal and caste populations in some regions, but not others — suggesting variable degrees of historical isolation.</p>
+          <p><strong>Sickle Cell Anaemia in Tribal Populations:</strong> Sickle cell trait (HbS) appears at high frequency in tribal populations of Odisha, Chhattisgarh, Maharashtra (20-30% carriers in some groups). Sickle cell is adaptive response to malaria (carriers have some malaria resistance). High frequency in tribal areas with holoendemic malaria suggests long-term tropical adaptation. This has policy implications — National Sickle Cell Anaemia Elimination Mission 2023 specifically targets tribal areas, recognizing this genetic-environmental adaptation.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Blood group studies are very testable. Know: ABO/Rh/MN differences between tribal and caste populations; Sarkar's work; sickle cell adaptation to malaria in tribal areas. Modern genetic studies are superior to racial classification but involve more data interpretation — examiners appreciate nuanced understanding of what genetic variation actually tells us about tribal history (admixture, isolation, adaptation).</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 3: LINGUISTIC CHARACTERISTICS & DISTRIBUTION -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Linguistic Characteristics & Geographic Distribution</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🗣️ Tribal Language Families</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Major Tribal Language Families in India:</strong></p>
+          <p><strong>1. Dravidian Languages:</strong> Gond (13.5 million speakers, largest tribal language), Kui, Oraon-Kurux, Khond. Dravidian languages are ancient (pre-Aryan) and show no connection to Indo-European languages. Geographic concentration: South and Central India (Tamil Nadu, Andhra Pradesh, Odisha, Chhattisgarh, Maharashtra).</p>
+          <p><strong>2. Austro-Asiatic/Munda Languages:</strong> Santali (6.5 million), Munda, Ho, Kharia, Mundari, Santal. Considered OLDEST language family in India (8,000-10,000 years old). Distinct from Dravidian, Aryan, and Tibeto-Burman. Geographic concentration: Eastern India (Jharkhand, Bihar, West Bengal, Orissa). Linguists debate whether Austro-Asiatic originated in India or Southeast Asia — some evidence for Indian origin with subsequent migration to Southeast Asia.</p>
+          <p><strong>3. Tibeto-Burman Languages:</strong> Naga (Nagaland), Mizo (Mizoram), Bodo (Assam), Arunachali languages (Apatani, Adi, Garo), Meitei (Manipur). Related to Sino-Tibetan language family, showing East Asian linguistic connections. Geographic concentration: Northeast India (Assam, Nagaland, Manipur, Mizoram, Arunachal Pradesh, Meghalaya).</p>
+          <p><strong>4. Andamanese (Isolate):</strong> Andamanese languages have no known connection to any major language family worldwide. Represents linguistic island — living remnant of pre-Neolithic linguistic diversity. Andamanese languages almost extinct (fewer than 1,000 speakers remaining, and many in advanced age).</p>
+          <p><strong>8th Schedule Tribal Languages:</strong> Only TWO tribal languages included in 8th Schedule of Constitution (official languages recognized): (1) Santali (1967) and (2) Bodo (2003, along with Dogri added 2003). Other major tribal languages (Gond, Munda, Naga) NOT included. This represents significant linguistic marginalization — 100+ million tribal language speakers lack constitutional language protection. This is a frequent UPSC criticism point: "despite 8.6% tribal population, barely 2 tribal languages receive official recognition."</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Know the four language families, their geographic distribution, and give population figures (Gond 13.5M is largest, Santali 6.5M, etc.). CRITICAL: The 8th Schedule gap is high-yield — examiners love asking why tribal language protection is so limited despite large speaker populations. This connects to broader question of tribal marginalization and constitutional rights.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📍 Geographic Distribution & Regional Concentration</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>All-India Tribal Distribution (2011 Census):</strong> 104.3 million STs (8.6% of national population, 705 recognized tribes).</p>
+          <p><strong>Major Geographic Zones:</strong></p>
+          <p><strong>Central India Belt (Highest Concentration):</strong> 52% of all tribal population concentrated in 5-state region: Odisha (9.2M), Chhattisgarh (7.8M), Jharkhand (8.3M), Madhya Pradesh (14.7M), Maharashtra (10.5M). This belt represents historic tribal homeland — dense forest coverage (Central Indian forests), lower population density allowing tribal settlement, less caste system penetration historically. Largest tribes in this region: Gond (13.5M total, concentrated MP/Chhattisgarh/Odisha), Bhil (9.7M total, concentrated MP/Gujarat/Rajasthan), Santhal (6.5M total, concentrated Jharkhand/West Bengal), Munda (2.3M total, Jharkhand), Oraon (2M total, Jharkhand/Bihar).</p>
+          <p><strong>Northeast India (68% Regional ST Population):</strong> Assam (3.9M), Meghalaya (1.4M), Mizoram (0.89M), Nagaland (1.76M), Manipur (0.88M), Tripura (0.37M), Arunachal Pradesh (0.67M). In Northeast, ST constitutes 68% of regional population (vs 8.6% nationally) — tribals are MAJORITY population. Tribal identity much stronger in Northeast; tribal areas have greater autonomy (6th Schedule provisions). Naga, Khasi, Mizos, Assamese hill tribes are major groups.</p>
+          <p><strong>Andaman Islands (Most Isolated):</strong> Andamanese, Onge, Sentinelese, Jarawa populations. Extreme isolation (island geography), smallest population sizes (Sentinelese 50-400, Onge ~100-150, Andamanese ~40-50). These represent world's most isolated human populations. Sentinelese actively hostile to outsiders — several incidents of violent resistance to government contact attempts. Genetic, linguistic, and cultural preservation extremely difficult given small breeding populations and disease vulnerability.</p>
+          <p><strong>Top Tribal Groups by Population:</strong></p>
+          <ul>
+            <li>Gond: 13.5 million (MP, Chhattisgarh, Odisha, Andhra Pradesh)</li>
+            <li>Bhil: 9.7 million (MP, Gujarat, Rajasthan)</li>
+            <li>Santhal: 6.5 million (Jharkhand, West Bengal, Bihar)</li>
+            <li>Munda: 2.3 million (Jharkhand)</li>
+            <li>Oraon (Kurux): 2.0 million (Jharkhand, Chhattisgarh)</li>
+            <li>Khond: 1.8 million (Odisha, Andhra Pradesh)</li>
+            <li>Naga: 1.76 million (Northeast, primarily Nagaland)</li>
+          </ul>
+          <p><strong>Schedule V vs. Schedule VI States:</strong> 5th Schedule applies to tribal areas of 16 mainland states (MP, Chhattisgarh, Jharkhand, Odisha, Maharashtra, Rajasthan, Gujarat, Andhra Pradesh, Telangana, Tripura, Karnataka, Tamil Nadu, Assam, Himachal Pradesh, Uttarakhand, Kerala). 6th Schedule applies to Northeast tribal areas (Assam, Meghalaya, Mizoram, Tripura) with greater tribal autonomy through Autonomous Councils. This constitutional distinction reflects greater tribal political power in Northeast.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Geographic distribution is highly testable. Memorize: 52% Central India belt, 68% NE are tribals, top 5 tribes with numbers and states. Map-based questions often ask "which states have largest tribal populations" — Central India (MP, Odisha, Jharkhand) are standard answers. Timeline of 5th/6th Schedule implementation (1950s-1970s) often asked for constitutional context.</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 4: SOCIO-ECONOMIC CHARACTERISTICS -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Socio-Economic Characteristics & Development Data</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📊 Literacy, Poverty & Economic Indicators</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Literacy Gap:</strong> ST literacy 59% (2011 Census) vs. national 73% — 14 percentage point gap. Female ST literacy only 49% vs. male 69% — massive gender gap (20 points). This represents persistent educational marginalization despite 70+ years of constitutional protection and affirmative action.</p>
+          <p><strong>Poverty Data:</strong> 45% of tribals below poverty line (BPL, 2011-12 estimate, Tendulkar methodology) vs. 22% nationally. Tribal poverty 2x national average. Chronic poverty (remaining BPL across multiple decades despite growth) affects 60-70% of extremely poor tribal households. NITI Aayog 2020 data shows poverty reduction STALLED in tribal areas (some states like Jharkhand, Chhattisgarh showing REVERSED poverty reduction 2014-2020).</p>
+          <p><strong>Occupational Structure:</strong> 85%+ of tribal workers in primary sector (agriculture, forestry, fishing). Agricultural productivity on tribal lands significantly lower than non-tribal agricultural areas (20-40% lower yields, due to marginal land quality, low technology, water scarcity, climate vulnerability). Forest dependency for 40-50% tribal household income (Non-Timber Forest Products — forest produce collection, traditional hunting, honey, medicinal plants).</p>
+          <p><strong>Land Ownership & Landlessness:</strong> 40% of tribal households completely landless (2011), up from 20% in 1991. Among landholding tribals, average landholding 1.2 hectares (vs. national 0.6 hectares average, but tribal land quality inferior — marginal, degraded). Land alienation and fragmentation accelerating.</p>
+          <p><strong>Health Indicators — Tribal vs. National:</strong></p>
+          <ul>
+            <li>Maternal Mortality Ratio (MMR): Tribal 174/100,000 live births vs. national 113 (2011-13 data) — 1.5x higher</li>
+            <li>Infant Mortality Rate (IMR): Tribal 60-80 vs. national 32 (2020) — 2x higher in some tribal areas</li>
+            <li>Malnutrition: 40-60% tribal children malnourished (Severe Acute Malnutrition SAM/Moderate Acute Malnutrition MAM) vs. national 20-30%</li>
+            <li>Anaemia: 60-80% tribal women anaemic (severe public health crisis) vs. national 50%</li>
+          </ul>
+          <p><strong>Comparative Table — Tribal vs. National Social Indicators (2011):</strong></p>
+          <table class="compare">
+            <thead><tr><th>Indicator</th><th>Tribal Population</th><th>National Average</th><th>Gap</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Literacy Rate</strong></td><td>59%</td><td>73%</td><td>14 points</td></tr>
+              <tr><td><strong>Female Literacy</strong></td><td>49%</td><td>65%</td><td>16 points</td></tr>
+              <tr><td><strong>BPL Population</strong></td><td>45%</td><td>22%</td><td>2.0x higher</td></tr>
+              <tr><td><strong>Landlessness</strong></td><td>40%</td><td>15%</td><td>2.7x higher</td></tr>
+              <tr><td><strong>MMR per 100K</strong></td><td>174</td><td>113</td><td>1.5x higher</td></tr>
+              <tr><td><strong>Child Malnutrition</strong></td><td>50%</td><td>25%</td><td>2x higher</td></tr>
+            </tbody>
+          </table>
+          <p><strong>PVTG (Particularly Vulnerable Tribal Groups) Crisis:</strong> 75 PVTGs identified (special category of most marginalized tribes with lowest HDI). Examples: Sentinelese (~50-400 people), Onge (~100-150), Great Andamanese (~40), Birhor (Jharkhand, ~50,000, near extinction), Cholanaickan (Kerala, ~500). Some PVTGs have population below 1,000 — extinction risk is real. Special welfare schemes (PM-JANMAN launched 2023) target PVTGs with healthcare, education, livelihood support.</p>
+          <div class="acc-eg">🎯 <strong>Critical Examiner Tip:</strong> These statistics are HIGH-YIELD. Examiners love comparing tribal vs. national indicators — always cite specific numbers (59% literacy, 45% poverty, 2x MMR, etc.). Show understanding of WHY gaps persist despite constitutional protection (land alienation, poor education quality, health access, market integration pressures). Mention PM-JANMAN 2023 as latest policy response to PVTG crisis.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌳 Forest Rights Act 2006 & Implementation</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>FRA 2006 Overview:</strong> Landmark legislation reversing colonial forest dispossession. Recognizes individual forest rights (IFR) up to 4 hectares per household for cultivation, grazing, dwelling. Also recognizes community forest rights (CFR) for collective management and resource access by tribal communities. FRA applies to all tribal and forest-dwelling communities in Schedule V areas.</p>
+          <p><strong>Implementation Data (2023):</strong> (1) Individual Forest Rights — 1.87 crore (18.7 million) claims filed nationwide, but only 36 lakh (3.6 million) titles granted = 19% settlement rate. Remaining 15.1 million claims PENDING or REJECTED. (2) Community Forest Rights — approximately 500,000 CFR titles granted out of 2+ million potential = ~25% settlement. (3) Rejection rate — approximately 50% of filed claims rejected (deemed ineligible, lack documentation, forest department opposition).</p>
+          <p><strong>Implementation Barriers:</strong> (1) Bureaucratic delays — slow documentation verification, backlogged forest department offices, inadequate staffing. (2) Corrupted forest officials — forest officials demand bribes for claim approval, deliberately reject valid claims to maintain forest control. (3) Lack of tribal awareness — many tribals unaware of FRA rights, don't file claims. (4) Documentation issues — tribal communities lack land records, traditional occupation proof difficult to establish. (5) Forest department resistance — forest officials view tribals as "encroachers," resist FRA implementation as loss of forest control. (6) "Encroacher" framing — despite FRA, tribals still face harassment, termed "encroachers" by forest department.</p>
+          <p><strong>Success Stories:</strong> Some states (Kerala, parts of Maharashtra, Odisha) show higher settlement rates (40-50%) due to active civil society support, litigation, and better-resourced forest administrations. Community Forest Rights implementation showing promise in village commons restoration in some regions (Van Panchayats in Uttarakhand, JFM programs in select areas).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "FRA 2006 is ESSENTIAL and frequently asked. Master the implementation numbers: 1.87 crore claims filed, 36 lakh granted (19% rate), 50% rejection. Examiners test knowledge of WHY implementation fails (bureaucratic, corruption, awareness gaps) and what would improve it. Recent FRA amendments and forest department accountability measures are testable. This is where policy knowledge meets anthropological understanding of tribal marginalization."</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 5: INTEGRATION CHALLENGES & GHURYE-ELWIN DEBATE -->
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌾 Economic Typology of Tribes — Vidyarthi &amp; Rai's 8-Fold Classification</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Tribal Economy — Three Structural Dimensions (Vidyarthi &amp; Rai, 1985)</div>
+            <div class="v-def-body">The tribal economy can be understood across three lenses: (1) <strong>Structure</strong> — forest/sea-based, simple technology, no technological aids; (2) <strong>Socio-economic system</strong> — family as unit of production AND consumption, community as cooperative unit, economically independent communities, distribution through gifts and ceremonial exchanges; (3) <strong>Economic characteristics</strong> — absence of profit motive, presence of periodic markets, no capital accumulation.</div>
+          </div>
+
+          <div class="v-section">8-Fold Economic Typology (Vidyarthi &amp; Rai, 1985)</div>
+          <div class="v-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Type</th>
+                  <th>Description</th>
+                  <th>Examples</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1</strong></td>
+                  <td><strong>Forest Hunting</strong></td>
+                  <td>Predominantly involved in hunting within forest regions; earliest subsistence mode</td>
+                  <td>Rajis (Himalayan), Birhors, Juangs, Hill Maria Gonds, Chenchus, Onges, Sentinelese</td>
+                </tr>
+                <tr>
+                  <td><strong>2</strong></td>
+                  <td><strong>Hill Cultivation</strong></td>
+                  <td>Shifting cultivation (jhum/slash-and-burn) predominantly in hilly/forest areas; swidden agriculture</td>
+                  <td>Garos, Chakmas, Naga tribes (NE); Malekudias (Mysore); Kamars, Baigas, Maria Gonds</td>
+                </tr>
+                <tr>
+                  <td><strong>3</strong></td>
+                  <td><strong>Plain Agriculture</strong></td>
+                  <td>Majority of tribal population (2/3 were cultivators in 1961 Census); settled agriculture on plains. Land types: <em>Don</em> (lowland), <em>Tanr</em> (upland), <em>Bari</em> (kitchen garden)</td>
+                  <td>Khasis, Jaintias, Bhumij, Santhals, Mundas, Koyas</td>
+                </tr>
+                <tr>
+                  <td><strong>4</strong></td>
+                  <td><strong>Simple Artisans</strong></td>
+                  <td>Craftsman tribes — basket-making, spinning, iron-smelting, pottery; often with jajmani-type relationships to other tribes</td>
+                  <td>Gujjars (Kashmir), Chik-Baraiks, Mahalis, Asurs (iron smiths), Irulas, Kotas (Nilgiri — provide musical instruments)</td>
+                </tr>
+                <tr>
+                  <td><strong>5</strong></td>
+                  <td><strong>Pastoral &amp; Cattle Herding</strong></td>
+                  <td>Pastoral activities, often with religious/ritual affiliations to cattle; semi-nomadic or transhumant</td>
+                  <td>Todas (Nilgiris — centered around buffalo with entire cosmology around buffalo); Gujjars and Bakarwals (HP — mountain pastoralists)</td>
+                </tr>
+                <tr>
+                  <td><strong>6</strong></td>
+                  <td><strong>Folk Artists</strong></td>
+                  <td>Nomadic tribes dedicated to artistic performances — music, dance, storytelling, acrobatics</td>
+                  <td>Nats, Saperas (snake charmers), Mundupttas, Kelas, Pardhans (bards for Gonds), Kalbelias (Rajasthan — snake-dancer community)</td>
+                </tr>
+                <tr>
+                  <td><strong>7</strong></td>
+                  <td><strong>Agricultural &amp; Non-Agricultural Labour</strong></td>
+                  <td>20% were agricultural laborers (Mitra 1966); labour in agriculture, mining, or manufacturing; significant cultural change noted</td>
+                  <td>Tribals of Chotanagpur in Assam tea gardens; Santhals &amp; Hos (Bihar mines); changes in culture, dress, food habits observed</td>
+                </tr>
+                <tr>
+                  <td><strong>8</strong></td>
+                  <td><strong>Skilled, White-Collar &amp; Traders</strong></td>
+                  <td>Educated, professional, or trading tribes — engaged in office, hospital, admin jobs or cross-border trade</td>
+                  <td>Educated and Christian tribals; Bhotias (Indo-Tibetan border traders)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-highlight"><strong>UPSC Exam Note:</strong> Categories are NOT mutually exclusive — tribes often pursue COMBINATIONS of activities. Hill cultivators and plain agriculturists may supplement with hunting/gathering. The 8-fold typology shows the economic SPECTRUM of tribal life — from pure foraging (Sentinelese) to modern professional (Christian educated tribals). The typology also maps onto development trajectory — types 1-2 are most vulnerable; types 7-8 are most integrated into mainstream economy.</div>
+
+          <div class="v-section">Economic Transition: Cultivators → Labourers</div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">1961 CENSUS PATTERN</div>
+              <div class="v-compare-body">
+                <ul>
+                  <li>2/3 of tribal workers were cultivators (independent landholders)</li>
+                  <li>Strong forest economy — significant hunting, gathering, NTFP collection</li>
+                  <li>Artisan and craft economy still viable</li>
+                  <li>Subsistence economy relatively intact</li>
+                  <li>Land ownership still largely tribal</li>
+                </ul>
+              </div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">2011 CENSUS TRAJECTORY</div>
+              <div class="v-compare-body">
+                <ul>
+                  <li>STs as cultivators DECREASED by 35% from 1961-2011</li>
+                  <li>Laborer numbers INCREASED by 25% in same period</li>
+                  <li>Forest access reduced by Forest Conservation Act 1980, wildlife laws</li>
+                  <li>Artisan economy declining (26% decline in spinning craftsmen)</li>
+                  <li>Shift from independent producers → dependent wage laborers signals dispossession</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Economic characteristics of tribals question: Give Vidyarthi-Rai's 3-dimensional framework first (structure + socio-cultural system + economic characteristics) → then cite 8-fold typology with at least 3-4 examples → end with cultivator-to-labourer shift data (35% decrease, 25% increase) showing DISPOSSESSION. The shift data shows economic vulnerability is worsening, not improving."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🚨 PVTGs — Particularly Vulnerable Tribal Groups</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Particularly Vulnerable Tribal Groups (PVTGs)</div>
+            <div class="v-def-body">A special sub-category of tribal communities identified by the government as facing the most extreme vulnerability — near extinction, pre-agricultural technology, very low literacy, and stagnant/declining populations. India has <strong>75 PVTGs</strong> across 18 states and 1 UT. Total PVTG population: approximately <strong>28 lakh</strong> (as per PM-JANMAN November 2023 launch).</div>
+          </div>
+
+          <div class="v-section">Criteria for PVTG Identification (Dhebar Commission Basis)</div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">Pre-Agricultural Technology</div>
+              <div class="v-card-body">Still practice hunting-gathering as PRIMARY mode of subsistence, or living in pre-agricultural economies. Most vulnerable to displacement by forest/wildlife policies that criminalize their traditional livelihood.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">Extremely Low Literacy</div>
+              <div class="v-card-body">Literacy rates far below national and tribal averages. Example: Juang tribe (Odisha) — overall literacy below 50%, female literacy below 35%. No written script — entirely oral knowledge systems.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">Economic Backwardness</div>
+              <div class="v-card-body">Subsistence-level economy with no surplus, no capital accumulation, no market integration. Resources often encroached upon by more dominant tribes and non-tribals (Dongaria Khond, Birhor, Juang of Odisha).</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-head">Declining/Stagnant Population</div>
+              <div class="v-card-body">Zero or negative population growth — on the verge of extinction. Example: Great Andamanese (3,500 in 1858 → 625 in 1901 → <strong>43 in 2001 Census</strong>). Sentinelese (39), Onge (96), Jarawas (241). PVTG populations in West Bengal declined 97% between 2001-2011; Gujarat: 62% decline.</div>
+            </div>
+          </div>
+
+          <div class="v-section">PVTG Health Crisis — Specific Data</div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>PVTG Group</th><th>Health Issue</th><th>Data Point</th></tr></thead>
+              <tbody>
+                <tr><td>Paudi Bhuyan</td><td>Anaemia</td><td>85% prevalence (Anthropological Survey of India)</td></tr>
+                <tr><td>Birhor</td><td>Anaemia</td><td>29% prevalence (ASI)</td></tr>
+                <tr><td>Baiga women</td><td>Anaemia</td><td>42.2% prevalence (ASI)</td></tr>
+                <tr><td>Abhuj Maria</td><td>Anaemia</td><td>40% prevalence (ASI)</td></tr>
+                <tr><td>Irulas (Tamil Nadu)</td><td>Multiple infections</td><td>Leptospirosis 61.1%, Hepatitis B 11.11%, HIV 2.77% (Gnanasekaran et al., 2013)</td></tr>
+                <tr><td>Kattunayakan PVTG (Wayanad)</td><td>Substance use</td><td>64% betel quid, 24% tobacco, early initiation before age 17 (Sadath et al., 2022)</td></tr>
+                <tr><td>Juang (PVTG, Odisha)</td><td>Severe malnutrition</td><td>Directly linked to loss of traditional forest livelihoods and poverty</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-section">PM-JANMAN (PM JANJATI ADIVASI NYAYA MAHA ABHIYAN — 2023)</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">🏛️</div><div class="v-point-text"><strong>Launch (November 2023):</strong> Specifically targets ~28 lakh PVTG population. Aims to improve socio-economic status by bridging gaps in health, education, and livelihoods. Aligns schemes of <strong>9 Ministries/Departments</strong> for convergent delivery.</div></div>
+            <div class="v-point"><div class="v-point-icon">🏠</div><div class="v-point-text"><strong>Basic Infrastructure Focus:</strong> Piped water, electricity, road connectivity, housing, mobile medical units for PVTG habitations. Addresses the most fundamental infrastructure gaps in the most remote communities.</div></div>
+            <div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Implementation Challenges:</strong> Geographic inaccessibility, lack of documentation, non-awareness of schemes, cultural barriers to service uptake. PVTGs often lack identity documents needed to access welfare benefits. Balancing development intervention with cultural protection (contact avoidance policy for Sentinelese, Jarawa protection).</div></div>
+          </div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "PVTG questions (2023: 20-mark PYQ): Key dimensions — (1) Define PVTG + 5 criteria; (2) Scale data (75 PVTGs, 28 lakh, Great Andamanese 3500→43); (3) Health crisis (anaemia, infections — give specific %) ; (4) Population decline (West Bengal 97%, Gujarat 62%); (5) PM-JANMAN 2023 response; (6) Challenges (documentation, contact policy, cultural barriers). The population decline DATA distinguishes PVTG from general tribal discussion."</div>
+        </div>
+      </div>
+
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Integration Challenges — The Ghurye-Elwin Debate & Policy</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🎓 Policy Approaches: Assimilation vs. Protection vs. Integration</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Historical Context of the Debate:</strong> Post-independence India faced fundamental choice: Should tribes be assimilated into mainstream Hindu-Indian society (Ghurye vision)? Or should they be protected and allowed distinct development (Elwin vision)? This wasn't abstract — it determined constitutional provisions (5th/6th Schedules), education policy, land policy, development approach.</p>
+          <p><strong>G.S. Ghurye's Assimilationist Approach (1943):</strong> Ghurye saw tribal problems as TEMPORARY — tribes are economically backward Hindus who will naturally assimilate as education and modernization spread. Argued that treating tribes as distinct perpetuates their marginalization (by keeping them separate from opportunities). Advocated for: (1) Integration into Hindu civilization (adoption of Hindu values, Brahminical education), (2) Merger of tribal territories into mainstream states, (3) Use of Hindi/national languages (not tribal languages), (4) Removal of "separatist" tribal identity.</p>
+          <p><strong>Verrier Elwin's Protective Approach (1939-Panch Sheel):</strong> Elwin, who lived among tribes, rejected Ghurye. Argued tribes are fundamentally distinct — their cultures valuable, not primitive. Advocated for: (1) Separate tribal areas with tribal self-governance (5th/6th Schedules), (2) Protection of tribal languages and cultures, (3) Tribal education in tribal languages (not imposed Hindi), (4) Development programs designed by and for tribals (not top-down), (5) Respect for tribal agency and self-determination. Elwin influenced PM Nehru's "Panch Sheel" (Five Principles) 1959: (i) respect tribal rights to self-determination, (ii) protect tribal culture, (iii) administer tribal areas separately, (iv) gradual development from within, (v) no forced assimilation.</p>
+          <p><strong>B.B. Majumdar's Middle Path:</strong> Majumdar advocated "integration without assimilation" — tribals should benefit from national development (education, healthcare, infrastructure) WITHOUT losing tribal identity and culture. This became the theoretical basis for constitutional approach — "protective discrimination" (reservations, separate areas) while promoting development.</p>
+          <p><strong>Comparative Policy Table:</strong></p>
+          <table class="compare">
+            <thead><tr><th>Dimension</th><th>Ghurye (Assimilation)</th><th>Elwin (Protection)</th><th>Constitutional (Integration)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Tribal Identity</strong></td><td>Temporary, should dissolve</td><td>Permanent, inherently valuable</td><td>Recognized but modernizing</td></tr>
+              <tr><td><strong>Territory</strong></td><td>Merge into mainstream</td><td>Separate administered areas</td><td>5th/6th Schedules with autonomy</td></tr>
+              <tr><td><strong>Language</strong></td><td>Hindi/national language</td><td>Tribal language protection</td><td>Tribal in primary, Hindi/English secondary</td></tr>
+              <tr><td><strong>Development</strong></td><td>Top-down modernization</td><td>Tribal-led, cultural-sensitive</td><td>Mixed — welfare schemes + tribal participation</td></tr>
+              <tr><td><strong>Constitutional Basis</strong></td><td>Rejected in framing</td><td>Adopted (5th/6th Schedules)</td><td>5th/6th Schedules reflect Elwin</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Contemporary Relevance:</strong> The Ghurye-Elwin debate remains LIVE in modern India. (1) Hindu nationalist movements (RSS, VHP) advocate assimilationist policies similar to Ghurye — viewing tribal animism as "incomplete Hinduism," pushing temple-based conversions, asserting Hindu civilizational superiority. (2) Market forces and globalization create pressure for tribal assimilation (commodity economy, labor migration, cultural tourism commodification). (3) Development projects (dams, mines) often follow Ghurye-like logic — tribal areas must be "developed" into mainstream economy, requiring land acquisition and tribal displacement. (4) Elwin's vision of protected tribal areas is increasingly challenged by state's development agenda and market forces.</p>
+          <div class="callout blue">💡 <strong>Critical Insight:</strong> The Ghurye-Elwin debate is NOT historical — it's CONTEMPORARY. Every development project in tribal areas, every language policy decision, every education curriculum reflects the underlying Ghurye vs. Elwin tension. Modern students should understand this debate as framework for analyzing CURRENT tribal policy controversies.</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq" class="pyq-section">
+      <h2>Past Year Questions & Model Answers</h2>
+
+      <div class="pyq-card">
+        <div class="pyq-head" onclick="togglePyqCard(this)">
+          <span class="pyq-question">Define 'tribe'. Critically examine the criteria used to define tribal communities in India.</span>
+          <span class="pyq-year-badge">2022 • 15M</span>
+          <span class="pyq-arrow">▼</span>
+        </div>
+        <div class="pyq-body">
+          <div class="examiner-pattern">
+            <strong>Examiner Pattern:</strong> Definition (Majumdar preferred) → Constitutional criteria (Article 342) → Anthropological criteria (Nadel, Roy) → Critique of definitional problems (Ghurye's continuum challenge, Bailey's empirical evidence, Dirks's colonialism) → Conclusion on definition inadequacy.
+          </div>
+          <div class="pyq-steps">
+            <strong>Model Answer Structure (5 Steps):</strong>
+            <ol>
+              <li><strong>Majumdar Definition:</strong> Start with standard anthropological definition — "a collection of families bearing a common name, occupying a common territory, claiming descent from a common ancestor, speaking a common language, and practising endogamy." This balances kinship, territory, language, and marriage rules.</li>
+              <li><strong>Constitutional Criteria:</strong> Article 342 provides political definition — communities notified by President as Scheduled Tribes based on: geographical isolation, cultural distinctiveness, shyness of contact, economic backwardness, and primitiveness (outdated criterion). This is administrative rather than anthropological.</li>
+              <li><strong>Anthropological Perspectives:</strong> S.C. Roy added political organization as criterion; Nadel emphasized autonomy and closed group identity; contrast with Ghurye who rejected tribe-caste distinction and saw tribes as "Backward Hindus" on a continuum.</li>
+              <li><strong>Critique — Definitional Problems:</strong> Bailey showed tribes and castes exist on spectrum with actual transformation processes (empirical critique of hard boundary). Dirks argued colonial categories rigidified fluid pre-colonial statuses. Ghurye's challenge (economic continuum) never fully answered. No consensus definition exists — different contexts use different criteria.</li>
+              <li><strong>Conclusion:</strong> "Tribe" is analytically imprecise category. Constitutional definition serves administrative purpose but obscures anthropological complexity. Practical solution: use constitutional definition for policy (Article 342) while recognizing its limitations and diversity within ST category.</li>
+            </ol>
+          </div>
+          <div class="pyq-keywords">
+            Keywords: <span>Majumdar definition</span> <span>Article 342</span> <span>endogamy</span> <span>territorial isolation</span> <span>Ghurye critique</span> <span>Bailey continuum</span> <span>Nadel criteria</span> <span>tribe-caste spectrum</span> <span>definitional inadequacy</span>
+          </div>
+          <div class="score-tip">
+            <strong>Scoring Tip:</strong> Don't just define — analyze what makes definition difficult. Majumdar + Ghurye's challenge = shows understanding of debate. Bailey's empirical rebuttal of Ghurye = sophisticated analysis. Dirks on colonialism = contemporary theory. Conclude that definition is pragmatic but imperfect. 13-15 marks if well-structured with multiple perspectives.
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-head" onclick="togglePyqCard(this)">
+          <span class="pyq-question">Discuss the geographical distribution and biological characteristics of tribal populations in India.</span>
+          <span class="pyq-year-badge">2020 • 20M</span>
+          <span class="pyq-arrow">▼</span>
+        </div>
+        <div class="pyq-body">
+          <div class="examiner-pattern">
+            <strong>Examiner Pattern:</strong> Geographic distribution (Central India belt 52%, NE 68% STs) with state-wise breakup → Three racial types (Negrito, Proto-Australoid, Mongoloid) with morphological characteristics → Blood group/genetic studies (Sarkar, People of India project) → Sickle cell adaptation to malaria → Distribution patterns explaining genetic variation → Conclusion on diversity.
+          </div>
+          <div class="pyq-steps">
+            <strong>Model Answer Structure (5 Steps):</strong>
+            <ol>
+              <li><strong>Geographic Distribution:</strong> Central India belt (52% of all tribals) — MP (14.7M), Odisha (9.2M), Chhattisgarh (7.8M), Jharkhand (8.3M), Maharashtra (10.5M). Northeast India (68% of regional population) — Assam, Meghalaya, Mizoram, Nagaland. Andaman Islands — most isolated (Sentinelese, Andamanese). Distribution follows historical tribal homelands and forest geography.</li>
+              <li><strong>Top Tribal Groups (population-wise):</strong> Gond (13.5M), Bhil (9.7M), Santhal (6.5M), Munda (2.3M), Oraon (2M). Different tribes distributed across regions — Gond in Central India, Bhil in Western India, Santhal in Eastern India, Naga in Northeast.</li>
+              <li><strong>Biological Characteristics — Three Racial Types:</strong> (a) <strong>Negrito:</strong> Andamanese/Sentinelese, dark skin, short stature (150-155 cm), curly hair, broad nose, 50,000 year isolation. (b) <strong>Proto-Australoid:</strong> Gond/Bhil/Santhal, dark skin, medium stature, wavy hair, medium nasal width. (c) <strong>Mongoloid:</strong> Northeast tribes, light-medium skin, flatter face, straight hair, Sino-Tibetan connections.</li>
+              <li><strong>Genetic Evidence:</strong> S.S. Sarkar's blood group studies showed ABO/Rh/MN group variation between tribal groups — Gond high-A, Bhil high-B, indicating distinct genetic histories. Modern People of India project (4,635 communities) confirms genetic diversity and ancient admixture patterns. Sickle cell anaemia frequency 20-30% in Central tribal areas (Odisha, Chhattisgarh) — adaptive response to malaria holoendemic zones.</li>
+              <li><strong>Conclusion:</strong> Geographic distribution reflects ancient population movements (Negrito 50,000 years, Proto-Australoid Dravidian migrations, Mongoloid East Asian connections). Genetic variation within and between tribal groups demonstrates complex evolutionary history, not simple racial categories. Biological diversity matches geographic and linguistic diversity.</li>
+            </ol>
+          </div>
+          <div class="pyq-keywords">
+            Keywords: <span>Central India belt</span> <span>Northeast 68%</span> <span>Gond 13.5M</span> <span>Negrito Andamanese</span> <span>Proto-Australoid</span> <span>Mongoloid Northeast</span> <span>blood groups ABO/Rh</span> <span>People of India project</span> <span>sickle cell adaptation</span> <span>geographic-genetic correlation</span>
+          </div>
+          <div class="score-tip">
+            <strong>Scoring Tip:</strong> This is a DATA-heavy question. Examiners expect: (1) State-wise population breakdown for Central India, (2) Three racial types with specific examples and morphological traits, (3) Blood group variation evidence, (4) Sickle cell as adaptive example. Don't just describe — EXPLAIN how geographic distribution reflects evolutionary history and genetic variation. 18-20 marks if comprehensive with all data points.
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-head" onclick="togglePyqCard(this)">
+          <span class="pyq-question">Examine the Ghurye-Elwin debate on tribal integration. What is the relevance of this debate today?</span>
+          <span class="pyq-year-badge">2019 • 20M</span>
+          <span class="pyq-arrow">▼</span>
+        </div>
+        <div class="pyq-body">
+          <div class="examiner-pattern">
+            <strong>Examiner Pattern:</strong> Ghurye's assimilationist thesis → Elwin's protective thesis and Panch Sheel → Constitutional adoption of Elwin's framework (5th/6th Schedules proof) → Why Elwin won debate → Contemporary challenges to Elwin's vision (development, market forces, Hindu nationalism) → Relevance of debate to modern tribal policy.
+          </div>
+          <div class="pyq-steps">
+            <strong>Model Answer Structure (5 Steps):</strong>
+            <ol>
+              <li><strong>Ghurye's Position (1943):</strong> G.S. Ghurye argued tribes are "Backward Hindus" on caste continuum. Tribal identity is temporary — will naturally disappear as modernization/education spreads. Advocated assimilation into Hindu civilization. This reflected 1940s development mindset — backward populations should be "uplifted" into mainstream.</li>
+              <li><strong>Elwin's Position — Evolution:</strong> Verrier Elwin (British anthropologist) lived among tribes and rejected Ghurye. Early Elwin advocated "isolationism" — protect tribal areas from mainstream pressure. Later Elwin (influenced Nehru) shifted to Panch Sheel (1959) principle: respect tribal self-determination, protect culture, separate administration, gradual internally-driven development. Panch Sheel was more nuanced than crude isolation — allowed development BUT on tribal terms.</li>
+              <li><strong>Constitutional Victory for Elwin:</strong> Indian Constitution adopted Elwin's framework. 5th Schedule (tribal areas in 16 states) and 6th Schedule (tribal autonomous councils in Northeast) represent protective federalism model. This constitutionally embedded Elwin's vision — tribal areas given separate administration, tribal self-governance institutions, protection for tribal culture and language. Constitution rejected Ghurye's assimilationism.</li>
+              <li><strong>Contemporary Challenges to Elwin's Vision:</strong> (a) Development pressure — large dams (Narmada), mining (Vedanta-Niyamgiri), highways acquire tribal land despite FRA 2006, pushing Ghurye-like assimilation. (b) Market globalization — tribal economies increasingly integrated into commodity economy, eroding subsistence autonomy. (c) Hindu nationalist assertion — RSS/VHP advocate assimilationism (similar to Ghurye), push temple-based religious assimilation, assert Hinduism as tribal religious destiny. (d) Education medium — imposition of Hindi/English education undermines tribal language education (Panch Sheel element). (e) Implementation gap — 5th/6th Schedule protections exist but weakly implemented; tribal areas increasingly penetrated by mainstream forces.</li>
+              <li><strong>Relevance Today:</strong> The Ghurye-Elwin debate frames every tribal policy question: Should tribal communities be integrated (homogenized) into national mainstream? Or should they retain distinct identity and self-governance? This is NOT historical — it's live tension in current tribal policy. Every development project, every education policy, every cultural assertion reflects this underlying debate. Modern policymakers must grapple with: protecting tribal culture/autonomy (Elwin) while enabling development and upward mobility (implicit in Ghurye logic). No simple resolution exists.</li>
+            </ol>
+          </div>
+          <div class="pyq-keywords">
+            Keywords: <span>Ghurye Backward Hindus</span> <span>Elwin isolation protection</span> <span>Panch Sheel principle</span> <span>5th Schedule 6th Schedule</span> <span>constitutional framework</span> <span>development displacement</span> <span>market integration pressure</span> <span>Hindu nationalist assimilation</span> <span>contemporary relevance</span> <span>tribal agency vs. national integration</span>
+          </div>
+          <div class="score-tip">
+            <strong>Scoring Tip:</strong> This is a CLASSIC 20-mark question. Structure strictly: (1) Ghurye thesis (assimilation), (2) Elwin thesis (protection), (3) Panch Sheel as Elwin's refinement, (4) Constitutional endorsement of Elwin (cite 5th/6th Schedules as proof), (5) Contemporary challenges (development, nationalism, market), (6) Why debate remains relevant (no resolution, ongoing tension). Use specific examples: Narmada dam displacement as assimilationist pressure, FRA implementation failure, Vedanta mining resistance. Show critical understanding that neither pure Ghurye nor pure Elwin works — complexity requires nuanced policy. 18-20 marks if comprehensive and analytical.
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SCHOLAR ROWS -->
+    <section class="scholar-section">
+      <h2>Key Scholars & Theorists</h2>
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1b4332">VE</div>
+        <div>
+          <div class="scholar-name">Verrier Elwin</div>
+          <div class="scholar-tag">British Anthropologist — Tribal Advocate, Panch Sheel Influence</div>
+          <div class="scholar-text">Elwin lived among tribal communities for decades and became their strongest advocate. Rejected Ghurye's assimilationism, arguing tribes are fundamentally distinct civilizations deserving protection. Influenced Nehru's Panch Sheel (1959) — commitment to tribal self-determination, cultural protection, and separate development. His framework was adopted in 5th/6th Schedules, making Elwin the most influential voice in constitutional tribal policy.</div>
+          <div class="scholar-use">📝 Use for: tribal protection theory, Panch Sheel principle, critique of assimilationism, separate tribal areas rationale, cultural preservation arguments, constitutional framework justification.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">GG</div>
+        <div>
+          <div class="scholar-name">G.S. Ghurye</div>
+          <div class="scholar-tag">Sociologist — "The Scheduled Tribes" (1943), Assimilationist Critic</div>
+          <div class="scholar-text">Ghurye argued tribes are "Backward Hindus" on caste continuum, not fundamentally distinct. Opposed "isolationist" tribal policy, advocating instead for integration/assimilation into Hindu civilization through education and modernization. While rejected by constitutional framers, Ghurye's critique remains theoretically important — it challenges assumptions about tribal distinctiveness and raises questions about tribe-caste boundaries that Bailey later demonstrated empirically.</div>
+          <div class="scholar-use">📝 Use for: assimilationist position in debate, tribe-caste continuum critique, economic continuity arguments, challenging tribal-distinctiveness assumptions, historical policy alternative, questioning of isolation theory.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c3aed">DN</div>
+        <div>
+          <div class="scholar-name">D.N. Majumdar</div>
+          <div class="scholar-tag">Anthropologist — "Races and Cultures of India" (1944), Racial Classification</div>
+          <div class="scholar-text">Majumdar provided anthropological definition of tribe and studied physical anthropology of tribal populations. Provided the most-cited tribal definition in Indian anthropology: "collection of families bearing common name, occupying common territory, claiming common ancestor, speaking common language, practising endogamy." Also studied blood group genetics and racial classification, contributing to understanding of tribal biological diversity. Advocated "integration without assimilation" — development while preserving tribal identity.</div>
+          <div class="scholar-use">📝 Use for: anthropological tribal definition (most standard), racial classification studies, blood group research, tribe morphological characteristics, middle-path integration model, genetic diversity of tribes.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e3a5f">FG</div>
+        <div>
+          <div class="scholar-name">F.G. Bailey</div>
+          <div class="scholar-tag">Political Anthropologist — "Tribe, Caste and Nation" (1960), Structural Alternatives</div>
+          <div class="scholar-text">Bailey's ethnographic work in Odisha documented actual processes of tribe-to-caste transformation. As tribal communities acquired land and education, they adopted caste endogamy, claimed Varna status, hired Brahmins for rituals, and eventually identified as castes rather than tribes. Bailey's work empirically demonstrated the tribe-caste continuum — responding to Ghurye's theoretical challenge with ethnographic evidence showing that tribal and caste are not opposed types but positions on a transformable spectrum based on economic and social power.</div>
+          <div class="scholar-use">📝 Use for: tribe-caste continuum empirical evidence, structural transformation of tribal identity, refutation of sharp tribe-caste boundary, economic basis of tribal-caste distinction, mobility between categories, contemporary relevance of tribal classification flexibility.</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz" class="quiz-section">
+      <h2>Practice Quiz — Test Your Knowledge</h2>
+      <div id="quizContainer"></div>
+    </section>
+
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-5-3-sanskritisation-westernisation.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Sanskritisation & Westernisation</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-6-2-problems-tribal-communities.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Problems of Tribal Communities</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+
+const QUIZ = [
+  {q:"According to the 2011 Census, what percentage of India's population are Scheduled Tribes?",opts:["A) 5.2%","B) 8.6%","C) 12.1%","D) 15.3%"],ans:1,exp:"The 2011 Census recorded 104.3 million Scheduled Tribes, comprising 8.6% of India's total population. This is fundamental data for all tribal questions."},
+  {q:"Which tribal group has the largest population in India?",opts:["A) Bhil","B) Gond","C) Santhal","D) Munda"],ans:1,exp:"Gond is the largest tribal group with 13.5 million members, primarily concentrated in Madhya Pradesh, Chhattisgarh, and Odisha."},
+  {q:"G.S. Ghurye characterized tribes as:",opts:["A) Fundamentally distinct from caste system","B) Backward Hindus on caste continuum","C) Recent colonial creations","D) Superior to caste society"],ans:1,exp:"Ghurye's controversial thesis was that tribes are 'Backward Hindus' — part of caste system's lower rungs, not fundamentally distinct. This position was rejected by Elwin and constitutional framers."},
+  {q:"How many Scheduled Tribes are officially recognized in India?",opts:["A) 205","B) 405","C) 605","D) 705"],ans:3,exp:"The 2011 Census recognized 705 Scheduled Tribes across India. This is the official count for tribal categories in the constitutional framework (Article 342)."},
+  {q:"Which tribal language is included in the 8th Schedule of the Constitution?",opts:["A) Gond","B) Munda","C) Santali","D) Naga"],ans:2,exp:"Santali (1967) was the first tribal language included in 8th Schedule. Later, Bodo was added (2003). Most tribal languages (covering 100+ million speakers) remain unprotected in the Constitution — highlighting a major gap in language rights."}
+];
+
+function showQuiz(){
+  const container=document.getElementById('quizContainer');
+  container.innerHTML='';
+  QUIZ.forEach((q,i)=>{
+    const div=document.createElement('div');
+    div.className='quiz-item';
+    let optsHtml=q.opts.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${o}</label>`).join('');
+    div.innerHTML=`<div class="quiz-q"><strong>Q${i+1}:</strong> ${q.q}</div><div class="quiz-opts">${optsHtml}</div><button onclick="checkAns(${i})">Check Answer</button><div id="feedback${i}"></div>`;
+    container.appendChild(div);
+  });
+}
+
+function checkAns(idx){
+  const selected=document.querySelector(`input[name="q${idx}"]:checked`);
+  const feedback=document.getElementById(`feedback${idx}`);
+  if(!selected){feedback.innerHTML='<div class="quiz-error">Please select an answer!</div>';return;}
+  const isCorrect=parseInt(selected.value)===QUIZ[idx].ans;
+  feedback.innerHTML=`<div class="quiz-${isCorrect?'correct':'incorrect'}">${isCorrect?'✓ Correct!':'✗ Incorrect'}</div><div class="quiz-exp">${QUIZ[idx].exp}</div>`;
+}
+
+document.addEventListener('DOMContentLoaded',showQuiz);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.6 Genetic Markers &amp; Physiological Variation · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;--rmid:#dc2626;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;
+  --pi:#be185d;--pibg:#fce7f3;--pibdr:#f9a8d4;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#be123c,#1d4ed8,#6d28d9,#0f766e,#b45309,#be123c);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--r)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--rbg);border-left-color:var(--r)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--r)}
+.tt{padding:8px 10px 8px 2px;font-size:10px;color:var(--tx3);cursor:pointer;transition:transform .2s;user-select:none}
+.tt.open{transform:rotate(90deg)}
+.tc{display:none;border-left:1px dashed var(--bdr2);margin-left:22px}
+.tc.open{display:block}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px;font-size:12px;color:var(--tx3);text-decoration:none}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--r);font-weight:500}
+.tcd{width:4px;height:4px;border-radius:50%;background:var(--bdr2);flex-shrink:0}
+.tch.active .tcd{background:var(--r)}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--r),var(--b),var(--p),var(--t),var(--g));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--r);text-decoration:none}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--r);background:var(--rbg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--rbdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(24px,4vw,36px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{color:var(--r);font-style:italic}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:640px;margin-bottom:24px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--rbdr),var(--bbdr),transparent) 1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.cr{background:var(--rbg);color:var(--r);border:1px solid var(--rbdr)}
+.cb{background:var(--bbg);color:var(--b);border:1px solid var(--bbdr)}
+.cg{background:var(--gbg);color:var(--g);border:1px solid var(--gbdr)}
+.co{background:var(--obg);color:var(--o);border:1px solid var(--obdr)}
+.cp{background:var(--pbg);color:var(--p);border:1px solid var(--pbdr)}
+.ct{background:var(--tbg);color:var(--t);border:1px solid var(--tbdr)}
+.div{height:2px;background:linear-gradient(90deg,var(--rbg),var(--bbg),var(--gbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+.piv{background:var(--pibg);border-color:var(--pi);color:#831843}.piv .call-lbl{color:var(--pi)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.aci:hover{border-color:var(--bdr2)}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:14px}
+/* marker cards */
+.marker-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+@media(max-width:580px){.marker-grid{grid-template-columns:1fr}}
+.mk-card{border:1px solid var(--bdr);border-radius:var(--rl);background:var(--white);overflow:hidden;cursor:pointer;transition:all .18s}
+.mk-card:hover{transform:translateY(-2px);box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.mk-head{padding:12px 16px 8px;border-bottom:1px solid var(--bdr)}
+.mk-name{font-size:16px;font-weight:600;font-family:var(--fh);margin-bottom:3px}
+.mk-type{font-size:11px;padding:2px 8px;border-radius:20px;display:inline-block;font-weight:600}
+.mk-body{padding:12px 16px;font-size:13px;color:var(--tx2);line-height:1.7}
+.mk-more{display:none;padding:10px 16px;border-top:1px solid var(--bdr);background:var(--bg);font-size:12px;color:var(--tx2);line-height:1.65}
+.mk-card.open .mk-more{display:block}
+/* physio comparison bars */
+.physio-bar-wrap{margin:8px 0}
+.physio-row{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.physio-lbl{font-size:12px;color:var(--tx2);min-width:140px;flex-shrink:0}
+.physio-bar{height:18px;border-radius:4px;display:flex;align-items:center;padding:0 6px;font-size:10px;font-weight:600;color:#fff;transition:width .6s ease}
+/* pyq */
+.pyq{margin:28px 0 0;border:1.5px solid var(--obdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--obg);border-bottom:1px solid var(--obdr);cursor:pointer;user-select:none}
+.pyq-hdr-t{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-c{font-size:11px;color:var(--tx3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-a{font-size:10px;color:var(--tx3);transition:transform .2s}
+.pyq.open .pyq-hdr-a{transform:rotate(180deg)}
+.pyq-body{display:none}.pyq.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--bdr)}.pyq-card:last-child{border-bottom:none}
+.pyq-ch{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-ch:hover{background:var(--bg)}
+.yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.y21{background:#3b0764;color:#ede9fe}.y19{background:#134e4a;color:#ccfbf1}.y16{background:#1e3a8a;color:#dbeafe}.y14{background:#78350f;color:#fef3c7}.y13{background:#1e3a5f;color:#bfdbfe}
+.marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--rbg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;line-height:1.5;flex:1}
+.pyq-cv{font-size:10px;color:var(--tx3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-cv{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--bdr);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.en{margin:10px 0 12px;padding:10px 13px;background:var(--rbg);border:1px solid var(--rbdr);border-radius:8px;font-size:13px;color:#881337;line-height:1.6}
+.en-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--r);margin-bottom:4px;display:block}
+.pstep{display:flex;gap:10px;margin-bottom:12px}
+.psn{width:22px;height:22px;border-radius:50%;background:var(--o);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.pst{font-size:13px;font-weight:600;margin-bottom:2px}
+.psd{font-size:13px;color:var(--tx2);line-height:1.65}
+.pse{margin-top:6px;padding:7px 11px;background:var(--gbg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;border:1px solid var(--gbdr)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--bbg);color:var(--b);border:1px solid var(--bbdr);font-weight:500}
+.stip{display:inline-flex;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+.sec-pt{display:inline-flex;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase}
+.qwrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin:22px 0}
+.qq{font-size:15px;font-weight:600;line-height:1.5;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{padding:10px 15px;border-radius:var(--rr);border:1px solid var(--bdr);background:var(--bg);font-size:14px;cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb);color:var(--tx)}
+.qopt:hover{border-color:var(--rmid);background:var(--rbg);color:var(--r)}
+.qopt.correct{background:#dcfce7;border-color:var(--gbdr);color:var(--g);font-weight:500}
+.qopt.wrong{background:var(--rbg);border-color:var(--rbdr);color:var(--r)}
+.qfb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--rr);font-size:14px;line-height:1.65}
+.qfb.show{display:block}
+.qfb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--gbdr)}
+.qfb.no{background:var(--rbg);color:#881337;border:1px solid var(--rbdr)}
+.qnxt{display:none;margin-top:11px;padding:9px 20px;background:var(--r);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.qnxt:hover{background:var(--rmid)}.qnxt.show{display:inline-block}
+.qsbig{font-family:var(--fh);font-size:52px;font-weight:600;color:var(--r)}
+.prog{height:3px;background:var(--bdr);border-radius:2px;margin:10px 0 16px;overflow:hidden}
+.prog-f{height:100%;background:var(--r);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--rr);font-size:13px;font-weight:600;text-decoration:none;background:var(--r);color:#fff;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn.ghost{background:transparent;border:1px solid var(--bdr2);color:var(--tx2)}
+a.btn.ghost:hover{border-color:var(--r);color:var(--r);background:var(--rbg)}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}.sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+  .marker-grid{grid-template-columns:1fr}
+}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.u1{animation:up .4s ease both}.u2{animation:up .4s .07s ease both}.u3{animation:up .4s .14s ease both}
+
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="toggleSb()">☰</button>
+<div class="ovl" id="ovl" onclick="toggleSb()"></div>
+<div class="shell">
+
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Genetic Markers & Physiological Variation</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Paper 1 · Topic 9.6</div>
+    <div class="tr active"><a href="#top">Genetic Markers &amp; Physiological Variation</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Sections</div>
+    <div class="tr"><a href="#intro">① Genetic markers — introduction</a></div>
+    <div class="tr"><a href="#blood-groups">② Blood group systems</a><span class="tt" onclick="toggleTree('tc1')">▶</span></div>
+    <div class="tc" id="tc1">
+      <a class="tch" href="#abo-marker"><span class="tcd"></span>ABO — population marker</a>
+      <a class="tch" href="#rh-marker"><span class="tcd"></span>Rh system</a>
+      <a class="tch" href="#mn-marker"><span class="tcd"></span>MN system</a>
+      <a class="tch" href="#hp"><span class="tcd"></span>Haptoglobin (Hp)</a>
+      <a class="tch" href="#gm"><span class="tcd"></span>Gm (Immunoglobulin G marker)</a>
+      <a class="tch" href="#transferrin"><span class="tcd"></span>Transferrin &amp; blood enzymes</a>
+    </div>
+    <div class="tr"><a href="#hla-marker">③ HLA as population marker</a></div>
+    <div class="tr"><a href="#physio">④ Physiological characteristics</a><span class="tt" onclick="toggleTree('tc2')">▶</span></div>
+    <div class="tc" id="tc2">
+      <a class="tch" href="#hb"><span class="tcd"></span>Haemoglobin level</a>
+      <a class="tch" href="#fat"><span class="tcd"></span>Body fat</a>
+      <a class="tch" href="#pulse"><span class="tcd"></span>Pulse rate</a>
+      <a class="tch" href="#resp"><span class="tcd"></span>Respiratory functions</a>
+      <a class="tch" href="#sensory"><span class="tcd"></span>Sensory perceptions</a>
+    </div>
+    <div class="tr"><a href="#applications">⑤ Applications in anthropology</a></div>
+    <div class="tr"><a href="#pyqs">All PYQs</a></div>
+    <div class="tr"><a href="#quiz">Quiz</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-5-race-racism.html">← Topic 9.5</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">P1 · Topic 9.6<br>5 sections · PYQs 2013–2021</div>
+</nav>
+
+<main class="main" id="top">
+<div class="cbar u1"></div>
+<div class="bc u1"><a href="dashboard.html">Neanderthals</a><span>/</span><span>Paper 1</span><span>/</span><span>Topic 9.6</span></div>
+
+<section id="overview" style="scroll-margin-top:20px">
+  <span class="ctag u1">Paper 1 · Topic 9.6</span>
+  <h1 class="cht u2">Genetic Markers &amp;<br><em>Physiological Variation</em></h1>
+  <p class="ch-intro u3">Blood is the most studied biological fluid in anthropology — not just as a carrier of oxygen, but as a map of population history. The frequencies of blood group antigens, serum proteins, and immunological markers vary systematically across populations, making them invaluable tools for reconstructing migration routes, population affinities, and evolutionary history.</p>
+  <div class="tags u3">
+    <span class="chip cr">ABO · Rh · MN</span>
+    <span class="chip cb">Hp · Gm · Transferrin</span>
+    <span class="chip cg">HLA system</span>
+    <span class="chip co">Physiological variation</span>
+    <span class="chip cp">PYQs: 2013–2021</span>
+  </div>
+  <div class="call rv" style="margin-top:20px">
+    <span class="call-lbl">Why genetic markers are superior to morphological traits for population studies</span>
+    Morphological traits (skin colour, cephalic index) are polygenic and environmentally influenced — they change with climate and diet. Genetic markers (blood groups, serum proteins) are: (1) <strong>codominant</strong> — both alleles expressed, heterozygotes identifiable; (2) <strong>neutral or nearly so</strong> — not strongly shaped by local selection (mostly); (3) <strong>objectively measurable</strong> — no observer bias; (4) <strong>simply inherited</strong> — Mendelian ratios predictable. These properties make them ideal for tracking population history without the confound of convergent adaptation.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 1: INTRODUCTION ═══ -->
+<section id="intro" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--rbg),#fecaca);color:#7f1d1d">①</div>
+    <div style="flex:1"><h2 class="stitle">Genetic Markers — Concepts &amp; Criteria</h2>
+    <p class="ssub">What makes a biological trait a useful population genetic marker</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">A <strong>genetic marker</strong> is a known sequence or variant in the genome (or its expressed product) whose inheritance can be tracked across generations and populations. For population anthropology, a useful genetic marker must satisfy several criteria.</p>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Criteria for a useful population genetic marker</div>
+    <svg width="100%" viewBox="0 0 680 200" style="display:block">
+      <!-- 6 criteria boxes -->
+      <rect x="10" y="10" width="200" height="80" rx="8" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="110" y="32" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#be123c">1. Codominant</text>
+      <text x="110" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Both alleles detectable</text>
+      <text x="110" y="68" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">in heterozygote</text>
+      <text x="110" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">e.g. ABO, MN blood groups</text>
+
+      <rect x="240" y="10" width="200" height="80" rx="8" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="340" y="32" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#1d4ed8">2. Polymorphic</text>
+      <text x="340" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">Multiple alleles exist</text>
+      <text x="340" y="68" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">at ≥1% frequency</text>
+      <text x="340" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">e.g. Hp1/Hp2, Gm allotypes</text>
+
+      <rect x="470" y="10" width="200" height="80" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="570" y="32" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#15803d">3. Selectively neutral</text>
+      <text x="570" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">No strong fitness effect</text>
+      <text x="570" y="68" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">tracks drift/migration</text>
+      <text x="570" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">e.g. Transferrin, Hp variants</text>
+
+      <rect x="10" y="110" width="200" height="80" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="110" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#6d28d9">4. Objectively measurable</text>
+      <text x="110" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">No observer bias</text>
+      <text x="110" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">Antigen-antibody reaction</text>
+      <text x="110" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">vs. skin colour (subjective)</text>
+
+      <rect x="240" y="110" width="200" height="80" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="0.5"/>
+      <text x="340" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#b45309">5. Simply inherited</text>
+      <text x="340" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">Mendelian — few loci</text>
+      <text x="340" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">allele frequencies predictable</text>
+      <text x="340" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">vs. height (polygenic, env.)</text>
+
+      <rect x="470" y="110" width="200" height="80" rx="8" fill="#ccfbf1" stroke="#5eead4" stroke-width="0.5"/>
+      <text x="570" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#0f766e">6. Population-variable</text>
+      <text x="570" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0f766e">Different frequencies</text>
+      <text x="570" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0f766e">in different populations</text>
+      <text x="570" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Blood group B: high India, low Europe</text>
+    </svg>
+  </div>
+
+  <h3 class="sub">Age and sex variation as genetic markers</h3>
+  <div class="call bv">
+    <span class="call-lbl">How age and sex affect marker frequencies — sources of variation in population studies</span>
+    <strong>Age variation:</strong> Allele frequencies themselves do not change with age (genotype is fixed at conception). However, the <em>expression</em> of some markers changes with age — e.g., foetal haemoglobin (HbF) is replaced by adult HbA in the first year of life. ABO antigens become fully expressed only by age 3–4. Some serum proteins (haptoglobin, transferrin) change concentration with age due to liver function changes. Age must be standardised when comparing populations.<br><br>
+    <strong>Sex variation:</strong> Some genetic markers show sex-specific frequency differences. (1) X-linked markers (e.g., G6PD, Xg blood group) — males are hemizygous (one allele), females can be heterozygous. The frequency of the allele is the same but the phenotype frequency differs between sexes. (2) Some autosomal markers show sex-influenced expression (e.g., male pattern baldness). (3) Serum haptoglobin levels differ between males and females (pregnancy lowers Hp). (4) MHC/HLA — some alleles show sex-specific disease associations.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 2: BLOOD GROUPS ═══ -->
+<section id="blood-groups" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--rbg),#fecaca);color:#7f1d1d">②</div>
+    <div style="flex:1"><h2 class="stitle">Blood Group Systems as Genetic Markers <span class="sec-pt">📋 2021 · 2019 · 2013</span></h2>
+    <p class="ssub">ABO, Rh, MN, Hp, Gm, Transferrin — each a window into population history</p></div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<!-- ABO -->
+<section id="abo-marker" style="scroll-margin-top:20px">
+  <h3 class="sub">ABO blood group system — the first and most studied population marker</h3>
+  <div class="marker-grid">
+    <div class="mk-card" onclick="this.classList.toggle('open')">
+      <div class="mk-head" style="border-left:4px solid var(--r)">
+        <div class="mk-name" style="color:var(--r)">ABO System</div>
+        <span class="mk-type" style="background:var(--rbg);color:var(--r)">Blood group antigen</span>
+        <div style="font-size:11px;color:var(--tx3);margin-top:3px">Gene: ABO (chr 9) · 3 alleles: I^A, I^B, i</div>
+      </div>
+      <div class="mk-body">
+        <strong>Discovery:</strong> Karl Landsteiner (1901) — Nobel Prize 1930. First proven human genetic polymorphism.<br><br>
+        <strong>As population marker:</strong> Hirszfeld brothers (1919) — first survey of ABO in different populations (Allied troops in WWI). Found: Group B highest in Indians and Central Asians; Group A highest in Europeans; Group O near-universal in Indigenous Americans.<br><br>
+        <strong>Key population patterns:</strong><br>
+        • Group B frequency: highest in Central Asia (~30%), India (~38% in some northern groups), decreases westward into Europe (~10%)<br>
+        • Group O: near 100% in Indigenous Americans (founder effect), ~34% in India<br>
+        • Group A: highest in aboriginal Australians and some European populations
+      </div>
+      <div class="mk-more">
+        <strong>Interpretation limitations:</strong> ABO is subject to some natural selection (ABO-pathogen associations — Group O more susceptible to V. cholerae; Group A more susceptible to H. pylori and smallpox). This means ABO frequencies partially reflect disease environment, not just neutral drift/migration. However, these selection pressures are relatively weak and the marker is still informative.<br><br>
+        <strong>India-specific patterns:</strong> ABO frequencies vary significantly between linguistic/caste groups in India. North Indian Indo-Aryan speakers show higher B and lower O than South Indian Dravidian speakers. This partially reflects the steppe migration (bringing more O and less B) and the pre-existing population structure. Boyd (1950) used ABO to define his 6 geographical races — the first molecular racial classification.
+      </div>
+    </div>
+
+    <div class="mk-card" onclick="this.classList.toggle('open')">
+      <div class="mk-head" style="border-left:4px solid var(--b)">
+        <div class="mk-name" style="color:var(--b)">Rh System</div>
+        <span class="mk-type" style="background:var(--bbg);color:var(--b)">Blood group antigen</span>
+        <div style="font-size:11px;color:var(--tx3);margin-top:3px">Gene: RHD (chr 1) · D antigen present/absent</div>
+      </div>
+      <div class="mk-body">
+        <strong>Discovery:</strong> Landsteiner &amp; Wiener (1940) — in rhesus monkeys.<br><br>
+        <strong>Key alleles:</strong> Rh+ (D allele present) vs Rh− (D allele absent = homozygous deletion of RHD gene).<br><br>
+        <strong>Population distribution:</strong><br>
+        • Rh− is almost exclusively a European trait: Basques ~35%, other Europeans ~15%, very rare in sub-Saharan Africans (&lt;1%), almost absent in East Asians.<br>
+        • India: ~93% Rh+, ~7% Rh− (comparable to European frequencies — reflects Indo-European admixture in North India)
+      </div>
+      <div class="mk-more">
+        <strong>Anthropological significance:</strong> The Basque people of Spain/France have the world's highest Rh− frequency (~35%) — among the oldest pre-Indo-European European populations. Their distinctive RHD gene frequency is a powerful genetic marker of their genetic isolation and antiquity. The Rh− allele appears to have arisen in Europe and is absent from populations that have not received European gene flow.<br><br>
+        <strong>C, c, E, e antigens:</strong> The RHCE gene produces C/c and E/e antigens — these are also population-variable and used in finer-scale population analysis. The combination of D, C, E antigens gives haplotypes (CDe, cDE etc.) with different frequencies in different populations.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MN -->
+<section id="mn-marker" style="scroll-margin-top:20px">
+  <h3 class="sub">MN blood group system — codominance and population genetics</h3>
+  <div class="call gv">
+    <span class="call-lbl">MN system — the textbook marker for codominance</span>
+    <strong>Gene:</strong> GYPA (chr 4) — glycophorin A. Two alleles: L<sup>M</sup> and L<sup>N</sup> — both fully codominant. Three phenotypes: M (L<sup>M</sup>L<sup>M</sup>), MN (L<sup>M</sup>L<sup>N</sup>), N (L<sup>N</sup>L<sup>N</sup>). All three are directly detectable — making it an ideal population marker.<br><br>
+    <strong>Population variation:</strong><br>
+    • Group N frequency is very low in Native Americans (~1–2%) — supporting founder effect in the peopling of the Americas (founding population had few N alleles)<br>
+    • Group N is very common in Australian Aboriginal populations (~60–70%)<br>
+    • Most world populations are intermediate (~40–60% each allele)<br>
+    • In India: MN frequencies vary between caste and tribal groups — used in population affinity studies<br><br>
+    <strong>Key advantage as marker:</strong> MN is essentially neutral (no known disease association, no significant selection) → frequency differences between populations reflect history (drift, migration, founder effects), not local selection. This makes it more "honest" than ABO for pure population history reconstruction.
+  </div>
+</section>
+
+<!-- HP -->
+<section id="hp" style="scroll-margin-top:20px">
+  <h3 class="sub">Haptoglobin (Hp) — serum protein polymorphism</h3>
+  <div class="call ov">
+    <span class="call-lbl">Haptoglobin — what it is and why it is a useful population marker</span>
+    <strong>What is haptoglobin?</strong> A serum alpha-2 glycoprotein produced by the liver. Its primary function: binds free haemoglobin released from lysed red blood cells → prevents kidney damage from free Hb → the Hb-Hp complex is cleared by the liver.<br><br>
+    <strong>Polymorphism:</strong> The HP gene on chromosome 16 has two main alleles:<br>
+    <strong>Hp1</strong> (produces Hp1 protein — smaller, single polypeptide chain)<br>
+    <strong>Hp2</strong> (produces Hp2 protein — larger, polymeric chain — result of a partial gene duplication)<br><br>
+    Three phenotypes: Hp1-1 (Hp1 homozygote), Hp2-1 (heterozygote), Hp2-2 (Hp2 homozygote) — detectable by starch gel electrophoresis (Hp1-1 migrates fastest, Hp2-2 slowest).<br><br>
+    <strong>Population variation:</strong><br>
+    • Hp1 allele frequency is highest in Sub-Saharan Africans (~50–60%) and Australian Aboriginals<br>
+    • Hp2 allele frequency is highest in South Asians (~70–75% Hp2) and Europeans (~60–65% Hp2)<br>
+    • Hp2 evolved from Hp1 by partial duplication — probably arose in Asia and spread with human migrations<br>
+    • A null allele (Hp0 — ahaptoglobinaemia) is more common in Africans (~4%) and rare elsewhere<br><br>
+    <strong>Anthropological significance:</strong> The gradient of Hp1 (high in Africa) to Hp2 (high in Asia) is consistent with the Out of Africa model — Africa retains the ancestral Hp1; Hp2 (derived by mutation) expanded as human populations moved into Asia. Hp allele frequencies are used in population affinity studies in India to distinguish tribal vs caste groups and reconstruct migration routes.
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--o)"></span><span class="acn">Disease associations of haptoglobin variants</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Hp2-2 phenotype and cardiovascular risk:</strong> Hp2-2 individuals have a weaker antioxidant capacity of their haptoglobin — the Hp2-2 protein is less efficient at neutralising the oxidative damage caused by free haemoglobin. In diabetic patients, Hp2-2 is associated with a 5-fold higher risk of cardiovascular disease compared to Hp1-1.<br><br>
+        <strong>Hp and malaria:</strong> Hp-null (ahaptoglobinaemia) individuals cannot clear free haemoglobin efficiently — this may actually protect against P. falciparum malaria (the parasite uses haemoglobin iron). The higher frequency of Hp0 in malaria-endemic Africa may reflect selection for this protective variant — similar to HbS balanced polymorphism.<br><br>
+        <strong>Hp and anaemia:</strong> In populations with high rates of haemolysis (haemolytic anaemia, sickle-cell disease, malaria), haptoglobin is rapidly saturated and depleted. Hp levels are a clinical indicator of haemolysis.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GM -->
+<section id="gm" style="scroll-margin-top:20px">
+  <h3 class="sub">Gm allotypes — immunoglobulin G genetic markers</h3>
+  <div class="call pv">
+    <span class="call-lbl">Gm (Gamma immunoglobulin marker) — the most informative single marker for inter-population comparison</span>
+    <strong>What are Gm allotypes?</strong> Allotypic variants (genetic variants detectable by antibodies) of the Fc region of the IgG heavy chain (gamma chain). Controlled by IGHG genes on chromosome 14. Each Gm allotype (e.g., Gm1, Gm3, Gm17, Gm21, Gm5, Gm6, Gm11, Gm13) is inherited as a unit — haplotypes of Gm allotypes (called gammaglotypes or Gm haplotypes) are characteristic of specific populations.<br><br>
+    <strong>Why Gm is so useful:</strong> Gm haplotypes show extremely high variability between populations but strong conservation within populations. Unlike blood groups (which show gradual clinal variation), Gm haplotypes often change dramatically across population boundaries — making them excellent markers for detecting population affinities and migration.<br><br>
+    <strong>Classic population patterns:</strong><br>
+    • <em>Gm1,17 and Gm1,3,17</em>: Characteristic of European and South Asian (Caucasoid) populations<br>
+    • <em>Gm1,17;5,13</em>: Characteristic of Mongoloid (East Asian) populations<br>
+    • <em>Gm1,5,13,14</em>: Characteristic of African populations<br>
+    • <em>Gm3,5,14</em>: Unique to Sub-Saharan African populations — rare elsewhere; markers of African origin<br><br>
+    <strong>Anthropological applications:</strong> Schanfield and others used Gm haplotype analysis to trace population movements across Asia and into the Americas. Gm data from Indian populations — analysed by Sanghvi, Majumder, and others — reveal: (1) Distinct tribal vs caste group Gm profiles; (2) Evidence of South Asian-specific haplotypes distinct from both European and East Asian patterns; (3) Correlation between Gm haplotypes and linguistic group (Dravidian vs Indo-Aryan) in India.
+  </div>
+</section>
+
+<!-- TRANSFERRIN AND ENZYMES -->
+<section id="transferrin" style="scroll-margin-top:20px">
+  <h3 class="sub">Transferrin, albumin, and blood enzyme polymorphisms</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Marker</th><th>What it is</th><th>Alleles/variants</th><th>Population significance</th></tr>
+      <tr>
+        <td><strong>Transferrin (Tf)</strong></td>
+        <td>Iron-transporting serum glycoprotein; beta-globulin. Gene: TF (chr 3). Detected by starch gel or polyacrylamide electrophoresis.</td>
+        <td>TfC (common, ~90% globally), TfB (anodic), TfD (cathodic) — rare variants. In India: TfDchi variant common in some tribal populations.</td>
+        <td>Tf variants are largely neutral — frequency differences between populations reflect drift and migration. Rare variants (TfB1, TfB2, TfD) are population-specific and useful for fine-scale population differentiation in tribal India.</td>
+      </tr>
+      <tr>
+        <td><strong>Albumin</strong></td>
+        <td>Most abundant serum protein; binds fatty acids, bilirubin, drugs, and hormones during transport. Gene: ALB (chr 4).</td>
+        <td>AlbA (normal), AlbMexican, AlbNaskapi (Native American variant), Bisalbuminaemia (two bands — rare). Variants detected by electrophoresis.</td>
+        <td>Albumin variants are rare but population-specific — Mexican albumin is found almost exclusively in some Latin American indigenous populations. Useful for identifying specific population affinities and historical isolation.</td>
+      </tr>
+      <tr>
+        <td><strong>Glucose-6-Phosphate Dehydrogenase (G6PD)</strong></td>
+        <td>X-linked enzyme in pentose phosphate pathway — protects RBCs from oxidative stress. Gene: G6PD (X chromosome).</td>
+        <td>G6PD A+ (African common), G6PD A− (African deficient), G6PD Mediterranean (Mediterranean, Indian deficient), G6PD Canton (East Asian). 200+ variants known.</td>
+        <td>NOT neutral — G6PD variants are maintained by malarial selection (like HbS). G6PD-deficient variants protect against P. falciparum in heterozygous females. Population maps of G6PD deficiency mirror historical malaria distribution. ~7.5% of Indian males are G6PD deficient.</td>
+      </tr>
+      <tr>
+        <td><strong>Acid Phosphatase (ACP1)</strong></td>
+        <td>Red blood cell enzyme that hydrolyses phosphate monoesters. Gene: ACP1 (chr 2).</td>
+        <td>Three alleles: Pa, Pb, Pc. Six phenotype combinations by electrophoresis.</td>
+        <td>ACP1 frequencies differ between European (~65% Pb), African (~50% Pb), and East Asian (~30% Pb) populations. Used alongside other markers in multi-locus population affinity analysis of Indian populations.</td>
+      </tr>
+      <tr>
+        <td><strong>Phosphoglucomutase (PGM)</strong></td>
+        <td>Enzyme in glucose metabolism (converts G-1-P ↔ G-6-P). Gene: PGM1 (chr 1).</td>
+        <td>PGM1 (most common), PGM2. Multiple sub-variants by isoelectric focusing.</td>
+        <td>PGM1 variant frequencies differ between South Asian populations and allow discrimination between caste groups. Combined with ABO, Hp, Gm data in multivariate analyses to establish population trees.</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 3: HLA ═══ -->
+<section id="hla-marker" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--pbg),#ddd6fe);color:#3C3489">③</div>
+    <div style="flex:1"><h2 class="stitle">HLA as Population Genetic Marker <span class="sec-pt">📋 2021</span></h2>
+    <p class="ssub">The most polymorphic system in the human genome — a detailed map of population history</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="call pv">
+    <span class="call-lbl">Why HLA is the gold standard of genetic markers for population anthropology</span>
+    The HLA (Human Leukocyte Antigen) system, encoded by the MHC (Major Histocompatibility Complex) on chromosome 6p21.3, is the most polymorphic system in the human genome — with 13,000+ known alleles across HLA-A, B, C, DR, DQ, DP loci. This extreme polymorphism makes it:<br><br>
+    <strong>(1) Highly discriminating between populations:</strong> Each population has its own characteristic HLA haplotype profile. Even closely related populations (e.g., different Indian caste groups) can be distinguished by their HLA frequencies.<br>
+    <strong>(2) Sensitive to founder effects:</strong> Small founding populations have reduced HLA diversity — detectable as lower heterozygosity and fewer alleles.<br>
+    <strong>(3) Informative about ancient population mixing:</strong> HLA haplotype frequencies in admixed populations reflect the contributions of ancestral populations in predictable ways.
+  </div>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Application</th><th>HLA marker used</th><th>Finding/significance</th></tr>
+      <tr><td><strong>Population affinity (India)</strong></td><td>HLA-A, B, DR allele frequencies</td><td>North Indian populations cluster with West Eurasians (consistent with steppe migration). South Indian populations show more ancient South Asian ancestry. Tribal populations have distinct HLA profiles. Dravidian vs Indo-Aryan correlation with HLA profiles.</td></tr>
+      <tr><td><strong>Migration routes</strong></td><td>HLA-A, B haplotypes</td><td>The spread of modern humans out of Africa can be traced by the decreasing HLA diversity in populations further from Africa. Pacific Islander populations show HLA profiles consistent with two-wave model (Papuan + East Asian).</td></tr>
+      <tr><td><strong>Founder effects</strong></td><td>HLA heterozygosity + number of alleles</td><td>Isolated populations (Parsis, Andamanese, some tribal groups) show reduced HLA diversity due to founder effect and endogamy. Parsis show higher frequencies of specific HLA alleles reflecting their Persian founder population.</td></tr>
+      <tr><td><strong>Disease associations</strong></td><td>Specific HLA alleles</td><td>HLA-B27 (ankylosing spondylitis), HLA-DR4 (rheumatoid arthritis), HLA-DQ2/DQ8 (coeliac disease). Population differences in disease frequency partly reflect HLA allele frequency differences. Coeliac disease is rare in Africa — HLA-DQ2 frequency is low.</td></tr>
+      <tr><td><strong>Bone marrow donation</strong></td><td>HLA-A, B, C, DRB1, DQB1 matching</td><td>HLA matching required for transplant compatibility. Under-representation of South Asian donors in global registries (e.g., DKMS, Anthony Nolan) means South Asian leukaemia patients have lower match probability. Anthropological population data guides donor recruitment.</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 4: PHYSIOLOGICAL ═══ -->
+<section id="physio" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--gbg),#bbf7d0);color:#27500A">④</div>
+    <div style="flex:1"><h2 class="stitle">Physiological Characteristics — Variation across Cultural &amp; Socioeconomic Groups</h2>
+    <p class="ssub">Haemoglobin level · Body fat · Pulse rate · Respiratory functions · Sensory perceptions</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">Physiological characteristics differ between cultural, geographic, and socioeconomic groups — but unlike genetic markers, these differences are profoundly shaped by environmental factors (nutrition, altitude, activity levels, climate). Distinguishing genetic from environmental contributions is crucial for correct anthropological interpretation.</p>
+</section>
+
+<!-- HB LEVEL -->
+<section id="hb" style="scroll-margin-top:20px">
+  <h3 class="sub">Haemoglobin (Hb) level — nutritional, genetic, and altitude determinants</h3>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Haemoglobin levels across groups — genetic vs environmental determinants</div>
+    <div class="viz-sub">Normal Hb ranges: Adult male 13.5–17.5 g/dL · Adult female 12–16 g/dL · Anaemia threshold: &lt;13 (male), &lt;12 (female)</div>
+    <div class="physio-bar-wrap">
+      <div class="physio-row"><span class="physio-lbl">High altitude (Tibetans)</span><div class="physio-bar" style="background:#1d4ed8;width:88%">~16.5 g/dL</div></div>
+      <div class="physio-row"><span class="physio-lbl">Sea level non-anaemic</span><div class="physio-bar" style="background:#15803d;width:80%">~15.0 g/dL</div></div>
+      <div class="physio-row"><span class="physio-lbl">Indian urban middle class</span><div class="physio-bar" style="background:#b45309;width:72%">~13.5 g/dL</div></div>
+      <div class="physio-row"><span class="physio-lbl">Indian rural/tribal female</span><div class="physio-bar" style="background:#be185d;width:55%">~10.5 g/dL</div></div>
+      <div class="physio-row"><span class="physio-lbl">Severe anaemia (India)</span><div class="physio-bar" style="background:#be123c;width:38%">~7.0 g/dL</div></div>
+    </div>
+  </div>
+
+  <div class="call gv">
+    <span class="call-lbl">Haemoglobin variation — the key factors</span>
+    <strong>Altitude:</strong> High-altitude populations have elevated Hb as an adaptive response to reduced oxygen partial pressure. Tibetans and Andean populations represent two different genetic solutions to altitude hypoxia. Tibetans: EPAS1 gene variant (Denisovan-derived) → blunted Hb elevation response → paradoxically lower Hb than Andeans at the same altitude, yet equally well-adapted. Andeans (Quechua): elevated Hb + increased haematocrit → compensatory polycythaemia.<br><br>
+    <strong>Nutrition (iron, folate, B12):</strong> Iron deficiency is the most common nutritional cause of anaemia globally. India has one of the highest rates of anaemia in the world: NFHS-5 (2019-21) — 57% of women aged 15–49 are anaemic, 67% of children 6–59 months. This is primarily nutritional, not genetic.<br><br>
+    <strong>Genetic haemoglobin variants:</strong> HbS (sickle-cell), HbE, beta-thalassaemia mutations directly reduce effective Hb levels. Populations with high frequencies of these alleles (tribal India for HbS, Eastern India/Northeast for HbE, Gujarat/Maharashtra for beta-thalassaemia) have population-level reductions in Hb.<br><br>
+    <strong>Sex difference:</strong> Males have higher Hb than females (driven by testosterone stimulating erythropoiesis). This sex difference is seen across all populations studied — it is one of the most consistent physiological sex differences in humans.
+  </div>
+</section>
+
+<!-- BODY FAT -->
+<section id="fat" style="scroll-margin-top:20px">
+  <h3 class="sub">Body fat distribution — the "thin-fat Indian" phenotype</h3>
+  <div class="call rv">
+    <span class="call-lbl">The "thin-fat Indian" — a population-level physiological characteristic with major health implications</span>
+    Indian populations show a distinctive body composition pattern first described by C.S. Yajnik (Pune): at the same BMI as Caucasians, Indians have:<br>
+    (1) Higher percentage body fat<br>
+    (2) More central (visceral/abdominal) fat — the metabolically dangerous type<br>
+    (3) Lower skeletal muscle mass<br>
+    (4) Smaller body frames<br><br>
+    <strong>The "thin-fat Indian" paradox:</strong> An Indian with a BMI of 23 (normal by WHO standards) may have the same visceral fat content as a Caucasian with a BMI of 27 (overweight). This explains why Indians develop type 2 diabetes, cardiovascular disease, and metabolic syndrome at lower BMIs and younger ages than Western populations.<br><br>
+    <strong>Cause — thrifty phenotype + epigenetics:</strong> Generations of nutritional deprivation have produced a "thrifty phenotype" — the body conserves calories as fat rather than building muscle. Maternal undernutrition programs the foetus for fat storage (Barker hypothesis). The Indian subcontinent's historical food insecurity is written into the metabolic programming of its population.<br><br>
+    <strong>WHO Asian cut-off:</strong> WHO recommends lower BMI thresholds for Asians: overweight ≥23 (vs 25 in Caucasians), obese ≥27.5 (vs 30). India adopted these cut-offs in national health programmes.
+  </div>
+</section>
+
+<!-- PULSE RATE -->
+<section id="pulse" style="scroll-margin-top:20px">
+  <h3 class="sub">Pulse rate — variation across populations and ecological contexts</h3>
+  <div class="call bv">
+    <span class="call-lbl">Pulse rate — cultural, ecological, and physiological variation</span>
+    Normal adult resting pulse rate: 60–100 beats per minute (bpm). Variation:<br><br>
+    <strong>Physical fitness:</strong> Highly trained athletes may have resting pulse rates of 40–50 bpm (athlete's bradycardia). Population groups with high levels of physical activity (traditional agricultural/hunter-gatherer groups, some tribal communities) may have lower resting pulse rates than sedentary urban populations.<br><br>
+    <strong>Climate:</strong> Hot climates → higher ambient temperatures → increased heart rate (vasodilation + thermoregulation). Populations in hot climates show slightly higher resting pulse rates than cold-climate populations when controlling for activity level.<br><br>
+    <strong>Altitude:</strong> High altitude → hypoxia → compensatory increase in heart rate at rest until acclimatisation occurs. Short-term altitude exposure increases pulse; long-term residents (Tibetans, Andeans) show adaptation — near-normal resting pulse despite altitude.<br><br>
+    <strong>Stress and socioeconomic status:</strong> Chronic psychosocial stress elevates cortisol and baseline sympathetic tone → elevated resting heart rate. Lower socioeconomic groups in India show elevated resting heart rates compared to higher SES groups — partly reflecting chronic stress, poor sleep, and physical labour.
+  </div>
+</section>
+
+<!-- RESPIRATORY -->
+<section id="resp" style="scroll-margin-top:20px">
+  <h3 class="sub">Respiratory functions — vital capacity, FEV₁, and population variation</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Parameter</th><th>Description</th><th>Population variation</th><th>Determinants</th></tr>
+      <tr>
+        <td><strong>Vital Capacity (VC)</strong></td>
+        <td>Maximum volume of air exhaled after maximal inhalation. Measured by spirometry.</td>
+        <td>South Asians consistently show 10–15% lower VC than Europeans/Caucasians of the same height and age. This is a well-documented population difference in lung function.</td>
+        <td>Height (strongest predictor — taller = larger lungs). Chest circumference. Habitual exercise. Smoking. Altitude (higher VC in populations with lifelong altitude exposure). Nutrition in childhood. Genetic factors (6–7 GWAS loci identified for lung capacity).</td>
+      </tr>
+      <tr>
+        <td><strong>FEV₁ (Forced Expiratory Volume in 1 second)</strong></td>
+        <td>Volume of air exhaled in first second of forced expiration. Marker of airway obstruction.</td>
+        <td>Same South Asian reduction (~15% below European predicted values). "South Asian-specific" spirometry reference equations are recommended by ATS/ERS guidelines since 2022 — using European equations overestimates COPD in South Asians.</td>
+        <td>Airway inflammation (asthma, smoking, biomass fuel exposure). Malnutrition in childhood (reduces thorax development). Outdoor/indoor air pollution — India's major respiratory health burden.</td>
+      </tr>
+      <tr>
+        <td><strong>Chest circumference</strong></td>
+        <td>Directly correlates with lung volume — used in field studies where spirometry unavailable.</td>
+        <td>Tibetans and Andeans have larger chest circumferences relative to height than lowland populations — an adaptation that increases lung volume at altitude. Tribal populations in India show variable patterns.</td>
+        <td>Altitude adaptation (genetic in Tibetans via EPAS1, EGLN1 genes). Strenuous childhood physical activity develops chest musculature. Nutrition.</td>
+      </tr>
+      <tr>
+        <td><strong>Tidal Volume &amp; Respiratory Rate</strong></td>
+        <td>Volume of air per breath × breaths per minute = minute ventilation.</td>
+        <td>High-altitude populations (Tibetans) show high resting ventilation (faster/deeper breathing) compensating for low O₂. Lowlanders at altitude hyperventilate acutely.</td>
+        <td>Altitude (hypoxic ventilatory response). Exercise. Metabolic rate (higher in cold). Pregnancy (progesterone stimulates breathing). Thyroid function.</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="call tv">
+    <span class="call-lbl">India context — respiratory disease and population variation</span>
+    India has one of the highest burdens of chronic respiratory disease globally. COPD (chronic obstructive pulmonary disease) affects ~55 million Indians. Key contributors:<br>
+    (1) <strong>Biomass fuel combustion</strong> — ~70% of rural Indian households use wood, cow dung, or crop residue for cooking. Women and children most exposed. Indoor air pollution from biomass causes lung damage equivalent to 40 cigarettes/day.<br>
+    (2) <strong>Outdoor air pollution</strong> — 14 of the world's 20 most polluted cities are in India (WHO 2022). PM2.5 exposure reduces lung function by ~1 year of ageing per year of exposure.<br>
+    (3) <strong>The "South Asian lung" puzzle</strong> — South Asians have smaller lung volumes even after controlling for height and age. This appears to reflect a combination of childhood malnutrition, indoor air pollution, and genetic factors — not a simple racial trait.
+  </div>
+</section>
+
+<!-- SENSORY PERCEPTIONS -->
+<section id="sensory" style="scroll-margin-top:20px">
+  <h3 class="sub">Sensory perceptions — PTC tasting, colour vision, and other genetic sensory variants</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--g)"></span><span class="acn">PTC (phenylthiocarbamide) taste sensitivity — a classic genetic population marker</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>What is PTC tasting?</strong> PTC (phenylthiocarbamide) has a bitter taste to "tasters" and is tasteless to "non-tasters." Controlled primarily by the TAS2R38 gene (chr 7) — encodes a bitter taste receptor (T2R38). Three common haplotypes: PAV (taster), AVI (non-taster), and AAV (weak taster).<br><br>
+        <strong>Population variation:</strong><br>
+        • Non-tasters (insensitive to PTC): ~30% in European populations, ~10–15% in Asian populations, ~3% in African populations<br>
+        • Taster frequency is highest in Africans and East Asians; non-taster frequency highest in Europeans<br>
+        • India: taster frequency varies between caste/tribal groups — tribal populations tend to have higher taster frequencies than upper-caste groups in some studies<br><br>
+        <strong>Adaptive significance:</strong> TAS2R38 mediates sensitivity to bitter compounds including glucosinolates (in cruciferous vegetables — broccoli, Brussels sprouts) and goitrogens. PTC tasters are more sensitive to dietary goitrogens — which may have been relevant where thyroid disease risk from dietary iodine deficiency and goitrogenic plants co-occurred.<br><br>
+        <strong>Anthropological use:</strong> PTC tasting frequency has been used as a population marker in India and worldwide. Like blood groups, non-taster frequency varies between populations in ways consistent with population history (drift and possibly selection).
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--g)"></span><span class="acn">Colour vision deficiency — sex-linked variation across populations</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Mechanism:</strong> X-linked — OPN1LW (L-cone, red-sensitive) and OPN1MW (M-cone, green-sensitive) genes on chromosome X. Defects cause red-green colour blindness. Males (XY) — if the mutant allele is present, they have colour blindness (~8% European males). Females (XX) — only affected if homozygous (~0.5% of females).<br><br>
+        <strong>Population variation:</strong><br>
+        • Colour blindness is most frequent in Europeans (~8% of males) and Chinese (~7%)<br>
+        • Less common in Africans (~4%) and Australian Aboriginals (~2%)<br>
+        • India: varies between caste and tribal groups — tribal populations generally have lower colour blindness rates, possibly reflecting different dietary environments (the "red-green" sensitivity evolved in relation to fruit detection in forest environments)<br><br>
+        <strong>Adaptive explanation:</strong> One hypothesis: individuals with red-green colour deficiency have enhanced ability to detect camouflaged objects (texture discrimination advantage). This may have been advantageous for hunters — and explains why the "deficiency" alleles persist despite the obvious disadvantage.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--g)"></span><span class="acn">Pain threshold and tactile sensitivity — cultural and biological variation</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Pain threshold:</strong> Studies have shown that different cultural groups report different pain thresholds — but whether this reflects true physiological differences or cultural norms around pain expression remains debated. Zborowski (1952) — classic study of pain behaviour in different cultural groups in US hospitals. Italian and Jewish patients expressed pain openly; "Old American" Protestants and Irish patients were more stoic. These were primarily cultural differences in pain expression, not physiological pain threshold differences.<br><br>
+        <strong>COMT gene and pain sensitivity:</strong> The COMT (catechol-O-methyltransferase) gene Val158Met polymorphism affects dopamine metabolism in the brain — Met/Met individuals have lower COMT activity, higher dopamine/enkephalin signalling, and lower pain tolerance. Val/Val individuals have higher COMT activity and higher pain tolerance. This SNP frequency varies between populations — providing a genuine genetic contribution to population differences in pain sensitivity.<br><br>
+        <strong>Olfactory sensitivity:</strong> The human olfactory receptor gene family (~400 active genes) shows extensive copy number variation between populations. Some populations have more functional olfactory receptor genes — African populations show the greatest diversity. However, the functional significance for cultural olfactory differences is unclear.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 5: APPLICATIONS ═══ -->
+<section id="applications" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--tbg),#99f6e4);color:#085041">⑤</div>
+    <div style="flex:1"><h2 class="stitle">Applications in Population Anthropology <span class="sec-pt">📋 2021 · 2016</span></h2>
+    <p class="ssub">How genetic and physiological markers reconstruct population history and inform health policy</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Application</th><th>Markers used</th><th>Method</th><th>Example findings in India</th></tr>
+      <tr>
+        <td><strong>Population affinity studies</strong></td>
+        <td>ABO, MN, Rh, Hp, Gm, PGM, ACP, Tf</td>
+        <td>Multivariate analysis (Mahalanobis D², principal components analysis). Distances between populations plotted as dendrograms (population trees).</td>
+        <td>Sanghvi (1954), Roychoudhury (1977), Majumder et al. — constructed population trees for Indian castes, tribes, and linguistic groups. Key finding: caste and tribal populations in the same region are genetically closer than caste populations from different regions. Dravidian tribal populations cluster separately from Indo-Aryan-speaking populations.</td>
+      </tr>
+      <tr>
+        <td><strong>Migration route reconstruction</strong></td>
+        <td>Gm haplotypes, HLA alleles, mtDNA haplogroups</td>
+        <td>Comparing marker frequencies in putative ancestral and descendant populations; detecting admixture events</td>
+        <td>Gm data supports the route of human migration through South Asia — Out of Africa coastal route → South Asia → Southeast Asia → Pacific. Indian tribal populations (especially Andaman Islanders) retain Gm alleles consistent with early Out of Africa migration.</td>
+      </tr>
+      <tr>
+        <td><strong>Detecting genetic heterogeneity</strong></td>
+        <td>All serological markers combined</td>
+        <td>Genetic heterogeneity = variation in allele frequencies between subgroups within a nominally homogeneous category. Measured by F-statistics.</td>
+        <td>Indian "Hindus" are genetically heterogeneous — marker frequencies vary significantly between caste groups, linguistic groups, and geographic regions. Classifying all Indians as one population ignores this heterogeneity, which has implications for disease risk assessment and drug response prediction.</td>
+      </tr>
+      <tr>
+        <td><strong>Health implications</strong></td>
+        <td>G6PD, Hb variants, Hp types, HLA</td>
+        <td>Population frequencies of disease-associated markers inform public health screening priorities</td>
+        <td>High G6PD deficiency frequency in tribal India → caution with primaquine anti-malarial. High beta-thalassaemia carrier frequency in Gujarat → premarital screening programmes. HLA-B*15:02 frequency in South and Southeast Asians → higher risk of Stevens-Johnson syndrome from carbamazepine → pharmacogenetic screening recommended before prescription.</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- PYQs -->
+<section id="pyqs" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">Q</div>
+    <div style="flex:1"><h2 class="stitle">All PYQs — Topic 9.6</h2><p class="ssub">2013–2021 · Full answer frameworks</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="pyq open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span style="font-size:14px">📋</span>
+      <span class="pyq-hdr-t">PYQs — Genetic Markers &amp; Physiological Variation</span>
+      <span class="pyq-hdr-c">5 questions · 2013–2021</span>
+      <span class="pyq-hdr-a">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <div class="pyq-card open">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y21">2021</span><span class="marks">10M</span>
+          <div class="pyq-q">Evaluate the genetic heterogeneity of the Indian population with reference to ABO, Rh and Gm antigens.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Define genetic heterogeneity → for each of the three markers, explain what it tells us about Indian population heterogeneity specifically → integrate into a conclusion about the complex structure of the Indian gene pool. India-specific data is essential — generic global patterns alone will not score full marks.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Define genetic heterogeneity</div><div class="psd">Genetic heterogeneity refers to significant variation in allele frequencies between different subgroups within a broadly defined population. In the Indian context, this means that "Indians" are not a genetically homogeneous population — different caste groups, tribal communities, linguistic groups, and geographic regions show measurably different frequencies of genetic markers.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">ABO blood groups — north-south and caste-tribe variation</div><div class="psd">ABO frequencies in India show: (1) Higher Group B frequency in North India (~38–40%) vs South India (~25–30%) — reflecting greater steppe migration ancestry in North India. (2) Tribal populations have higher Group O frequency than caste populations in the same region — consistent with pre-Aryan, pre-Dravidian ancestral stock. (3) South Indian Brahmins show ABO profiles closer to North Indian populations than to South Indian tribal populations — suggesting their ancestry includes significant steppe migration input despite geographic location. The Hirszfeld brothers' bi-racial index (A/B ratio) distinguished between populations in India as far back as 1919.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Rh blood group — tribal vs caste distinction</div><div class="psd">Overall India: ~93% Rh+, ~7% Rh−. However: Upper-caste North Indian populations show Rh− frequencies similar to European populations (~10–12%) — consistent with steppe migration contribution. South Indian Dravidian populations have lower Rh− frequency (~5–6%). Andaman tribal populations have extremely high Rh+ frequency (~99.9%) — consistent with their ancient isolation and pre-Out-of-Africa-bottleneck ancestry. Rh frequencies help trace the differential impact of steppe migration across Indian social strata.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Gm allotypes — the most discriminating marker</div><div class="psd">Gm haplotype analysis (Schanfield; Indian population studies by Sanghvi, Majumder) reveals: (1) Indian tribal populations cluster separately from Indian caste populations. (2) South Indian Dravidian groups share more Gm haplotypes with Southeast Asian populations than with North Indian Indo-Aryan speakers. (3) Upper-caste Indian populations show higher frequencies of Gm haplotypes shared with European/West Eurasian populations — consistent with steppe migration. (4) The ANI-ASI (Ancestral North Indian-Ancestral South Indian) framework documented by Reich et al. (2009) using modern genomics is presaged by the Gm data.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Conclusion — the heterogeneous Indian gene pool</div><div class="psd">ABO, Rh, and Gm data collectively demonstrate that: (1) India is not a genetically homogeneous population. (2) Genetic heterogeneity broadly follows linguistic (Dravidian vs Indo-Aryan) and social (caste vs tribal) divisions. (3) This heterogeneity reflects multiple waves of migration, admixture, and endogamy. Classification of the entire Indian population under a single marker frequency would be misleading for both population genetics and medical applications.</div></div></div>
+          <div class="kws"><span class="kw">Genetic heterogeneity</span><span class="kw">ANI-ASI framework</span><span class="kw">Steppe migration</span><span class="kw">Gm haplotypes</span><span class="kw">Tribal vs caste</span><span class="kw">Reich 2009</span><span class="kw">North-South ABO gradient</span></div>
+          <span class="stip">✓ India-specific data for each marker = full marks · Generic global patterns alone = partial marks</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y19">2019</span><span class="marks">10M</span>
+          <div class="pyq-q">How is serology used as a racial marker in anthropological studies?</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Serology = study of serum proteins and blood group antigens by antibody reactions. Cover: why serology is better than morphological markers → ABO (Hirszfeld brothers) → Rh (Basque uniqueness) → MN (Native Americans) → Hp → Gm → limitations. Conclude: serology is a population marker, not a racial classifier.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Why serology — advantages over morphological criteria</div><div class="psd">Serological markers are codominant (heterozygotes identifiable), objectively measurable (antigen-antibody reactions give clear yes/no), not subject to environmental modification (blood group does not change with climate or diet), and simply inherited (Mendelian ratios apply precisely). These properties make them superior to cephalic index or skin colour for population comparisons.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">ABO — first serological population survey</div><div class="psd">Hirszfeld brothers (1919): ABO frequency differences between Allied troops of different national origins → birth of blood group anthropology. ABO frequencies: Group B highest in Central Asia and India; Group O near-universal in Native Americans (founder effect); Group A highest in some European and Aboriginal Australian populations. Used to construct Mourant's blood group atlases (1954, 1976) — the first molecular maps of human population variation.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Rh, MN, Hp, and Gm as markers</div><div class="psd">Rh: Basque people have world's highest Rh− frequency (~35%) — genetic marker of their pre-Indo-European ancestry. MN: N allele frequency high in Australian Aboriginals (~70%), low in Native Americans (~2%) — reflects drift in small founding populations. Hp: Hp1 highest in Africa (ancestral allele); Hp2 (derived) highest in Asia and Europe — consistent with Out of Africa model. Gm haplotypes: most informative for inter-population comparison; distinct profiles for African, European, and Mongoloid populations; Indian populations show distinctive South Asian Gm profiles.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Limitations of serological markers as racial classifiers</div><div class="psd">Serological markers reveal population differences in allele frequencies — not discrete racial types. The differences are quantitative (different frequencies), not qualitative (presence/absence). Clinal variation is as common in serological markers as in morphological ones. Blood group frequencies overlap enormously between populations. Serology reveals population genetic history, not racial classification.</div></div></div>
+          <div class="kws"><span class="kw">Hirszfeld brothers 1919</span><span class="kw">Mourant blood group atlases</span><span class="kw">Gm haplotypes</span><span class="kw">Hp1 Africa → Hp2 Asia</span><span class="kw">Basques Rh−</span><span class="kw">Clinal variation</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y14">2014</span><span class="marks">10M</span>
+          <div class="pyq-q">Discuss haptoglobin (Hp) and Gm as population genetic markers.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>For each: what it is biochemically → genetics (alleles/haplotypes) → how it is detected → population variation (specific frequencies in major groups) → applications in anthropological population studies → India relevance.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Haptoglobin (Hp) — serum protein marker</div><div class="psd">Haptoglobin: alpha-2-glycoprotein produced by liver; binds free haemoglobin (prevents kidney damage). Gene: HP (chr 16). Two main alleles: Hp1 (ancestral, smaller protein) and Hp2 (derived by gene duplication, larger polymeric protein). Three phenotypes by starch gel electrophoresis: Hp1-1, Hp2-1, Hp2-2. Population variation: Hp1 frequency highest in Sub-Saharan Africans (~50–60%) and Australian Aboriginals. Hp2 derived — arose in Asia and spread with human migrations — highest in South Asians (~70% Hp2) and Europeans (~60% Hp2). Hp-null (ahaptoglobinaemia) frequency ~4% in Africans, rare elsewhere. Anthropological significance: Hp1-Hp2 gradient consistent with Out of Africa model. Indian tribal vs caste differences in Hp frequencies used in population affinity studies.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Gm allotypes — immunoglobulin markers</div><div class="psd">Gm (gamma marker): allotypic variants of the IgG heavy chain Fc region. Gene: IGHG (chr 14). Detected by inhibition of haemagglutination (serological reaction). Alleles inherited as haplotypes (gammaglotypes). Key haplotypes: Gm1,17 (Caucasoid-typical), Gm1,17;5,13 (Mongoloid-typical), Gm3,5,14 (African-specific, very rare elsewhere). High interpopulation variability makes Gm the most discriminating single serological marker. Applications: Schanfield used Gm haplotypes to trace Trans-Pacific migrations. Indian population studies (Sanghvi, Majumder): tribal populations have distinct Gm profiles from caste populations; South Asian Gm haplotypes are distinct from both European and East Asian.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Comparison and joint application</div><div class="psd">Hp and Gm together provide a powerful two-marker system for distinguishing African (high Hp1, Gm3,5,14) from Asian (high Hp2, Gm1,17;5,13) from European (moderate Hp2, Gm1,17) origin. Combined with ABO, MN, and Rh data, they form the multi-marker basis of classical serological population anthropology. These markers have now been largely supplemented by SNP-based genomic studies — but their interpretation remains fully valid and continues to be cited in UPSC-relevant contexts.</div></div></div>
+          <div class="kws"><span class="kw">Hp1 ancestral · Hp2 derived</span><span class="kw">Starch gel electrophoresis</span><span class="kw">Gm haplotypes</span><span class="kw">Schanfield</span><span class="kw">Sanghvi Majumder India</span><span class="kw">Chr 16 (Hp) · Chr 14 (Gm)</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y13">2013</span><span class="marks">10M</span>
+          <div class="pyq-q">Discuss ABO and Rh blood groups in anthropological studies.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>For each system: genetics (alleles/genes) → history (who discovered it, when) → why it is useful as a population marker → specific population patterns globally and in India → applications (migration, population affinity, racial studies) → limitations.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">ABO — genetics and anthropological history</div><div class="psd">ABO (chromosome 9): 3 alleles (I^A, I^B, i). Codominant. Landsteiner (1901), Nobel 1930. Hirszfeld brothers (1919): first anthropological use — Allied troops survey → different populations have different ABO frequencies. Mourant's Blood Group Atlases (1954, 1976) — comprehensive global survey. Key patterns: Group B cline from West to East (low in Europe, high in India and Central Asia). Group O near-universal in Native Americans. Group A high in Australian Aboriginals and some European groups. India: B frequency varies from 30% in the south to 40% in the north — north-south cline reflecting differential steppe migration ancestry.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Rh — genetics and anthropological use</div><div class="psd">Rh (RHD gene, chromosome 1): Rh+ (D allele present) vs Rh− (RHD gene deletion). Landsteiner & Wiener (1940). Rh− is almost exclusively European (Basques ~35% — highest in world). In India: ~93% Rh+, ~7% Rh−. The Rh− frequency gradient in India (higher in the north, especially in upper castes) mirrors the steppe migration signal — steppe populations brought more Rh− alleles into the north. Rh− frequency in Andaman Islanders is ~0% — consistent with their pre-European-contact isolation and ancient Out of Africa migration ancestry.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Applications and limitations</div><div class="psd">Applications: (1) Population affinity — distances between populations calculated from allele frequencies. (2) Migration reconstruction — clines of B frequency trace human movements across Asia. (3) Race classification (Boyd, 1950) — first molecular racial classification used ABO. Limitations: (1) ABO subject to natural selection (cholera, smallpox associations) — not perfectly neutral. (2) Small number of alleles limits discriminating power — many unrelated populations have similar ABO frequencies. (3) Now supplemented by higher-resolution SNP genomics — but ABO and Rh remain useful for historical comparison with older studies and for practical medical contexts.</div></div></div>
+          <div class="kws"><span class="kw">Hirszfeld 1919</span><span class="kw">Mourant atlases</span><span class="kw">Boyd 1950</span><span class="kw">Basque Rh−</span><span class="kw">B cline east-west</span><span class="kw">India north-south ABO gradient</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- QUIZ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--gbg);color:var(--g)">✓</div>
+    <div style="flex:1"><h2 class="stitle">Quiz — 10 questions · Topic 9.6</h2></div>
+    <div class="sline"></div>
+  </div>
+  <div class="qwrap">
+    <div id="qa">
+      <div class="prog"><div class="prog-f" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--tx3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="qq" id="qt"></div>
+      <div class="qopts" id="qo"></div>
+      <div class="qfb" id="qf"></div>
+      <button class="qnxt" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div style="text-align:center;padding:24px">
+        <div class="qsbig" id="qfin"></div>
+        <div style="font-size:15px;color:var(--tx2);margin-top:6px" id="qpct"></div>
+        <div style="font-size:13px;color:var(--tx3);margin-top:4px" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="qnxt show" onclick="rst()">Retake</button>
+        <a href="p1-9-5-race-racism.html" class="btn ghost">← Topic 9.5</a>
+        <a href="dashboard.html" class="btn ghost">Dashboard</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-9-5-race-racism.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Race & Racism</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-9-7-partA-concepts-altitude.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Ecological Anthropology</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSb(){document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')}
+function toggleTree(id){const c=document.getElementById(id);c.classList.toggle('open');c.previousElementSibling.classList.toggle('open')}
+function acc(h){h.parentElement.classList.toggle('open')}
+function togglePyq(h){h.parentElement.classList.toggle('open')}
+function togglePyqCard(h){h.parentElement.classList.toggle('open')}
+
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+
+const QS=[
+  {q:"Why are blood group systems (like ABO and MN) considered superior to morphological traits (like cephalic index) as genetic markers for population studies?",o:["Blood groups are more visible and easier to observe","Blood groups are codominant (both alleles detectable in heterozygotes), objectively measurable without observer bias, not subject to environmental modification (your blood group doesn't change with climate or diet), and simply inherited. Morphological traits like CI change with environment (Boas 1912) and are subject to observer bias.","Blood groups are better because they show greater variation between racial groups","Blood groups are superior because they are determined by more genes than morphological traits"],a:1,e:"The six criteria for a useful population genetic marker: (1) codominant, (2) polymorphic (≥1% multiple alleles), (3) selectively neutral, (4) objectively measurable, (5) simply inherited, (6) population-variable. Blood groups satisfy criteria 1, 4, and 5 especially well. Morphological traits like cephalic index fail criterion 4 (Boas showed it changes environmentally) and may fail criterion 3 (some are subject to climatic selection). The objectivity of serological testing — antigen-antibody reactions give clear yes/no results — eliminates the observer bias that plagued craniometry."},
+  {q:"The Hirszfeld brothers (1919) conducted the first anthropological use of ABO blood group data. What was their survey, and what did they conclude?",o:["They compared ABO frequencies in different European countries and found no significant differences","They surveyed ABO blood group frequencies in Allied troops of different national origins during WWI and found striking differences between populations — Group B was highest in Indian and Asian soldiers, Group A highest in Europeans — launching the field of blood group anthropology","They discovered the ABO blood group system","They found that ABO blood group predicts intelligence, supporting racial hierarchy"],a:1,e:"Hanka and Ludwik Hirszfeld (1919) studied ~8,000 Allied soldiers in Macedonia representing 16 different nationalities. They found: Group B very high in Indian and African soldiers; Group A high in Western European soldiers; distinct patterns for different national groups. They proposed a 'biochemical race index' (A:B ratio). This launched systematic blood group anthropology — the first use of molecular genetic data to study human population variation. Mourant expanded this into comprehensive Blood Group Atlases (1954, 1976) covering hundreds of populations worldwide."},
+  {q:"Haptoglobin (Hp) has two main alleles: Hp1 and Hp2. Hp2 arose from Hp1 by a partial gene duplication. What does this evolutionary relationship tell us about human population history?",o:["It tells us nothing about population history — Hp is clinically important but not a population marker","Since Hp2 is derived from Hp1 (by a mutation event), Hp1 is the ancestral allele. Populations with the highest Hp1 frequency (Sub-Saharan Africans ~50-60%) are closest to the ancestral state, while populations with highest Hp2 (South Asians ~70%, Europeans ~60%) represent populations that received the derived Hp2 allele as it spread from its origin point in Asia. This gradient of Hp1 to Hp2 is consistent with the Out of Africa model — African populations retain the ancestral state while non-African populations carry the derived Asian mutation.","Hp2 frequency being highest in South Asians proves that modern humans originated in South Asia","The Hp2 mutation arose independently in different populations (convergent evolution)"],a:1,e:"The Hp1→Hp2 evolutionary relationship provides a directional marker: since Hp2 arose by mutation from Hp1, populations with high Hp2 have received this derived allele through gene flow or descent from the population where the mutation arose. The geographic pattern (Hp2 highest in South Asia and decreasing toward Africa) is consistent with the mutation arising in Asia after the Out of Africa migration (~70,000 years ago), then being carried by subsequent population expansions. This is exactly the kind of evolutionary inference that makes protein polymorphisms valuable for population anthropology."},
+  {q:"The Gm system (Immunoglobulin G allotypes) is considered the most discriminating single serological marker for inter-population comparison. Why?",o:["Because Gm is present in all body fluids while other markers are only in blood","Because Gm haplotypes show extremely high variability between populations but are strongly conserved (consistent) within populations — they change dramatically across population boundaries, making them excellent for detecting population affinities and distinguishing populations that share similar frequencies of other markers","Because Gm is the only codominant marker in the serological toolkit","Because Gm frequencies are not affected by natural selection at all"],a:1,e:"Gm allotypes (variants of the IgG heavy chain Fc region on chromosome 14) are inherited as haplotypes — combinations of alleles that travel together. Different populations have highly characteristic Gm haplotype profiles: Gm1,17 (Caucasoid-typical), Gm1,17;5,13 (Mongoloid-typical), Gm3,5,14 (African-specific). Crucially, while ABO and Rh frequencies form gradual clines that make intermediate-frequency populations hard to assign, Gm haplotypes often switch abruptly at population boundaries. This property — combined with the large number of possible haplotype combinations — makes Gm more sensitive than any single blood group for detecting which populations are related to which."},
+  {q:"The 'thin-fat Indian' phenotype describes a body composition pattern distinctive to South Asian populations. What are its key features, and what causes it?",o:["South Asians have more muscle mass and less fat than Caucasians at the same BMI — a metabolic advantage from traditional diets","At the same BMI, South Asians have higher percentage body fat (especially visceral/abdominal fat) but lower skeletal muscle mass compared to Caucasians. This is caused by a 'thrifty phenotype' — generations of nutritional deprivation have programmed the body to conserve calories as fat rather than build muscle. It explains why Indians develop type 2 diabetes and CVD at lower BMIs and younger ages.","South Asians have the same body composition as Caucasians but a smaller skeletal frame — BMI is therefore not a valid measure for Indians","The 'thin-fat Indian' phenomenon applies only to rural populations — urban Indians have normal body composition"],a:1,e:"The 'thin-fat Indian' (C.S. Yajnik, Pune): At the same BMI as Caucasians, Indians have ~5-10% higher body fat, more central (visceral) fat, smaller muscle mass. Causes: (1) Thrifty phenotype — ancestral programming for fat conservation during food scarcity. (2) Barker hypothesis — maternal undernutrition during pregnancy programs foetal metabolism for fat storage. (3) Low physical activity in urbanisation. Consequence: Indians develop metabolic syndrome, T2DM, and CVD at lower BMIs → WHO recommends Asian-specific cut-offs: overweight ≥23, obese ≥27.5 (vs 25 and 30 for Caucasians). India has 77 million diabetics — largest in the world after China."},
+  {q:"PTC (phenylthiocarbamide) taste sensitivity is a classic genetic population marker controlled by the TAS2R38 gene. What is the pattern of taster/non-taster frequency across populations?",o:["Non-tasters are equally distributed across all populations (~30% globally)","Non-taster frequency is highest in Europeans (~30%), lower in Asians (~10-15%), and lowest in Africans (~3%). Taster frequency is highest in Africans and East Asians. The TAS2R38 gene encodes a bitter taste receptor that also responds to glucosinolates and goitrogens in cruciferous vegetables — differences in taster frequency may reflect dietary selection pressures.","Taster frequency is highest in Europeans because of their dairy-rich diet","All traditional hunter-gatherer populations are 100% tasters while all agricultural populations have 30% non-tasters"],a:1,e:"TAS2R38 population variation: Non-tasters (AVI/AVI genotype): Europeans ~28-30%, Asians ~10-15%, Africans ~3-5%. Tasters are most common in African and East Asian populations. In India, tribal populations tend to have higher taster frequencies than some upper-caste groups. Adaptive significance: TAS2R38 detects bitter compounds including glucosinolates (in broccoli, kale — potentially goitrogenic compounds). Where dietary iodine was scarce historically and goitrogenic plants were common, tasters (who avoid these vegetables) may have had lower goitre risk. The population difference may also reflect genetic drift in small founding populations (non-taster alleles could have been fixed by chance in founding European populations)."},
+  {q:"South Asians consistently show 10-15% lower vital capacity and FEV₁ than Europeans of the same height and age. What is the anthropological explanation for this 'South Asian lung' pattern?",o:["South Asians have smaller hearts, which limits lung expansion","It reflects a combination of childhood malnutrition reducing thoracic development, indoor air pollution (biomass fuel), genetic factors contributing to smaller lung volumes, and possibly the smaller overall stature of South Asians. The 2022 ATS/ERS spirometry reference equations now include South Asian-specific reference values — using European equations systematically overestimates COPD frequency in South Asians.","South Asians evolved smaller lungs as an adaptation to tropical climates where large lungs are unnecessary","The difference is entirely explained by smoking rates — South Asian males smoke more than Europeans"],a:1,e:"The 'South Asian lung' pattern is multifactorial: (1) Childhood malnutrition — poor nutrition during thorax development reduces final lung volume. (2) Indoor air pollution — ~70% of rural Indian households use biomass fuels for cooking, exposing women and children to particulates at levels equivalent to heavy smoking. (3) Genetics — 6-7 GWAS loci have been identified for lung capacity, some showing different frequencies in South Asian vs European populations. (4) Stature — South Asians are on average shorter (height is the strongest predictor of lung capacity). The 2022 Global Lung Function Initiative (GLI) equations now have South Asian-specific reference values, recognising that applying European equations overestimates airway obstruction in South Asians."},
+  {q:"In population anthropology studies of India using genetic markers, what has been consistently found about the genetic relationship between caste and tribal populations in the same geographic region?",o:["Caste and tribal populations in the same region are genetically identical — they are the same population divided only by social convention","Caste populations from the same region are genetically closer to each other than to tribal populations from the same region, but are more distant from caste populations in other regions. Tribal populations in the same region cluster separately from caste populations. This reflects the dual ancestry (ANI for upper castes, ASI for tribal/South Indian) and centuries of endogamy creating distinct genetic pools within the same geography.","Tribal populations have higher genetic diversity than caste populations in all studies","Caste populations cluster with tribal populations in the same region more closely than with caste populations from other regions"],a:1,e:"This is the surprising finding from Sanghvi (1954), Roychoudhury (1977), and confirmed definitively by Reich et al. (2009) using SNP genomics: caste populations from different regions of India are genetically MORE similar to each other (across India) than they are to tribal populations in their own region. This reflects: (1) Centuries of caste endogamy creating genetically distinct upper-caste vs tribal pools. (2) Differential admixture — upper castes have more ANI (Ancestral North Indian/steppe) ancestry; tribal populations retain more ASI (Ancestral South Indian) ancestry. (3) The social barrier between caste and tribal groups has maintained genetic separation even over thousands of years of geographic co-residence."},
+  {q:"The Rh-negative (Rh−) allele frequency is ~35% in Basque people but nearly absent in East Asian and African populations. What does this tell us about Basque population history?",o:["Basques evolved separately from other Europeans and are therefore a separate species","The Rh− allele appears to have originated in or near pre-Indo-European European populations and to be rare or absent in populations without European genetic ancestry. The Basques' extremely high Rh− frequency reflects their status as one of the oldest surviving pre-Indo-European European populations — their language (Euskara) is also a language isolate unrelated to Indo-European. Their unique Rh− frequency is a genetic marker of their relative genetic isolation from Bronze Age population movements.","High Rh− frequency in Basques indicates they migrated from Africa","Rh− frequency in Basques is an artifact of measurement error in early serological studies"],a:1,e:"The Basques are a genetically distinctive population in Europe — their language (Euskara) has no known relatives among Indo-European or any other language family. Genetic studies consistently show that Basques retain more 'ancient European hunter-gatherer' ancestry than their neighbours. The high Rh− frequency (~35%) is part of this genetic distinctiveness — the RHD deletion is rare outside Europe and is concentrated in populations with less Bronze Age steppe migration admixture. The Basques, having been relatively isolated in the Pyrenean region, retained pre-Bronze-Age European allele frequencies including elevated Rh−. This makes them a living 'genetic fossil' of pre-agricultural European populations."},
+  {q:"What is the main function of haptoglobin, and how does the Hp2-2 phenotype increase cardiovascular risk in diabetic patients?",o:["Haptoglobin is an immune protein that fights bacterial infections; Hp2-2 reduces immune function","Haptoglobin binds free haemoglobin released from lysed red blood cells, preventing kidney damage and oxidative injury. Hp2-2 protein is less effective at neutralising the oxidative damage from free haemoglobin compared to Hp1-1 — in diabetic patients with higher rates of red blood cell fragility, the Hp2-2 phenotype is associated with a 5-fold higher cardiovascular risk because oxidative damage to blood vessels is less well controlled.","Haptoglobin transports iron; Hp2-2 causes iron accumulation in the heart","Haptoglobin regulates blood pressure; Hp2-2 causes hypertension in diabetics"],a:1,e:"Haptoglobin's primary function: binds free haemoglobin (Hb) released from lysed RBCs → the Hb-Hp complex is cleared by CD163 macrophage receptors in the liver → prevents free Hb from causing oxidative damage in tissues and kidney damage. Hp1-1 protein is a compact dimer — it clears free Hb efficiently. Hp2-2 protein forms large polymers — less efficient at Hb clearance and less effective at preventing the oxidative activity of free Hb. In diabetes (with increased RBC fragility and oxidative stress), the Hp2-2 phenotype's reduced antioxidant efficiency leads to 5× higher cardiovascular risk. This Hp phenotype-disease association is now being used in pharmacogenomics — vitamin E supplementation specifically benefits Hp2-2 diabetics, not Hp1-1."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw()}
+function draw(){
+  if(qi>=QS.length){done();return}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='qopt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b)});
+  document.getElementById('qf').className='qfb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='qnxt';
+}
+function ans(i,btn){
+  document.querySelectorAll('.qopt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='qfb show ok';fb.textContent='✓ '+q.e;sc++}
+  else{btn.classList.add('wrong');document.querySelectorAll('.qopt')[q.a].classList.add('correct');fb.className='qfb show no';fb.textContent='✗ '+q.e}
+  document.getElementById('qn').className='qnxt show';
+}
+function nxt(){qi++;draw()}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% — '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review blood group marker basics.','Revisit Hp, Gm, and physiological variation.','Good — core genetic markers understood.','Strong — ready for any 9.6 question.','Excellent — genetic marker anthropology mastered.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init()}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

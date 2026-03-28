@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.2 Mendelian Genetics in Man · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;--gmid:#16a34a;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#15803d,#1d4ed8,#6d28d9,#b45309,#be123c,#15803d);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--g)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--gbg);border-left-color:var(--g)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--g)}
+.tt{padding:8px 10px 8px 2px;font-size:10px;color:var(--tx3);cursor:pointer;transition:transform .2s;user-select:none}
+.tt.open{transform:rotate(90deg)}
+.tc{display:none;border-left:1px dashed var(--bdr2);margin-left:22px}
+.tc.open{display:block}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px;font-size:12px;color:var(--tx3);text-decoration:none;transition:all .12s}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--g);font-weight:500}
+.tcd{width:4px;height:4px;border-radius:50%;background:var(--bdr2);flex-shrink:0}
+.tch.active .tcd{background:var(--g)}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--g),var(--b),var(--p),var(--o),var(--r));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--g);text-decoration:none}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--g);background:var(--gbg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--gbdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(24px,4vw,36px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{color:var(--g);font-style:italic}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:640px;margin-bottom:24px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--gbdr),var(--bbdr),transparent) 1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.cg{background:var(--gbg);color:var(--g);border:1px solid var(--gbdr)}
+.cb{background:var(--bbg);color:var(--b);border:1px solid var(--bbdr)}
+.co{background:var(--obg);color:var(--o);border:1px solid var(--obdr)}
+.cr{background:var(--rbg);color:var(--r);border:1px solid var(--rbdr)}
+.cp{background:var(--pbg);color:var(--p);border:1px solid var(--pbdr)}
+.ct{background:var(--tbg);color:var(--t);border:1px solid var(--tbdr)}
+.div{height:2px;background:linear-gradient(90deg,var(--gbg),var(--bbg),var(--pbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+p.pr strong{color:var(--tx)}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+blockquote.sq{border-left:3px solid var(--g);margin:20px 0;padding:12px 20px;background:var(--white);border-radius:0 var(--rr) var(--rr) 0}
+blockquote.sq .qt{font-family:var(--fh);font-style:italic;font-size:16px;line-height:1.6;margin-bottom:5px}
+blockquote.sq .qa{font-size:12px;color:var(--tx3)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.aci:hover{border-color:var(--bdr2)}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:14px}
+/* punnett square interactive */
+.punnett-grid{display:grid;grid-template-columns:32px 1fr 1fr;grid-template-rows:32px 1fr 1fr;gap:3px;max-width:280px;margin:14px 0}
+.pc-corner{background:transparent}
+.pc-head{background:var(--gbg);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:var(--g)}
+.pc-cell{background:var(--bg);border:1px solid var(--bdr);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;min-height:52px;cursor:pointer;transition:background .15s}
+.pc-cell:hover{background:var(--gbg)}
+.pc-cell.aff{background:#dcfce7;color:var(--g);border-color:var(--gbdr)}
+.pc-cell.carr{background:var(--obg);color:var(--o);border-color:var(--obdr)}
+.pc-cell.norm{background:var(--bbg);color:var(--b);border-color:var(--bbdr)}
+.pc-cell.lethal{background:var(--rbg);color:var(--r);border-color:var(--rbdr)}
+/* polygenic bell curve container */
+.bell-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+/* skin colour spectrum */
+.skin-spectrum{display:flex;height:36px;border-radius:8px;overflow:hidden;margin:12px 0;border:1px solid var(--bdr)}
+.skin-band{flex:1;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:600}
+/* lethal gene selector */
+.lethal-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.ltab{padding:6px 14px;border-radius:8px;border:1px solid var(--bdr);background:var(--bg);font-size:12px;font-weight:600;cursor:pointer;transition:all .15s;font-family:var(--fb);color:var(--tx2)}
+.ltab:hover{border-color:var(--g);color:var(--g);background:var(--gbg)}
+.ltab.active{background:var(--g);color:#fff;border-color:var(--g)}
+.lethal-panel{display:none}.lethal-panel.show{display:block}
+/* pyq */
+.pyq{margin:28px 0 0;border:1.5px solid var(--obdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--obg);border-bottom:1px solid var(--obdr);cursor:pointer;user-select:none}
+.pyq-hdr-t{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-c{font-size:11px;color:var(--tx3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-a{font-size:10px;color:var(--tx3);transition:transform .2s}
+.pyq.open .pyq-hdr-a{transform:rotate(180deg)}
+.pyq-body{display:none}.pyq.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--bdr)}.pyq-card:last-child{border-bottom:none}
+.pyq-ch{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-ch:hover{background:var(--bg)}
+.yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.y24{background:#1e3a5f;color:#bfdbfe}.y23{background:#14532d;color:#dcfce7}.y18{background:#7f1d1d;color:#fee2e2}.y16{background:#1e3a8a;color:#dbeafe}.y12{background:#78350f;color:#fef3c7}.y11{background:#134e4a;color:#ccfbf1}.yold{background:#374151;color:#f3f4f6}
+.marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--rbg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;line-height:1.5;flex:1}
+.pyq-cv{font-size:10px;color:var(--tx3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-cv{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--bdr);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.en{margin:10px 0 12px;padding:10px 13px;background:var(--gbg);border:1px solid var(--gbdr);border-radius:8px;font-size:13px;color:#14532d;line-height:1.6}
+.en-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--g);margin-bottom:4px;display:block}
+.pstep{display:flex;gap:10px;margin-bottom:12px}
+.psn{width:22px;height:22px;border-radius:50%;background:var(--o);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.pst{font-size:13px;font-weight:600;margin-bottom:2px}
+.psd{font-size:13px;color:var(--tx2);line-height:1.65}
+.pse{margin-top:6px;padding:7px 11px;background:var(--gbg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;border:1px solid var(--gbdr)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--bbg);color:var(--b);border:1px solid var(--bbdr);font-weight:500}
+.stip{display:inline-flex;align-items:center;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+.sec-pt{display:inline-flex;align-items:center;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase;letter-spacing:.5px}
+.qwrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin:22px 0}
+.qq{font-size:15px;font-weight:600;line-height:1.5;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{padding:10px 15px;border-radius:var(--rr);border:1px solid var(--bdr);background:var(--bg);font-size:14px;cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb);color:var(--tx)}
+.qopt:hover{border-color:var(--gmid);background:var(--gbg);color:var(--g)}
+.qopt.correct{background:#dcfce7;border-color:var(--gbdr);color:var(--g);font-weight:500}
+.qopt.wrong{background:var(--rbg);border-color:var(--rbdr);color:var(--r)}
+.qfb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--rr);font-size:14px;line-height:1.65}
+.qfb.show{display:block}
+.qfb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--gbdr)}
+.qfb.no{background:var(--rbg);color:#881337;border:1px solid var(--rbdr)}
+.qnxt{display:none;margin-top:11px;padding:9px 20px;background:var(--g);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.qnxt:hover{background:var(--gmid)}.qnxt.show{display:inline-block}
+.qsbig{font-family:var(--fh);font-size:52px;font-weight:600;color:var(--g)}
+.prog{height:3px;background:var(--bdr);border-radius:2px;margin:10px 0 16px;overflow:hidden}
+.prog-f{height:100%;background:var(--g);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--rr);font-size:13px;font-weight:600;text-decoration:none;background:var(--g);color:#fff;transition:background .15s;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn:hover{background:var(--gmid)}
+a.btn.ghost{background:transparent;border:1px solid var(--bdr2);color:var(--tx2)}
+a.btn.ghost:hover{border-color:var(--g);color:var(--g);background:var(--gbg)}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}.sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.u1{animation:up .4s ease both}.u2{animation:up .4s .07s ease both}.u3{animation:up .4s .14s ease both}
+
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="toggleSb()">☰</button>
+<div class="ovl" id="ovl" onclick="toggleSb()"></div>
+<div class="shell">
+
+<!-- SIDEBAR -->
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">9.2 Mendelian Genetics in Man</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Paper 1 · Topic 9.2</div>
+    <div class="tr active"><a href="#top">Mendelian Genetics in Man</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Sections</div>
+
+    <div class="tr"><a href="#mendel">① Mendel's laws &amp; human genetics</a><span class="tt" onclick="toggleTree('tc1')">▶</span></div>
+    <div class="tc" id="tc1">
+      <a class="tch" href="#laws"><span class="tcd"></span>3 laws explained</a>
+      <a class="tch" href="#molecular"><span class="tcd"></span>Molecular basis</a>
+      <a class="tch" href="#human-mendel"><span class="tcd"></span>Applying to humans</a>
+    </div>
+
+    <div class="tr"><a href="#single">② Single factor (monogenic) inheritance</a><span class="tt" onclick="toggleTree('tc2')">▶</span></div>
+    <div class="tc" id="tc2">
+      <a class="tch" href="#ad"><span class="tcd"></span>Autosomal dominant</a>
+      <a class="tch" href="#ar"><span class="tcd"></span>Autosomal recessive</a>
+      <a class="tch" href="#codominance"><span class="tcd"></span>Codominance &amp; incomplete dominance</a>
+      <a class="tch" href="#epistasis"><span class="tcd"></span>Epistasis</a>
+    </div>
+
+    <div class="tr"><a href="#lethal">③ Lethal &amp; sub-lethal genes</a><span class="tt" onclick="toggleTree('tc3')">▶</span></div>
+    <div class="tc" id="tc3">
+      <a class="tch" href="#lethal-def"><span class="tcd"></span>Definition &amp; mechanism</a>
+      <a class="tch" href="#lethal-examples"><span class="tcd"></span>Human examples</a>
+      <a class="tch" href="#survival-genes"><span class="tcd"></span>Genes &amp; human survival</a>
+    </div>
+
+    <div class="tr"><a href="#multifactor">④ Multifactorial inheritance</a><span class="tt" onclick="toggleTree('tc4')">▶</span></div>
+    <div class="tc" id="tc4">
+      <a class="tch" href="#mf-concept"><span class="tcd"></span>Concept &amp; features</a>
+      <a class="tch" href="#threshold"><span class="tcd"></span>Threshold model</a>
+      <a class="tch" href="#mf-examples"><span class="tcd"></span>Human examples</a>
+    </div>
+
+    <div class="tr"><a href="#polygenic">⑤ Polygenic inheritance</a><span class="tt" onclick="toggleTree('tc5')">▶</span></div>
+    <div class="tc" id="tc5">
+      <a class="tch" href="#poly-concept"><span class="tcd"></span>Concept &amp; bell curve</a>
+      <a class="tch" href="#skin-colour"><span class="tcd"></span>Skin colour — the model</a>
+      <a class="tch" href="#height"><span class="tcd"></span>Height, intelligence</a>
+    </div>
+
+    <div class="tr"><a href="#sex-influenced">⑥ Sex-influenced &amp; sex-limited</a></div>
+    <div class="tr"><a href="#pyqs">All PYQs</a></div>
+    <div class="tr"><a href="#quiz">Quiz</a></div>
+
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-1-hub.html">← Topic 9.1</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">P1 · Topic 9.2<br>6 sections · PYQs 2011–2024</div>
+</nav>
+
+<!-- MAIN -->
+<main class="main" id="top">
+<div class="cbar u1"></div>
+<div class="bc u1"><a href="dashboard.html">Neanderthals</a><span>/</span><span>Paper 1</span><span>/</span><span>Topic 9.2</span></div>
+
+<!-- HEADER -->
+<section id="overview" style="scroll-margin-top:20px">
+  <span class="ctag u1">Paper 1 · Topic 9.2</span>
+  <h1 class="cht u2">Mendelian Genetics<br><em>in Man</em></h1>
+  <p class="ch-intro u3">Mendel cracked the code of inheritance with peas. But humans are not peas — we can't be controlled, we have long generation times, small family sizes, and complex traits. This topic is about applying Mendelian principles to human biology — and understanding where they apply cleanly, where they break down, and what lies beyond simple Mendelian inheritance.</p>
+  <div class="tags u3">
+    <span class="chip cg">6 sections</span>
+    <span class="chip co">PYQs: 2024 · 2023 · 2018 · 2016 · 2012 · 2011</span>
+    <span class="chip cb">Single factor · Multifactor · Polygenic</span>
+    <span class="chip cr">Lethal &amp; sub-lethal genes</span>
+    <span class="chip cp">Punnett square diagrams = marks</span>
+  </div>
+  <div class="call gv" style="margin-top:20px">
+    <span class="call-lbl">The core challenge Mendel didn't face — but we must</span>
+    Mendel studied traits controlled by a single gene with two clearly distinct alleles (tall/short, round/wrinkled). Most human traits are NOT like this. They are controlled by multiple genes (polygenic), influenced by the environment (multifactorial), or have alleles that cause death before reproduction (lethal). Understanding this spectrum — from single-gene Mendelian to complex multifactorial — is the entire substance of Topic 9.2.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ══════════════════
+     SECTION 1: MENDEL'S LAWS
+═══════════════════ -->
+<section id="mendel" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--gbg),#bbf7d0);color:#27500A">①</div>
+    <div style="flex:1">
+      <h2 class="stitle">Mendel's Laws &amp; Their Application to Humans <span class="sec-pt">📋 2016 · 1986 · 1987</span></h2>
+      <p class="ssub">The three laws of inheritance — and why they are harder to demonstrate in humans than in peas</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <blockquote class="sq">
+    <div class="qt">"Mendelian principles are equally applicable to animal populations as well as to human populations."</div>
+    <div class="qa">— Classic UPSC question prompt (1982) — the answer is YES, but with important caveats about complexity</div>
+  </blockquote>
+</section>
+
+<section id="laws" style="scroll-margin-top:20px">
+  <h3 class="sub">Mendel's three laws — with human illustrations</h3>
+
+  <!-- LAWS DIAGRAM -->
+  <div class="viz-wrap">
+    <div class="viz-title">Mendel's three laws applied to humans</div>
+    <svg width="100%" viewBox="0 0 680 240" style="display:block">
+      <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Law 1 -->
+      <rect x="10" y="10" width="196" height="210" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="108" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#14532d">Law 1 — Segregation</text>
+      <text x="108" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">"Paired alleles separate</text>
+      <text x="108" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">during gamete formation"</text>
+      <!-- simple diagram: Aa → A and a -->
+      <rect x="76" y="80" width="64" height="28" rx="6" fill="#fff" stroke="#86efac" stroke-width="0.5"/>
+      <text x="108" y="98" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#15803d">Aa parent</text>
+      <line x1="88" y1="108" x2="68" y2="130" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="128" y1="108" x2="148" y2="130" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr)"/>
+      <rect x="36" y="130" width="44" height="28" rx="6" fill="#fff" stroke="#86efac" stroke-width="0.5"/>
+      <text x="58" y="148" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#15803d">A</text>
+      <rect x="120" y="130" width="44" height="28" rx="6" fill="#fff" stroke="#86efac" stroke-width="0.5"/>
+      <text x="142" y="148" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#15803d">a</text>
+      <text x="108" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#14532d">Human example:</text>
+      <text x="108" y="196" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#14532d">sickle-cell carrier (HbA/HbS)</text>
+      <text x="108" y="212" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#14532d">produces HbA &amp; HbS gametes</text>
+
+      <!-- Law 2 -->
+      <rect x="244" y="10" width="192" height="210" rx="10" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="340" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#1e3a8a">Law 2 — Independent Assortment</text>
+      <text x="340" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">"Genes on different</text>
+      <text x="340" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">chromosomes assort independently"</text>
+      <rect x="296" y="80" width="88" height="28" rx="6" fill="#fff" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="340" y="98" text-anchor="middle" font-family="monospace" font-size="12" font-weight="600" fill="#1d4ed8">AaBb parent</text>
+      <text x="290" y="134" text-anchor="middle" font-family="monospace" font-size="11" fill="#1d4ed8">AB</text>
+      <text x="320" y="134" text-anchor="middle" font-family="monospace" font-size="11" fill="#1d4ed8">Ab</text>
+      <text x="350" y="134" text-anchor="middle" font-family="monospace" font-size="11" fill="#1d4ed8">aB</text>
+      <text x="380" y="134" text-anchor="middle" font-family="monospace" font-size="11" fill="#1d4ed8">ab</text>
+      <line x1="340" y1="108" x2="290" y2="122" stroke="#1d4ed8" stroke-width="1" marker-end="url(#arr)"/>
+      <line x1="340" y1="108" x2="320" y2="122" stroke="#1d4ed8" stroke-width="1" marker-end="url(#arr)"/>
+      <line x1="340" y1="108" x2="350" y2="122" stroke="#1d4ed8" stroke-width="1" marker-end="url(#arr)"/>
+      <line x1="340" y1="108" x2="380" y2="122" stroke="#1d4ed8" stroke-width="1" marker-end="url(#arr)"/>
+      <text x="340" y="166" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1e3a8a">Human example:</text>
+      <text x="340" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1e3a8a">ABO blood group gene (chr 9)</text>
+      <text x="340" y="198" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1e3a8a">assorts independently of</text>
+      <text x="340" y="214" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1e3a8a">Rh factor gene (chr 1)</text>
+
+      <!-- Law 3: Dominance -->
+      <rect x="474" y="10" width="196" height="210" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="572" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#3b0764">Law 3 — Dominance</text>
+      <text x="572" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">"In a heterozygote, one allele</text>
+      <text x="572" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">masks expression of the other"</text>
+      <rect x="530" y="80" width="84" height="28" rx="6" fill="#fff" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="572" y="98" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#6d28d9">Aa × Aa</text>
+      <text x="572" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">→ 3 Dominant : 1 Recessive</text>
+      <text x="572" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="22" fill="#6d28d9">3:1</text>
+      <text x="572" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3b0764">Human example:</text>
+      <text x="572" y="194" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3b0764">Huntington's disease (dominant)</text>
+      <text x="572" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3b0764">masks normal allele in Hh</text>
+    </svg>
+  </div>
+</section>
+
+<section id="molecular" style="scroll-margin-top:20px">
+  <h3 class="sub">Molecular basis of Mendel's laws — why they work</h3>
+  <div class="call bv">
+    <span class="call-lbl">The chromosome theory explains Mendel</span>
+    Mendel didn't know why his laws held — he just observed the patterns statistically. The chromosome theory of heredity (Sutton & Boveri, 1902) provided the explanation:<br><br>
+    <strong>Law of Segregation ← Meiosis I:</strong> Homologous chromosomes (each carrying one allele) separate into different daughter cells during Meiosis I. Each gamete gets exactly one allele per gene locus.<br>
+    <strong>Law of Independent Assortment ← Meiosis I (for genes on different chromosomes):</strong> The orientation of each homologous pair at the metaphase plate is random and independent of other pairs. This creates new allele combinations. <em>Exception: genes on the same chromosome are linked and do NOT assort independently — they violate Law 2 (discovered by Morgan, 1910).</em><br>
+    <strong>Law of Dominance ← Molecular biochemistry:</strong> A dominant allele produces a functional protein. One functional copy is sufficient. A recessive allele may produce a non-functional protein — but one functional copy from the dominant allele is enough to produce the normal phenotype.
+  </div>
+</section>
+
+<section id="human-mendel" style="scroll-margin-top:20px">
+  <h3 class="sub">Why Mendelian genetics is harder to demonstrate in humans</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">Practical and methodological challenges — the 2016 UPSC question</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>1. Cannot conduct controlled crosses:</strong> Ethical impossibility. Cannot choose who mates with whom, cannot produce generations in 2 months like Mendel did.<br><br>
+        <strong>2. Small family sizes:</strong> Mendel crossed hundreds of plants and got 3:1 ratios from large numbers. Human families average 2–4 children — far too few to observe Mendelian ratios directly. A 1:2:1 genotypic ratio is undetectable with 3 offspring.<br><br>
+        <strong>3. Late age of reproduction:</strong> Drosophila has a new generation in 2 weeks; peas in one season. Humans take 25–30 years per generation — multigenerational studies take lifetimes.<br><br>
+        <strong>4. Complex phenotypes:</strong> Few human traits are simple Mendelian. Most are polygenic (influenced by many genes) and multifactorial (influenced by environment). Mendel specifically chose pea traits that happened to be controlled by single genes with complete dominance.<br><br>
+        <strong>5. Penetrance and expressivity:</strong> Many human dominant alleles show incomplete penetrance (not everyone with the allele shows the trait) and variable expressivity (those who show it, show it to different degrees).<br><br>
+        <strong>Solution — pedigree analysis:</strong> Despite these challenges, Mendelian genetics applies fully to humans. The solution is to use pedigree analysis across multiple generations instead of controlled breeding — this reveals the same patterns that Mendel saw in peas.
+        <div style="margin-top:8px;padding:8px 12px;background:var(--gbg);border-radius:6px;font-size:12px;color:#14532d">UPSC 2016 (15M): "Critically discuss the Mendelian principles and their application to human populations." — this accordion is the answer to that question.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ══════════════════
+     SECTION 2: SINGLE FACTOR
+═══════════════════ -->
+<section id="single" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--bbg),#bfdbfe);color:#0C447C">②</div>
+    <div style="flex:1">
+      <h2 class="stitle">Single Factor (Monogenic) Inheritance</h2>
+      <p class="ssub">One gene — one trait — two alleles. The clearest expression of Mendelian genetics in humans.</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+  <p class="pr">Single factor (monogenic) inheritance refers to traits controlled by a single gene locus with two alleles. The relationship between the alleles determines the inheritance pattern. These are the most straightforward examples of Mendelian genetics in humans.</p>
+</section>
+
+<section id="ad" style="scroll-margin-top:20px">
+  <h3 class="sub">Autosomal dominant inheritance</h3>
+  <div class="call bv">
+    <span class="call-lbl">Pattern + mechanism + human examples</span>
+    <strong>Pattern:</strong> One copy of the dominant allele (heterozygous, Aa) is sufficient to produce the phenotype. Trait appears in every generation. Both sexes equally affected. Affected parent × unaffected parent → 50% affected offspring.<br><br>
+    <strong>Mechanism:</strong> The dominant allele produces a protein that is either toxic (gain-of-function mutation) or haploinsufficient (one copy of the normal allele is not enough for normal function).<br><br>
+    <strong>Human examples to know:</strong><br>
+    • <strong>Huntington's disease (HD):</strong> Unstable CAG repeat expansion in HTT gene on chromosome 4. Degeneration of caudate nucleus/putamen. Late onset (35–50 years). Autosomal dominant — all Hh individuals will eventually develop the disease. The HD allele is not eliminated by natural selection because it acts after reproductive age.<br>
+    • <strong>Achondroplasia:</strong> Short-limbed dwarfism. Gain-of-function mutation in FGFR3 gene (inhibits bone growth). 80% are de novo mutations (new in the affected individual, not inherited). Severely affected homozygotes (AA) are lethal — one of the clearest examples of a dominant gene with lethal homozygosity.<br>
+    • <strong>Marfan syndrome:</strong> FBN1 gene (fibrillin-1). Tall stature, long fingers (arachnodactyly), lens dislocation, aortic aneurysm. Abraham Lincoln may have had Marfan syndrome.<br>
+    • <strong>Neurofibromatosis type 1 (NF1):</strong> NF1 gene — tumour suppressor. Multiple café-au-lait spots, neurofibromas. One of the most common autosomal dominant disorders (1 in 3,000).
+  </div>
+
+  <!-- PUNNETT SQUARE: AD cross Aa × aa -->
+  <div class="viz-wrap">
+    <div class="viz-title">Interactive Punnett square — Autosomal dominant cross (Aa × aa)</div>
+    <div class="viz-sub">Click any cell to see genotype details. Example: Huntington's disease carrier × unaffected partner.</div>
+    <div style="display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap">
+      <div>
+        <div style="font-size:12px;color:var(--tx3);margin-bottom:8px">Cross: <strong>Aa</strong> (affected, carrier) × <strong>aa</strong> (unaffected)</div>
+        <div class="punnett-grid" id="pun-ad">
+          <div class="pc-corner"></div>
+          <div class="pc-head">a</div>
+          <div class="pc-head">a</div>
+          <div class="pc-head">A</div>
+          <div class="pc-cell aff" onclick="showPunInfo('ad','Aa','Affected (carrier): heterozygous. Has Huntington\'s disease allele. Will develop HD.')">Aa</div>
+          <div class="pc-cell aff" onclick="showPunInfo('ad','Aa','Affected (carrier): heterozygous. Has Huntington\'s disease allele. Will develop HD.')">Aa</div>
+          <div class="pc-head">a</div>
+          <div class="pc-cell norm" onclick="showPunInfo('ad','aa','Unaffected: homozygous recessive. Normal. Will not develop HD.')">aa</div>
+          <div class="pc-cell norm" onclick="showPunInfo('ad','aa','Unaffected: homozygous recessive. Normal. Will not develop HD.')">aa</div>
+        </div>
+        <div style="font-size:12px;color:var(--tx2);margin-top:8px">Ratio: 2 Aa (affected) : 2 aa (normal) = <strong>1:1</strong><br>50% risk for each child</div>
+        <div id="pun-ad-info" style="margin-top:8px;padding:8px 12px;background:var(--bbg);border:1px solid var(--bbdr);border-radius:6px;font-size:12px;color:#1e3a8a;display:none"></div>
+      </div>
+      <div style="flex:1;min-width:200px">
+        <div style="font-size:13px;font-weight:600;margin-bottom:8px">Autosomal dominant — 5 key features</div>
+        <div style="font-size:13px;color:var(--tx2);line-height:1.8">
+          ① Trait appears in every generation (no skipping)<br>
+          ② Both sexes equally affected<br>
+          ③ Affected × unaffected → 50% affected offspring<br>
+          ④ Unaffected parents → all children unaffected<br>
+          ⑤ Homozygous dominant (AA) often lethal or more severe
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ar" style="scroll-margin-top:20px">
+  <h3 class="sub">Autosomal recessive inheritance</h3>
+  <div class="call gv">
+    <span class="call-lbl">Pattern + mechanism + human examples</span>
+    <strong>Pattern:</strong> Both copies of the recessive allele must be present (homozygous, aa) for the trait to appear. Carriers (Aa) are phenotypically normal but can pass the allele on. Trait tends to skip generations. Two unaffected carrier parents have 25% affected children.<br><br>
+    <strong>Human examples:</strong><br>
+    • <strong>Sickle-cell anaemia (HbSS):</strong> Single nucleotide substitution in HBB gene (Glu→Val at codon 6). Red blood cells sickle under low oxygen → vaso-occlusion, haemolytic anaemia. Carrier (HbAS) = sickle-cell trait — protected against falciparum malaria (balanced polymorphism). High frequency in tribal populations of India (Odisha, Chhattisgarh, MP, Jharkhand) — 1 in 86 tribal births affected.<br>
+    • <strong>Phenylketonuria (PKU):</strong> PAH gene — phenylalanine hydroxylase deficiency. Intellectual disability if untreated. Treatable by low-phenylalanine diet.<br>
+    • <strong>Cystic fibrosis:</strong> CFTR gene. Most common autosomal recessive disorder in Caucasians (1 in 2,500 births). Mucus accumulation in lungs, pancreas. CFTR gene on chromosome 7.<br>
+    • <strong>Beta-thalassaemia:</strong> HBB gene mutations → reduced/absent beta globin chain. Requires regular blood transfusions. 42 million carriers in India.
+  </div>
+
+  <!-- PUNNETT SQUARE: AR cross Aa × Aa -->
+  <div class="viz-wrap">
+    <div class="viz-title">Punnett square — Autosomal recessive cross (Aa × Aa)</div>
+    <div class="viz-sub">Both parents are carriers (normal phenotype). Click any cell to see its meaning.</div>
+    <div style="display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap">
+      <div>
+        <div style="font-size:12px;color:var(--tx3);margin-bottom:8px">Cross: <strong>Aa</strong> (carrier) × <strong>Aa</strong> (carrier)</div>
+        <div class="punnett-grid">
+          <div class="pc-corner"></div>
+          <div class="pc-head">A</div>
+          <div class="pc-head">a</div>
+          <div class="pc-head">A</div>
+          <div class="pc-cell norm" onclick="showPunInfo('ar','AA','Homozygous normal (25%). Does not have the disease and cannot be a carrier.')">AA</div>
+          <div class="pc-cell carr" onclick="showPunInfo('ar','Aa','Carrier (50%). Normal phenotype but carries one copy of the recessive allele. Can pass it to children.')">Aa</div>
+          <div class="pc-head">a</div>
+          <div class="pc-cell carr" onclick="showPunInfo('ar','Aa','Carrier (50%). Normal phenotype but carries one copy of the recessive allele.')">Aa</div>
+          <div class="pc-cell lethal" onclick="showPunInfo('ar','aa','Affected (25%). Homozygous recessive — shows the disease (e.g. sickle-cell disease, PKU, thalassaemia).')">aa</div>
+        </div>
+        <div style="font-size:12px;color:var(--tx2);margin-top:8px">1 AA : 2 Aa : 1 aa → <strong>3 normal : 1 affected</strong><br>25% affected, 50% carrier, 25% normal</div>
+        <div id="pun-ar-info" style="margin-top:8px;padding:8px 12px;background:var(--rbg);border:1px solid var(--rbdr);border-radius:6px;font-size:12px;color:#881337;display:none"></div>
+      </div>
+      <div style="flex:1;min-width:200px">
+        <div style="font-size:13px;font-weight:600;margin-bottom:8px">Autosomal recessive — 5 key features</div>
+        <div style="font-size:13px;color:var(--tx2);line-height:1.8">
+          ① Trait can skip generations (carrier parents appear normal)<br>
+          ② Both sexes equally affected<br>
+          ③ Carrier × carrier → 25% affected<br>
+          ④ Consanguinity increases risk (related parents more likely to share same recessive allele)<br>
+          ⑤ More common in isolated/endogamous populations (founder effect)
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="codominance" style="scroll-margin-top:20px">
+  <h3 class="sub">Codominance &amp; incomplete dominance — deviations from simple dominance</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Relationship</th><th>Definition</th><th>Classic human example</th><th>What it shows</th></tr>
+      <tr>
+        <td><strong>Complete dominance</strong></td>
+        <td>One allele fully masks the other in heterozygote. Heterozygote = dominant homozygote phenotype.</td>
+        <td>Huntington's disease (Hh has HD), PKU (Aa is normal carrier)</td>
+        <td>Standard Mendelian dominance</td>
+      </tr>
+      <tr>
+        <td><strong>Codominance</strong></td>
+        <td>Both alleles are fully expressed simultaneously in heterozygote. BOTH products present.</td>
+        <td>ABO blood group: I<sup>A</sup>I<sup>B</sup> = Blood group AB — both A and B antigens present on RBC. MN blood group: L<sup>M</sup>L<sup>N</sup> = both M and N antigens.</td>
+        <td>Neither allele is "dominant" — both are expressed equally</td>
+      </tr>
+      <tr>
+        <td><strong>Incomplete dominance</strong></td>
+        <td>Heterozygote shows an intermediate phenotype between the two homozygotes — a "blend."</td>
+        <td>Skin colour (partial — not perfect blending but intermediate). Some hair colour variants. Sickle-cell HbAS — intermediate sickling under severe hypoxia (between HbAA and HbSS).</td>
+        <td>One allele partially compensates for the other. Phenotype is intermediate, NOT a 3:1 Mendelian ratio.</td>
+      </tr>
+      <tr>
+        <td><strong>Multiple alleles</strong></td>
+        <td>More than two alleles exist for a single gene in the population (though each individual can only carry two).</td>
+        <td>ABO system: three alleles (I<sup>A</sup>, I<sup>B</sup>, i) at one locus. HLA system: thousands of alleles.</td>
+        <td>Multiple allelism creates more phenotypic diversity than two-allele systems</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<section id="epistasis" style="scroll-margin-top:20px">
+  <h3 class="sub">Epistasis — gene interactions</h3>
+  <p class="pr">Epistasis occurs when the expression of one gene is modified by the action of another gene (at a different locus). The word comes from Greek — "to stand upon." One gene "stands upon" another and affects its phenotypic expression.</p>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--p)"></span><span class="acn">Types of epistasis and human examples</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Recessive epistasis:</strong> Homozygous recessive at one locus masks the expression of another locus. Classic: Bombay blood group (hh genotype). The H gene (FUT1) produces the H antigen — the precursor for all ABO antigens. Individuals with hh genotype cannot make the H antigen at all → cannot make A or B antigens → appear as blood group O even if they carry I<sup>A</sup> or I<sup>B</sup> alleles. Very rare (1 in 10,000 in India, higher in Maharashtra).<br><br>
+        <strong>Dominant epistasis:</strong> A single dominant allele at one locus masks the expression of another locus. Example: Albinism — even if a person has alleles for producing dark skin pigment, the absence of tyrosinase (OCA1 gene) means no melanin is produced regardless of other pigmentation genes.<br><br>
+        <strong>Complementary epistasis:</strong> Two different dominant alleles at different loci are both necessary for a trait to appear. Neither gene alone produces the phenotype — both must be present. Some forms of deafness require recessive homozygosity at BOTH of two different loci (e.g., connexin 26 and connexin 30 in inherited sensorineural deafness).<br><br>
+        <strong>Anthropological significance:</strong> Epistasis means that different populations can have the same allele frequency for one gene but different phenotypic frequencies — because the epistatic interactions depend on the full genetic background.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ══════════════════
+     SECTION 3: LETHAL GENES
+═══════════════════ -->
+<section id="lethal" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--rbg),#fecaca);color:#7f1d1d">③</div>
+    <div style="flex:1">
+      <h2 class="stitle">Lethal &amp; Sub-lethal Genes <span class="sec-pt">📋 2024 · 2018 · 2012</span></h2>
+      <p class="ssub">Alleles that reduce or eliminate fitness — the genetics of survival and death</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<section id="lethal-def" style="scroll-margin-top:20px">
+  <h3 class="sub">Definitions and mechanism</h3>
+  <p class="pr">Not all alleles are neutral with respect to survival. Some alleles — when present in certain genotypic combinations — cause death before or shortly after birth. These are called lethal alleles. Their effect is quantified as a loss of fitness.</p>
+
+  <!-- LETHAL SPECTRUM DIAGRAM -->
+  <div class="viz-wrap">
+    <div class="viz-title">The fitness spectrum — from lethal to beneficial alleles</div>
+    <svg width="100%" viewBox="0 0 680 130" style="display:block">
+      <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Gradient spectrum bar -->
+      <defs>
+        <linearGradient id="spec" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#be123c"/>
+          <stop offset="25%" stop-color="#ef4444"/>
+          <stop offset="50%" stop-color="#94a3b8"/>
+          <stop offset="75%" stop-color="#22c55e"/>
+          <stop offset="100%" stop-color="#15803d"/>
+        </linearGradient>
+      </defs>
+      <rect x="40" y="40" width="600" height="24" rx="12" fill="url(#spec)"/>
+
+      <!-- Labels below -->
+      <text x="40" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#be123c">Lethal</text>
+      <text x="40" y="94" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">Fitness = 0</text>
+      <text x="40" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">Death before</text>
+      <text x="40" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">reproduction</text>
+
+      <text x="190" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#ef4444">Sub-lethal</text>
+      <text x="190" y="94" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">Fitness 0–1</text>
+      <text x="190" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">Reduced survival</text>
+      <text x="190" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">&amp; reproduction</text>
+
+      <text x="340" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#475569">Neutral</text>
+      <text x="340" y="94" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#475569">Fitness ≈ 1</text>
+      <text x="340" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#475569">No effect on</text>
+      <text x="340" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#475569">survival/reproduction</text>
+
+      <text x="490" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#16a34a">Beneficial</text>
+      <text x="490" y="94" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#15803d">Fitness &gt; 1</text>
+      <text x="490" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#15803d">Enhanced survival/</text>
+      <text x="490" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#15803d">reproduction</text>
+
+      <text x="640" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#14532d">Heterozygote</text>
+      <text x="640" y="94" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#14532d">advantage</text>
+      <text x="640" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#14532d">Balanced</text>
+      <text x="640" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#14532d">polymorphism</text>
+    </svg>
+  </div>
+
+  <div class="call rv">
+    <span class="call-lbl">Precise definitions — use these in answers</span>
+    <strong>Lethal allele (fitness = 0):</strong> An allele that causes death before reproductive maturity when present in sufficient quantity (either homozygous recessive, or dominant). The allele can never be passed on by an affected individual. Examples: achondroplasia homozygote (AA = lethal), yellow coat colour in mice (A<sup>y</sup>A<sup>y</sup> = death by implantation failure).<br><br>
+    <strong>Sub-lethal allele (0 &lt; fitness &lt; 1):</strong> An allele that reduces fitness significantly but does not cause death before reproductive maturity in all carriers. Some affected individuals survive and reproduce, but at a reduced rate. Examples: Huntington's disease (individuals reproduce before disease onset, so the allele persists), sickle-cell disease (HbSS individuals can survive to reproduce with medical care).<br><br>
+    <strong>Timing of lethality:</strong> Pre-zygotic, embryonic, foetal, neonatal, childhood, or adult — each has different evolutionary consequences. Pre-natal lethals are undetected as miscarriages; adult-onset lethals (like HD) persist in populations because the selection is post-reproductive.
+  </div>
+</section>
+
+<section id="lethal-examples" style="scroll-margin-top:20px">
+  <h3 class="sub">Human lethal and sub-lethal gene examples — interactive</h3>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Select a gene category to explore</div>
+    <div class="lethal-tabs">
+      <button class="ltab active" onclick="showLethal('hd',this)">Huntington's (dominant lethal)</button>
+      <button class="ltab" onclick="showLethal('ach',this)">Achondroplasia (lethal homozygote)</button>
+      <button class="ltab" onclick="showLethal('tay',this)">Tay-Sachs (recessive lethal)</button>
+      <button class="ltab" onclick="showLethal('hb',this)">HbSS (sub-lethal)</button>
+      <button class="ltab" onclick="showLethal('cf',this)">Cystic fibrosis (sub-lethal)</button>
+    </div>
+
+    <div class="lethal-panel show" id="lp-hd">
+      <div style="display:flex;gap:20px;flex-wrap:wrap">
+        <div style="flex:1;min-width:200px">
+          <div style="font-size:14px;font-weight:600;margin-bottom:6px;color:var(--r)">Huntington's disease — dominant, adult-onset lethal</div>
+          <div style="font-size:13px;color:var(--tx2);line-height:1.75">
+            <strong>Gene:</strong> HTT (chromosome 4) — CAG repeat expansion &gt;36 repeats.<br>
+            <strong>Fitness effect:</strong> Sub-lethal to lethal. Onset usually 35–50 years. Allele is passed to children BEFORE the disease manifests (most affected individuals have already reproduced).<br>
+            <strong>Inheritance:</strong> Autosomal dominant. Every Hh individual will develop HD. Penetrance is effectively 100% given sufficient lifespan.<br>
+            <strong>Why it persists despite being lethal:</strong> Selection occurs AFTER reproduction — natural selection cannot eliminate an allele that causes death at age 45 if the carrier has already had children at age 25.<br>
+            <strong>Anticipation:</strong> The CAG repeat expands in successive generations → earlier onset and greater severity in children of affected parents. This is a non-Mendelian feature overlaid on Mendelian dominance.
+          </div>
+        </div>
+        <div>
+          <div style="font-size:12px;color:var(--tx3);margin-bottom:6px">Punnett: Hh × hh</div>
+          <div class="punnett-grid" style="max-width:200px">
+            <div class="pc-corner"></div>
+            <div class="pc-head">h</div>
+            <div class="pc-head">h</div>
+            <div class="pc-head">H</div>
+            <div class="pc-cell lethal">Hh ⚠</div>
+            <div class="pc-cell lethal">Hh ⚠</div>
+            <div class="pc-head">h</div>
+            <div class="pc-cell norm">hh ✓</div>
+            <div class="pc-cell norm">hh ✓</div>
+          </div>
+          <div style="font-size:11px;color:var(--tx3);margin-top:6px">50% will develop HD · 50% unaffected</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lethal-panel" id="lp-ach">
+      <div style="display:flex;gap:20px;flex-wrap:wrap">
+        <div style="flex:1;min-width:200px">
+          <div style="font-size:14px;font-weight:600;margin-bottom:6px;color:var(--r)">Achondroplasia — dominant with lethal homozygote</div>
+          <div style="font-size:13px;color:var(--tx2);line-height:1.75">
+            <strong>Gene:</strong> FGFR3 (chromosome 4). Gain-of-function mutation — constitutively active FGFR3 inhibits bone growth.<br>
+            <strong>Genotypes:</strong> AA = lethal (double dose of mutant FGFR3 is incompatible with life — severe skeletal dysplasia). Aa = achondroplasia (short-limbed dwarfism, intelligence normal, normal lifespan). aa = normal height.<br>
+            <strong>Why this is important:</strong> The homozygous dominant is LETHAL — this distorts the expected 3:1 Mendelian ratio in Aa × Aa crosses. You get 2 Aa : 1 aa, not 3:1. The "missing" class are stillbirths.<br>
+            <strong>De novo mutations:</strong> 80% of achondroplasia cases arise from new mutations in the sperm of older fathers (paternal age effect). The Aa × Aa cross giving a 2:1 ratio is rare because most affected individuals marry unaffected partners.
+          </div>
+        </div>
+        <div>
+          <div style="font-size:12px;color:var(--tx3);margin-bottom:6px">Punnett: Aa × Aa (affected × affected)</div>
+          <div class="punnett-grid" style="max-width:200px">
+            <div class="pc-corner"></div>
+            <div class="pc-head">A</div>
+            <div class="pc-head">a</div>
+            <div class="pc-head">A</div>
+            <div class="pc-cell lethal">AA ✕</div>
+            <div class="pc-cell aff">Aa ⚠</div>
+            <div class="pc-head">a</div>
+            <div class="pc-cell aff">Aa ⚠</div>
+            <div class="pc-cell norm">aa ✓</div>
+          </div>
+          <div style="font-size:11px;color:var(--tx3);margin-top:6px">1 AA (lethal, stillborn) · 2 Aa (achondroplasia) · 1 aa (normal)<br>Observed ratio: <strong>2:1</strong> (not 3:1) — reveals homozygous lethality</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lethal-panel" id="lp-tay">
+      <div style="font-size:14px;font-weight:600;margin-bottom:6px;color:var(--r)">Tay-Sachs disease — recessive lethal</div>
+      <div style="font-size:13px;color:var(--tx2);line-height:1.75">
+        <strong>Gene:</strong> HEXA (chromosome 15) — encodes hexosaminidase A. Autosomal recessive.<br>
+        <strong>Mechanism:</strong> GM2 ganglioside accumulates in neurons → progressive neurodegenerative disease. Onset 3–6 months; death by age 2–4 years. Homozygous (aa) = lethal before reproductive age → fitness = 0.<br>
+        <strong>Carrier frequency:</strong> Unusually high in Ashkenazi Jewish populations (carrier rate 1 in 30 — population-wide screening since 1970s has dramatically reduced incidence). Founder effect responsible.<br>
+        <strong>Why the aa allele persists at all:</strong> Maintained by recurrent mutation + potential heterozygote advantage (Aa carriers may have subtle immune advantages — proposed but unproven). Primarily maintained because natural selection against aa does not affect Aa carriers, who reproduce normally.<br>
+        <strong>Punnett (Aa × Aa):</strong> 1 AA (normal) : 2 Aa (carrier, normal) : 1 aa (lethal, Tay-Sachs). Classic 1:2:1 genotypic ratio, 3:1 phenotypic ratio. The aa class does not survive to reproduce.
+      </div>
+    </div>
+
+    <div class="lethal-panel" id="lp-hb">
+      <div style="font-size:14px;font-weight:600;margin-bottom:6px;color:var(--o)">Sickle-cell disease (HbSS) — sub-lethal with heterozygote advantage</div>
+      <div style="font-size:13px;color:var(--tx2);line-height:1.75">
+        <strong>Gene:</strong> HBB — beta-globin gene. Single base change: A→T at codon 6 → Glu→Val.<br>
+        <strong>Fitness:</strong> HbSS (homozygous affected) = sub-lethal. Without treatment, median survival historically was ~14 years in Africa. With modern treatment, many survive to reproductive age (fitness &lt; 1 but &gt; 0).<br>
+        <strong>The key distinction from lethal alleles:</strong> HbAS (heterozygote) has <em>higher</em> fitness than HbAA in malaria-endemic regions (heterozygote advantage). This balances the selection against HbSS, maintaining the S allele at high frequencies (10–40%) in malaria belt populations. This is the classic example of <strong>balanced polymorphism</strong>.<br>
+        <strong>India:</strong> Among the highest prevalence globally in tribal populations of central India. ~1 in 86 births in some tribal communities are HbSS.
+      </div>
+    </div>
+
+    <div class="lethal-panel" id="lp-cf">
+      <div style="font-size:14px;font-weight:600;margin-bottom:6px;color:var(--o)">Cystic fibrosis (CFTR) — sub-lethal recessive, potential heterozygote advantage</div>
+      <div style="font-size:13px;color:var(--tx2);line-height:1.75">
+        <strong>Gene:</strong> CFTR (chromosome 7) — chloride channel. Most common severe AR disorder in Caucasians (1 in 2,500 births; carrier rate 1 in 25).<br>
+        <strong>Fitness:</strong> Historically lethal in childhood. Now sub-lethal with modern treatment (median survival ~47 years in 2023). Some adults with CF reproduce.<br>
+        <strong>Why such high carrier frequency?</strong> Heterozygote advantage hypothesis: CFTR heterozygotes (Aa) may have partial protection against cholera diarrhoea (CFTR protein is the receptor for cholera toxin → reduced activity → reduced cholera fluid loss). Also proposed: protection against typhoid fever. This would explain the maintenance of the CFTR allele at 4% frequency in European populations despite its lethality when homozygous.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="survival-genes" style="scroll-margin-top:20px">
+  <h3 class="sub">Categorising genes that influence human survival — the 2018 UPSC question</h3>
+  <div class="call tv">
+    <span class="call-lbl">Framework for the 2018 (10M) question: "Categorise genes that influence human survival"</span>
+    This question needs a taxonomy. Here is the classification examiners expect:
+  </div>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Category</th><th>Effect on fitness</th><th>Timing of effect</th><th>Human examples</th></tr>
+      <tr><td><strong>Dominant lethal</strong></td><td>Fitness = 0 in Aa; allele eliminated each generation unless maintained by new mutations</td><td>Pre-reproductive (usually)</td><td>Dominant mutations causing early childhood death; HD (post-reproductive, maintained)</td></tr>
+      <tr><td><strong>Recessive lethal</strong></td><td>Fitness = 0 in aa; Aa carriers reproduce normally — allele maintained in heterozygotes</td><td>Childhood or foetal</td><td>Tay-Sachs (aa dies before age 5), some chromosomal deletions</td></tr>
+      <tr><td><strong>Conditional lethal</strong></td><td>Lethal only in specific environmental conditions; normal fitness otherwise</td><td>Environment-dependent</td><td>G6PD deficiency (aa lethal only when exposed to primaquine/fava beans); PKU (aa lethal only if dietary phenylalanine not controlled)</td></tr>
+      <tr><td><strong>Sub-lethal (deleterious)</strong></td><td>0 &lt; fitness &lt; 1; reduces but does not eliminate survival and reproduction</td><td>Variable — often treatable</td><td>Sickle-cell disease (HbSS), cystic fibrosis, haemophilia — all sub-lethal with modern medicine</td></tr>
+      <tr><td><strong>Dominant lethal with homozygous lethality</strong></td><td>Aa = sub-lethal phenotype; AA = lethal</td><td>Prenatal (AA) vs normal lifespan (Aa)</td><td>Achondroplasia (AA stillborn; Aa lives), Manx cat gene (homozygous spinal defect lethal)</td></tr>
+      <tr><td><strong>Heterozygote advantage (overdominance)</strong></td><td>Aa &gt; AA and aa in fitness. Balanced polymorphism results.</td><td>Post-natal, population-environment specific</td><td>HbAS vs malaria (Aa most fit in malaria-endemic regions), CFTR heterozygote vs cholera</td></tr>
+      <tr><td><strong>Beneficial alleles (positive selection)</strong></td><td>Fitness &gt; 1 — allele increases in frequency through positive selection</td><td>Any stage</td><td>Lactase persistence (LCT gene) in dairy-farming populations; EPAS1 Tibetan altitude adaptation; CCR5-Δ32 (HIV resistance)</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ══════════════════
+     SECTION 4: MULTIFACTORIAL
+═══════════════════ -->
+<section id="multifactor" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--obg),#fde68a);color:#633806">④</div>
+    <div style="flex:1">
+      <h2 class="stitle">Multifactorial Inheritance <span class="sec-pt">📋 2024 · 2011</span></h2>
+      <p class="ssub">Genes + environment + thresholds — the genetics of common human diseases</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<section id="mf-concept" style="scroll-margin-top:20px">
+  <h3 class="sub">Concept and definition</h3>
+  <p class="pr">A <strong>multifactorial trait</strong> is one influenced by <em>multiple genetic loci</em> AND <em>environmental factors</em>. It represents the convergence of polygenic inheritance (many genes) and environmental influence. Most common human diseases — diabetes, heart disease, cleft lip, schizophrenia, hypertension — are multifactorial.</p>
+
+  <div class="call ov">
+    <span class="call-lbl">The 5 defining features of multifactorial traits — use this as your answer scaffold</span>
+    <strong>1. Polygenic basis:</strong> Multiple gene loci contribute, each with a small additive effect. No single gene is necessary or sufficient.<br>
+    <strong>2. Environmental influence:</strong> The phenotype is shaped by non-genetic factors (diet, stress, infection, toxins). The same genotype can give different phenotypes in different environments.<br>
+    <strong>3. Continuous variation:</strong> The trait shows a graded, bell-curve distribution in the population — not discrete categories (unlike Mendelian traits).<br>
+    <strong>4. Familial aggregation without Mendelian ratios:</strong> The trait runs in families (higher risk in relatives of affected individuals) but DOES NOT follow the 3:1, 1:2:1, or other Mendelian ratios.<br>
+    <strong>5. Threshold phenomenon:</strong> Many multifactorial diseases are "either/or" (you either have the disease or you don't), yet the underlying liability is continuous. A threshold exists — above it, disease appears.
+  </div>
+</section>
+
+<section id="threshold" style="scroll-margin-top:20px">
+  <h3 class="sub">The threshold model of multifactorial disease</h3>
+  <p class="pr">Many multifactorial diseases are discontinuous (you either have cleft lip or you don't), yet the underlying genetic architecture is continuous. The threshold model explains this paradox.</p>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Threshold model — liability distribution in the general population vs relatives</div>
+    <div class="viz-sub">Individuals above the threshold develop the disease. Relatives of affected individuals have a shifted liability distribution — more of them exceed the threshold.</div>
+    <svg width="100%" viewBox="0 0 680 240" style="display:block">
+      <!-- Axes -->
+      <line x1="60" y1="200" x2="620" y2="200" stroke="#e2ddd4" stroke-width="1.5"/>
+      <line x1="60" y1="20" x2="60" y2="200" stroke="#e2ddd4" stroke-width="1.5"/>
+      <text x="340" y="225" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#8a8478">Liability (genetic + environmental factors)</text>
+      <text x="30" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#8a8478" transform="rotate(-90,30,110)">Frequency</text>
+
+      <!-- General population bell curve (centred at ~220) -->
+      <path d="M 80,195 Q 120,195 140,185 Q 160,175 180,150 Q 200,125 220,80 Q 240,40 260,30 Q 280,20 300,30 Q 320,40 340,80 Q 360,125 380,150 Q 400,175 420,185 Q 440,195 480,195" fill="#dbeafe" stroke="#93c3f0" stroke-width="1.5" fill-opacity="0.7"/>
+      <text x="280" y="65" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8" font-weight="500">General population</text>
+
+      <!-- Relatives curve (shifted right, centred at ~350) -->
+      <path d="M 220,195 Q 260,195 280,188 Q 300,180 320,158 Q 340,130 360,90 Q 380,55 400,38 Q 420,22 440,30 Q 460,38 480,65 Q 500,95 520,140 Q 540,172 560,188 Q 580,195 610,195" fill="#ffe4e6" stroke="#fca5a5" stroke-width="1.5" fill-opacity="0.6"/>
+      <text x="440" y="45" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c" font-weight="500">Relatives of affected</text>
+
+      <!-- Threshold line -->
+      <line x1="500" y1="22" x2="500" y2="200" stroke="#b45309" stroke-width="2" stroke-dasharray="6 3"/>
+      <text x="510" y="40" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#b45309">Threshold</text>
+
+      <!-- Shaded areas above threshold -->
+      <!-- General population (small area right of threshold) -->
+      <path d="M 500,195 Q 520,185 535,165 Q 550,140 560,120 Q 570,100 580,195 Z" fill="#1d4ed8" opacity="0.25"/>
+      <text x="545" y="185" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1d4ed8">~2%</text>
+
+      <!-- Relatives (larger area right of threshold) -->
+      <path d="M 500,195 Q 515,190 530,178 Q 545,160 560,138 Q 570,115 575,90 Q 578,68 582,195 Z" fill="#be123c" opacity="0.18"/>
+      <text x="565" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">~15%</text>
+
+      <!-- Arrows and explanation -->
+      <text x="120" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">Most people</text>
+      <text x="120" y="192" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">below threshold</text>
+      <text x="120" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">(unaffected)</text>
+    </svg>
+    <div style="font-size:12px;color:var(--tx3);margin-top:6px">Key insight: relatives of affected individuals have a shifted liability distribution — more of them cross the threshold. This is why multifactorial diseases run in families without showing Mendelian ratios. The more relatives affected, the higher the risk to any one individual.</div>
+  </div>
+
+  <div class="call ov">
+    <span class="call-lbl">Recurrence risks in multifactorial diseases — empirical, not Mendelian</span>
+    Unlike Mendelian disorders (where recurrence risk = 25%, 50% etc. depending on mode), multifactorial disease recurrence risks are calculated empirically from population studies. Key principles:<br><br>
+    <strong>1. Risk increases with number of affected relatives:</strong> If one sibling has cleft lip → 4% risk for next sibling. If two siblings → ~10%. The more affected relatives, the higher the underlying genetic load.<br>
+    <strong>2. Risk is higher if the proband is the less commonly affected sex:</strong> Pyloric stenosis is 5× more common in males. If a female (less commonly affected sex) has pyloric stenosis, the family's genetic liability must be very high → higher risk for all relatives.<br>
+    <strong>3. Risk is higher for severe cases:</strong> More severe manifestation → higher underlying liability → higher familial risk.<br>
+    <strong>4. Risk drops off rapidly beyond first-degree relatives:</strong> First-degree relatives (parents, siblings, children): 2–10% risk. Second-degree: 1–3%. Third-degree: near population risk.
+  </div>
+</section>
+
+<section id="mf-examples" style="scroll-margin-top:20px">
+  <h3 class="sub">Human multifactorial diseases — the UPSC must-know list</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Condition</th><th>Genetic component</th><th>Environmental triggers</th><th>Key facts for UPSC</th></tr>
+      <tr><td><strong>Cleft lip ± palate</strong></td><td>Multiple loci including IRF6, MTHFR. Concordance MZ twins: 38% (not 100% → environment crucial)</td><td>Folic acid deficiency in pregnancy, maternal smoking, phenytoin (anti-epileptic drug), maternal diabetes</td><td>Classic threshold model example. More common in males (3:1). Risk doubles with each affected relative.</td></tr>
+      <tr><td><strong>Congenital pyloric stenosis</strong></td><td>Polygenic. Concordance MZ: 22%. Male:female = 5:1</td><td>Unknown — perinatal factors suspected</td><td>Carter effect: affected female probands → higher familial risk (because females are usually protected). Classic sex-influenced threshold example.</td></tr>
+      <tr><td><strong>Type 2 diabetes mellitus</strong></td><td>TCF7L2, PPARG, KCNJ11 and 400+ other loci. Concordance MZ: 70–90%</td><td>Obesity, physical inactivity, high-sugar diet, stress. India: "thin-fat Indian" phenotype — low muscle mass + high abdominal fat at lower BMI than Western populations</td><td>India has 77 million diabetics (second globally). Genetic susceptibility + dietary transition = epidemic. GWAS has identified 400+ risk loci.</td></tr>
+      <tr><td><strong>Schizophrenia</strong></td><td>Multiple rare variants + common SNPs. Concordance MZ: 48%; DZ: 17%. H² ≈ 0.8</td><td>Urban environment, cannabis use, birth complications, migration stress, childhood trauma</td><td>High heritability (0.8) yet MZ concordance only 48% → environment is crucial. No single gene explains more than 1% of risk.</td></tr>
+      <tr><td><strong>Coronary artery disease</strong></td><td>LPA, PCSK9, APOE, 160+ GWAS loci. Concordance MZ: 65%</td><td>Diet (saturated fat), smoking, hypertension, diabetes, obesity, stress</td><td>India: premature CAD (onset 10 years earlier than Western populations) — combination of genetic susceptibility (small LDL particles, high Lp(a)) + dietary transition.</td></tr>
+      <tr><td><strong>Hypertension</strong></td><td>ACE gene, AGT, ADD1, 1000+ loci. Concordance MZ: 60–80%</td><td>Salt intake, obesity, stress, alcohol, sedentary lifestyle</td><td>Classic example where treatment (reduce salt, exercise) can override genetic risk — environment modifies gene expression.</td></tr>
+      <tr><td><strong>Neural tube defects</strong> (spina bifida, anencephaly)</td><td>MTHFR, MTRR genes. Concordance lower than many other MF traits</td><td>Folic acid deficiency — most powerful environmental factor. Maternal folic acid supplementation reduces risk by 70%</td><td>India: one of the highest rates globally. Folic acid fortification of wheat flour is public health intervention. Policy connection.</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ══════════════════
+     SECTION 5: POLYGENIC
+═══════════════════ -->
+<section id="polygenic" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--pbg),#ddd6fe);color:#3C3489">⑤</div>
+    <div style="flex:1">
+      <h2 class="stitle">Polygenic Inheritance <span class="sec-pt">📋 2023 · 2011</span></h2>
+      <p class="ssub">Many genes, each small effect, continuous variation — the genetics of human physical diversity</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+  <p class="pr">Polygenic inheritance refers to traits controlled by multiple gene loci — each contributing a small, additive effect to the phenotype. The result is <strong>continuous variation</strong> (a smooth, bell-shaped distribution in the population) rather than discrete classes. Polygenic traits are the genetic foundation of human physical diversity.</p>
+</section>
+
+<section id="poly-concept" style="scroll-margin-top:20px">
+  <h3 class="sub">How polygenic inheritance produces continuous variation</h3>
+
+  <div class="viz-wrap">
+    <div class="viz-title">From 1 gene to many genes — the transition to continuous variation</div>
+    <svg width="100%" viewBox="0 0 680 280" style="display:block">
+
+      <!-- 1 gene (2 phenotypic classes) -->
+      <text x="110" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#14532d">1 gene (2 alleles)</text>
+      <text x="110" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">2 phenotypic classes</text>
+      <rect x="50" y="50" width="50" height="80" rx="4" fill="#15803d" opacity="0.8"/>
+      <rect x="120" y="90" width="50" height="40" rx="4" fill="#15803d" opacity="0.4"/>
+      <text x="75" y="145" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#4a4640">aa</text>
+      <text x="145" y="145" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#4a4640">Aa/AA</text>
+
+      <!-- 2 genes (3 classes) -->
+      <text x="290" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#1d4ed8">2 genes</text>
+      <text x="290" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">5 phenotypic classes</text>
+      <rect x="224" y="122" width="28" height="16" rx="3" fill="#1d4ed8" opacity="0.3"/>
+      <rect x="255" y="98" width="28" height="40" rx="3" fill="#1d4ed8" opacity="0.5"/>
+      <rect x="286" y="56" width="28" height="82" rx="3" fill="#1d4ed8" opacity="0.8"/>
+      <rect x="317" y="98" width="28" height="40" rx="3" fill="#1d4ed8" opacity="0.5"/>
+      <rect x="348" y="122" width="28" height="16" rx="3" fill="#1d4ed8" opacity="0.3"/>
+      <text x="238" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#4a4640">0</text>
+      <text x="269" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#4a4640">1</text>
+      <text x="300" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#4a4640">2</text>
+      <text x="331" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#4a4640">3</text>
+      <text x="362" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#4a4640">4</text>
+      <text x="293" y="166" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#4a4640">additive alleles</text>
+
+      <!-- Many genes (smooth bell curve) -->
+      <text x="565" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#6d28d9">Many genes</text>
+      <text x="565" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">Continuous variation</text>
+      <path d="M 490,142 Q 510,142 520,138 Q 530,132 540,120 Q 550,106 560,88 Q 570,68 580,55 Q 590,42 600,38 Q 610,35 620,40 Q 630,48 635,60 Q 640,76 640,142 Z" fill="#6d28d9" opacity="0.3"/>
+      <path d="M 490,142 Q 510,142 520,138 Q 530,132 540,120 Q 550,106 560,88 Q 570,68 580,55 Q 590,42 600,38 Q 610,35 620,40 Q 630,48 635,60 Q 640,76 640,142" fill="none" stroke="#6d28d9" stroke-width="2"/>
+      <text x="565" y="165" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">Normal distribution</text>
+      <text x="565" y="179" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">(bell curve)</text>
+
+      <!-- Arrow labels -->
+      <line x1="170" y1="95" x2="220" y2="95" stroke="#8a8478" stroke-width="1.5" marker-end="url(#arr2)"/>
+      <text x="195" y="88" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">add</text>
+      <line x1="390" y1="95" x2="482" y2="95" stroke="#8a8478" stroke-width="1.5" marker-end="url(#arr2)"/>
+      <text x="436" y="88" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">more loci</text>
+
+      <!-- Bottom explanation -->
+      <text x="340" y="208" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#4a4640">As more gene loci contribute, the number of phenotypic classes increases until they merge into a smooth continuous curve</text>
+      <text x="340" y="226" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#8a8478">Height: 400+ contributing loci · Skin colour: at least 6 major loci + many minor · Intelligence: 1000+ loci</text>
+      <text x="340" y="246" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#6d28d9">The additive model: each dominant allele at each locus adds a small, roughly equal increment to the phenotype</text>
+    </svg>
+  </div>
+
+  <div class="call pv">
+    <span class="call-lbl">Key characteristics of polygenic traits</span>
+    <strong>1. Continuous variation:</strong> The trait forms a normal (bell-shaped) distribution in the population — not discrete categories.<br>
+    <strong>2. Additive alleles:</strong> Each dominant allele at each polygenic locus adds a small increment to the trait. The more dominant alleles, the more extreme the phenotype.<br>
+    <strong>3. Regression to the mean:</strong> Extreme parents tend to have less extreme offspring. Tall parents' children are usually shorter than their parents; short parents' children are usually taller. This is because it is unlikely that any one child will inherit ALL the "tall" or ALL the "short" alleles from both parents.<br>
+    <strong>4. Broad sense heritability (H²):</strong> Measured by twin studies. Skin colour H² ≈ 0.97 (very high genetic component). Height H² ≈ 0.8 in Western populations.<br>
+    <strong>5. Environment modifies expression:</strong> The same "tall genotype" will express less if childhood nutrition is poor.
+  </div>
+</section>
+
+<section id="skin-colour" style="scroll-margin-top:20px">
+  <h3 class="sub">Skin colour — the model polygenic trait in anthropology</h3>
+
+  <!-- SKIN COLOUR SPECTRUM -->
+  <div class="viz-wrap">
+    <div class="viz-title">Skin colour — polygenic inheritance across human populations</div>
+    <div class="skin-spectrum">
+      <div class="skin-band" style="background:#f5d5b4;color:#78350f">Type I<br>(lightest)</div>
+      <div class="skin-band" style="background:#e8c09a;color:#78350f">Type II</div>
+      <div class="skin-band" style="background:#c8956c;color:#4a1b0c">Type III</div>
+      <div class="skin-band" style="background:#a0623a;color:#fff">Type IV</div>
+      <div class="skin-band" style="background:#7d4520;color:#fff">Type V</div>
+      <div class="skin-band" style="background:#4a2010;color:#fde68a">Type VI<br>(darkest)</div>
+    </div>
+    <svg width="100%" viewBox="0 0 680 200" style="display:block;margin-top:8px">
+      <defs><marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Genetics box -->
+      <rect x="10" y="10" width="300" height="180" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="160" y="32" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#3C3489">Genetic basis of skin colour</text>
+      <text x="25" y="52" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">At least 6 major gene loci (OCA2, MC1R,</text>
+      <text x="25" y="66" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">SLC45A2, SLC24A5, TYRP1, TYR)</text>
+      <text x="25" y="82" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">GWAS: 100+ loci with smaller effects</text>
+      <text x="25" y="100" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#6d28d9">SLC24A5 gene:</text>
+      <text x="25" y="114" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Major contributor to light skin in</text>
+      <text x="25" y="128" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Europeans and South Asians.</text>
+      <text x="25" y="148" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#6d28d9">MC1R gene:</text>
+      <text x="25" y="162" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Determines eumelanin vs phaeomelanin</text>
+      <text x="25" y="176" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">ratio → red hair/fair skin variants</text>
+
+      <!-- Evolution box -->
+      <rect x="370" y="10" width="300" height="180" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="520" y="32" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#14532d">Evolutionary significance</text>
+      <text x="385" y="52" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Dark skin: in high-UV equatorial regions</text>
+      <text x="385" y="66" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">→ protects against UV-induced folate</text>
+      <text x="385" y="80" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">degradation (crucial for foetal health)</text>
+      <text x="385" y="98" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Light skin: in low-UV northern latitudes</text>
+      <text x="385" y="112" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">→ allows more UV through to synthesise</text>
+      <text x="385" y="126" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Vitamin D (prevents rickets, osteoporosis)</text>
+      <text x="385" y="148" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#15803d">Clinal variation:</text>
+      <text x="385" y="162" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Skin colour gradients correlate with</text>
+      <text x="385" y="176" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">latitude — NOT racial categories</text>
+
+      <!-- Connecting arrow -->
+      <line x1="312" y1="100" x2="366" y2="100" stroke="#8a8478" stroke-width="1.5" marker-end="url(#arr3)"/>
+      <text x="340" y="93" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">shapes</text>
+    </svg>
+  </div>
+
+  <div class="call gv">
+    <span class="call-lbl">Skin colour and the race concept — the anthropological significance</span>
+    Skin colour is the most visible human trait — and historically the most misused for racial classification. Polygenic genetics reveals why race-based classification fails:<br><br>
+    (1) Skin colour is determined by the frequency of "darkening" alleles at 6+ loci — it is a continuous gradient, not discrete categories.<br>
+    (2) Two individuals from different "races" can have the same skin colour through completely different allele combinations at different loci.<br>
+    (3) Skin colour correlates with UV radiation latitude — not with other genetic traits. "Race" implies that many traits covary consistently, but they do not: skin colour, blood groups, disease risk genes, and other traits have completely different geographic distributions.<br>
+    (4) Lewontin (1972): 85% of human genetic variation is within populations, only 15% between them. Skin colour is one of the few traits that shows high between-population variation — most do not.
+  </div>
+</section>
+
+<section id="height" style="scroll-margin-top:20px">
+  <h3 class="sub">Height and intelligence — key polygenic traits</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Height — the best-studied polygenic trait in humans</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Genetic basis:</strong> GWAS studies have identified 700+ loci contributing to height variation. Each locus contributes on average 0.3–0.4 cm. The cumulative effect of all identified loci explains ~40–50% of the total genetic variance (polygenic score research ongoing).<br><br>
+        <strong>Heritability:</strong> H² ≈ 0.80 in Western populations (twin studies). Meaning 80% of the variation in height within a population is due to genetic differences between individuals.<br><br>
+        <strong>Environmental component (20%):</strong> Nutrition (especially protein, calcium, Vitamin D during childhood), general health (chronic illness stunts growth), sleep (growth hormone released during sleep), psychosocial stress. The secular trend in height increase (~10 cm per century in many countries) is entirely environmental — genes haven't changed; nutrition and healthcare have improved.<br><br>
+        <strong>Regression to the mean example:</strong> Average height of two parents = 175 cm. Child's expected height = 0.8 × 175 + 0.2 × population mean (≈165) = 173 cm. This illustrates how extreme parents' children regress toward the population average.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--p)"></span><span class="acn">Intelligence (IQ) — the most contested polygenic trait</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Genetic basis:</strong> Extremely highly polygenic. GWAS studies require samples of 300,000+ to find significant associations. Each significant SNP explains &lt;0.1% of variance. The most recent large GWAS (2022) identified 1,000+ significant loci — each with tiny effects.<br><br>
+        <strong>Heritability:</strong> H² estimates range from 0.4–0.8 depending on the population, method, and age studied. Twin studies consistently show higher concordance in MZ than DZ. Crucially: heritability estimates are population-specific and environment-specific — H² of 0.8 in an affluent, homogeneous environment does NOT mean IQ is "80% genetic" in all contexts.<br><br>
+        <strong>Environmental factors are massive:</strong> Iodine deficiency (reduces IQ by 13 points), lead exposure (reduces IQ by 4–10 points), childhood poverty, stress, educational quality, nutrition — all profoundly affect cognitive development. The Flynn Effect (average IQ rising 3 points per decade in 20th century) is entirely environmental.<br><br>
+        <strong>Anthropological warning:</strong> IQ differences between populations (used historically to justify racial hierarchies) are NOT genetic. They reflect environmental differences (education, nutrition, socioeconomic factors). Lewontin: even if IQ is heritable within a population, this tells us nothing about the causes of differences BETWEEN populations. Classic example: plants grown in rich vs poor soil — within each soil type, height is heritable; but the between-group difference is entirely due to soil quality, not genetics.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ══════════════════
+     SECTION 6: SEX-INFLUENCED
+═══════════════════ -->
+<section id="sex-influenced" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--tbg),#99f6e4);color:#085041">⑥</div>
+    <div style="flex:1">
+      <h2 class="stitle">Sex-influenced &amp; Sex-limited Traits</h2>
+      <p class="ssub">Autosomal genes whose expression is modified by the sex of the individual</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">Some autosomal (non-sex-chromosome) traits are expressed differently in males and females — not because the gene is on the X or Y chromosome, but because sex hormones and other sex-related physiological factors influence the expression of the alleles.</p>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Type</th><th>Definition</th><th>Classic human example</th><th>Genetic note</th></tr>
+      <tr>
+        <td><strong>Sex-influenced</strong></td>
+        <td>Autosomal genes expressed differently in males and females. The same genotype shows different phenotypes in the two sexes. Dominance relations may be reversed between sexes.</td>
+        <td><strong>Male pattern baldness (androgenic alopecia):</strong> Gene on autosome. In males: one copy of "bald" allele (Bb) = bald. In females: two copies needed (BB) = bald. Androgens (testosterone, DHT) cause the allele to be expressed even in heterozygous males but not heterozygous females.</td>
+        <td>Genotype BB = bald in both sexes. Genotype Bb = bald in males, not in females. Genotype bb = not bald in either sex. Allele is "dominant" in males but "recessive" in females.</td>
+      </tr>
+      <tr>
+        <td><strong>Sex-limited</strong></td>
+        <td>Autosomal genes expressed in only one sex (not the other), even though both sexes carry the gene.</td>
+        <td><strong>Milk yield in cattle:</strong> Genes for milk production are present in both bulls and cows, but only expressed in cows (because milk production requires oestrogen + prolactin). A bull can carry and transmit high milk-yield alleles to his daughters even though he doesn't produce milk.</td>
+        <td>Males carry the gene but cannot express it. Selection on the trait can only be observed in females. Applied in dairy breeding: selecting bulls for milk yield of their daughters.</td>
+      </tr>
+      <tr>
+        <td><strong>Congenital pyloric stenosis</strong></td>
+        <td>Multifactorial threshold trait with strong sex influence — 5× more common in males</td>
+        <td>The threshold for expression is lower in males than females. If a FEMALE has pyloric stenosis, she has crossed a higher threshold → her liability is very high → recurrence risk for her relatives is higher than if a male had it.</td>
+        <td>Carter effect: risk to relatives of female probands &gt; risk to relatives of male probands. Demonstrates sex-specific threshold in multifactorial traits.</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="call tv">
+    <span class="call-lbl">Memory hook: sex-influenced vs sex-limited</span>
+    <strong>Sex-INFLUENCED:</strong> Gene expressed in BOTH sexes, but differently. Like a radio that plays in two rooms but sounds louder in one. Pattern baldness — both BB males and BB females go bald, but even Bb males go bald (androgens amplify the effect in males).<br>
+    <strong>Sex-LIMITED:</strong> Gene expressed in ONLY ONE sex. Like a radio that only works in one room. Milk yield genes — present in bulls, expressed only in cows.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- PYQs -->
+<section id="pyqs" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">Q</div>
+    <div style="flex:1"><h2 class="stitle">All PYQs — Topic 9.2</h2><p class="ssub">2011–2024 — all with full answer frameworks</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="pyq open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span style="font-size:14px">📋</span>
+      <span class="pyq-hdr-t">PYQs — Mendelian Genetics in Man</span>
+      <span class="pyq-hdr-c">7 questions · 2011–2024</span>
+      <span class="pyq-hdr-a">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <div class="pyq-card open">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y24">2024</span><span class="marks">10M</span>
+          <div class="pyq-q">Lethal and sub-lethal genes.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Define lethal allele → sub-lethal allele → classification (dominant lethal, recessive lethal, conditional lethal, sub-lethal) → 3 human examples with Punnett square for at least one → evolutionary consequence (why lethal alleles persist in populations). 10M = crisp, with specific examples and one diagram.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Definitions</div><div class="psd">Lethal allele: causes death before reproductive maturity when present in sufficient quantity (fitness = 0). Sub-lethal allele: significantly reduces but does not eliminate fitness (0 &lt; fitness &lt; 1). Conditional lethal: lethal only in specific environmental conditions.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Human examples — one with Punnett square</div><div class="psd"><strong>Achondroplasia (dominant with lethal homozygote):</strong> FGFR3 gene. Aa = achondroplastic dwarf (normal lifespan). AA = lethal (stillborn with severe skeletal dysplasia). aa = normal. Cross Aa × Aa: expected 3:1 Mendelian ratio but observed 2:1 (Aa:aa) because AA class is stillborn. This deviation from 3:1 is diagnostic of homozygous lethality.<br><br><strong>Tay-Sachs (recessive lethal):</strong> HEXA gene. aa = progressive neurodegeneration, death by age 4. Aa = carrier, normal. Cross Aa × Aa gives 25% aa (lethal). High carrier frequency in Ashkenazi Jewish population (founder effect).<br><br><strong>G6PD deficiency (conditional lethal):</strong> X-linked. Hemizygous males are normal until exposed to primaquine or fava beans → haemolytic crisis. Environmental trigger converts sub-lethal to near-lethal.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Why lethal alleles persist in populations</div><div class="psd">(a) Post-reproductive onset (Huntington's — selection pressure minimal). (b) Recurrent mutation (achondroplasia — 80% de novo mutations replenish the allele). (c) Heterozygote advantage (Tay-Sachs — Aa may have immune advantage; sickle-cell — HbAS protects against malaria). (d) Genetic drift in small populations (founder effect).</div><div class="pse">"Lethal alleles teach us that Mendelian ratios observed in pedigrees can deviate from expected — and the deviation itself is diagnostic."</div></div></div>
+          <div class="kws"><span class="kw">Fitness = 0</span><span class="kw">Achondroplasia</span><span class="kw">2:1 ratio</span><span class="kw">FGFR3</span><span class="kw">Tay-Sachs</span><span class="kw">Conditional lethal</span><span class="kw">G6PD</span></div>
+          <span class="stip">✓ Draw Punnett for Aa × Aa achondroplasia showing 2:1 (not 3:1) = strongest exam evidence of mastery</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y24">2024</span><span class="marks">15M</span>
+          <div class="pyq-q">What is a multifactorial trait? Illustrate your answer with suitable human examples.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Definition → 5 key features → threshold model (with diagram of liability curves) → at least 4 specific human examples with genetic AND environmental components for each. Use the word "polygenic" and "environmental" throughout — the examiner is looking for the integration of both.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Definition</div><div class="psd">A multifactorial trait is one determined by the combined effect of multiple genes (polygenic basis) AND environmental factors. Neither genes alone nor environment alone is sufficient — their interaction determines the phenotype.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">5 defining features</div><div class="psd">(1) Polygenic: many loci, each small additive effect. (2) Environmental influence: environment modifies genetic expression. (3) Continuous variation (in quantitative traits) OR threshold model (in disease traits). (4) Familial aggregation without Mendelian ratios. (5) Risk increases with number of affected relatives — proportional to shared genetic load.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Threshold model</div><div class="psd">For disease traits (cleft lip, diabetes, schizophrenia): underlying liability is continuous and normally distributed. A threshold exists — above it, disease manifests. Relatives of affected individuals have a shifted (higher) liability distribution → more of them cross the threshold. Draw the two bell curves (general population vs relatives) with threshold line.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Human examples (4 minimum)</div><div class="psd"><strong>Height:</strong> 700+ GWAS loci; H²=0.8; nutrition/disease modify expression. <strong>Skin colour:</strong> 6+ major loci; latitude shapes evolution via UV selection. <strong>Type 2 diabetes:</strong> TCF7L2, PPARG + 400 loci; obesity, diet are environmental triggers; India has 77 million diabetics — genetic susceptibility + dietary transition. <strong>Cleft lip/palate:</strong> IRF6 gene among others; folic acid deficiency, maternal smoking as environmental factors. <strong>Schizophrenia:</strong> MZ concordance 48% (not 100% → environment crucial); cannabis, urban environment, birth complications as triggers.</div><div class="pse">India angle: Type 2 diabetes, neural tube defects, and congenital heart disease are particularly important multifactorial conditions in the Indian context — connect to public health policy.</div></div></div>
+          <div class="kws"><span class="kw">Polygenic + environment</span><span class="kw">Threshold model</span><span class="kw">Liability distribution</span><span class="kw">TCF7L2 diabetes</span><span class="kw">Familial aggregation</span><span class="kw">Flynn effect</span><span class="kw">Carter effect</span></div>
+          <span class="stip">✓ Draw threshold model liability curves = +3 marks · India diabetes context = +2 marks</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y23">2023</span><span class="marks">10M</span>
+          <div class="pyq-q">Polygenic inheritance.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>10M short note = definition → characteristics → genetic mechanism (additive alleles) → continuous variation → bell curve diagram → 3 human examples. 150–200 words. The diagram of transition from 1 gene → 2 genes → many genes producing bell curve is a strong visual addition.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Definition</div><div class="psd">Polygenic (quantitative) inheritance: traits controlled by multiple gene loci, each contributing a small, additive effect to the phenotype. Traits show continuous variation — a smooth, normal (bell-curve) distribution in the population rather than discrete Mendelian classes.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Genetic mechanism</div><div class="psd">Additive model: each dominant allele at each locus contributes a fixed increment to the trait. Person with many dominant alleles across all loci has extreme phenotype. Person with many recessive alleles has opposite extreme. Most people have intermediate combinations → bell curve distribution.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Key characteristics</div><div class="psd">(1) Continuous variation (bell curve). (2) Regression to the mean in offspring of extreme parents. (3) High broad-sense heritability (H²) measurable by twin studies. (4) Environment modifies expression within the genetic range of reaction.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Human examples</div><div class="psd">Skin colour (6+ major loci, SLC24A5, MC1R prominent; H²≈0.97). Height (700+ GWAS loci; H²≈0.80; secular trend of increasing height = environmental component). Intelligence/IQ (1000+ loci; Flynn Effect shows massive environmental influence — IQ rose 30 points globally in 20th century without genetic change).</div></div></div>
+          <div class="kws"><span class="kw">Additive alleles</span><span class="kw">Continuous variation</span><span class="kw">Normal distribution</span><span class="kw">Regression to mean</span><span class="kw">SLC24A5</span><span class="kw">Flynn Effect</span><span class="kw">Broad-sense H²</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y18">2018</span><span class="marks">10M</span>
+          <div class="pyq-q">Categorise genes that influence human survival.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>A classification framework for how genes affect survival — the lethal/sub-lethal/neutral/beneficial spectrum. Present as a taxonomy with definitions + 1 example each. The table format works perfectly here.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">The fitness spectrum framework</div><div class="psd">Genes influence survival by affecting individual fitness — the ability to survive and reproduce. Fitness ranges from 0 (lethal — never reproduces) to &gt;1 (positive selection — reproduces more than average). Classification based on magnitude and direction of fitness effect.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Full classification with examples</div><div class="psd"><strong>Dominant lethal:</strong> Fitness = 0. Huntington's (sub-lethal actually — late onset). True dominant lethal = HH achondroplasia (stillborn). <br><strong>Recessive lethal:</strong> Fitness = 0 for aa. Tay-Sachs (aa dies in childhood), most chromosomal deletions. <br><strong>Conditional lethal:</strong> Normal fitness until environmental trigger. G6PD + primaquine; PKU + dietary phenylalanine. <br><strong>Sub-lethal (deleterious):</strong> 0 &lt; fitness &lt; 1. Sickle-cell (HbSS), cystic fibrosis, haemophilia — reduced but not zero fitness. <br><strong>Neutral:</strong> Fitness ≈ 1. Most SNPs — no detectable fitness effect. Silent mutations. <br><strong>Beneficial:</strong> Fitness &gt; 1. Lactase persistence in dairy farmers; EPAS1 altitude adaptation in Tibetans; CCR5-Δ32 HIV resistance. <br><strong>Heterozygote advantage:</strong> Aa &gt; AA and aa. HbAS vs malaria; CFTR vs cholera. Results in balanced polymorphism.</div></div></div>
+          <div class="kws"><span class="kw">Fitness = 0</span><span class="kw">Lethal · sub-lethal · neutral · beneficial</span><span class="kw">Balanced polymorphism</span><span class="kw">Conditional lethal</span><span class="kw">Heterozygote advantage</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y16">2016</span><span class="marks">15M</span>
+          <div class="pyq-q">Critically discuss the Mendelian principles and their application to human populations.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Three laws + molecular basis + application to humans + CRITICAL part: limitations (why humans are harder than peas) + extensions beyond Mendel (linkage, epistasis, incomplete dominance, polygenic, sex-linked). "Critically" means you must present both the validity AND the limitations.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">The three laws — briefly stated with human examples</div><div class="psd">Segregation (Law 1): sickle-cell carrier produces HbA and HbS gametes. Independent assortment (Law 2): ABO gene (chr 9) and Rh gene (chr 1) assort independently. Dominance (Law 3): Huntington's allele dominant over normal allele.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Molecular basis (the chromosome theory)</div><div class="psd">Sutton & Boveri (1902): chromosomes carry genes; meiosis provides the physical mechanism for segregation and independent assortment. Morgan (1910): discovered linked genes — violation of Law 2 for genes on the same chromosome.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Why application to humans is challenging (the critical part)</div><div class="psd">(1) Cannot conduct controlled crosses. (2) Small family sizes — ratios not observable directly. (3) Long generation time. (4) Many human traits are polygenic, not Mendelian. (5) Incomplete penetrance and variable expressivity. Solution: pedigree analysis across multiple generations.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Extensions and qualifications — beyond simple Mendel</div><div class="psd">Codominance (ABO blood groups), incomplete dominance (some skin colour variants), multiple alleles (HLA — 13,000+ alleles), epistasis (Bombay blood group), sex-linked inheritance (haemophilia, colour blindness), genomic imprinting (Prader-Willi vs Angelman), anticipation (Huntington's — CAG repeat expansion), polygenic traits (skin colour, height) — all DEVIATE from or EXTEND simple Mendelian principles.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Conclusion — validity of Mendel in humans</div><div class="psd">Despite these extensions, Mendel's principles remain valid for single-gene disorders in humans — verified by pedigree analysis in thousands of families. The principles are not wrong, merely incomplete for complex traits. Mendelism is the foundation upon which population genetics, molecular genetics, and genomics have been built.</div></div></div>
+          <div class="kws"><span class="kw">Segregation · Assortment · Dominance</span><span class="kw">Sutton Boveri 1902</span><span class="kw">Morgan linkage</span><span class="kw">Epistasis</span><span class="kw">Incomplete penetrance</span><span class="kw">Genomic imprinting</span><span class="kw">Anticipation</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y12">2012</span><span class="marks">20M</span>
+          <div class="pyq-q">What are lethal and sub-lethal genes? Explain.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">Note</span>20M version of the 2024 10M question — same content but needs more depth and more examples. Include: full classification table, Punnett squares for at least 2 crosses, evolutionary maintenance discussion, and the anthropological significance (why some populations have high frequencies of "lethal" alleles).</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Full definitions + classification</div><div class="psd">Same as 2024 answer but expand each category with full Punnett analysis. Include conditional lethal (G6PD), dominant lethal (HD — post-reproductive), recessive lethal (Tay-Sachs), sub-lethal (SCA, CF).</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Achondroplasia — Punnett square showing 2:1</div><div class="psd">Cross Aa × Aa: expected 1AA:2Aa:1aa but AA is lethal → observed 2Aa:1aa = 2:1 ratio. This is diagnostic of dominant lethal homozygosity. The "missing" 1 in 4 are stillbirths.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Evolutionary maintenance — why lethal alleles persist</div><div class="psd">Five mechanisms: (1) Post-reproductive onset (HD — selection acts after reproduction). (2) Recurrent mutation (spontaneous mutation rate replenishes lethal alleles). (3) Heterozygote advantage (sickle-cell, possibly cystic fibrosis). (4) Genetic drift — founder effect (Tay-Sachs in Ashkenazi Jews, Ellis-van Creveld in Amish). (5) Balanced selection (lethal in aa but neutral in Aa).</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Anthropological significance</div><div class="psd">Population-specific frequencies of "lethal" alleles reveal evolutionary history: high Tay-Sachs frequency in Ashkenazi Jews → founder effect + possible heterozygote advantage in historical disease environment; high sickle-cell in tribal India → malarial selection; high G6PD deficiency in Mediterranean + South Asia → malarial selection. Lethal alleles are windows into the evolutionary and demographic history of human populations.</div></div></div>
+          <div class="kws"><span class="kw">2:1 ratio diagnostic</span><span class="kw">Post-reproductive onset</span><span class="kw">Founder effect</span><span class="kw">Balanced selection</span><span class="kw">Recurrent mutation</span></div>
+          <span class="stip">✓ 20M: 2 Punnett squares + evolutionary mechanisms + anthropological significance = full marks</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y11">2011</span><span class="marks">30M</span>
+          <div class="pyq-q">Discuss monogenic and polygenic inheritance in man, citing suitable examples.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">Note for 30M answers</span>30M (old pattern) = comprehensive treatment. Both halves need equal length. Monogenic: all four modes (AD, AR, X-linked D, X-linked R) with Punnett square + example each. Polygenic: definition, additive model, bell curve diagram, skin colour molecular genetics, height secular trend, IQ Flynn Effect. Contrast table at end comparing the two.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Monogenic inheritance — all 4 modes</div><div class="psd">AD: Huntington's — every Hh affected, 50% risk in offspring of Hh × hh. AR: Sickle-cell — 25% affected in Aa × Aa cross, high in malaria-endemic populations of India. X-linked recessive: Haemophilia A (F8 gene), colour blindness — mostly affects males; carrier females (X<sup>H</sup>X<sup>h</sup>) pass to 50% of sons. X-linked dominant: Vitamin D-resistant rickets — affected father passes to all daughters, no sons.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Polygenic inheritance — full treatment</div><div class="psd">Multiple loci, additive effects, continuous variation, bell curve. Skin colour: 6+ major loci (SLC24A5, MC1R, OCA2, TYR), H²=0.97, latitude-correlated clines, evolutionary adaptation to UV radiation. Height: 700+ loci, H²=0.80, secular trend demonstrates environmental component (nutrition). Intelligence: 1000+ loci, H²=0.5–0.8, Flynn Effect (30-point rise in 20th century) proves massive environmental influence. Regression to mean: extreme parents → less extreme offspring (statistical regression).</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Comparison table</div><div class="psd">Monogenic: discrete phenotypic classes, Mendelian ratios, pedigree shows clear pattern, single gene identified, recurrence risk calculable. Polygenic: continuous bell curve distribution, no Mendelian ratios, pedigree shows familial aggregation only, many genes contributing small effects, recurrence risk empirical.</div></div></div>
+          <div class="kws"><span class="kw">All 4 Mendelian modes</span><span class="kw">Additive model</span><span class="kw">SLC24A5</span><span class="kw">Secular trend</span><span class="kw">Flynn Effect</span><span class="kw">Regression to mean</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- QUIZ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--gbg);color:var(--g)">✓</div>
+    <div style="flex:1"><h2 class="stitle">Quiz — 10 questions · Topic 9.2</h2></div>
+    <div class="sline"></div>
+  </div>
+  <div class="qwrap">
+    <div id="qa">
+      <div class="prog"><div class="prog-f" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--tx3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="qq" id="qt"></div>
+      <div class="qopts" id="qo"></div>
+      <div class="qfb" id="qf"></div>
+      <button class="qnxt" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div style="text-align:center;padding:24px">
+        <div class="qsbig" id="qfin"></div>
+        <div style="font-size:15px;color:var(--tx2);margin-top:6px" id="qpct"></div>
+        <div style="font-size:13px;color:var(--tx3);margin-top:4px" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="qnxt show" onclick="rst()">Retake</button>
+        <a href="p1-9-1-hub.html" class="btn ghost">← Topic 9.1</a>
+        <a href="dashboard.html" class="btn ghost">Dashboard</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-9-1-hub.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous Chapter</span>
+        <span class="chapter-nav-title">Human Genetics Methods</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-9-3-partA-polymorphism.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next Chapter</span>
+        <span class="chapter-nav-title">Polymorphism & Hardy-Weinberg</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSb(){document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')}
+function toggleTree(id){const c=document.getElementById(id);c.classList.toggle('open');c.previousElementSibling.classList.toggle('open')}
+function acc(h){h.parentElement.classList.toggle('open')}
+function togglePyq(h){h.parentElement.classList.toggle('open')}
+function togglePyqCard(h){h.parentElement.classList.toggle('open')}
+
+function showPunInfo(id,genotype,info){
+  const el=document.getElementById('pun-'+id+'-info');
+  if(el){el.style.display='block';el.textContent=genotype+': '+info}
+}
+
+function showLethal(id,btn){
+  document.querySelectorAll('.lethal-panel').forEach(p=>p.classList.remove('show'));
+  document.getElementById('lp-'+id).classList.add('show');
+  document.querySelectorAll('.ltab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch,.tr a').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+
+const QS=[
+  {q:"In an Aa × Aa cross for achondroplasia (where AA is lethal/stillborn), what phenotypic ratio do you observe in liveborn offspring — and what does this tell you?",o:["3:1 (achondroplastic : normal)","2:1 (achondroplastic : normal) — the missing 1/4 (AA) are stillborn, revealing homozygous lethality","1:1 (achondroplastic : normal)","1:2:1 (AA:Aa:aa)"],a:1,e:"The key insight: the deviation from the expected Mendelian 3:1 ratio to an observed 2:1 ratio reveals that one genotypic class (AA, the homozygous dominant) is lethal before birth. Cross: Aa × Aa → 1 AA (lethal, stillborn) : 2 Aa (achondroplastic, survives) : 1 aa (normal). Liveborns = 2:1. This 2:1 ratio is diagnostic of homozygous dominant lethality."},
+  {q:"Huntington's disease is an autosomal dominant condition. Why does natural selection fail to eliminate the HD allele from the population?",o:["Because the allele is recessive and hidden in carriers","Because HD onset (35-50 years) occurs AFTER most affected individuals have already reproduced — selection acts post-reproductively and cannot efficiently remove the allele","Because HD provides heterozygote advantage","Because HD is caused by an X-linked gene"],a:1,e:"This is the key evolutionary explanation for HD persistence. Natural selection is most effective against alleles that reduce fitness before or during reproduction. HD typically manifests at 35–50 years — AFTER most carriers have had children. Their children have already received the allele. Selection pressure on the HD allele is therefore very weak, allowing it to persist despite being ultimately lethal."},
+  {q:"What is the critical distinction between a multifactorial trait and a purely polygenic trait?",o:["There is no distinction — multifactorial and polygenic mean the same thing","A multifactorial trait is influenced by BOTH multiple genes AND environmental factors. A purely polygenic trait is influenced by multiple genes only. All multifactorial traits are polygenic, but not all polygenic traits are multifactorial.","Multifactorial traits show Mendelian ratios; polygenic traits do not","Polygenic traits are inherited; multifactorial traits are not genetic"],a:1,e:"The key distinction: polygenic = many genes contributing. Multifactorial = many genes + environmental factors. Example: skin colour is primarily polygenic (H²=0.97, very little environmental component). Schizophrenia is multifactorial (H²=0.8 but environmental factors — cannabis, urban upbringing, birth complications — are crucial). In practice most complex human traits are multifactorial (genes + environment)."},
+  {q:"The threshold model explains multifactorial diseases. Cleft lip is 3× more common in males than females. If a FEMALE has cleft lip (rare sex), what does this tell us about her family's recurrence risk?",o:["Lower risk than average — females are protected","Higher risk — a female with cleft lip must have crossed a higher threshold, meaning her genetic liability is very high, so her relatives also have higher-than-average genetic loads (Carter effect)","Same risk as if a male had cleft lip","No risk — it's a random event"],a:1,e:"Carter effect: when the less commonly affected sex (female for cleft lip) is the proband, the family's recurrence risk is HIGHER than when the more commonly affected sex (male) is the proband. Reason: since females usually have lower liability (need more genetic load to cross the threshold), a female who does develop the condition must have exceptionally high genetic liability — which is shared with her relatives, raising their risk above average."},
+  {q:"Polygenic inheritance produces a normal (bell-curve) distribution in the population. Why does regression to the mean occur in offspring of extreme parents?",o:["Offspring are always average because parents cancel each other out","Because it is statistically unlikely that any one child will inherit ALL the 'extreme' alleles from both parents across multiple loci — most children will have intermediate combinations, pulling them toward the population mean","Because environment reverses genetic effects","Because polygenic traits are not truly inherited"],a:1,e:"Regression to the mean (Galton, 1877): Consider height — very tall parents (e.g., both in top 1%) likely carry many 'tall' alleles at many loci. Their child randomly inherits 50% of each parent's alleles. It is highly unlikely the child inherits ALL the 'tall' alleles from both parents — more probable to get a mix, landing closer to average. The more extreme the parents, the stronger the regression. This is a mathematical consequence of polygenic inheritance, not a biological 'dampening.'"},
+  {q:"Blood group AB (genotype I^A I^B) demonstrates codominance. How does codominance differ from incomplete dominance?",o:["They are the same phenomenon","Codominance: BOTH alleles are simultaneously and fully expressed (both A and B antigens present on RBC). Incomplete dominance: heterozygote shows an INTERMEDIATE phenotype — neither allele's product is fully expressed (a blend)","Codominance only occurs in blood groups","Incomplete dominance means one allele is recessive"],a:1,e:"Codominance (ABO AB group): the heterozygote expresses BOTH parental phenotypes simultaneously — both A and B antigens are on the red blood cell surface. Neither allele is 'dominant' over the other. Incomplete dominance: the heterozygote shows an intermediate phenotype (e.g., crossing a red and white flower gives pink). The key test: can you still 'see' both parental types in the heterozygote (codominance) or only an intermediate blend (incomplete dominance)?"},
+  {q:"The SLC24A5 gene is frequently cited in discussions of human skin colour genetics. What does it do, and why is it anthropologically significant?",o:["It controls hair texture, not skin colour","It encodes a solute carrier involved in melanin transfer into melanosomes. One variant dramatically reduces melanin production — responsible for a large part of the skin lightening in European and South Asian populations. It evolved under positive selection after populations moved to high-latitude, low-UV environments.","It controls UV sensitivity, not actual melanin production","It is only expressed in hair follicles"],a:1,e:"SLC24A5 encodes a cation exchanger that affects melanin synthesis and transfer. The A111T variant (common in Europeans and South Asians) significantly reduces melanin production. GWAS studies show this is one of the largest-effect loci for skin colour. It was under strong positive selection in populations moving to northern latitudes (reduced UV → less melanin needed → more Vitamin D synthesis from limited UV). Anthropological significance: skin colour differences between Africans, Europeans, and South Asians are explained by specific allele frequency differences at this and 5-6 other major loci — NOT by 'race' as a genetic category."},
+  {q:"What is a conditional lethal allele? Give a human example.",o:["An allele that is lethal in all conditions","An allele that is lethal only under specific environmental conditions but has normal fitness otherwise. Example: G6PD deficiency — hemizygous males are healthy until exposed to primaquine antimalarials or fava beans, which trigger haemolytic crisis; PKU — homozygotes are healthy on a phenylalanine-free diet but develop intellectual disability on normal diet","An allele that becomes lethal only in old age","An allele that is recessive and only harmful when homozygous"],a:1,e:"Conditional lethal: the allele's fitness depends on the environment. G6PD deficiency: XqG6PD-males are completely normal until oxidative stress (primaquine, fava beans, naphthalene) triggers haemolysis. PKU: aa individuals are normal on a low-phenylalanine diet; brain damage only occurs on normal diet (phenylalanine accumulates). Conditional lethals are important because they explain why alleles that should be eliminated persist — in the absence of the triggering environment, they are neutral or even beneficial."},
+  {q:"Sex-influenced vs sex-limited inheritance — male pattern baldness (androgenic alopecia) is sex-INFLUENCED. What does this mean specifically?",o:["The gene is on the X chromosome","The baldness gene is on an autosome, but its dominance is reversed between sexes. Genotype BB = bald in both sexes. Genotype Bb = bald in males (androgens make the allele dominant), NOT bald in females. Genotype bb = not bald in either sex.","The trait only occurs in males","Male hormones cause random hair loss unrelated to genetics"],a:1,e:"Sex-influenced inheritance: the same autosomal gene shows different dominance relationships in males and females. In males: androgens (testosterone, DHT) cause the 'bald' allele to dominate → even heterozygotes (Bb) go bald. In females: without high androgen levels, one copy is not sufficient → heterozygotes are NOT bald (the 'bald' allele acts recessively). The gene is on an autosome — it is NOT X-linked. Both males and females carry and transmit it equally."},
+  {q:"The Flynn Effect (IQ rising ~3 points per decade in the 20th century globally) is cited as evidence for what about polygenic traits like intelligence?",o:["That intelligence is entirely genetic and improving due to natural selection","That environmental factors can override genetic predisposition — the 30-point IQ rise occurred over 2-3 generations (too fast for genetic change) demonstrating massive environmental influences: better nutrition, more abstract thinking in education, reduced lead exposure, better healthcare","That intelligence follows simple Mendelian inheritance","That the heritability of IQ is decreasing over time"],a:1,e:"The Flynn Effect (James Flynn, 1984): average IQ scores rose approximately 3 points per decade throughout the 20th century in developed countries — a 30-point rise over 100 years. This cannot be genetic change (evolution is too slow, and there is no reason to expect strong directional selection for IQ in modern populations). It must be environmental: better nutrition (especially iodine and iron), reduction in lead poisoning, more exposure to abstract thinking through education and media, better healthcare, lower childhood infections. It powerfully demonstrates that even highly heritable traits (H² ≈ 0.8) are profoundly modifiable by environment."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw()}
+function draw(){
+  if(qi>=QS.length){done();return}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='qopt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b)});
+  document.getElementById('qf').className='qfb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='qnxt';
+}
+function ans(i,btn){
+  document.querySelectorAll('.qopt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='qfb show ok';fb.textContent='✓ '+q.e;sc++}
+  else{btn.classList.add('wrong');document.querySelectorAll('.qopt')[q.a].classList.add('correct');fb.className='qfb show no';fb.textContent='✗ '+q.e}
+  document.getElementById('qn').className='qnxt show';
+}
+function nxt(){qi++;draw()}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% — '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review lethal alleles and polygenic basics.','Revisit threshold model and Mendel critiques.','Good — core Mendelian genetics solid.','Strong — exam-ready for 9.2.','Excellent — mastered all 9.2 concepts.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init()}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

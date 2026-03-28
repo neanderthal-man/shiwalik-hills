@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traditional Indian Social System · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Traditional Indian Social System</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Varna System, Jati & Caste Foundations</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Ashrama System & Purushartha — The Dharmic Life Course</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Karma, Dharma & Cosmic-Moral Order</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Kinship, Family & Social Organization</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Dumont's Homo Hierarchicus — Full Arguments & Critiques</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Varna System</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Purushartha</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Ashrama System</span><div class="freq-bar"><div class="freq-fill" style="width:65%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 3.1</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 2 › Traditional Indian Social System</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 2 · Unit 3.1</span>
+      <h1 class="chapter-title">Traditional Indian Social System<br><em>Varna · Ashrama · Karma · Dumont &amp; Critiques</em></h1>
+      <p class="chapter-intro">The traditional Indian social system is anchored in four interlinked frameworks: the Varna-Jati hierarchy (who you are by birth), the Ashrama life-course (what you should do at each life stage), the Purushartha goals (what you legitimately aspire to), and the Karma-Dharma cosmic-moral order (why the world is as it is). Louis Dumont's structural analysis in <em>Homo Hierarchicus</em> and its critiques form the theoretical core examined repeatedly in UPSC Mains — a 20-mark question on Dumont has appeared in multiple years.</p>
+      <div class="tag-row">
+        <span class="chip">Varna &amp; Jati</span>
+        <span class="chip">Ashrama System</span>
+        <span class="chip">Purushartha</span>
+        <span class="chip">Karma &amp; Dharma</span>
+        <span class="chip c-gold">⭐ Dumont — High PYQ</span>
+        <span class="chip c-coral">20 marks asked (2022)</span>
+        <span class="chip">Joint Family</span>
+        <span class="chip">Kinship Systems</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Start with Pillars 1–3 for conceptual grounding. Pillar 5 (Dumont) is the most exam-critical — know his arguments AND all four major critiques. The scholar rows give you citation-ready names for every point. PYQ panels have complete model answer frameworks.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Varna System, Jati &amp; Caste Foundations</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📜 Varna System — Origins and Structure</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Varna System (Purusha Sukta)</div>
+            <div class="v-def-body"><strong>Core origin:</strong> The cosmic person (Purusha) sacrificed to create the world. From this ritual sacrifice emerged the four-fold varna order, each representing a body part and social function.</div>
+          </div>
+          <div class="v-cards">
+            <div class="v-card c1"><div class="v-card-head">Brahmins</div><div class="v-card-body">From mouth. Speech, learning, priestly functions. Ritual purity (highest). Vedic study.</div></div>
+            <div class="v-card c2"><div class="v-card-head">Kshatriyas</div><div class="v-card-body">From arms. Power, warfare, rulership. Military authority. Protection.</div></div>
+            <div class="v-card c3"><div class="v-card-head">Vaishyas</div><div class="v-card-body">From thighs. Trade, agriculture, cattle-rearing. Economic production.</div></div>
+            <div class="v-card c4"><div class="v-card-head">Shudras</div><div class="v-card-body">From feet. Service to upper three varnas. Excluded from Vedic study.</div></div>
+          </div>
+          <div class="v-section">Key Features</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon"></div><div class="v-point-text"><strong>Purity-Pollution Axis:</strong> Brahmin maximally pure; Untouchable maximally impure. Regulates commensality, marriage, touch, water acceptance.</div></div>
+            <div class="v-point"><div class="v-point-icon"></div><div class="v-point-text"><strong>Hereditary Occupation:</strong> Each varna linked to specific occupations. Weakened post-Independence through education and diversification.</div></div>
+            <div class="v-point"><div class="v-point-icon"></div><div class="v-point-text"><strong>Endogamy:</strong> Marriage restricted within varna/jati. Maintains ritual boundaries generationally.</div></div>
+            <div class="v-point"><div class="v-point-icon"></div><div class="v-point-text"><strong>Dvija (Twice-Born):</strong> Upper three varnas entitled to Upanayana (sacred thread ceremony = spiritual rebirth). Excluded for Shudras and Untouchables.</div></div>
+          </div>
+          <div class="v-highlight"><strong>Textual Authority:</strong> Manu Smriti (2nd–3rd century CE) prescribes svadharma (specific duties) for each varna, with harsher penalties for lower varnas. Reflects Brahmanical PRESCRIPTION—gap between ideals and practice is enormous.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Always distinguish VARNA (ideal 4-fold Vedic category) from JATI (actual sociological reality — thousands of endogamous groups). Most questions on 'caste' want you to address both. The Purusha Sukta origin myth is worth a quick 2-sentence citation."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1b">
+        <div class="acc-head" onclick="acc(this)"><span>🔬 Jati vs Varna — The Structural Distinction</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">VARNA (Ideal)</div>
+              <div class="v-compare-body">
+                <ul>
+                  <li>4 Vedic categories (from Purusha Sukta)</li>
+                  <li>Ideological model — prescriptive framework</li>
+                  <li>Based on ritual purity-pollution axis</li>
+                  <li>Bound to cosmic/religious order</li>
+                  <li>Theoretically fixed in Hindu cosmology</li>
+                </ul>
+              </div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">JATI (Reality)</div>
+              <div class="v-compare-body">
+                <ul>
+                  <li>Thousands of endogamous birth-groups</li>
+                  <li>Actual sociological reality on ground</li>
+                  <li>Based on birth + local occupation + caste council</li>
+                  <li>Regionally variable; rank contested locally</li>
+                  <li>Can shift rank through Sanskritization</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          
+          <div class="v-section">Jati Characteristics</div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">Endogamy</div>
+              <div class="v-card-body">Marriage WITHIN jati—universal rule. Hypergamy (daughters marrying slightly higher) permitted in some North Indian systems.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">Commensality</div>
+              <div class="v-card-body">Pakka food (ghee-fried) accepted wider; kaccha (boiled) only from same/higher jati. Strict rules on who feeds whom.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">Hereditary Occupation</div>
+              <div class="v-card-body">Each jati traditionally linked to occupational niche (weaver, potter, washerman). Large jatis now have diverse occupations.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-head">Jati Panchayat</div>
+              <div class="v-card-body">Caste council enforces norms: fines, excommunication, marriage disputes. Still operative in rural areas.</div>
+            </div>
+            <div class="v-card c5">
+              <div class="v-card-head">Locally Negotiated Rank</div>
+              <div class="v-card-body">Relative rank of mid-level jatis CONTESTED and varies by region. Same jati may rank differently in adjacent districts (Srinivas's Dominant Caste insight).</div>
+            </div>
+          </div>
+          
+          <div class="v-highlight"><strong>Sanskritization (M.N. Srinivas):</strong> Lower jati can claim higher ritual status by adopting upper-caste practices (vegetarianism, Brahminic ceremonies) over 1–2 generations. This is upward MOBILITY within the system, not exit from it. Shows caste is RIGID in endogamy/purity rules but FLEXIBLE in relative ranking over time.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked 'Is caste rigid or flexible?' — answer: RIGID in rules (endogamy, purity restrictions) but FLEXIBLE in relative ranking over time (Sanskritization, dominant caste dynamics). Give both dimensions."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">LD</div>
+        <div>
+          <div class="scholar-name">Louis Dumont</div>
+          <div class="scholar-tag">Structural Anthropologist (France) — Homo Hierarchicus (1966)</div>
+          <div class="scholar-text">Argued that caste is a holistic ideology based on the pure-impure opposition. Contrasted Indian holism with Western individualism. His encompassment concept explains why Brahmin ritual supremacy coexists with Kshatriya political power. Most influential and most debated theorist of Indian caste.</div>
+          <div class="scholar-use">📝 Use for: caste ideology, purity-pollution, Indian vs. Western social organization, comparative sociology.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e3a5f">ND</div>
+        <div>
+          <div class="scholar-name">Nicholas Dirks</div>
+          <div class="scholar-tag">Historian — Columbia University — Castes of Mind (2001)</div>
+          <div class="scholar-text">Argued that caste as we know it was CONSTRUCTED and rigidified by British colonial administration — Census operations, ethnographic surveys, criminal tribe notifications, judicial codification. Pre-colonial caste was more fluid and contextual. Dumont naturalized a colonial artifact by treating it as timeless Indian essence.</div>
+          <div class="scholar-use">📝 Use for: colonial anthropology critiques, social construction of caste, critique of Dumont's ahistoricism, colonial impact on Indian society.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c3aed">MNS</div>
+        <div>
+          <div class="scholar-name">M.N. Srinivas</div>
+          <div class="scholar-tag">Sociologist-Anthropologist (India) — Dominant Caste, Sanskritization</div>
+          <div class="scholar-text">Concepts of Dominant Caste and Sanskritization showed that caste rank is not fixed. Lower castes can Sanskritize upward; economically/politically powerful castes may outrank ritually higher ones. Village fieldwork at Rampura, Karnataka. Trained at Oxford under Radcliffe-Brown — imported structural-functionalism and Indianized it.</div>
+          <div class="scholar-use">📝 Use for: caste mobility, dominant caste, village sociology, Sankritization, critique of Dumont's static hierarchy.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Ashrama System &amp; Purushartha — The Dharmic Life Course</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌱 Four Ashramas — Life Stages and Dharmic Duties</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>The <strong>Ashrama system</strong> divides the ideal human life into four stages (<em>ashramas</em>), each with distinct duties (<em>dharma</em>) appropriate to that stage. It provides a <em>dharmic life course</em> — a normative framework for aging, development, and renunciation in Indian civilization.</p>
+          <table class="compare">
+            <thead><tr><th>Ashrama</th><th>Stage</th><th>Key Duties</th><th>Approx. Age</th><th>Core Significance</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Brahmacharya</strong> (Student)</td><td>Learning</td><td>Celibacy, study under guru, obedience, discipline</td><td>8–25</td><td>Foundation stage — acquisition of knowledge and self-discipline</td></tr>
+              <tr><td><strong>Grihastha</strong> (Householder)</td><td>Family &amp; society</td><td>Marriage, family, livelihood, hospitality, rituals</td><td>25–50</td><td>MOST IMPORTANT stage — supports all other three ashramas; the fulcrum of social life</td></tr>
+              <tr><td><strong>Vanaprastha</strong> (Forest Dweller)</td><td>Withdrawal</td><td>Gradual withdrawal, passing responsibilities to children, reflection</td><td>50–75</td><td>Transition — begins detachment from worldly ties; household duties to next generation</td></tr>
+              <tr><td><strong>Sannyasa</strong> (Renunciant)</td><td>Renunciation</td><td>Complete detachment, wandering, seeking moksha, no possessions</td><td>75+</td><td>Exits caste system entirely — achieves trans-caste universalism through renunciation</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Dumont's Key Insight on Sannyasa:</strong> The renouncer (Sannyasi) is the structural anomaly of the caste system. By renouncing all worldly ties — family, property, caste identity — they EXIT the caste order and achieve a kind of trans-caste universalism. This explains why saints and renouncers (Kabir, Ramakrishna, Vivekananda) are revered across caste lines. The Sannyasi is the "individual" in Indian thought — the one who stands outside the holistic social order.</p>
+          <p><strong>Practical Reality vs. Ideal:</strong> Very few people actually progress through Vanaprastha and Sannyasa. The system is more normative than descriptive. Yet it provides psychological legitimacy for aging and death — each stage has its appropriate detachment. The Grihastha stage is considered the most essential — without householders, monks/renouncers have no one to feed them (monks depend on householder alms).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "When asked about Ashrama, always mention: (1) Grihastha as most important and basis of society, (2) Dumont's point on Sannyasa as trans-caste universalism, (3) it is a normative-ideal framework rarely fully implemented, showing the gap between dharmic prescription and lived reality."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2b">
+        <div class="acc-head" onclick="acc(this)"><span>🎯 Purushartha — The Four Legitimate Goals of Life</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>The <strong>Purushartha</strong> framework defines the four legitimate goals (<em>artha</em> = purpose/goal) that a human being (<em>purusha</em>) may legitimately pursue. It represents the complete range of valid human aspiration in the Indian worldview — material, sensual, moral, and spiritual.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0;">
+            <div class="callout blue"><strong>1. DHARMA</strong> — Righteousness/Duty<br>The regulating principle. What one ought to do according to varna, ashrama, and universal ethics. Both universal (sadharana dharma: non-harm, truthfulness) and contextual (svadharma: specific to one's position). The Bhagavad Gita's central teaching: "Perform svadharma without attachment to results."</div>
+            <div class="callout green"><strong>2. ARTHA</strong> — Wealth/Material Prosperity<br>Legitimate pursuit of economic prosperity, political power, material security. Kautilya's <em>Arthashastra</em> is devoted to Artha in statecraft. Artha is LEGITIMATE — Indian civilization is world-affirming. The householder must pursue Artha to fulfill family and social obligations.</div>
+            <div class="callout gold"><strong>3. KAMA</strong> — Desire/Sensory Pleasure<br>Legitimate pursuit of sensory pleasure, romantic love, aesthetic enjoyment. Vatsyayana's <em>Kama Sutra</em> — not pornography but a dharmic manual for the householder's erotic life. Kama is legitimate within Dharma — not asceticism but regulated pleasure.</div>
+            <div class="callout coral"><strong>4. MOKSHA</strong> — Liberation from Rebirth<br>Liberation from the cycle of rebirth (samsara). The ultimate goal — most relevant in the Sannyasa stage. The Gita offers three paths: Jnana yoga (knowledge), Bhakti yoga (devotion), Karma yoga (selfless action). Vedanta, Buddhism, Jainism all provide paths to Moksha.</div>
+          </div>
+          <p><strong>Hierarchy:</strong> In a spiritual framework: Moksha &gt; Dharma &gt; Artha &gt; Kama. But in practical life, Dharma is the regulating principle — it determines how one pursues Artha and Kama legitimately. Without Dharmic constraint, the pursuit of Artha and Kama becomes destructive.</p>
+          <p><strong>Key Tension:</strong> Kautilya's <em>Arthashastra</em> privileges Artha in statecraft, sometimes at the expense of Dharma (deception, realpolitik are sanctioned for the king's purpose). The Dharmashastra prioritizes Dharma as the ultimate constraint on political action. This tension runs through Indian political philosophy.</p>
+          <p><strong>Against Weber's Misreading:</strong> Max Weber, in <em>The Religion of India</em> (1916), argued Hinduism was otherworldly and economically passive — promoting detachment from the world. The Purushartha framework directly contradicts this: Artha and Kama are LEGITIMATE worldly goals. Indian civilization is world-affirming, not world-rejecting, within a Dharmic framework.</p>
+          
+          <div class="v-section">Changes in Modern Times</div>
+          <div class="v-cards">
+            <div class="v-card c5">
+              <div class="v-card-head">Decline of Moksha Focus</div>
+              <div class="v-card-body">Urbanization and consumerism have shifted focus to Artha and Kama. Moksha as life-goal has become marginalized in secular modernity — privatized to individual religious practice rather than public social ideal.</div>
+            </div>
+            <div class="v-card c6">
+              <div class="v-card-head">Erosion of Dharmic Regulation</div>
+              <div class="v-card-body">While Dharma is eroding as external constraint, it remains culturally central. Constitutional Fundamental Duties (Art. 51A) can be read as a secular-legal reformulation of Dharmic obligations.</div>
+            </div>
+            <div class="v-card c1">
+              <div class="v-card-head">Joint Family Breakdown</div>
+              <div class="v-card-body">Nuclear family trend affects Grihastha Ashrama — reduced capacity for Pitra Rina (ancestor obligations). A.M. Shah's research showed nuclear households were always common even in traditional India.</div>
+            </div>
+          </div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For a 10-mark Purushartha question: define all 4, give the hierarchy, explain Dharma as regulating principle, connect to Ashrama system (each stage emphasizes different purusharthas), and critique Weber's otherworldly Hindu thesis — this differentiates good answers."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Karma, Dharma &amp; Cosmic-Moral Order</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚖️ Karma — The Principle of Moral Causality</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Karma (Sanskrit: Action/Deed)</div>
+            <div class="v-def-body"><strong>Core principle:</strong> Every intentional action has consequences—in this life or future lives. Good karma leads to better circumstances; bad karma to suffering and lower rebirth. Operates across all Dharmic religions (Hinduism, Buddhism, Jainism, Sikhism) with important variations.</div>
+          </div>
+          
+          <div class="v-section">Three Types of Karma</div>
+          <div class="v-flow">
+            <div class="v-step">
+              <div class="v-step-num">1</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Sanchita Karma (Accumulated)</div>
+                <div class="v-step-text">Total stock of karma from ALL past lives. The cosmic "account" awaiting fruition across lifetimes.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">2</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Prarabdha Karma (Operative Now)</div>
+                <div class="v-step-text">Portion of Sanchita karma currently active. Determines present circumstances: birth family, health, life conditions. Why you were born into your current caste—result of past karma.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">3</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Agami/Kriyamana Karma (Being Created)</div>
+                <div class="v-step-text">Karma created by CURRENT intentional actions. Where human agency lies—future karma shaped by present righteous action. Shows karma is NOT fatalism.</div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="v-section">Social Implications & Critiques</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Ideological Justification of Caste:</strong> Birth into low caste/Untouchability framed as Prarabdha karma result—providing cosmological legitimacy to hierarchy. Your oppression is your own past karma's fault.</div></div>
+            <div class="v-point"><div class="v-point-icon">✓</div><div class="v-point-text"><strong>Agency & Hope:</strong> Because Agami karma is always operative, present virtuous action improves future births. Karma is NOT pure fatalism—provides moral responsibility.</div></div>
+            <div class="v-point"><div class="v-point-icon">🔴</div><div class="v-point-text"><strong>Buddhist Critique (The Buddha):</strong> "Not by birth is one a Brahmin; by deeds one is a Brahmin" (Dhammapada). Karma is PERSONAL moral action—NOT group-based or birth-determined. The Sangha was open to all castes based on conduct.</div></div>
+            <div class="v-point"><div class="v-point-icon">🔴</div><div class="v-point-text"><strong>Ambedkar's Structural Critique:</strong> Karma-rebirth-caste link is ideological trap. By spiritualizing oppression ("your poverty is YOUR past karma"), it individualizes structural injustice and blocks collective resistance. This is why Ambedkar rejected Hinduism and chose Buddhism—a Buddhism purged of karma-fatalism.</div></div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Karma question tip: Give the doctrine → pivot to SOCIAL IMPLICATIONS (caste legitimation) → give critiques (Buddha's personal karma; Ambedkar's structural critique). This shows critical thinking that examiners reward over mere description."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3b">
+        <div class="acc-head" onclick="acc(this)"><span>🌐 Rita, Dharma &amp; Cosmic Social Order</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Rita</strong> is the earliest Vedic concept of cosmic order — the principle governing both natural phenomena (the rising of the sun, the seasons) and moral/social norms. Rita is the cosmic grammar of existence itself.</p>
+          <p><strong>Dharma</strong> (from Sanskrit root <em>dhri</em> = to uphold, sustain) is the social-moral expression of Rita — what upholds the cosmic order in human society. Dharma is what gives the world stability, predictability, and meaning.</p>
+          <p><strong>Varieties of Dharma:</strong></p>
+          <ul>
+            <li><strong>Sanatana Dharma (Eternal Dharma):</strong> The eternal cosmic order — truth, non-harm, compassion, self-control. Universal obligations applying to all human beings regardless of varna or ashrama.</li>
+            <li><strong>Sadharana Dharma (Common Dharma):</strong> Basic ethical duties applicable to all — truthfulness, non-stealing, non-harm, purity, contentment.</li>
+            <li><strong>Svadharma (Own Dharma):</strong> Duty specific to one's varna and ashrama. A Brahmin's svadharma is teaching and priestly ritual; a Kshatriya's is protection and governance. The Bhagavad Gita famously tells Arjuna: "Better is one's own dharma, though imperfectly performed, than the dharma of another well performed" (Gita 3:35).</li>
+            <li><strong>Yuga Dharma (Age-Specific Dharma):</strong> Dharma appropriate to the cosmic age — the Kali Yuga (current age of degeneration) has different norms than the Satya Yuga (golden age).</li>
+          </ul>
+          <p><strong>Key Tension — Universal vs. Contextual Ethics:</strong> Ambedkar critiqued the svadharma concept as perpetuating inequality. By defining each group's duties contextually (an Untouchable's svadharma is to serve), it prevents the application of universal rights and equal treatment. Ambedkar preferred Buddhist universal ethics: suffering and liberation are universal conditions, not caste-specific ones.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Always connect Dharma to: (1) VARNA — svadharma = caste-specific duty; (2) the GITA — act without attachment; (3) AMBEDKAR's critique — contextual dharma perpetuates inequality. This trinity of connections gives a complete answer framework."</div>
+        </div>
+      </div>
+    </section>
+
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🪙 Rina — The Doctrine of Cosmic Debts</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Rina (Sanskrit: Debt / Obligation)</div>
+            <div class="v-def-body"><strong>Core concept:</strong> Every human being is born with pre-existing debts (Rina) that must be repaid during their lifetime. These obligations structure the Hindu understanding of duty, reciprocity, and social responsibility. Repaying Rina is essential for attaining Moksha — failure to repay results in rebirth to complete those obligations.</div>
+          </div>
+
+          <div class="v-section">The Four Classical Rinas</div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">Deva Rina</div>
+              <div class="v-card-body"><strong>Debt to the Gods</strong> for one's very existence and the forces of nature. Repaid through: recitation of Vedas, religious rituals (yajna), devotion, and daily worship. The relationship is one of gratitude for cosmic sustenance.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">Rishi Rina</div>
+              <div class="v-card-body"><strong>Debt to Sages and Gurus</strong> for the accumulated knowledge and wisdom they transmitted. Repaid through: acquisition of learning, sharing knowledge, Guru Dakshina (offering to teacher), and continuing the tradition of scholarship.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">Pitra Rina</div>
+              <div class="v-card-body"><strong>Debt to Ancestors and Parents</strong> for propagation of lineage and upbringing. Repaid through: marriage, having children (continuation of lineage), performing Shraddha rituals (Pind daan) for ancestors. Grihastha ashrama is primarily the stage for repaying Pitra Rina.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-head">Atithi Rina (Nri Rina)</div>
+              <div class="v-card-body"><strong>Debt to Fellow Human Beings</strong> (guests and society at large). Repaid through: hospitality, philanthropy, charity, and contribution to social welfare. The maxim <em>Atithi devo bhava</em> (Guest is God) flows from this obligation.</div>
+            </div>
+          </div>
+
+          <div class="v-highlight"><strong>Manushya Rina (5th Rina):</strong> Apart from the classical four, Dharmashastra texts also identify Manushya Rina — debt to all of humanity, emphasizing the responsibility for charitable acts, philanthropy, and social service. NK Bose noted this as the basis of Indian philanthropy traditions.</div>
+
+          <div class="v-section">Rina in the Ashrama Framework</div>
+          <div class="v-flow">
+            <div class="v-step">
+              <div class="v-step-num">1</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Brahmacharya → Rishi Rina</div>
+                <div class="v-step-text">The student repays debt to teachers and sages by receiving knowledge diligently and practicing celibacy. Guru Dakshina at the end of studentship formalizes this repayment.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">2</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Grihastha → Pitra Rina + Atithi Rina</div>
+                <div class="v-step-text">The householder repays debts to ancestors (through marriage, children, and Shraddha rituals) and to society (through hospitality, charity, and social service). This is the CENTRAL stage for Rina repayment.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">3</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Vanaprastha/Sannyasa → Deva Rina + Liberation</div>
+                <div class="v-step-text">Final repayment of debt to the cosmos through devotion and renunciation. Having discharged worldly obligations, the individual can now pursue Moksha without residual karmic debt.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="v-section">Contemporary Relevance</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">💼</div><div class="v-point-text"><strong>Corporate Social Responsibility (CSR):</strong> The concept of Nri/Manushya Rina (debt to fellow humans) is a traditional basis for corporate philanthropy. The Companies Act 2013 mandates 2% profit to CSR — modern institutional expression of Atithi Rina.</div></div>
+            <div class="v-point"><div class="v-point-icon">👨‍👩‍👧</div><div class="v-point-text"><strong>Senior Citizen Protection:</strong> The weakening of Pitra Rina in modern times — nuclear families and neglect of parents — necessitated the <strong>Maintenance and Welfare of Parents and Senior Citizens Act, 2007</strong>. Legal coercion replacing moral obligation (Prabhu, 1979).</div></div>
+            <div class="v-point"><div class="v-point-icon">📚</div><div class="v-point-text"><strong>Guru-Shishya Tradition:</strong> Guru Dakshina as repayment of Rishi Rina persists symbolically in graduation ceremonies, academic dedications, and the tradition of acknowledging intellectual lineage in scholarly works.</div></div>
+            <div class="v-point"><div class="v-point-icon">⚖️</div><div class="v-point-text"><strong>Ambedkar's Critique:</strong> The Rina system, tied to varna-specific samskaras, excluded Shudras and women from most formal Rina repayment rituals (only twice-born males could perform Shraddha, Vedic recitation, etc.). Ambedkar saw this as institutionalized exclusion dressed as cosmic obligation.</div></div>
+          </div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Rina is a 10-mark PYQ topic (2023: 'Interface between Purushartha and Ashrama'). Key connections: Rina links Ashrama system to social duty — each Ashrama is structured around repaying specific Rinas. Grihastha is the pivotal stage because it alone repays ALL four Rinas. Modern examples (CSR = Atithi Rina; Senior Citizen Act = Pitra Rina) show continuity and change."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔄 Rebirth, Samsara &amp; the Cycle of Existence</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Samsara — The Cycle of Birth, Death, and Rebirth</div>
+            <div class="v-def-body">The doctrine of Rebirth holds that the soul (Atman) is immortal and the cycle of birth, death, and rebirth (Samsara) continues until Moksha is achieved. Each rebirth is determined by accumulated Karma. The Samsara cycle traverses 84 lakh yonis (species/life-forms), with birth in Manushya yoni (human form) being the highest evolutionary stage — offering the unique opportunity to consciously pursue Moksha.</div>
+          </div>
+
+          <div class="v-flow">
+            <div class="v-step">
+              <div class="v-step-num">1</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Birth (Janma)</div>
+                <div class="v-step-text">Determined by Prarabdha Karma (the portion of accumulated past karma ripening in this life). Birth into a specific varna, family, and conditions reflects past karmic balance.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">2</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Life — Karma Creation</div>
+                <div class="v-step-text">Present intentional actions create Agami Karma. Dharmic action creates positive karma; adharmic action creates negative karma. The Gita's teaching of Nishkama Karma (action without attachment to results) prevents new karmic accumulation.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">3</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Death</div>
+                <div class="v-step-text">The physical body dissolves. The Atman (individual soul) carries the accumulated Karma into the next life. Samskaras at death (last rites) and Shraddha rituals by descendants are designed to facilitate the soul's onward journey.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">4</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Rebirth — Karmic Determination</div>
+                <div class="v-step-text">The balance of Sanchita Karma determines rebirth conditions. Higher beings (Devas) or lower beings (animals, insects) in the hierarchy of 84 lakh yonis. Human rebirth is precious — it alone can consciously choose the path to Moksha.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">5</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Moksha — Liberation</div>
+                <div class="v-step-text">Complete dissolution of all accumulated Karma → permanent exit from the Samsara cycle. Two forms: Savikalpa Samadhi (conscious liberation, maintaining individual awareness) and Nirvikalpa Samadhi (total merger with Brahman/Parmatma).</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">HINDUISM — Samsara & Karma</div>
+              <div class="v-compare-body">
+                <ul>
+                  <li>Atman (individual soul) transmigrates through 84 lakh yonis</li>
+                  <li>Birth determined by past karma — social position cosmologically explained</li>
+                  <li>Moksha = merger of Atman with Brahman (Advaita) or eternal communion (Dvaita)</li>
+                  <li>Upanishadic philosophy: Atman = Brahman (Tat tvam asi)</li>
+                  <li>Liberation through Jnana, Bhakti, or Karma yoga (Gita's three paths)</li>
+                </ul>
+              </div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">BUDDHISM — Anatta & Nirvana</div>
+              <div class="v-compare-body">
+                <ul>
+                  <li>No permanent self (Anatta) — no transmigrating soul, but continuity of mental states</li>
+                  <li>Karma = intentional mental action, NOT birth-determined social position</li>
+                  <li>Nirvana = cessation of desire and suffering — NOT merger with cosmic soul</li>
+                  <li>The Buddha rejected group/birth-based karma: "By deeds, not birth, is one a Brahmin"</li>
+                  <li>Liberation through Noble Eightfold Path — open to all regardless of birth</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For Karma-Rebirth questions: give the doctrine → connect to SOCIAL IMPLICATIONS (birth into caste as Prarabdha karma → cosmological legitimation of hierarchy) → Ambedkar's critique (spiritual trap) → Buddhist alternative (personal karma, not birth-based). This shows depth that earns higher marks."</div>
+        </div>
+      </div>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Kinship, Family &amp; Social Organization</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏠 Joint Family — Structure, Functions &amp; Changes</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>The <strong>Joint Family</strong> (Hindu Undivided Family — HUF) is the traditional ideal of Indian family organization — multiple generations of patrilineally related kin living together, sharing property, income, and kitchen. The joint family is both an economic unit and a ritual unit.</p>
+          <p><strong>Structure:</strong></p>
+          <ul>
+            <li><strong>Patrilineal Descent:</strong> Property and family name descend through the male line.</li>
+            <li><strong>Patrilocal Residence:</strong> Upon marriage, the bride moves into the husband's family home. Sons remain with their natal family after marriage (daughters leave).</li>
+            <li><strong>Common Hearth (Chulha):</strong> Shared kitchen and common meals — the most important practical marker of joint family status. Partition is often marked by establishing separate kitchens.</li>
+            <li><strong>Karta:</strong> The senior male has decision-making authority over family property and major decisions — legally recognized under HUF tax law.</li>
+            <li><strong>Coparcenary Property Rights:</strong> All male descendants (up to 3 generations) have birth rights in joint ancestral property. The <strong>Hindu Succession Amendment Act (2005)</strong> extended equal coparcenary rights to daughters — a transformative legal change for gender equality.</li>
+          </ul>
+          <p><strong>Functions:</strong> Economic insurance (income pooling, shared risk), childcare and eldercare, transmission of ritual traditions, political solidarity, psychological security in adversity.</p>
+          <p><strong>Ideology vs. Reality (A.M. Shah's Critique):</strong> A.M. Shah, in his Gujarat village studies, showed that even in the 1950s–60s, nuclear households were common alongside joint ones. "Jointness" is better understood as a set of ongoing obligations and shared resources rather than constant co-residence — families may be "joint" in property and ritual without necessarily sharing a roof.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "On joint family: give Structure (patrilineal + patrilocal + common hearth) → Functions → CRITIQUE (A.M. Shah: nuclear households always coexisted) → the 2005 Amendment giving daughters equal rights. This shows both classical anthropology and contemporary change."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4b">
+        <div class="acc-head" onclick="acc(this)"><span>🔄 Kinship Systems — Patrilineal, Matrilineal &amp; Bilateral Compared</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <table class="compare">
+            <thead><tr><th>Feature</th><th>Patrilineal (North India)</th><th>Matrilineal (Nair/Khasi)</th><th>Bilateral (Many Tribes)</th></tr></thead>
+            <tbody>
+              <tr><td>Descent</td><td>Through father's line</td><td>Through mother's line</td><td>Through both lines equally</td></tr>
+              <tr><td>Property Inheritance</td><td>Sons inherit; daughters excluded (pre-2005)</td><td>Daughters/sisters' sons inherit; Nair: Tarawad property</td><td>Variable — sons and daughters may inherit</td></tr>
+              <tr><td>Post-Marital Residence</td><td>Patrilocal — wife joins husband's family</td><td>Matrilocal/Uxorilocal — husband visits wife's house (Nair Sambandham)</td><td>Bilocal — flexible</td></tr>
+              <tr><td>Key Descent Group</td><td>Patrilineage — Kul/Gotra</td><td>Matrilineage — Tarawad (Nair); Kpoh (Khasi)</td><td>Bilateral kindred — no unilineal group</td></tr>
+              <tr><td>Marriage Rule</td><td>Village exogamy + clan (gotra) exogamy</td><td>Clan exogamy; cross-cousin marriage preferred (Dravidian)</td><td>Cross-cousin marriage common</td></tr>
+              <tr><td>Examples</td><td>Most North Indian communities, Brahmin, Rajput</td><td>Nair (Kerala), Khasi-Garo (Meghalaya), Tiyyar</td><td>Santhals, Gonds, Munda tribes</td></tr>
+            </tbody>
+          </table>
+          <p><strong>The Dravidian vs. Indo-Aryan Kinship Contrast:</strong> North India (Indo-Aryan) = village exogamy + prohibitions on cousin marriage. South India (Dravidian) = village endogamy + preferential cross-cousin marriage (maternal uncle's daughter is ideal bride). This fundamental difference structures alliances differently — in South India, close kin networks are maintained through prescribed cousin marriages; in North India, marriages disperse alliances over a wider geographic area.</p>
+          <p><strong>Iravati Karve's Contribution:</strong> Her <em>Kinship Organization in India</em> (1953) systematically mapped India into four kinship zones (Northern, Central, Southern, Eastern) with distinctive marriage rules and terminological systems — the foundational reference for Indian kinship studies.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "The North-South kinship contrast is asked repeatedly. Key pair: North = village exogamy + cousin prohibition; South = village endogamy + cousin preference. Cite Iravati Karve's kinship zones for full marks."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">IK</div>
+        <div>
+          <div class="scholar-name">Iravati Karve</div>
+          <div class="scholar-tag">Anthropologist — Pune (India) — Kinship Organization in India (1953)</div>
+          <div class="scholar-text">Systematically mapped Indian kinship into four zones — Northern (Indo-Aryan: village exogamy, cousin prohibition), Central, Southern (Dravidian: endogamy, cross-cousin marriage), and Eastern (tribal). Her zonal framework remains the standard reference for Indian kinship comparative studies.</div>
+          <div class="scholar-use">📝 Use for: Indian kinship, marriage rules, family organization, North-South cultural differences, kinship zones.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Dumont's Homo Hierarchicus — Full Arguments &amp; Critiques</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📗 Homo Hierarchicus — Complete Structural Argument</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>Dumont's <em>Homo Hierarchicus: The Caste System and Its Implications</em> (1966) builds a comprehensive structural argument:</p>
+          <p><strong>1. Holism vs. Individualism — The Macro Contrast:</strong> Western modern society valorizes the INDIVIDUAL as the fundamental unit of moral and social value. Indian/caste society valorizes the WHOLE — the social order encompasses the individual. One's identity, rights, and duties derive from position in the whole. This is not mere oppression but a fundamentally different moral cosmology.</p>
+          <p><strong>2. The Pure-Impure Opposition as Fundamental Principle:</strong> The fundamental ideological axis of caste is PURITY vs. IMPURITY — NOT economics, NOT power, NOT race. This explains: (a) Why Brahmins are ritually supreme — associated with vegetarianism, learning, ritual purity; (b) Why Untouchables are lowest — associated with death (handling corpses), leather/dead animals, waste removal; (c) Why commensality rules are so central — food transmission is the primary vector of purity/pollution in daily interaction.</p>
+          <p><strong>3. Encompassment of the Contrary:</strong> This is Dumont's most sophisticated concept. The more-encompassing element includes its opposite while being hierarchically superior. In the RITUAL domain, purity (Brahmin) encompasses power (King/Kshatriya) — the Brahmin must perform the coronation, must be fed first, is ritually superior. But in the POLITICAL-ECONOMIC domain, power (King) encompasses purity (Brahmin) — the Brahmin depends on royal protection and patronage. Each domain has its own hierarchy but the ritual-religious domain is ULTIMATELY primary in the cosmological order. This explains why Brahmins have ritual supremacy while Kings have political power — neither contradiction nor anomaly, but structured encompassment.</p>
+          <p><strong>4. Renunciation as Trans-Caste Universalism:</strong> The Sannyasi exits the caste system by rejecting all worldly ties. This is how universal ethics and individual transcendence enter Indian civilization — through the renouncer tradition. Reform movements (Buddhism, Bhakti, Vedanta) emerge from renouncer traditions and achieve trans-caste appeal.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Dumont in 4 steps: (1) Holism vs. Individualism [macro frame]; (2) Pure-Impure axis [core principle]; (3) Encompassment [sophisticated — worth 4–5 marks — do NOT skip]; (4) Renunciation [elegant addendum]. Most students stop at (2) — the encompassment point differentiates high scorers."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5b">
+        <div class="acc-head" onclick="acc(this)"><span>⚡ Four Major Critiques of Dumont</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Critique 1 — Joan Mencher: The Dalit Perspective (1974)</strong></p>
+          <p>Mencher's "The Caste System Upside Down" argued that Dumont adopts the BRAHMIN's perspective — the view from the top. When Untouchables are asked about caste, they do NOT describe a consensually accepted, harmonious hierarchy. They describe exploitation, violence, humiliation, and enforced servitude. The ideology of purity-pollution is NOT accepted as legitimate by those at the bottom — it is IMPOSED and RESISTED daily. Dumont's "holism" is the perspective of those who benefit from the system. The same system looks entirely different from below.</p>
+
+          <p><strong>Critique 2 — Dipankar Gupta: Non-Consensual Hierarchy (2000)</strong></p>
+          <p>Gupta's <em>Interrogating Caste</em> argued that hierarchy in caste is NOT consensual — each Jati claims superiority over others rather than accepting a given rank. Each caste has its own internal ideology of superiority: Kshatriya castes claim warrior honor outranks Brahmin purity; some artisan castes claim their productive work is more meritorious than Brahmin ritual passivity. Rather than a single consensual hierarchy, there are MULTIPLE competing status claims — Gupta called this "discreteness." Each caste is a discrete unit with its own claims and self-image, not merely a rung in a consensually accepted ladder.</p>
+
+          <p><strong>Critique 3 — Nicholas Dirks: Colonial Construction (2001)</strong></p>
+          <p>Dirks' <em>Castes of Mind</em> argued that Dumont naturalizes and ahistoricizes a colonial artifact. Pre-colonial caste was more fluid, contextual, and politically negotiated than Dumont's structural analysis suggests. British colonial administration — the Census (Risley's nasal index classifications), ethnographic surveys, criminal tribe notifications, and judicial codification of "caste customs" — MADE caste the rigid, totalizing institution it became. Dumont's analysis is based on colonial-period caste, which he treats as timeless and essential "Indian structure."</p>
+
+          <p><strong>Critique 4 — McKim Marriott: Ethnosociology Alternative (1990)</strong></p>
+          <p>Marriott's <em>India Through Hindu Categories</em> argued we should not impose Western social science concepts on India — even Dumont's structural anthropology imports foreign frameworks. He proposed "ethnosociology" — understanding Indian society through Indian conceptual categories: <em>substance</em> (what one's body is made of — food, semen, touch — which transmits purity and quality) and <em>code for conduct</em> (behavioral norms that flow with substance transactions). Rather than Dumont's static structural purity-impurity, Marriott proposed a dynamic TRANSACTIONAL model where substances and codes flow between persons through food, touch, and exchange — more fluid and contextual than Dumont allows.</p>
+
+          <div class="callout gold">⚖️ <strong>Balanced Assessment:</strong> Dumont illuminates the IDEOLOGY of caste — why people (at least at the top) experience it as legitimate. Mencher reveals the RESISTANCE from below. Dirks shows its HISTORY. Gupta shows its CONTESTATION. Marriott offers an INDIGENOUS alternative framework. No single theory captures caste's full complexity — it is simultaneously ideology (Dumont), history (Dirks), politics (Gupta), and lived experience (Mencher).</div>
+        </div>
+      </div>
+
+      <div id="p5pyq">
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Dumont's Theory of Caste (2022, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2022">2022</span>
+                <span>"Critically examine Dumont's theory of caste hierarchy in the context of Indian social system."</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants Dumont's FULL argument (not just purity-pollution — include holism and encompassment) + at least 3 substantive named critiques + balanced assessment. Students who only give purity-pollution without encompassment lose 4–5 marks.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (2 marks):</strong> Dumont as most influential and most debated theorist of caste. Homo Hierarchicus (1966), structural anthropology approach, the holism-individualism contrast as macro-frame.</li>
+                  <li><strong>Core Arguments (6 marks):</strong> (a) Holism vs. Individualism; (b) Pure-Impure axis as fundamental principle; (c) Encompassment of the contrary — purity encompasses power in ritual domain; (d) Renunciation as trans-caste universalism.</li>
+                  <li><strong>Strengths (2 marks):</strong> Captures the ideological coherence of caste; holism-individualism comparison philosophically illuminating; explains why Brahmin ritual supremacy coexists with Kshatriya political power without contradiction.</li>
+                  <li><strong>Critique 1 — Mencher:</strong> Dalit perspective — Untouchables do not accept hierarchy as legitimate; it is imposed and resisted. Dumont adopts Brahmin viewpoint.</li>
+                  <li><strong>Critique 2 — Dirks:</strong> Colonial construction — pre-colonial caste more fluid; British administration rigidified it. Dumont naturalizes colonial artifact as timeless Indian structure.</li>
+                  <li><strong>Critique 3 — Gupta:</strong> Non-consensual — each Jati claims its own superiority; no single consensually accepted hierarchy. Discreteness rather than shared ladder.</li>
+                  <li><strong>Critique 4 — Marriott (optional for full marks):</strong> Ethnosociology — need indigenous categories (substance-code), not Western structural anthropology.</li>
+                  <li><strong>Assessment (2 marks):</strong> Dumont illuminates ideology; critiques reveal limits. Complete understanding requires ideology + history + politics + lived experience.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Homo Hierarchicus</span><span>holism</span><span>individualism</span><span>pure-impure</span><span>encompassment</span><span>Brahmin-Kshatriya</span><span>Mencher</span><span>Dirks</span><span>Gupta</span><span>Marriott ethnosociology</span><span>colonial construction</span><span>Dalit resistance</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> The encompassment concept + 3 named critiques + balanced conclusion = 17–18/20. Most students score 12–14 by giving only purity-pollution and 1–2 critiques without names.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Purushartha and Social Organization (2019, 10 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2019">2019</span>
+                <span>"Discuss the concept of Purushartha and its significance in Indian social organization."</span>
+                <span class="pyq-marks">10 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Short answer — needs crisp definition, all 4 purusharthas with brief explanation, hierarchy, connection to Ashrama system, and a critical note (Weber correction) for distinction.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Define Purushartha:</strong> Four legitimate goals of human life — Dharma, Artha, Kama, Moksha.</li>
+                  <li><strong>Explain Each:</strong> Dharma (regulating duty), Artha (material prosperity), Kama (sensory pleasure), Moksha (liberation). Each is legitimate within its domain.</li>
+                  <li><strong>Hierarchy:</strong> Moksha is ultimate goal; Dharma is the regulating principle constraining Artha and Kama.</li>
+                  <li><strong>Ashrama Connection:</strong> Different purusharthas emphasized at different stages — Brahmacharya (Dharma through study); Grihastha (Artha + Kama + Dharma); Vanaprastha/Sannyasa (Moksha).</li>
+                  <li><strong>Significance + Weber Critique:</strong> Shows Indian civilization is world-affirming (legitimizes material and sensual goals) within a Dharmic framework. Counters Weber's thesis that Hinduism promotes otherworldly passivity.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Dharma</span><span>Artha</span><span>Kama</span><span>Moksha</span><span>svadharma</span><span>Ashrama</span><span>Bhagavad Gita</span><span>Arthashastra</span><span>Weber</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> The Weber critique (Indian civilization is world-affirming, not otherworldly) distinguishes good answers from average ones. 2 sentences is enough to earn that extra mark.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p5c">QUIZ</span><span>Practice Questions — Traditional Indian Social System</span></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/4</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-2-demographic-profile-india.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Demographic Profile of India</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-3-2-caste-system-india.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Caste System in India</span>
+      </a>
+    </div>
+  </main>
+</div>
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"Louis Dumont's 'Homo Hierarchicus' argues that the fundamental principle of the caste system is:",opts:["Economic exploitation of lower castes","The pure-impure (purity-pollution) opposition","Political domination by Brahmins","Racial hierarchy based on skin colour"],a:1,exp:"Dumont argued that purity-impurity — not economics or politics — is the IDEOLOGICAL foundation of caste. The Brahmin is supreme because ritually pure; Untouchables are lowest because ritually impure (associated with death, bodily waste). His holism vs. individualism contrast was hugely influential. Key critique: Dirks showed he naturalized a colonial artifact as timeless Indian structure."},
+  {q:"The concept of 'Jati' differs from 'Varna' in that:",opts:["Jati is the ideal 4-fold Vedic classification; Varna is the actual birth-group","Varna is the ideal 4-fold Vedic classification; Jati is the actual endogamous birth-group","Jati refers only to Brahmins; Varna refers to all four groups","They are synonymous terms in Indian sociological literature"],a:1,exp:"Varna is the Vedic ideal — 4 categories (Brahmin, Kshatriya, Vaishya, Shudra) from the Purusha Sukta. Jati is the sociological reality — thousands of endogamous birth-groups with locally negotiated hierarchies. Most Indians identify with their Jati. The Varna-Jati correspondence is often contested."},
+  {q:"The four Purusharthas in the correct traditional sequence are:",opts:["Dharma, Karma, Artha, Moksha","Dharma, Artha, Kama, Moksha","Artha, Kama, Dharma, Moksha","Moksha, Dharma, Artha, Kama"],a:1,exp:"The four Purusharthas: Dharma (righteousness/duty), Artha (wealth/prosperity), Kama (desire/pleasure), Moksha (liberation from rebirth). Moksha is the ultimate goal; Dharma is the regulating principle constraining how one legitimately pursues Artha and Kama. The framework shows Indian civilization is world-affirming — countering Weber's 'otherworldly Hindu' thesis."},
+  {q:"Nicholas Dirks's critique of Dumont in 'Castes of Mind' (2001) principally argues:",opts:["Dumont underestimated the role of purity in determining caste rank","Caste as we know it was constructed and rigidified by British colonial administration","Dumont was fundamentally correct about the pure-impure ideological axis","Economic factors are more important than ritual factors in explaining caste"],a:1,exp:"Dirks argued that colonial administration — Census operations, ethnographic surveys, criminal tribe notifications, judicial codification — transformed the more fluid, contextual practices of pre-colonial India into the rigid, all-determining institution of modern caste. Dumont naturalized this colonial artifact by treating it as the timeless essence of Indian civilization."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

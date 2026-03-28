@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Main Branches of Anthropology · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Main Branches of Anthropology</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Physical/Biological Anthropology</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Social/Cultural Anthropology</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Archaeological Anthropology</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Linguistic Anthropology</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Applied Anthropology</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Physical Anthropology</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Social Anthropology</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Applied Anthropology</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 1.3</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Main Branches of Anthropology</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 1.3</span>
+      <h1 class="chapter-title">Main Branches of Anthropology<br><em>Physical · Social · Archaeological · Linguistic · Applied</em></h1>
+      <p class="chapter-intro">Anthropology is the study of humanity in all its dimensions — from the evolution of our species through fossil records and primate comparisons, to the diversity of human cultures, languages, and social institutions across the world. The discipline is conventionally divided into five major branches, each with distinct subject matter, methods, and historical development. Understanding how these branches overlap and inform each other is essential for UPSC Mains examination. Questions on "main branches" and their inter-relationships appear in multiple years; knowing the sub-branches, key methods, and foundational scholars for each branch is critical.</p>
+      <div class="tag-row">
+        <span class="chip">Physical Anthropology</span>
+        <span class="chip">Social/Cultural Anthropology</span>
+        <span class="chip">Archaeological Anthropology</span>
+        <span class="chip">Linguistic Anthropology</span>
+        <span class="chip c-gold">⭐ Applied Anthropology</span>
+        <span class="chip">Comparative Methods</span>
+        <span class="chip">Fieldwork & Ethnography</span>
+        <span class="chip c-coral">Inter-disciplinary Connections</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Start with the overview section and pillars 1–5 for comprehensive understanding of each branch. The comparison table synthesizes all five branches on key dimensions. Pillars 2, 3, and 5 are highest-frequency exam topics. Scholar cards provide citation-ready names. PYQ panels give complete model answer frameworks for common question types. Use the quiz to self-assess understanding of each branch's scope and methods.</div>
+    </section>
+
+    <!-- PILLAR 1: PHYSICAL ANTHROPOLOGY -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Physical/Biological Anthropology</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🦴 Definition, Scope &amp; Sub-branches</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-highlight"><strong>Definition:</strong> Scientific study of human biological evolution, variation, primate behavior, and anatomy across time and space. Bridges natural and social sciences.</div>
+          
+          <div class="v-cards">
+            <div class="v-card c1"><div class="v-card-head">Human Evolution & Paleoanthropology</div><div class="v-card-body">Study of fossil record tracing evolutionary history from early hominins to modern humans. Australopithecus, Homo habilis, Homo erectus, Neanderthals, Homo sapiens.</div></div>
+            <div class="v-card c2"><div class="v-card-head">Primatology</div><div class="v-card-body">Study of non-human primates through field observation and lab studies. Behavior, ecology, social organization, cognition. Jane Goodall, Dian Fossey.</div></div>
+            <div class="v-card c3"><div class="v-card-head">Human Variation & Genetics</div><div class="v-card-body">Population genetics, DNA analysis, adaptation to environments. Demolishes race-based classifications through genetic evidence.</div></div>
+            <div class="v-card c4"><div class="v-card-head">Growth & Development</div><div class="v-card-body">Skeletal development, dental eruption, body size changes from infancy to adulthood. Reveals evolutionary trade-offs.</div></div>
+            <div class="v-card c5"><div class="v-card-head">Forensic Anthropology</div><div class="v-card-body">Bone identification, age/sex determination, trauma analysis for legal investigations.</div></div>
+            <div class="v-card c6"><div class="v-card-head">Osteology & Skeletal Analysis</div><div class="v-card-body">Study of bone structure, function, pathology. Essential for interpreting fossil remains.</div></div>
+          </div>
+          
+          <div class="v-section">Key Methods</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">📏</div><div class="v-point-text"><strong>Morphometry:</strong> Precise bone measurements</div></div>
+            <div class="v-point"><div class="v-point-icon">💀</div><div class="v-point-text"><strong>Cephalic Index:</strong> Cranial measurements</div></div>
+            <div class="v-point"><div class="v-point-icon">📊</div><div class="v-point-text"><strong>Somatometry:</strong> Body measurements</div></div>
+            <div class="v-point"><div class="v-point-icon">⏱️</div><div class="v-point-text"><strong>Radiometric Dating:</strong> Fossil chronology</div></div>
+            <div class="v-point"><div class="v-point-icon">🔬</div><div class="v-point-text"><strong>CT Scanning & DNA:</strong> Modern analysis</div></div>
+          </div>
+          
+          <div class="v-highlight"><strong>UPSC Link:</strong> Units 1.4 (Human Evolution), 1.5 (Primates), 1.6 (Fossil Man), 1.7 (Human Variation), Unit 9 (Forensic Anthropology)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1b">
+        <div class="acc-head" onclick="acc(this)"><span>🧬 Human Evolution &amp; Key Fossil Discoveries</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Timeline of Human Evolution (simplified):</strong></p>
+          <ul>
+            <li><strong>Australopithecus afarensis (3.9–2.9 mya):</strong> "Lucy" (AL 288-1), discovered by Donald Johanson in 1974 Ethiopia. Bipedal but still with ape-like arms. Cranial capacity ~400 cc. Key: demonstrates bipedalism predates large brains by millions of years.</li>
+            <li><strong>Homo habilis (2.4–1.4 mya):</strong> First stone tools (Oldowan). Cranial capacity 500–700 cc. Transition to genus Homo. Known from East Africa (Olduvai Gorge). Called "handy man" — tool-making ability defined Homo.</li>
+            <li><strong>Homo erectus (1.9–0.1 mya):</strong> First to leave Africa. Found in Africa, Asia (Java Man — Trinil), Europe. Cranial capacity 900–1100 cc. First evidence of fire use, bifacial tools (Acheulean), hunting specialization. Brain size approaching modern humans.</li>
+            <li><strong>Homo neanderthalensis (400,000–40,000 ya):</strong> Adapted to ice-age Europe. Robust build, large brains (1400 cc), tools, hunting strategies, burial evidence suggesting symbolic thought. Extinct — likely outcompeted by H. sapiens.</li>
+            <li><strong>Homo sapiens (300,000 ya–present):</strong> Anatomically modern form by 100,000 ya. Behavioral modernity (art, language, abstract thought) emerges 50,000–70,000 ya. Tool complexity, symbolic expression, upper Paleolithic explosion in Europe.</li>
+          </ul>
+          <p><strong>Key Scholars in Paleoanthropology:</strong></p>
+          <ul>
+            <li><strong>Raymond Dart:</strong> Discovered Australopithecus africanus (Taung child) in South Africa 1925 — argued it was bipedal and showed "cerebral Rubicon" approaching human intelligence. Controversial at the time but pivotal discovery.</li>
+            <li><strong>Franz Weidenreich:</strong> Comparative anatomist studying Homo erectus, Neanderthals, modern humans. Proposed evolutionary lineages connecting fossils — though some hypotheses later revised.</li>
+            <li><strong>William Howells:</strong> Systematic comparative study of modern human skulls — established morphological variability in modern H. sapiens, demonstrating no meaningful racial types.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Evolutionary questions always want specific fossil names, sites (Olduvai Gorge, Taung), dates, and morphological features. A generic 'early hominins showed increasing brain size' scores 2/5. 'Homo erectus from 1.9 mya showed cranial capacity increase to 900–1100 cc, fire use, and Acheulean tools, enabling expansion from Africa' scores 5/5."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e40af">RD</div>
+        <div>
+          <div class="scholar-name">Raymond Dart</div>
+          <div class="scholar-tag">Anatomist — South Africa — Australopithecus africanus (1925)</div>
+          <div class="scholar-text">Discovered the Taung child skull in South Africa and identified it as Australopithecus — an early bipedal hominin. His claim that it showed evidence of violence and predatory behavior was initially dismissed. Later work vindicated his view that bipedalism preceded large brains in human evolution. Established Africa as the cradle of human evolution.</div>
+          <div class="scholar-use">📝 Use for: human evolution origins, fossil evidence, bipedalism, Africa cradle theory, Australopithecus.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">FW</div>
+        <div>
+          <div class="scholar-name">Franz Weidenreich</div>
+          <div class="scholar-tag">Comparative Anatomist — Homo erectus, Neanderthals, Modern Humans</div>
+          <div class="scholar-text">Conducted systematic comparative morphological studies of fossil hominins — Homo erectus, Neanderthals, early modern humans — tracing evolutionary trends in cranial capacity, dental reduction, jaw structure. Proposed evolutionary lineages connecting fossil types. Founded modern paleoanthropology through rigorous comparative anatomy.</div>
+          <div class="scholar-use">📝 Use for: fossil comparison, morphological analysis, hominin lineages, Homo erectus, Neanderthals, human evolution.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#374151">WH</div>
+        <div>
+          <div class="scholar-name">William Howells</div>
+          <div class="scholar-tag">Physical Anthropologist — Harvard — Modern Human Cranial Variation</div>
+          <div class="scholar-text">Conducted the largest systematic comparative study of modern human skulls from diverse populations worldwide. Demonstrated that morphological variation within populations exceeds variation between populations — undermining race-based classifications. Established that modern humans show clinal variation, not discrete racial types.</div>
+          <div class="scholar-use">📝 Use for: human variation, cranial morphology, race concept critique, population variation, cephalic index.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2: SOCIAL/CULTURAL ANTHROPOLOGY -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Social/Cultural Anthropology</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌍 Definition &amp; Core Domains</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Social/Cultural Anthropology</strong> (often used interchangeably, though some scholars distinguish them) is the comparative study of human societies and cultures — their institutions, beliefs, practices, and the meanings people create and share. It focuses on the PRESENT LIVING societies (synchronic study) and emphasizes cultural RELATIVISM — understanding societies on their own terms rather than judging them by external standards.</p>
+          <p><strong>Core Domains:</strong></p>
+          <ul>
+            <li><strong>Ethnography &amp; Ethnology:</strong> Ethnography = detailed description of a single culture based on fieldwork. Ethnology = comparative study of multiple cultures to identify patterns and variations. Ethnography is the primary method; ethnology is the synthesis.</li>
+            <li><strong>Kinship Studies:</strong> Analysis of family organization, descent systems (patrilineal, matrilineal, bilateral), marriage rules (exogamy, endogamy, cross-cousin preference), inheritance patterns. Foundational for understanding social organization.</li>
+            <li><strong>Religion &amp; Belief Systems:</strong> Study of ritual, myth, cosmology, sacred and profane distinctions. How do societies create meaning and order through religious systems?</li>
+            <li><strong>Economic Anthropology:</strong> Study of production, distribution, and consumption of goods. Different economic systems (subsistence, market, gift economies). Division of labor by gender and age.</li>
+            <li><strong>Political Anthropology:</strong> Study of power, authority, governance, and conflict in societies. Band, tribe, chiefdom, state organizations. Law and justice systems.</li>
+            <li><strong>Medical Anthropology:</strong> Study of health, illness, healing practices across cultures. How do societies define and respond to disease? Traditional medicine systems.</li>
+            <li><strong>Applied/Development Anthropology:</strong> Use of anthropological knowledge to address practical problems — development projects, public health, education.</li>
+          </ul>
+          <p><strong>The Ethnographic Method:</strong> Participant observation — the anthropologist lives in the community, learns the language, participates in daily life, and documents what people DO and SAY. Long-term immersion (1–2 years minimum) allows understanding of cultural logic and unspoken norms. Malinowski established this as the cornerstone method of anthropology in the early 20th century.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Always define cultural relativism when discussing social anthropology — the principle that beliefs and practices must be understood within their own cultural context, not judged by outsider standards. Questions often ask about 'understanding cultures on their own terms' — this is relativism."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2b">
+        <div class="acc-head" onclick="acc(this)"><span>📚 Foundational Scholars &amp; Schools of Thought</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Bronislaw Malinowski (1884–1942):</strong> Polish-born anthropologist who established PARTICIPANT OBSERVATION as the foundational ethnographic method. Lived in Trobriand Islands (Melanesia) 1914–1918 and produced detailed ethnographies of kinship, magic, and economic exchange. His functionalist approach explained institutions as fulfilling social and biological needs. Established the principle that seemingly "irrational" practices (magic, ritual) serve social psychological functions.</p>
+
+          <p><strong>A.R. Radcliffe-Brown (1881–1955):</strong> British structural-functionalist who emphasized kinship terminology and social structure. Studied in Australia and Andaman Islands. Argued that kinship systems are functional — they organize social relationships and transmit property. His comparative kinship framework influenced Indian sociology (M.N. Srinivas trained under him).</p>
+
+          <p><strong>Franz Boas (1858–1942):</strong> German-American founder of American anthropology. Critiqued 19th-century EVOLUTIONISM (the idea that all societies progress through stages from "primitive" to "civilized"). Established the concept of CULTURE — each society has its own integrated set of beliefs, practices, and meanings. Advocated HISTORICAL PARTICULARISM — understanding each culture's unique history rather than fitting all into universal schemes. Trained a generation of American anthropologists.</p>
+
+          <p><strong>Claude Lévi-Strauss (1908–2009):</strong> French structuralist who sought universal logical structures underlying cultural diversity. Analyzed kinship terminology, mythology, and classification systems as expressions of binary oppositions (nature-culture, raw-cooked, male-female) that organize human thought. His "structuralism" influenced anthropology, literature, and philosophy.</p>
+
+          <p><strong>E.E. Evans-Pritchard (1902–1973):</strong> British functionalist famous for detailed ethnographic studies of African peoples. His <em>The Nuer</em> (1940) on pastoral African society is a classic. Known for nuanced analysis of belief systems — he showed how Nuer witchcraft beliefs make logical sense within their worldview, even if scientifically unfounded.</p>
+
+          <p><strong>Key Principle:</strong> The transition from 19th-century armchair theorizing to 20th-century fieldwork-based ethnography marks the professionalization of anthropology. Malinowski and Boas independently established fieldwork as THE method.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked about methodology or historical development of anthropology, mention: Boas established culture concept + historical particularism (rejecting evolutionism); Malinowski established participant observation; Radcliffe-Brown systematized kinship comparison. This shows knowledge of the discipline's intellectual history."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#6d28d9">BM</div>
+        <div>
+          <div class="scholar-name">Bronislaw Malinowski</div>
+          <div class="scholar-tag">Anthropologist — Trobriand Islands — Participant Observation Founder</div>
+          <div class="scholar-text">Established participant observation and long-term fieldwork as the core method of ethnography. Lived in Trobriand Islands 1914–1918, learning language and daily practices, producing detailed accounts of kinship, magic, and economic exchange systems. His functionalist approach explained cultural practices as fulfilling social/psychological needs. Single-handedly transformed anthropology from armchair theorizing to empirical fieldwork science.</div>
+          <div class="scholar-use">📝 Use for: ethnographic method, participant observation, fieldwork, functionalism, kinship systems, social organization.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e3a8a">FB</div>
+        <div>
+          <div class="scholar-name">Franz Boas</div>
+          <div class="scholar-tag">Anthropologist — Columbia University — Culture Concept Pioneer</div>
+          <div class="scholar-text">German-American founder of American anthropology. Rejected 19th-century evolutionary schemes that ranked societies as "primitive" to "civilized." Established CULTURE as the key concept — each society has integrated beliefs, practices, and meanings requiring contextual understanding. Pioneered HISTORICAL PARTICULARISM — studying cultures in their unique historical development rather than fitting all into universal stages. Mentored Ruth Benedict, Margaret Mead, and others who made American anthropology world-leading.</div>
+          <div class="scholar-use">📝 Use for: culture concept definition, rejection of evolutionism, historical particularism, relativism, American anthropology founding.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c3aed">CEP</div>
+        <div>
+          <div class="scholar-name">E.E. Evans-Pritchard</div>
+          <div class="scholar-tag">Anthropologist — Oxford — The Nuer & Witchcraft Studies</div>
+          <div class="scholar-text">British functionalist famous for meticulous ethnographic studies of African pastoral peoples, especially The Nuer (1940). Demonstrated how "irrational" beliefs (witchcraft, supernatural causation) function logically within their cultural context. Showed that understanding a belief system means tracing its internal logic, not dismissing it. His work exemplified cultural relativism and reflexive ethnography.</div>
+          <div class="scholar-use">📝 Use for: African ethnography, pastoral societies, witchcraft belief systems, functionalism, cultural relativism, logical consistency of beliefs.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3: ARCHAEOLOGICAL ANTHROPOLOGY -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Archaeological Anthropology (Prehistory)</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⛏️ Definition, Scope &amp; Methodology</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Archaeological Anthropology</strong> (or Prehistoric Archaeology) is the study of past human cultures through their material remains — pottery, tools, structures, food waste, artistic expressions. It focuses on TIME DEPTH — understanding human society before writing, and patterns of cultural change over millennia.</p>
+          <p><strong>Core Subject Matter:</strong></p>
+          <ul>
+            <li><strong>Prehistoric Archaeology:</strong> Study of societies before written records. Uses relative and absolute dating techniques to establish chronology.</li>
+            <li><strong>Historical Archaeology:</strong> Study of the recent past (last few centuries) using both archaeological evidence and written records. Reveals material life of ordinary people.</li>
+            <li><strong>Underwater Archaeology:</strong> Submerged sites (harbors, shipwrecks, coastal settlements). Growing field revealing past maritime trade and adaptation.</li>
+            <li><strong>Ethnoarchaeology:</strong> Studying living communities' material practices to understand how artifacts relate to behavior. Allows inferential insights into past behavior from archaeological remains.</li>
+          </ul>
+          <p><strong>Key Methods:</strong></p>
+          <ul>
+            <li><strong>Excavation &amp; Stratigraphy:</strong> Careful layer-by-layer removal of sediment, recording the relative position of artifacts (stratification = older layers deeper). Stratigraphy is the principle that deeper = older (Law of Superposition).</li>
+            <li><strong>Typology:</strong> Classification of artifacts into types (tool types, pottery styles) to track change over time and regional variation.</li>
+            <li><strong>Radiocarbon Dating (14C):</strong> Measures radioactive carbon decay in organic materials; accurate to 50,000 years ago. Uses the principle that living things absorb 14C; after death, 14C decays at a known rate.</li>
+            <li><strong>Thermoluminescence (TL):</strong> Dating method for pottery and fired clay — the clay's crystal structure traps radiation; heating releases stored energy (luminescence). Useful for 50,000–1 million years ago.</li>
+            <li><strong>Dendrochronology:</strong> Tree-ring dating — cross-sections from old trees show annual rings; pattern matching with historical trees allows precise dating back 10,000+ years.</li>
+            <li><strong>DNA from Archaeological Remains:</strong> Ancient DNA from bones/teeth reveals population movements, relationships, disease patterns.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Archaeological questions test your knowledge of DATING METHODS and TIME PERIODS. Know which dating method applies where: 14C for organics &lt;50,000 ya; TL for pottery 50K–1M ya; dendrochronology for recent wood. Know the THREE AGES (Stone, Bronze, Iron) and subdivisions of Stone Age (Paleolithic, Mesolithic, Neolithic)."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3b">
+        <div class="acc-head" onclick="acc(this)"><span>🏛️ Three Ages System &amp; Key Time Periods</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>The Three Ages System</strong> was devised by Danish archaeologist Christian Jürgensen Thomsen (1788–1865) in the 1830s — organizing human prehistory by dominant technology: Stone Age (hand-made stone tools), Bronze Age (metal working), Iron Age (iron smelting). This system remains foundational, though now understood as approximate and region-specific (different areas adopted metals at different times).</p>
+
+          <p><strong>Stone Age (3 million–3000 BCE):</strong></p>
+          <ul>
+            <li><strong>Paleolithic (Old Stone Age, 3M–10K ya):</strong> Earliest period. Simple stone tools (pebble tools, hand-axes), hunting-gathering economy, small band societies, evidence of fire use (Homo erectus). Cave art appears in Upper Paleolithic (Chaucer, Lascaux caves, 40K–10K ya) — symbolic thought, ritual behavior, social complexity. Climatic fluctuations with Ice Ages drove adaptation and migration.</li>
+            <li><strong>Mesolithic (Middle Stone Age, 10K–5K ya):</strong> Transitional period after Ice Age. Microliths (small, composite tools), fishing specialization, seasonal settlements, proto-farming. Short period in most regions before Neolithic Revolution.</li>
+            <li><strong>Neolithic (New Stone Age, 5K–3K BCE):</strong> Agricultural Revolution. Domestication of plants (wheat, barley, rice) and animals (cattle, sheep, goats). Sedentary villages, pottery, food surplus allowing social hierarchy, craft specialization. Demographic explosion. Origins of civilization in river valleys (Mesopotamia, Egypt, Indus, Yellow River).</li>
+          </ul>
+
+          <p><strong>Bronze Age (3000–1200 BCE):</strong> Copper smelting; later alloying with tin creates harder bronze. Trade networks (Tin from Cornwall to Mediterranean). Complex hierarchical states. Writing systems emerge (cuneiform, hieroglyphics). Cities, palaces, organized warfare. Indus Valley Civilization (2600–1900 BCE) is prime Bronze Age culture.</p>
+
+          <p><strong>Iron Age (1200 BCE–0 CE):</strong> Iron smelting technologies. Iron tools more accessible than bronze, enabling agricultural intensification. Spread of literacy, alphabetic writing. Emergence of nation-states, empires. In India: Vedic period transitions to Mahajanapadas (16 kingdoms).</p>
+
+          <p><strong>Key Scholars:</strong></p>
+          <ul>
+            <li><strong>Christian Jürgensen Thomsen:</strong> Devised the Three Ages system — still the organizing framework.</li>
+            <li><strong>Mortimer Wheeler:</strong> British archaeologist who revolutionized excavation methods — grid excavation, detailed stratigraphic control. Pioneered systematic excavation and publication standards.</li>
+            <li><strong>Stuart Piggott:</strong> Prehistorian of Europe and Central Asia. Integrated archaeological and historical sources. Key works on Indo-European expansion.</li>
+            <li><strong>B.B. Lal:</strong> Leading Indian archaeologist. Excavated Hastinapura and Agroha (ancient Indian settlements). Bridged mythology and archaeological evidence. Associated with investigating Ramayanic sites.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Prehistory questions want TIME PERIODS + TECHNOLOGICAL INNOVATIONS + SETTLEMENT PATTERNS + SOCIAL ORGANIZATION. For example: 'Neolithic is characterized by agricultural domestication, settled villages, pottery, social ranking, and demographic growth — representing the first major shift to sedentary civilization.' This shows comprehensive understanding."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#92400e">CJT</div>
+        <div>
+          <div class="scholar-name">Christian Jürgensen Thomsen</div>
+          <div class="scholar-tag">Danish Archaeologist — Three Ages System (1838)</div>
+          <div class="scholar-text">Devised the foundational chronological framework for prehistory: Stone Age, Bronze Age, Iron Age — organizing human material culture by technological dominant. Though refined by modern dating, this three-age system remains the basic organizational principle in archaeological periodization. Thomsen enabled comparative archaeology by providing a universal historical framework.</div>
+          <div class="scholar-use">📝 Use for: archaeological periodization, Three Ages system, prehistory organization, technological evolution, dating frameworks.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#374151">MW</div>
+        <div>
+          <div class="scholar-name">Mortimer Wheeler</div>
+          <div class="scholar-tag">Archaeologist — Britain — Excavation Methods Revolution</div>
+          <div class="scholar-text">Revolutionized archaeological excavation methodology through grid-square excavation and meticulous stratigraphic documentation. Established standards for recording, publication, and scientific rigor that professionalized archaeology. Excavated Maiden Castle and other major sites. His methods became the template for modern archaeological practice worldwide.</div>
+          <div class="scholar-use">📝 Use for: excavation methodology, stratigraphy, archaeological techniques, fieldwork standards, scientific archaeology.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#dc2626">BBL</div>
+        <div>
+          <div class="scholar-name">B.B. Lal</div>
+          <div class="scholar-tag">Indian Archaeologist — Hastinapura, Agroha, Indian Prehistory</div>
+          <div class="scholar-text">Leading Indian archaeologist who excavated major prehistoric sites including Hastinapura and Agroha. Advanced understanding of Indian prehistory from Stone Age through historical periods. Pioneered methodologies for relating legendary/mythological accounts (Ramayana, Mahabharata) to archaeological evidence. Integrated historical and archaeological sources for comprehensive Indian cultural history.</div>
+          <div class="scholar-use">📝 Use for: Indian prehistory, Hastinapura excavations, Stone Age in India, methodologies combining mythology and archaeology, Vedic-age archaeology.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4: LINGUISTIC ANTHROPOLOGY -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Linguistic Anthropology</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🗣️ Definition &amp; Scope</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Linguistic Anthropology</strong> is the study of language in its CULTURAL context — how language shapes and reflects culture, how people use language to create meaning and social relationships, and how language changes over time. It bridges linguistics (study of language structure) and anthropology (study of culture), asking not just HOW languages are structured but WHY and HOW they are used in specific social contexts.</p>
+          <p><strong>Core Subject Matter:</strong></p>
+          <ul>
+            <li><strong>Descriptive/Structural Linguistics:</strong> Documenting and analyzing the structure of languages — phonology (sounds), morphology (word formation), syntax (grammar), semantics (meaning). Essential for languages without written records.</li>
+            <li><strong>Historical/Comparative Linguistics:</strong> Tracing language relationships and change over time. Language families (Indo-European, Sino-Tibetan, Dravidian). Reconstructing proto-languages from modern descendants. Demonstrating that language change is regular and law-governed.</li>
+            <li><strong>Sociolinguistics:</strong> Study of how social factors (class, gender, age, ethnicity) influence language use. Code-switching (switching languages in conversation), diglossia (high and low language varieties), language and power.</li>
+            <li><strong>Ethnolinguistics (or Anthropological Linguistics):</strong> Study of relationships between language and culture — how do linguistic categories reflect and shape cultural categories? How do different languages encode different worldviews?</li>
+            <li><strong>Pragmatics &amp; Discourse Analysis:</strong> How do people actually use language in interaction? Conversation analysis, narrative structure, how meaning emerges in social context.</li>
+            <li><strong>Language Change &amp; Contact:</strong> How languages change (sound shift, semantic shift, grammar change). What happens when languages meet (pidgins, creoles, language shift).</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Linguistic anthropology differs from linguistics: it's not just about grammar but about MEANING-MAKING and SOCIAL USE. Questions often ask about Sapir-Whorf hypothesis, language families in India, or sociolinguistic variation — always connect language to culture and society."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4b">
+        <div class="acc-head" onclick="acc(this)"><span>🧠 The Sapir-Whorf Hypothesis &amp; Linguistic Relativity</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>The Sapir-Whorf Hypothesis</strong> (named after Edward Sapir and Benjamin Lee Whorf) proposes that LANGUAGE STRUCTURE SHAPES THOUGHT and PERCEPTION — that the languages we speak influence how we categorize and understand the world.</p>
+          <p><strong>Strong Version (Linguistic Determinism):</strong> Language DETERMINES thought — the structure of your language makes certain thoughts possible or impossible. Different languages make different thoughts necessary and habitual. This extreme version is largely rejected.</p>
+          <p><strong>Weak Version (Linguistic Relativity):</strong> Language INFLUENCES thought — not determines it, but habitual patterns in language usage may encourage certain ways of thinking. This moderate version is more widely accepted and has empirical support.</p>
+          <p><strong>Examples:</strong></p>
+          <ul>
+            <li><strong>Color Terminology:</strong> Different languages divide the color spectrum differently. English has 11 basic color terms; some languages have only 3 (light, dark, red). Studies show that language affects speed of color perception and memory — people from languages with more color terms perceive and remember colors slightly faster. But the underlying color perception is the same — it's attention and cognitive processing that differs.</li>
+            <li><strong>Grammatical Gender:</strong> Romance languages (Spanish, French, Italian) assign gender to nouns — "la table" (feminine table). Studies show speakers unconsciously associate gendered nouns with typical gender stereotypes (a feminine-gendered noun is described as "smooth, delicate" by Spanish speakers more than English speakers). Language influences unconscious associations without determining thought.</li>
+            <li><strong>Spatial Terminology:</strong> Some languages (e.g., many Australian Aboriginal languages) use absolute compass directions (north, south, east, west) rather than relative (left, right, front, back). Speakers of these languages show enhanced spatial orientation abilities. Language structure encourages development of specific cognitive skills.</li>
+          </ul>
+          <p><strong>Key Scholars:</strong></p>
+          <ul>
+            <li><strong>Edward Sapir (1884–1939):</strong> American linguist-anthropologist who studied Native American languages. Argued that language is a system of meaning peculiar to each culture, encoding that culture's worldview.</li>
+            <li><strong>Benjamin Lee Whorf (1897–1941):</strong> Linguist who studied Hopi language and proposed that Hopi speakers' language encodes a different metaphysics (no past-present-future distinction, but aspect-based view of time). The famous "Hopi time" thesis is now disputed, but his core point about language-worldview relationships influenced anthropology.</li>
+            <li><strong>Leonard Bloomfield (1887–1949):</strong> American linguist who established STRUCTURAL LINGUISTICS as a scientific discipline — analyzing language as a system of relationships independent of meaning (pure formal structure).</li>
+            <li><strong>Dell Hymes (1927–2009):</strong> Anthropological linguist who pioneered "Ethnography of Speaking" — studying how language is actually used in social contexts, the pragmatics of communication beyond grammar.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For Sapir-Whorf: explain weak version (linguistic relativity — language influences thought), give an example (color terms, spatial language, gender grammar), and state the current consensus — language influences but does not determine thought. Avoid the discredited strong version (determinism)."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4c">
+        <div class="acc-head" onclick="acc(this)"><span>🇮🇳 Language Families in India</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>India is linguistically extraordinarily diverse.</strong> The Indian Constitution recognizes 22 official languages, but there are estimated 1000+ languages and dialects spoken. Four major language families coexist:</p>
+          <ul>
+            <li><strong>Indo-Aryan (North Indian, ~800 million speakers):</strong> Hindi, Bengali, Punjabi, Marathi, Gujarati, Sindhi, Nepali, Romany (Gypsy language). Part of larger Indo-European family (includes English, German, Romance languages, Persian, Greek). Associated with Indo-Aryan peoples who migrated to India c. 1500 BCE. Uses Devanagari script and related scripts.</li>
+            <li><strong>Dravidian (South Indian, ~200 million speakers):</strong> Tamil, Telugu, Kannada, Malayalam. Unrelated to Indo-European — likely descended from proto-Dravidian spoken across South Asia before Indo-Aryan expansion. No agreed-upon language family relationships (some propose Dravidian-Altaic connections, but disputed). Tamil is the oldest extant literary tradition among Dravidian languages (Sangam literature, 1st–3rd century CE). Uses distinctive scripts derived from Brahmi.</li>
+            <li><strong>Austro-Asiatic (~12 million speakers):</strong> Mundari, Santali, Kharia. Related to Vietnamese, Khmer (Cambodian). Small scattered populations in Eastern India (Jharkhand, Odisha, West Bengal). Languages of tribal communities. Associated with earlier pre-Dravidian populations.</li>
+            <li><strong>Tibeto-Burman (~2 million speakers):</strong> Tibetan, Burmese, Assamese, Manipuri, Nagamese, languages of hill regions (Northeast India, Himalayas). Related to Sino-Tibetan. Largely in mountainous border regions.</li>
+            <li><strong>Andamanese:</strong> Spoken by indigenous Andamanese peoples (Great Andamanese language). Unique — not clearly related to other Asian families. Endangered (very few speakers). Shows India's linguistic paleontology.</li>
+          </ul>
+          <p><strong>Linguistic Significance:</strong> The coexistence of these four language families in India reflects different waves of migration and settlement. Indo-Aryan expansion is relatively recent (c. 1500 BCE). Dravidian languages likely preceded Indo-Aryans. Austro-Asiatic and Tibeto-Burman languages represent older layers of human settlement. Studying these languages reveals India's prehistory and cultural contact patterns.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Questions about 'language diversity in India' expect you to name the four families, give approximate speaker numbers, and explain historical significance — Indo-Aryan expansion, Dravidian antiquity, tribal language preservation. Show you understand that languages map cultural history."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e40af">ES</div>
+        <div>
+          <div class="scholar-name">Edward Sapir</div>
+          <div class="scholar-tag">Linguist-Anthropologist — Native American Languages, Linguistic Relativity</div>
+          <div class="scholar-text">American anthropological linguist who demonstrated that languages reflect the cultural priorities and worldviews of their speakers. Studied Native American languages (Takelma, Yana) and showed that linguistic categories encode cultural knowledge — hunting terminology, kinship distinctions, etc. Co-founder of the Sapir-Whorf hypothesis on linguistic relativity. Established linguistics as integral to anthropology.</div>
+          <div class="scholar-use">📝 Use for: linguistic relativity, Sapir-Whorf hypothesis, language and culture, linguistic anthropology founding, Native American languages.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c3aed">DH</div>
+        <div>
+          <div class="scholar-name">Dell Hymes</div>
+          <div class="scholar-tag">Anthropological Linguist — Ethnography of Speaking</div>
+          <div class="scholar-text">Pioneered the "Ethnography of Speaking" — studying how language is actually used in social contexts. Emphasized that understanding language requires understanding COMMUNICATIVE COMPETENCE — not just grammar but knowledge of when, where, and how to use language appropriately. His approach bridged linguistics and ethnography, treating language as a cultural practice embedded in social interaction.</div>
+          <div class="scholar-use">📝 Use for: ethnography of speaking, communicative competence, sociolinguistics, language in social context, pragmatics, linguistic anthropology methods.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5: APPLIED ANTHROPOLOGY -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Applied Anthropology</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔧 Definition &amp; Domains of Application</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Applied Anthropology</strong> is the use of anthropological knowledge, methods, and theory to address practical problems and contribute to social change. Unlike the four branches above (which are primarily descriptive/analytical), applied anthropology is ACTION-ORIENTED — seeking to solve real-world problems, inform policy, or improve conditions for communities.</p>
+          <p><strong>Major Domains of Application:</strong></p>
+          <ul>
+            <li><strong>Development Anthropology:</strong> Working on development projects (infrastructure, education, agriculture, microfinance). Anthropologists assess cultural context, identify unintended consequences, and design culturally-appropriate interventions. Example: Dam projects in India often displaced tribal populations; anthropologists advocated for Rehabilitation &amp; Resettlement policies considering cultural needs.</li>
+            <li><strong>Medical/Clinical Anthropology:</strong> Studying health beliefs, illness concepts, healing practices across cultures. Designing public health programs that respect local health concepts. Examples: Understanding why some communities resist vaccines (cultural beliefs about body/medicine); designing malaria prevention programs that align with local practices.</li>
+            <li><strong>Educational Anthropology:</strong> Studying schooling systems and cultural learning. Advocating for culturally-responsive education that builds on indigenous knowledge. Example: Mother-tongue education in tribal schools rather than imposing dominant-language medium.</li>
+            <li><strong>Forensic Anthropology:</strong> Applying skeletal analysis to legal/criminal investigations. Bone identification, determining cause of death, recovering remains from mass graves. Increasingly used in human rights violations investigations.</li>
+            <li><strong>Corporate Anthropology:</strong> Studying workplace culture, organizational dynamics, product design from cultural perspective. Understanding how diverse workforces interact. Consumer anthropology — studying consumption practices to design products/marketing.</li>
+            <li><strong>Policy Anthropology:</strong> Providing evidence and expertise to inform government policy on indigenous rights, environmental management, education, health. Advocacy-oriented work with marginalized communities.</li>
+            <li><strong>Community-Based Research:</strong> Partnering with communities (not just studying them) to conduct research addressing community-identified needs. Emphasis on reciprocity and community benefit.</li>
+          </ul>
+          <p><strong>Core Principles:</strong></p>
+          <ul>
+            <li><strong>Cultural Sensitivity:</strong> Understanding local knowledge, values, and practices — not imposing external solutions.</li>
+            <li><strong>Reflexivity:</strong> Acknowledging the anthropologist's own biases and position of power as an outsider.</li>
+            <li><strong>Ethics:</strong> "Do no harm" — applied anthropologists must ensure their work doesn't create unintended negative consequences for communities.</li>
+            <li><strong>Collaboration:</strong> Working WITH communities, not just FOR them — giving communities voice in research design and outcomes.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Applied anthropology questions often ask about specific domains (development, medical, forensic, etc.) or about principles (ethics, community participation). Always emphasize that applied anthropology uses knowledge from the four branches — it's not separate but integrated with descriptive anthropology. Mention specific Indian examples (tribal resettlement, health programs)."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5b">
+        <div class="acc-head" onclick="acc(this)"><span>🌏 Applied Anthropology in India &amp; Key Scholars</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Development Anthropology in India:</strong> India's tribals (Scheduled Tribes) have been subjects of numerous development projects — road construction, dam building, mining, conservation projects (national parks, tiger reserves). Displacement of tribal communities from traditional lands is a major issue. Anthropologists have been involved in:</p>
+          <ul>
+            <li><strong>Rehabilitation &amp; Resettlement (R&amp;R) Planning:</strong> Ensuring displaced communities receive land-for-land compensation, livelihood restoration, culturally-appropriate housing and amenities.</li>
+            <li><strong>Impact Assessment:</strong> Evaluating social/cultural impacts of development projects BEFORE implementation — allowing modification to minimize harm.</li>
+            <li><strong>Tribal Rights Advocacy:</strong> Supporting tribal land rights, forest rights (Forest Rights Act, 2006), intellectual property rights over traditional knowledge.</li>
+          </ul>
+          <p><strong>Medical Anthropology in India:</strong> India's public health challenges (malaria, tuberculosis, maternal mortality) require understanding how communities understand health/disease. Medical anthropologists work on:</p>
+          <ul>
+            <li><strong>Disease Prevention Programs:</strong> Designing campaigns for malaria prevention, vaccination, family planning that resonate with local health beliefs.</li>
+            <li><strong>Health Facility Usage:</strong> Understanding why some communities don't utilize government health services — cultural beliefs, caste discrimination, gender norms all affect health-seeking behavior.</li>
+            <li><strong>Traditional Medicine Integration:</strong> Incorporating indigenous healing practices (Ayurveda, folk medicine) with biomedical systems.</li>
+          </ul>
+          <p><strong>Key Applied Anthropologists:</strong></p>
+          <ul>
+            <li><strong>Sol Tax (1915–1995):</strong> American anthropologist who pioneered "Action Anthropology" — the systematic application of anthropology to community-identified problems. Worked with Native American communities on self-determination. Established that anthropologists have ethical responsibility to apply their knowledge.</li>
+            <li><strong>Margaret Mead (1901–1978):</strong> Famed cultural anthropologist who worked extensively on applied projects — cultural change, education, technology, conflict resolution. Her "Applied Anthropology" papers established frameworks for practical application. Emphasized that anthropology has responsibility to human welfare.</li>
+            <li><strong>Margaret Lock (Contemporary):</strong> Medical anthropologist studying biomedicine, aging, genetics from cross-cultural perspective. Demonstrates how even "universal" medical practices are culturally constructed.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For applied anthropology in India: mention TRIBAL RESETTLEMENT (R&amp;R policies for dam projects), HEALTH PROGRAMS (disease prevention aligned with local beliefs), and FOREST RIGHTS ADVOCACY. Show that applied anthropology uses ethnographic knowledge to address real inequalities faced by marginalized communities."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#dc2626">ST</div>
+        <div>
+          <div class="scholar-name">Sol Tax</div>
+          <div class="scholar-tag">Anthropologist — Action Anthropology Founder</div>
+          <div class="scholar-text">Pioneered "Action Anthropology" — systematic application of anthropological knowledge to solve community-identified problems. Worked with Native American communities on economic and political self-determination. Established ethical principle that anthropologists have responsibility to use their knowledge for human welfare — not just publish for academic audiences. Transformed applied anthropology from side interest to core discipline.</div>
+          <div class="scholar-use">📝 Use for: applied anthropology definition, action anthropology, community-based research, ethics, anthropological responsibility.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">MM</div>
+        <div>
+          <div class="scholar-name">Margaret Mead</div>
+          <div class="scholar-tag">Cultural Anthropologist — Applied Projects, Cultural Change</div>
+          <div class="scholar-text">Famed American anthropologist (Samoa, Bali fieldwork) who worked extensively on applied anthropology projects — cultural change in colonial and postcolonial contexts, technology adoption, education reform, conflict resolution. Her writings on "Applied Anthropology" established frameworks for practical application of cultural knowledge. Emphasized anthropology's responsibility to social welfare and informed policy.</div>
+          <div class="scholar-use">📝 Use for: applied anthropology, cultural change, education, technology adoption, development projects, anthropological ethics.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARATIVE TABLE -->
+    <section id="compare">
+      <div class="pillar-divider"><span class="pillar-badge p1c">TABLE</span><span>Comparative Overview: All Five Branches</span></div>
+      <table class="compare">
+        <thead>
+          <tr>
+            <th>Dimension</th>
+            <th>Physical</th>
+            <th>Social/Cultural</th>
+            <th>Archaeological</th>
+            <th>Linguistic</th>
+            <th>Applied</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Primary Focus</strong></td>
+            <td>Human biological evolution &amp; variation</td>
+            <td>Human society, culture, institutions</td>
+            <td>Past human cultures through material remains</td>
+            <td>Language in cultural context</td>
+            <td>Solving practical problems using anthropological knowledge</td>
+          </tr>
+          <tr>
+            <td><strong>Time Perspective</strong></td>
+            <td>Deep past (millions of years) to present</td>
+            <td>Present, synchronic (sometimes diachronic)</td>
+            <td>Past, before written records or recent history</td>
+            <td>Historical change &amp; contemporary patterns</td>
+            <td>Present focus on future change</td>
+          </tr>
+          <tr>
+            <td><strong>Key Methods</strong></td>
+            <td>Morphometry, genetics, fossil analysis, DNA, comparative anatomy</td>
+            <td>Participant observation, ethnography, interviews</td>
+            <td>Excavation, stratigraphy, dating methods (14C, TL), typology</td>
+            <td>Structural analysis, historical linguistics, ethnography of speaking, sociolinguistics</td>
+            <td>Combines all methods with community collaboration</td>
+          </tr>
+          <tr>
+            <td><strong>Data Source</strong></td>
+            <td>Bones, teeth, DNA, living organisms</td>
+            <td>Living people, behavior, beliefs, practices</td>
+            <td>Artifacts, structures, food waste, ecofacts</td>
+            <td>Language texts, speakers, historical documents</td>
+            <td>Mixed sources depending on domain</td>
+          </tr>
+          <tr>
+            <td><strong>Core Questions</strong></td>
+            <td>How did humans evolve? What drives variation? How are we related to other primates?</td>
+            <td>How do people create meaning? How are societies organized? Why do cultures differ?</td>
+            <td>How did past societies live? How did technology/settlement change? What caused cultural transformations?</td>
+            <td>How does language structure meaning? How does language relate to culture? How do languages change?</td>
+            <td>How can knowledge solve problems? What unintended consequences might occur? How do communities define needs?</td>
+          </tr>
+          <tr>
+            <td><strong>Key Scholars</strong></td>
+            <td>Dart, Weidenreich, Howells, Goodall, Fossey</td>
+            <td>Malinowski, Boas, Radcliffe-Brown, Lévi-Strauss, Evans-Pritchard</td>
+            <td>Thomsen, Wheeler, Piggott, B.B. Lal</td>
+            <td>Sapir, Whorf, Bloomfield, Hymes</td>
+            <td>Sol Tax, Margaret Mead, Margaret Lock</td>
+          </tr>
+          <tr>
+            <td><strong>UPSC Unit Connections</strong></td>
+            <td>Units 1.4–1.7, 9.1–9.7</td>
+            <td>Units 2–7 (kinship, religion, marriage, caste, etc.)</td>
+            <td>Unit 1.2 (prehistoric cultures in India)</td>
+            <td>Unit 1.8 (Language &amp; Culture)</td>
+            <td>Unit 9 (Forensic, Health, Development applications)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p5c">PAST YEAR QUESTIONS</span><span>Main Branches of Anthropology</span></div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Main Branches &amp; Inter-relationship (2022, 15 marks)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2022">2022</span>
+              <span>"Describe the main branches of Anthropology and bring out their inter-relationships."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants ALL FIVE branches named and briefly defined (2–3 sentences each) + specific examples of HOW they interconnect + understanding that they're not isolated but inform each other. Students who only list without showing relationships score 8–10/15.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (1 mark):</strong> Anthropology divided into five branches; each with distinct focus but deeply interconnected through common goal of understanding humanity.</li>
+                <li><strong>Branch 1 — Physical (2 marks):</strong> Study of human evolution and biological variation. Key methods: fossil analysis, genetics. Scholars: Dart, Goodall. Foundation for understanding human nature.</li>
+                <li><strong>Branch 2 — Social/Cultural (2 marks):</strong> Study of societies, institutions, meanings. Method: ethnography. Scholars: Malinowski, Boas. Shows cultural diversity and adaptation.</li>
+                <li><strong>Branch 3 — Archaeological (2 marks):</strong> Study of past cultures through material remains. Methods: excavation, dating. Scholars: Wheeler, B.B. Lal. Reveals change over time.</li>
+                <li><strong>Branch 4 — Linguistic (2 marks):</strong> Study of language in cultural context. Concepts: Sapir-Whorf. Scholars: Sapir, Hymes. Shows how meaning is culturally created.</li>
+                <li><strong>Branch 5 — Applied (2 marks):</strong> Use of anthropological knowledge for practical change. Domains: development, medical, forensic. Scholars: Sol Tax, Margaret Mead. Anthropology's ethical responsibility.</li>
+                <li><strong>Inter-relationships (2 marks):</strong>
+                  <ul>
+                    <li>Physical + Primatology = understanding behavioral origins in primate ancestors</li>
+                    <li>Physical + Archaeological = tracing evolution through fossil record over time</li>
+                    <li>Social + Linguistic = understanding how language encodes culture (Sapir-Whorf in practice)</li>
+                    <li>Archaeological + Social = ethnographic parallels help interpret past cultures</li>
+                    <li>All + Applied = all branches provide knowledge base for solving problems</li>
+                  </ul>
+                </li>
+                <li><strong>Conclusion (1 mark):</strong> Anthropology's strength lies in holistic, multi-method approach — no single branch captures full human picture alone.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Physical Anthropology</span><span>Social Anthropology</span><span>Archaeological Anthropology</span><span>Linguistic Anthropology</span><span>Applied Anthropology</span><span>inter-relationships</span><span>holistic approach</span><span>fieldwork</span><span>ethnography</span><span>fossil record</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> The key distinction between average (8–10/15) and good (12–15/15) answers is the inter-relationship section. Generic "they all study humans" doesn't show understanding. Specific examples (primate behavior → human behavior; archaeology reveals time depth; linguistics shows cultural encoding) earn high marks.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Distinguish Social &amp; Cultural Anthropology (2018, 10 marks)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2018">2018</span>
+              <span>"Distinguish between Social Anthropology and Cultural Anthropology. Why is this distinction becoming increasingly blurred?"</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Questions often present as two subtly different branches but contemporary anthropology uses them interchangeably. Expects: historical origins of distinction + current usage + why the distinction matters less now.</div>
+              <ol class="pyq-steps">
+                <li><strong>Define Social Anthropology:</strong> Primarily British/European tradition (Radcliffe-Brown, Evans-Pritchard) focusing on SOCIAL STRUCTURE — how societies are organized, descent systems, kinship, roles, statuses. Emphasis on functional relationships.</li>
+                <li><strong>Define Cultural Anthropology:</strong> Primarily American tradition (Boas, Mead) focusing on CULTURE — shared beliefs, practices, meanings, values. Emphasis on cultural diversity and relativism. More inclusive of individual agency, symbolic meaning.</li>
+                <li><strong>Historical Origins:</strong> British anthropologists (indirect rule required understanding native governance structures) = social emphasis. American anthropologists (immigrant nation, cultural diversity study) = cultural emphasis.</li>
+                <li><strong>Why Distinction is Blurred:</strong>
+                  <ul>
+                    <li>Both study present-day living societies (unlike archaeology/linguistics)</li>
+                    <li>Both use participant observation and ethnography</li>
+                    <li>Social structure and culture are inseparable — you can't understand kinship (structure) without understanding values (culture)</li>
+                    <li>Modern anthropology integrates both — structural and interpretive perspectives</li>
+                    <li>Postmodern anthropology emphasizes individual meanings and negotiations within structures</li>
+                  </ul>
+                </li>
+                <li><strong>Contemporary Practice:</strong> Most anthropologists now use "sociocultural anthropology" as umbrella term. The distinction exists historically but has limited analytical utility in modern ethnography.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Social structure</span><span>culture</span><span>kinship systems</span><span>functionalism</span><span>cultural relativism</span><span>ethnography</span><span>British tradition</span><span>American tradition</span><span>Radcliffe-Brown</span><span>Boas</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> The sophisticated answer acknowledges the historical distinction while explaining why it's increasingly irrelevant — this shows you understand anthropology's conceptual evolution, not just its categories. Mention that the distinction was more about national traditions than fundamental theoretical differences.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Applied Anthropology (2016, 10 marks)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2016">2016</span>
+              <span>"Write a note on Applied Anthropology and its significance in solving contemporary social problems."</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> 'Note' format = 2–3 pages max. Wants: definition + domains + specific examples + why anthropologists are valuable + ethical issues. Usually asks about India-relevant problems (tribal displacement, health, education).</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition (2 marks):</strong> Applied anthropology uses knowledge/methods from all branches to address practical problems and inform policy — action-oriented, not purely descriptive.</li>
+                <li><strong>Major Domains (3 marks, example for each):</strong>
+                  <ul>
+                    <li><strong>Development:</strong> Tribal resettlement for dam projects — R&amp;R policies must consider cultural needs, land-for-land compensation, livelihood restoration (not just cash compensation).</li>
+                    <li><strong>Medical:</strong> Malaria prevention programs designed with understanding of local health beliefs; vaccine resistance overcome through culturally-appropriate communication.</li>
+                    <li><strong>Forensic:</strong> Identification of remains in mass graves (human rights violations), criminal investigation.</li>
+                    <li><strong>Education:</strong> Mother-tongue education in tribal schools; culturally-responsive curriculum.</li>
+                  </ul>
+                </li>
+                <li><strong>Significance (2 marks):</strong> Anthropologists bring cultural expertise that engineers/doctors/policymakers lack. Understanding community perspective BEFORE implementation prevents unintended harm. Sol Tax's Action Anthropology established that anthropologists have ethical responsibility.</li>
+                <li><strong>Contemporary Challenges:</strong> Power imbalances in development projects; anthropologist as advocate vs. neutral expert; ensuring community voice in decision-making; monitoring long-term impacts.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Applied anthropology</span><span>development</span><span>medical anthropology</span><span>forensic anthropology</span><span>tribal displacement</span><span>rehabilitation and resettlement</span><span>cultural sensitivity</span><span>Sol Tax</span><span>Action Anthropology</span><span>community-based</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Concrete examples (Indian dam projects, specific health programs, forensic cases) earn much higher marks than generic discussion. Show that applied anthropology solves REAL PROBLEMS using REAL METHODS.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Physical Anthropology Subject Matter (2013, 15 marks)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2013">2013</span>
+              <span>"Describe the subject matter of Physical Anthropology and its relationships with other branches of Anthropology."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Like 2022 inter-relationships question but focused on physical branch. Wants: comprehensive coverage of physical subjects (evolution, variation, primatology, growth, forensics) + how it relates to archaeological (fossil records), social (primate behavior → human social patterns), linguistic (evolution of speech capacity).</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (1 mark):</strong> Physical anthropology studies human biological evolution and variation — foundation for all other branches.</li>
+                <li><strong>Subject Matter (8 marks):</strong>
+                  <ul>
+                    <li><strong>Evolution (2 marks):</strong> Fossil record, dating methods, major hominid taxa (Australopithecus, Homo habilis, H. erectus, Neanderthals, H. sapiens). Key discoveries: Lucy, Turkana Boy. Evidence for bipedalism preceding large brains.</li>
+                    <li><strong>Human Variation (2 marks):</strong> Genetic variation, adaptation (skin pigmentation, altitude adaptation). Population genetics. Demolition of racial categories.</li>
+                    <li><strong>Primatology (2 marks):</strong> Behavior, ecology, cognition of non-human primates. Tool use, social organization, communication. Field studies (Goodall, Fossey, de Waal).</li>
+                    <li><strong>Growth &amp; Development (1 mark):</strong> Skeletal development, dental eruption, life history patterns.</li>
+                    <li><strong>Forensic Anthropology (1 mark):</strong> Skeletal identification, crime investigation, pathology.</li>
+                  </ul>
+                </li>
+                <li><strong>Methods (2 marks):</strong> Morphometry, somatometry, cephalometry, comparative anatomy, genetics, dating methods.</li>
+                <li><strong>Relationships (3 marks):</strong>
+                  <ul>
+                    <li>Archaeological: fossils provide evidence for temporal sequence of evolution</li>
+                    <li>Social: primate social behavior illuminates origins of human institutions</li>
+                    <li>Linguistic: evolutionary expansion of brain = capacity for language</li>
+                    <li>Applied: forensic, health adaptation knowledge</li>
+                  </ul>
+                </li>
+                <li><strong>Conclusion (1 mark):</strong> Physical anthropology establishes biological basis of humanity, foundation for understanding cultural diversity.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>evolution</span><span>fossil record</span><span>human variation</span><span>primatology</span><span>bipedalism</span><span>Australopithecus</span><span>Homo erectus</span><span>primate behavior</span><span>tool use</span><span>relationships</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> This is a foundational UPSC question type. Show knowledge of specific fossils/scholars + clear explanation of WHY these discoveries matter + specific relationships to other branches (not generic "they're connected"). The relationships section is where high scores differentiate.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Linguistic Anthropology &amp; Sapir-Whorf (2011, 10 marks)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2011">2011</span>
+              <span>"What is Linguistic Anthropology? Discuss the Sapir-Whorf hypothesis and its significance for understanding cultural diversity."</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants clear definition + thorough explanation of hypothesis + EXAMPLES showing how language influences culture/thought + assessment of strength/limitations of the hypothesis.</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition of Linguistic Anthropology (2 marks):</strong> Study of language in CULTURAL CONTEXT — how language shapes/reflects culture, how meaning is created, how people use language in social interaction.</li>
+                <li><strong>Sapir-Whorf Hypothesis (3 marks):</strong>
+                  <ul>
+                    <li>Named after Edward Sapir &amp; Benjamin Lee Whorf</li>
+                    <li>Weak version (Linguistic Relativity): language INFLUENCES thought but doesn't determine it — habitual patterns encourage certain cognitive styles</li>
+                    <li>Strong version (Linguistic Determinism): language DETERMINES thought — discredited</li>
+                    <li>Examples: Color terminology (languages divvy spectrum differently; speakers perceive/remember colors differently); Spatial language (absolute vs. relative coordinates affect spatial orientation); Grammatical gender (feminine-gendered nouns associated with stereotypical feminine attributes)</li>
+                  </ul>
+                </li>
+                <li><strong>Significance (2 marks):</strong>
+                  <ul>
+                    <li>Demonstrates that language is not neutral vehicle for pre-existing thoughts but actively shapes cognition</li>
+                    <li>Shows cultural relativism at linguistic level — no language is more "logical" or "advanced"</li>
+                    <li>Explains cultural differences as partly rooted in linguistic categories, not just values</li>
+                    <li>Establishes language as proper domain of anthropological study, not just linguists</li>
+                  </ul>
+                </li>
+                <li><strong>Limitations (1 mark):</strong> Weak version is better supported than strong version; empirical evidence is mixed; language influences but doesn't solely determine culture. But core insight — language-culture relationship — is essential for understanding diversity.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Linguistic Anthropology</span><span>Sapir-Whorf</span><span>linguistic relativity</span><span>language and thought</span><span>culture</span><span>Edward Sapir</span><span>Benjamin Whorf</span><span>color terminology</span><span>spatial language</span><span>grammatical gender</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> The EXAMPLES are what differentiate good answers. Don't just state hypothesis — SHOW it with color terms, spatial language, or gender grammar + explanation of how it works. This demonstrates understanding, not just memorization.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p5c">QUIZ</span><span>Practice Questions — Main Branches of Anthropology</span></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- ENRICHMENT: PDF-derived additions for Main Branches -->
+
+    <!-- 3 Stages of Biological Anthropology + COVID case study -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🔄 Evolution of Biological Anthropology: 3 Stages</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Key shift:</strong> The field evolved from measuring skulls (Physical Anthropology) to studying evolutionary processes (New Physical Anthropology) to integrating genetics and molecular biology (Biological Anthropology).</div>
+        <div class="v-flow">
+          <div class="v-step"><div class="v-step-num">1</div><div class="v-step-body"><strong>Physical Anthropology (Early Stage)</strong> — Focused on anatomical observations, measurements, and racial classifications. Craniometry, cephalic index, somatometry were primary tools. Dominant in 19th–early 20th century.</div></div>
+          <div class="v-step"><div class="v-step-num">2</div><div class="v-step-body"><strong>New Physical Anthropology (1951 — Washburn's Shift)</strong> — S.L. Washburn redirected focus from racial typology to evolutionary processes and adaptation. Paleoanthropology and primatology became central. Analytical, process-oriented approach replaced descriptive classification.</div></div>
+          <div class="v-step"><div class="v-step-num">3</div><div class="v-step-body"><strong>Biological Anthropology (Modern Stage)</strong> — Advances in genetics and molecular biology integrated biochemical and physiological perspectives. Population genetics, DNA analysis, genomics now central. Comprehensive understanding of human diversity across time and space.</div></div>
+        </div>
+        <div class="v-highlight"><strong>Case Study — COVID-19 &amp; Biological Anthropology (Serbia, 2022):</strong> During COVID-19, biological anthropologists in Serbia studied cultural thought processes to understand vaccine refusal. Some believed the illness didn't exist; others held the myth that a healthy lifestyle provided immunity. This shows biological anthropology goes beyond biology — it examines cultural, social, and behavioral dimensions of health and disease (Žikić, B, 2022).</div>
+        <div class="v-highlight"><strong>UPSC Link:</strong> "Biocultural approach is the hallmark of anthropology" — this evolution shows how biology and culture are always studied together. Franz Boas challenged fixed 'racial' traits by showing cultural impact on human form.</div>
+      </div>
+    </div>
+
+    <!-- Evolution of Socio-Cultural Anthropology -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>📜 Evolution of Socio-Cultural Anthropology: Ethnology → Social/Cultural → Integrated</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-table">
+          <div class="v-table-head"><div>Stage</div><div>Period</div><div>Focus</div><div>Key Scholars</div></div>
+          <div class="v-table-row"><div>Ethnology</div><div>Late 18th–19th C</div><div>Comparative study of human cultures and societies; evolutionary stages</div><div>Tylor, Morgan</div></div>
+          <div class="v-table-row"><div>Ethnography</div><div>19th–Early 20th C</div><div>Detailed, systematic study of a specific culture or society through fieldwork</div><div>Malinowski, Boas</div></div>
+          <div class="v-table-row"><div>Social Anthropology</div><div>Late 19th–Early 20th C (Britain)</div><div>Study of social behavior and institutions; structural-functional analysis</div><div>Radcliffe-Brown, Evans-Pritchard</div></div>
+          <div class="v-table-row"><div>Cultural Anthropology</div><div>Early 20th C (USA)</div><div>Cultural traditions, beliefs, customs; cultural relativism; four subfields</div><div>Franz Boas, Margaret Mead</div></div>
+          <div class="v-table-row"><div>Socio-cultural Anthropology</div><div>20th C–Present</div><div>Integrated approach combining social and cultural aspects; interpretive turn</div><div>Geertz, Lévi-Strauss</div></div>
+        </div>
+        <div class="v-highlight"><strong>British vs American Tradition:</strong> British Social Anthropology (Radcliffe-Brown, Evans-Pritchard) emphasizes social structure and function. American Cultural Anthropology (Boas, Mead) emphasizes cultural particularity and relativism. Today both are largely unified as socio-cultural anthropology.</div>
+      </div>
+    </div>
+
+    <!-- Archaeological Case Studies: Role in Reconstruction -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🏛️ Archaeological Anthropology: Role in Reconstructing the Past</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-points">
+          <div class="v-point"><div class="v-point-icon">📅</div><div class="v-point-text"><strong>Cultural Chronologies:</strong> De Terra &amp; Patterson excavated the Soan tradition, collecting stone artefacts from river terraces. Stratigraphical and typological analysis established the <em>Soan culture sequence</em>: Pre-Soan → Early Soan → Late Soan → Evolved Soan. This gives a chronological framework for South Asian prehistory.</div></div>
+          <div class="v-point"><div class="v-point-icon">🏺</div><div class="v-point-text"><strong>Reconstruction of Extinct Lifeways:</strong> Artefacts from the Indus Valley Civilisation — the <em>Proto-Shiva seal</em> and the <em>Great Bath at Mohenjo-daro</em> — provide direct evidence of IVC religious life, ritual purity practices, and urban sophistication without written records.</div></div>
+          <div class="v-point"><div class="v-point-icon">🧬</div><div class="v-point-text"><strong>Biology-Culture Interplay:</strong> Neolithic revolution shifted diets to softer cultivated foods → softer chewing muscles → smaller jawbones and teeth. Archaeological evidence of food remains, dental wear, and skeletal morphology traces this co-evolution.</div></div>
+          <div class="v-point"><div class="v-point-icon">🐴</div><div class="v-point-text"><strong>Case Study — Ancient Horseman Syndrome:</strong> Skeletal evidence of "horseman syndrome" — changes to thigh bones, pelvis, and lower spine from repeated horse-riding — found in Yamnaya kurgans (eastern Europe, ~3000 BCE). Earliest direct evidence of horseback riding by humans.</div></div>
+          <div class="v-point"><div class="v-point-icon">🌍</div><div class="v-point-text"><strong>Acheulean Tool Tradition:</strong> Recognition that Acheulean handaxes show technological consistency across Africa, Europe, and Asia for 1.5 million years reveals hominin cognitive capabilities, cultural transmission, and migration patterns long before writing.</div></div>
+        </div>
+        <div class="v-highlight"><strong>Branches of Archaeological Anthropology:</strong> (1) Pre-Historic — before writing; (2) Text-Aided — civilisations with records; (3) Text-Free — non-literate societies; (4) Salvage Archaeology — threatened sites. Also includes underwater, urban, industrial, cognitive, and ethno-archaeology.</div>
+      </div>
+    </div>
+
+    <!-- Linguistic Case Studies: Silbo Gomero + Bernstein -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>📣 Linguistic Anthropology: Case Studies — Silbo Gomero &amp; Bernstein's Codes</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-cards">
+          <div class="v-card c1">
+            <div class="v-card-head">🎵 Silbo Gomero — The Whistled Language of La Gomera</div>
+            <div class="v-card-body">Silbo Gomero is a whistled language from La Gomera (Canary Islands) that replicates spoken Spanish through whistles. Whistles can travel up to <strong>5 km</strong> across the island's deep ravines — making it ideal for long-distance communication without technology. It works by converting Spanish phonemes into distinct whistled tones. <br><br><strong>Anthropological significance:</strong> Demonstrates how language adapts to ecological constraints. Now taught in schools as living heritage — showing language revitalization efforts. A UNESCO-recognised intangible cultural heritage.</div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">🗣️ Basil Bernstein (1971) — Elaborated &amp; Restricted Codes</div>
+            <div class="v-card-body">Bernstein theorised two sociolinguistic codes:<br><strong>Restricted Code</strong> — used by working-class children; simpler, context-dependent language; assumes shared background between speakers; implicit meaning.<br><strong>Elaborated Code</strong> — used by middle-class children; more explicit, grammatically complex; works independently of context; can be understood by strangers.<br><br><strong>Why it matters:</strong> Language socialisation differs by class → educational disadvantage for restricted-code children in formal schooling. Shows intersection of language, class, and power.</div>
+          </div>
+        </div>
+        <div class="v-highlight"><strong>Evolution of the Discipline:</strong> Anthropological Linguistics (pre-1950s, Boas &amp; Sapir) → Linguistic Anthropology (1950s, Dell Hymes + communicative competence) → Contemporary (language endangerment, revitalization, Universal Grammar debates). The shift was from classifying languages to studying language as social practice.</div>
+      </div>
+    </div>
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-1-2-relationships-other-disciplines.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Relationships with Other Disciplines</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-1-4.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Human Evolution & Emergence of Man</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"Which of the following best describes Physical Anthropology?",opts:["Study of cultural practices across different societies","Study of human biological evolution, variation, and primate behavior","Study of languages and their relationships to culture","Study of past human cultures through material remains"],a:1,exp:"Physical (Biological) Anthropology focuses on human biological aspects — evolution (fossil record), human variation (genetics), primatology (primate behavior), growth, and forensic analysis. It's distinct from cultural studies, linguistic studies, and archaeology, though all branches are interconnected."},
+  {q:"Participant observation as the cornerstone method of anthropology was established by:",opts:["Franz Boas","Bronislaw Malinowski","A.R. Radcliffe-Brown","E.E. Evans-Pritchard"],a:1,exp:"Bronislaw Malinowski pioneered PARTICIPANT OBSERVATION through his fieldwork in Trobriand Islands (1914–1918), where he lived with the community, learned the language, and documented daily life and cultural practices. This became THE foundational ethnographic method in social/cultural anthropology. While Boas established culture concept, Malinowski established the method."},
+  {q:"The Sapir-Whorf hypothesis in linguistic anthropology proposes that:",opts:["All languages are equally complex and rule-governed","Languages are determined by environmental factors","Language structure shapes thought and perception","Language is a universal and unchanging system across cultures"],a:2,exp:"The Sapir-Whorf hypothesis (weak version: linguistic relativity) proposes that language influences thought — different languages encode different worldviews, and habitual linguistic patterns may encourage particular cognitive styles. Examples: color terminology varies across languages; speakers perceive colors differently; spatial language (absolute vs. relative) affects spatial orientation abilities."},
+  {q:"Applied Anthropology differs from the other four branches primarily because it is:",opts:["Theoretical rather than practical","Action-oriented toward solving real-world problems and informing policy","Focused exclusively on industrial societies","Incompatible with ethnographic methods"],a:1,exp:"Applied Anthropology uses knowledge from all four branches (physical, social, archaeological, linguistic) to address practical problems — development projects, medical interventions, forensic investigations, educational reform. While the four branches are primarily descriptive/analytical, applied anthropology is solution-focused, using anthropological expertise for community welfare (Sol Tax's Action Anthropology principle)."},
+  {q:"Archaeological dating method radiocarbon (14C) is most accurate for materials dating back to approximately:",opts:["100,000 years ago","500,000 years ago","50,000 years ago","10 million years ago"],a:2,exp:"Radiocarbon (14C) dating measures the decay of radioactive carbon in organic materials (bone, wood, charcoal). It's accurate to approximately 50,000 years ago — beyond that, too little 14C remains to measure reliably. For older materials, thermoluminescence (pottery, 50K–1M ya) or other methods are used. Radiocarbon revolutionized archaeology by enabling precise dating of prehistoric sites."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

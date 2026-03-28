@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demography & Reproductive Biology - UPSC Paper 1 Notes</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Demography & Reproductive Biology</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Demographic Concepts</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Reproductive Biology</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Population Genetics</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Indian Demography</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Anthropological Relevance</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Demographic Transition</span><div class="freq-bar"><div class="freq-fill" style="width:90%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Tribal Demography</span><div class="freq-bar"><div class="freq-fill" style="width:82%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Reproductive Biology</span><div class="freq-bar"><div class="freq-fill" style="width:78%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Population Genetics</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 11</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Demography & Reproductive Biology</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 11</span>
+      <h1 class="chapter-title">Demography & Reproductive Biology<br><em>Fertility · Mortality · Migration · Population Genetics · Tribal Demography</em></h1>
+      <p class="chapter-intro">Demography examines human populations through vital statistics (fertility, mortality, migration) revealing patterns of population growth and change. Reproductive biology provides the biological foundations for demographic processes—how many children are born, when they're born, and how parental health affects outcomes. This unit integrates demographic measures with anthropological understanding of reproductive patterns, cultural determinants of fertility, and population genetics. Demographic transition theory and India's demographic profile appear frequently in 10-15 mark questions requiring connection to development, tribal populations, and policy implications.</p>
+      <div class="tag-row">
+        <span class="chip">Demographic Transition</span>
+        <span class="chip">Fertility & Mortality</span>
+        <span class="chip c-gold">⭐ High PYQ Frequency</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Master demographic transition theory and India's current stage thoroughly—appears in almost every exam. Learn fertility and mortality measures and how they calculate from demographic data. Understand tribal demographic profiles with specific statistics. Connect reproductive biology to demography—fertility is biologically constrained by conception, gestation, and lactation. Practice linking demographic patterns to socioeconomic, cultural, and health factors.</div>
+    </section>
+
+    <div class="pillar-divider" id="p1"></div>
+    <section id="p1a" class="pillar p1c">
+      <h2 class="pillar-title">Demographic Concepts & Measures</h2>
+      <p class="pillar-intro">Demography provides quantitative framework for studying human populations. Vital statistics (birth, death, migration) enable measurement of population structure, growth, and change. Understanding these measures is essential for interpreting demographic patterns and projecting population trajectories.</p>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Population, Vital Statistics & Basic Demographic Measures</h3>
+        <div class="acc-body">
+          <p><strong>Demography</strong> is scientific study of human populations including size, structure (age, sex distribution), distribution (geographic), and change (births, deaths, migration). <strong>Vital statistics</strong> are quantitative records of births and deaths forming basis for demographic measurement.</p>
+          <p><strong>Key fertility measures:</strong></p>
+          <ul>
+            <li><strong>Crude Birth Rate (CBR):</strong> Total births per 1,000 population in given year. CBR = (births / mid-year population) × 1,000. Simple measure but affected by age structure (younger population has higher CBR even with same fertility).</li>
+            <li><strong>Total Fertility Rate (TFR):</strong> Average number of children a woman would have in her lifetime (age 15-49 years). TFR = sum of age-specific fertility rates. India's current TFR ~2.0 (down from 5.5 in 1990); replacement level is 2.1. TFR is age-structure-independent and most important fertility measure.</li>
+            <li><strong>General Fertility Rate (GFR):</strong> Births per 1,000 women of reproductive age (15-49 years). GFR = (births / female population 15-49) × 1,000.</li>
+            <li><strong>Age-specific fertility rate (ASFR):</strong> Births per 1,000 women in specific age group (15-19, 20-24, etc.). Shows age pattern of childbearing.</li>
+          </ul>
+          <p><strong>Key mortality measures:</strong></p>
+          <ul>
+            <li><strong>Crude Death Rate (CDR):</strong> Deaths per 1,000 population. CDR = (deaths / mid-year population) × 1,000. Affected by age structure (older population has higher CDR).</li>
+            <li><strong>Infant Mortality Rate (IMR):</strong> Deaths <1 year per 1,000 live births. IMR = (infant deaths / live births) × 1,000. Critical indicator of population health and development.</li>
+            <li><strong>Maternal Mortality Ratio (MMR):</strong> Maternal deaths per 100,000 live births. Indicates pregnancy-related mortality. India's MMR = 113 (2017), down from 212 (2005); target is <70 by 2030.</li>
+            <li><strong>Life expectancy at birth:</strong> Average lifespan for cohort born in given year, assuming current age-specific mortality rates continue. India's life expectancy = 71.4 years (2017).</li>
+          </ul>
+          <p><strong>Migration measures:</strong> Internal migration (within-country movement), international migration (between countries). Net migration = immigration − emigration. Push-pull factors determine migration: push factors (poverty, conflict, lack opportunity) drive emigration; pull factors (jobs, education, safety) attract immigration.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Master definitions of TFR, CBR, IMR, MMR, life expectancy. Know India's current values. Understand that TFR is most important fertility measure (age-structure-independent). Explain how CBR/CDR are affected by age structure (young population has higher CBR despite lower fertility).</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Demographic Transition Theory & India's Stage</h3>
+        <div class="acc-body">
+          <p><strong>Demographic Transition Theory</strong> describes how populations move from high fertility-high mortality (pre-transition) to low fertility-low mortality (post-transition) as development occurs. The classic four-stage model (Thompson 1929, Notestein 1945) remains most widely used.</p>
+          <p><strong>Four stages of demographic transition:</strong></p>
+          <ul>
+            <li><strong>Stage 1 (High Stationary):</strong> High fertility (CBR 40-50), high mortality (CDR 40-50), population growth slow/stagnant. Pre-industrial societies. Examples: poorest countries, historical Europe pre-1750. Characterized by: high childhood mortality, limited healthcare, high fertility to ensure surviving children.</li>
+            <li><strong>Stage 2 (Early Expansion):</strong> Declining mortality (CDR falls to 20-30) from improved sanitation, healthcare, food supply; fertility remains high (CBR 40-50). Rapid population growth (2-3% annually). Examples: India 1950-1980, many developing countries currently. Death control achieved before birth control.</li>
+            <li><strong>Stage 3 (Late Expansion):</strong> Declining fertility (CBR falls to 15-25) from family planning, education, women's employment, urbanization; mortality already low (CDR 8-15). Population growth moderates (1-2% annually). Examples: India 1980-present, China, most of Latin America.</li>
+            <li><strong>Stage 4 (Low Stationary):</strong> Low fertility (CBR <15, TFR <2.1), low mortality (CDR <15), population growth slow/stagnant. Examples: developed countries (Europe, Japan, North America). May face aging populations, potential population decline.</li>
+          </ul>
+          <p><strong>India's demographic transition:</strong> India is in Stage 3 (late expansion). At independence (1950): CBR 40-45, CDR 25, TFR ~5.5, IMR 200. Currently (2024): CBR ~18, CDR ~7, TFR ~2.0, IMR ~30, MMR ~113. Population growth declined from ~2.5% (1970s) to ~1% (currently). However, timing varies by state: Kerala is near-Stage 4; Bihar/Uttar Pradesh remain Stage 2-3.</p>
+          <p><strong>Critiques of demographic transition theory:</strong> (1) Not universal pathway—some countries bypass stages or move at different rates. (2) Assumes development automatically leads to fertility decline, but fertility decline depends on specific factors (female education, contraceptive access, women's economic opportunity). (3) Ignores that fertility changes can be rapid through policy intervention (not gradual), as shown by Iran, South Korea.</p>
+          <p><strong>Fertility decline mechanisms in India:</strong> Achieved through family planning programs (1952 onward), contraceptive access expansion, women's education increase (female literacy 9.9% 1951 → 65% 2011), delayed marriage (minimum age 18), urbanization (urban fertility lower than rural), and development. However, considerable state variation remains with socioeconomic and cultural factors affecting timing.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Master the four stages clearly with CBR/CDR/TFR ranges. Place India in Stage 3 currently with evidence (TFR ~2.0, rapid death control already achieved). Discuss why India transitioned faster than Europe (took Europe ~200 years, India achieved similar transition in ~50 years through planned interventions). Note state variation.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Proximate Determinants of Fertility & Mortality</h3>
+        <div class="acc-body">
+          <p><strong>Proximate determinants</strong> are the biological and behavioral factors immediately affecting fertility and mortality. Distinguishing proximate from ultimate/underlying causes helps understand mechanisms of demographic change.</p>
+          <p><strong>Proximate determinants of fertility:</strong></p>
+          <ul>
+            <li><strong>Marriage patterns:</strong> Age at marriage, marital status, stability. Early marriage in some societies (especially girls before 18) extends reproductive years and increases total fertility.</li>
+            <li><strong>Contraceptive use:</strong> Directly reduces fertility by preventing conception. Contraceptive prevalence rate (CPR) in India ~48% (national), ranging from <30% (some northern states) to >60% (southern states).</li>
+            <li><strong>Breastfeeding patterns:</strong> Prolonged lactation causes lactational amenorrhea (suppression of ovulation), extending birth intervals. Lactation suppresses fertility for ~6-12 months; shorter breastfeeding reduces this effect.</li>
+            <li><strong>Frequency of sexual intercourse:</strong> Married women's coital frequency affects conception probability. Cultural norms about sexuality affect frequency.</li>
+            <li><strong>Fecundity and subfecundity:</strong> Biological capacity to conceive. Infertility (either partner unable to conceive after 12 months) affects actual fertility.</li>
+          </ul>
+          <p><strong>Ultimate causes of fertility decline:</strong> Underlying socioeconomic changes driving changes in proximate determinants. Female education (strongest predictor of fertility decline), women's economic opportunity, development level, urbanization, child mortality decline (children survival increases, reduces need for high fertility insurance), and cultural shifts regarding family size ideals.</p>
+          <p><strong>Proximate determinants of mortality:</strong> Nutrition status, disease exposure (sanitation, healthcare access), healthcare quality, and individual health behaviors. Mortality decline historically occurred through: sanitation improvements (cholera, enteric diseases reduced), vaccination (childhood infections controlled), healthcare access (antibiotics, emergency care), nutrition improvements, and living standard elevation.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Distinguish proximate (immediate biological/behavioral mechanisms) from ultimate (underlying socioeconomic) causes. Show understanding that contraceptive use is proximate determinant while female education is ultimate cause affecting it. Use India examples: CPR varies by state (southern higher due to education differences).</div>
+        </div>
+      </div>
+
+    </section>
+
+    <div class="pillar-divider" id="p2"></div>
+    <section id="p2a" class="pillar p2c">
+      <h2 class="pillar-title">Reproductive Biology & Demography</h2>
+      <p class="pillar-intro">Reproductive biology provides biological foundations for demographic processes. Understanding conception, gestation, lactation, and reproductive health constraints illuminates demographic patterns and the biological limits affecting population growth.</p>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Human Reproductive System & Menstrual Cycle</h3>
+        <div class="acc-body">
+          <p><strong>Human reproductive biology</strong> determines timing and spacing of births. Understanding reproductive physiology connects to demographic patterns: menstrual cycle length, ovulation frequency, conception probability, and pregnancy duration all affect birth spacing and total fertility.</p>
+          <p><strong>Menstrual cycle:</strong> Typical 28 days (range 21-35 days). <strong>Follicular phase (days 1-14):</strong> FSH (follicle-stimulating hormone) stimulates follicle growth producing estrogen. Estrogen levels rise, triggering positive feedback on LH (luteinizing hormone). <strong>Ovulation (day 14±2):</strong> LH surge triggers release of mature egg from ovary. <strong>Luteal phase (days 15-28):</strong> Empty follicle becomes corpus luteum producing progesterone. If fertilization doesn't occur, corpus luteum degenerates, progesterone drops, triggering menstruation (days 1-5 of cycle).</p>
+          <p><strong>Fertility window:</strong> Conception is possible for ~5 days before ovulation (sperm survival) and 12-24 hours after ovulation (egg viability). This 6-7 day window per cycle represents peak fertility. Fertility is reduced but not zero outside this window. Understanding fertility window is basis for fertility awareness/rhythm methods of contraception.</p>
+          <p><strong>Conception and implantation:</strong> Fertilized egg (zygote) travels through fallopian tube during 3-5 days, dividing into blastocyst by day 3-5. Implantation occurs days 6-10 when blastocyst embeds in uterine endometrium. Successful implantation requires synchrony between embryo development and endometrial receptivity.</p>
+          <p><strong>Pregnancy duration and fetal development:</strong> Normal pregnancy ~280 days (40 weeks) from last menstrual period. Divided into: <strong>First trimester (weeks 1-12):</strong> Organogenesis; high miscarriage risk if problems. <strong>Second trimester (weeks 13-28):</strong> Rapid fetal growth; viability threshold reached ~week 20. <strong>Third trimester (weeks 29-40):</strong> Growth, maturation, preparation for birth. Prematurity (<37 weeks) increases neonatal complications.</p>
+          <p><strong>Birth weight determinants:</strong> Maternal nutrition, health, stress, placental efficiency, fetal genetics, and intrauterine environment all affect birth weight. Low birth weight (<2,500 g) is influenced by maternal undernutrition, short maternal stature, infections, and socioeconomic factors. Birth weight is strongest predictor of infant survival and childhood health.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Explain menstrual cycle phases clearly and how ovulation timing determines fertility window. Link to contraceptive mechanisms: hormonal contraceptives suppress ovulation; IUDs prevent implantation; barrier methods prevent sperm meeting egg. Discuss maternal factors affecting birth outcomes (nutrition, health, stress) relevant to India's maternal mortality context.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Obstetric Complications & Maternal Health</h3>
+        <div class="acc-body">
+          <p><strong>Obstetric complications</strong> cause most maternal deaths globally. Understanding complications is essential for understanding maternal mortality patterns and why maternal health is critical development indicator.</p>
+          <p><strong>Major causes of maternal death (direct obstetric causes):</strong> <strong>Postpartum hemorrhage (PPH):</strong> Excessive bleeding after delivery, responsible for ~25% maternal deaths globally. Managed through third-stage management (controlled cord traction, uterotonic drugs). <strong>Infection/sepsis:</strong> ~15% maternal deaths; prevented through clean delivery, treated with antibiotics. <strong>Hypertensive emergencies (eclampsia):</strong> Pregnancy-induced hypertension progressing to seizures; managed through antihypertensive treatment and delivery. <strong>Complications of abortion:</strong> Unsafe abortion causes 13% maternal deaths globally; more common in settings with legal restrictions.</p>
+          <p><strong>Indirect causes account for ~20-30% maternal deaths:</strong> Pre-existing conditions (anemia, HIV, malaria, TB, diabetes) worsened by pregnancy. Maternal anemia (40-50% prevalence in developing countries) increases hemorrhage risk and mortality.</p>
+          <p><strong>Factors increasing obstetric risk:</strong> Maternal age extremes (teen pregnancy before pelvic maturation, maternal age >35 increases complications), short stature (pelvic obstruction), malnutrition (affects placental development and maternal reserves), anemia, multiple births (twins increase complications), and rapid successive pregnancies without adequate birth spacing (interval <18 months increases risk).</p>
+          <p><strong>Birth spacing and reproductive health:</strong> Births spaced <18 months apart increase maternal mortality risk, child mortality risk, and both children's malnutrition risk. Spacing ≥3 years is optimal for maternal and child health. In traditional societies without contraception, spacing was achieved through prolonged lactation; modern contraception enables intentional spacing.</p>
+          <p><strong>India's maternal mortality context:</strong> MMR 113/100,000 live births (2017) with state variation (from 46 in Kerala to 285+ in some northern states). Main causes: anemia, hypertension, hemorrhage, infection—most are preventable with adequate prenatal care, facility delivery, and skilled attendance. Maternal health programs (JSY, RMNCH+A) aim to increase facility delivery and skilled attendance.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Discuss major obstetric complications and how they cause maternal death. Link to India's context: high anemia prevalence, early marriage causing young maternal age, rapid pregnancies without spacing. Mention interventions: prenatal care (identify complications early), facility delivery (manage complications), skilled attendance (emergency obstetric care). Connect to demographic transition: low fertility is partially achieved by improving maternal health conditions making smaller families safer.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Lactation, Birth Spacing & Lactational Amenorrhea</h3>
+        <div class="acc-body">
+          <p><strong>Lactation (breastfeeding)</strong> has profound demographic consequences through lactational amenorrhea—the suppression of ovulation during breastfeeding due to elevated prolactin levels. Understanding this mechanism illuminates why breastfeeding affects birth spacing and total fertility.</p>
+          <p><strong>Lactational amenorrhea mechanism:</strong> Suckling stimulates prolactin release which inhibits GnRH (gonadotropin-releasing hormone), suppressing FSH and LH, preventing ovulation. Lactational amenorrhea typically lasts 6-12 months depending on breastfeeding intensity and duration. Exclusive breastfeeding (no supplementary foods) maintains higher prolactin and longer amenorrhea; mixed feeding reduces suppression as fewer suckling episodes occur.</p>
+          <p><strong>Historical demographic significance:</strong> In pre-modern societies without contraception, prolonged breastfeeding (2-3 years) was primary birth spacing mechanism. This naturally spaced births ~2-3 years apart, limiting total fertility to 5-7 children despite high potential fertility. Women who breastfed less (due to wet-nursing or infant death) had shorter birth intervals and higher fertility, demonstrating lactation's demographic impact.</p>
+          <p><strong>Modern fertility consequences of reduced breastfeeding:</strong> In societies with bottle-feeding and short breastfeeding duration (6 months), lactational amenorrhea provides minimal birth spacing. Without contraception, births space 12-18 months apart, maximizing fertility. Conversely, societies with prolonged exclusive breastfeeding and no contraception still maintain 24-30 month birth intervals naturally.</p>
+          <p><strong>Infant feeding and infant health:</strong> Exclusive breastfeeding for first 6 months is optimal for infant health (reduces infections, optimizes nutrition, promotes bonding). Continued breastfeeding to 24 months combined with complementary foods supports growth and development. However, in some contexts (maternal HIV, when contraception unavailable and close spacing harmful), formula feeding may be preferable—epidemiological context matters.</p>
+          <p><strong>Infanticide in traditional societies:</strong> High fertility in some traditional societies is limited by infanticide (primarily female infanticide due to dowry systems or economic limitations). Historical demographic modeling shows infanticide significantly affected population growth and sex ratios in some societies. Modern legal prohibition and social welfare reduce economic pressures driving infanticide but cultural remnants persist in some contexts (sex-selective abortion where ultrasound available).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Explain lactational amenorrhea mechanism and its demographic consequences. Show that breastfeeding duration directly affects birth spacing and total fertility. Discuss how reduced breastfeeding in modern contexts removes natural birth spacing mechanism, requiring contraception for population control. Link to India context: promotion of exclusive breastfeeding has maternal and child health benefits independent of demographic effects.</div>
+        </div>
+      </div>
+
+    </section>
+
+    <div class="pillar-divider" id="p3"></div>
+    <section id="p3a" class="pillar p3c">
+      <h2 class="pillar-title">Population Genetics & Demographic Data</h2>
+      <p class="pillar-intro">Population genetic structure affects disease prevalence and genetic adaptation patterns. Demographic data (breeding isolates, consanguinity rates, gene flow) provides insights into genetic diversity, evolutionary history, and inherited disease risk in populations.</p>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Hardy-Weinberg Equilibrium & Population Genetics Foundations</h3>
+        <div class="acc-body">
+          <p><strong>Hardy-Weinberg Equilibrium (HWE)</strong> is foundational principle stating that allele frequencies remain constant across generations if specific conditions hold: no mutation, no selection, no migration, random mating, and large population size. Though no real population perfectly meets these conditions, HWE provides baseline for detecting evolutionary forces (selection, drift, migration) affecting populations.</p>
+          <p><strong>HWE calculation:</strong> For alleles A (frequency p) and a (frequency q) where p + q = 1: genotype frequencies are p² (AA), 2pq (Aa), and q² (aa) and remain constant across generations if HWE holds. Deviation from expected frequencies indicates forces distorting allele frequencies.</p>
+          <p><strong>Deviations from HWE in real populations:</strong> <strong>Genetic drift:</strong> Random change in allele frequencies in small populations. Drift is stronger in smaller populations; alleles can increase or decrease randomly regardless of fitness. <strong>Founder effect:</strong> When small subset of population establishes new population, allele frequencies differ from source population. <strong>Bottleneck:</strong> Temporary population size reduction causes allele frequency change. Both drift and bottlenecks reduce genetic variation.</p>
+          <p><strong>Migration and gene flow:</strong> Movement of individuals (and their alleles) between populations changes allele frequencies. Gene flow can increase genetic variation in recipient population and decrease variation in source population. Migration is powerful force preventing population genetic differentiation.</p>
+          <p><strong>Selection:</strong> Alleles increasing fitness increase in frequency; deleterious alleles decrease. Malaria-related adaptations (sickle cell, G6PD, thalassemia) show strong selection in endemic areas. Selection intensity depends on fitness differential.</p>
+          <p><strong>Inbreeding depression:</strong> Mating between relatives increases homozygosity (identical alleles from same source), reducing heterozygosity. Inbreeding increases frequency of recessive disorders. Consanguinity (marriage between relatives) common in some societies increases inbreeding risk.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Master HWE concept and its conditions. Understand that violations indicate evolutionary forces. Know genetic drift is stronger in small populations and can fix alleles by chance. Mention founder effect and bottleneck as mechanisms of genetic change. Link to tribal populations: small breeding isolates experience drift; high consanguinity increases inbreeding and recessive disease expression.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Demographic Data in Population Genetics: Breeding Isolates & Consanguinity</h3>
+        <div class="acc-body">
+          <p><strong>Breeding isolate</strong> is population with restricted gene flow (limited immigration/emigration) from other populations, maintaining distinct genetic characteristics. Geographic isolation (islands, mountains), social isolation (religious/caste endogamy), or temporal isolation (historical barriers to communication) create breeding isolates. Isolates are more susceptible to genetic drift due to small effective population size.</p>
+          <p><strong>Tribal populations as breeding isolates:</strong> Many tribal groups historically maintained reproductive isolation through endogamy (marrying within tribe), creating distinct genetic profiles. Genetic surveys show tribal populations have higher genetic variation between tribes than within tribes—indicating reproductive isolation historically created separate breeding isolates. Linguistic boundaries often correspond to genetic boundaries, suggesting language and gene flow are associated.</p>
+          <p><strong>Consanguinity</strong> (marriage between relatives) varies dramatically across populations: rare in Northern European populations (<1%); common in Middle East, India, Pakistan (20-50% in some regions). Consanguinity increases homozygosity and recessive genetic disease expression. Autosomal recessive disorders (cystic fibrosis, sickle cell, thalassemia) increase in frequency in consanguineous populations.</p>
+          <p><strong>India's consanguinity patterns:</strong> Higher in southern and some northeastern populations; lower in northern populations. Certain communities (Muslim populations, some tribal groups, some Hindu communities) have higher consanguinity rates than others due to cultural/religious practices. Consanguinity is often not recognized due to terminology differences or distant relationships not counted.</p>
+          <p><strong>Genetic counseling in consanguineous communities:</strong> Couples with family history of genetic disease should receive genetic counseling about recessive disease risks. Carrier screening programs can identify at-risk couples before conception, enabling informed reproductive choices and prenatal diagnosis if desired.</p>
+          <p><strong>Isonymy as migration measure:</strong> <strong>Isonymy</strong> is sharing of surnames, used as proxy for relatedness and consanguinity in populations with patrilineal surnames. Isonymy indices indicate degree of consanguinity; used historically to measure population structure before genetic testing available.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Explain breeding isolates and how reproductive isolation maintains genetic distinctiveness. Discuss consanguinity prevalence variations across India (southern higher than northern). Link to genetic disease expression: consanguinity increases recessive disorder prevalence. Mention genetic counseling as applied anthropology in health care.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Blood Group Distributions & Population History</h3>
+        <div class="acc-body">
+          <p><strong>Blood group distributions</strong> vary across populations and provide insights into population history, migration patterns, and evolutionary adaptation. The ABO, Rhesus, and other blood group systems show geographic variation reflecting population divergence and migration.</p>
+          <p><strong>ABO blood groups:</strong> Determined by alleles A, B, and O (recessive). Type A (genotypes AA or AO), Type B (BB or BO), Type AB (AB), Type O (OO). ABO frequencies vary dramatically across populations: Type O is most common globally (~45-70%) but varies regionally. Type A higher in Northern Europeans and Scandinavians; Type B higher in Asians and some African populations; Type AB rarest everywhere (<5%).</p>
+          <p><strong>Rhesus factor:</strong> Rhesus positive (Rh+) is dominant; negative (Rh-) is recessive. Rh- frequency varies from ~1% in Asian populations to ~15% in Northern Europeans and ~50% in Basque populations—unusual genetic variation in isolated population suggesting founder effect.</p>
+          <p><strong>Geographic variation and evolutionary significance:</strong> ABO and other blood groups show distinct geographic clines (gradual frequency change across geography) reflecting population divergence and historical migration. These patterns are now explained by recent evolutionary history (~10,000 years of human dispersal post-ice age) and more recent migration. Population-specific allele frequencies make blood groups historically useful for paternity testing and population relationship assessment before modern genetic testing.</p>
+          <p><strong>Blood transfusion compatibility:</strong> Though not directly anthropological, blood group systems emerged from anthropological population studies. ABO incompatibility causes transfusion reactions (anti-A and anti-B antibodies present naturally). Rh incompatibility affects Rh- mothers carrying Rh+ fetuses in second and later pregnancies (sensitization during first pregnancy causes hemolytic disease in subsequent pregnancies).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Discuss blood group geographic variation and what it reveals about population history and migration. Mention that blood group frequencies are population-specific making them useful population markers. Note that modern genetic testing has superseded blood groups for many purposes but blood group variation remains anthropologically significant.</div>
+        </div>
+      </div>
+
+    </section>
+
+    <div class="pillar-divider" id="p4"></div>
+    <section id="p4a" class="pillar p4c">
+      <h2 class="pillar-title">Indian Demography & Tribal Populations</h2>
+      <p class="pillar-intro">India's demographic profile shows variation across states and populations, with substantial disparities between tribal and non-tribal, rural and urban populations. Understanding India-specific demographic patterns and tribal population characteristics is essential for UPSC.</p>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Census of India Data & Tribal Demographic Profile</h3>
+        <div class="acc-body">
+          <p><strong>Census of India</strong>, conducted every 10 years, provides comprehensive demographic data enabling population studies and policy planning. The 2011 Census is most recent comprehensive data; 2021 Census data on population is available but detailed analysis ongoing.</p>
+          <p><strong>India's population growth:</strong> 2011 Census: 1.21 billion population with growth rate ~1.2% (down from 2.1% in 1991-2001). Population is projected to stabilize around 1.6-1.7 billion by 2050 with declining growth rate. Variation by state: Bihar growth rate highest (~2.5%); Kerala growth rate lowest (~0.5%), showing demographic transition variation.</p>
+          <p><strong>Tribal population (Scheduled Tribes, ST):</strong> 8.6% of India's population (104 million people, 2011). Distributed across states with high concentrations in: Odisha (~10 million STs), Madhya Pradesh (~14 million), Rajasthan (~9 million), Jharkhand (~8 million), Gujarat, Maharashtra, and Northeast states. Within-state variation: tribal population ranges from <1% (some southern states) to >30% (some northeastern states).</p>
+          <p><strong>Tribal demographic characteristics:</strong></p>
+          <ul>
+            <li><strong>Fertility:</strong> Tribal TFR 2.7-3.5 (higher than national ~2.0), reflecting lower contraceptive prevalence, higher early marriage rates, and cultural factors valuing larger families</li>
+            <li><strong>Mortality:</strong> Tribal IMR 40-70/1000 (vs. national 40), MMR 150-200/100,000 (vs. national 113), reflecting limited healthcare access and maternal malnutrition</li>
+            <li><strong>Life expectancy:</strong> Tribal life expectancy ~63-65 years (vs. national 71), indicating lower survival rates across lifespan</li>
+            <li><strong>Sex ratio:</strong> Tribal populations show variable sex ratios; some have female excess (possibly due to male out-migration) while others show male excess, unlike national female deficit</li>
+            <li><strong>Age structure:</strong> More young-dependent population (>40% under age 15) compared to national average, reflecting higher fertility and younger age structure</li>
+          </ul>
+          <p><strong>State variation in tribal demography:</strong> Tribal TFR ranges from ~2.2 (some southern states) to >4.0 (some northeastern states and Madhya Pradesh). This indicates that tribal demography is not uniform but varies by state development level, healthcare access, and cultural factors.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Know Census of India as primary source. Give specific tribal population numbers (104 million, 8.6%). Discuss tribal demographic characteristics: higher fertility, higher mortality, younger age structure. Note state variation in tribal demography. Link to tribal development: demographic structure affects planning needs (more children requiring education, more reproductive-age women requiring maternal health services).</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Tribal Health Transition & NFHS Data</h3>
+        <div class="acc-body">
+          <p><strong>Health transition</strong> in tribal populations refers to shift from infectious disease-dominated mortality to chronic disease-dominated mortality as development occurs. However, many tribal populations remain in infectious disease-dominated stage with high TB, malaria, and maternal infection burden while chronic diseases are rising.</p>
+          <p><strong>NFHS (National Family Health Survey)</strong> provides comprehensive demographic and health data. NFHS-5 (2019-21, most recent) shows:</p>
+          <ul>
+            <li><strong>Fertility:</strong> National TFR 2.0 (down from 2.2 in NFHS-4). Tribal/ST TFR ~2.7 (NFHS-4). Regional variation: TFR ranges 1.6 (southern states) to 3.3+ (some northern states).</li>
+            <li><strong>Mortality:</strong> National IMR 28/1000 (down from 40/1000 in 1990s). Tribal IMR ~35-40/1000 (NFHS data, varies by state). MMR national 113/100,000; tribal ~150-200+ (estimated, direct data limited).</li>
+            <li><strong>Nutrition:</strong> Stunting national 35%, tribal 47%. Wasting national 17%, tribal 20%. Underweight national 30%, tribal 35%.</li>
+            <li><strong>Maternal health:</strong> Institutional delivery national 89%, tribal 76% (higher in some southern states, lower in northern). Skilled attendance at birth national 90%, tribal 82%.</li>
+            <li><strong>Child health:</strong> Immunization coverage varies; tribal areas have lower coverage than national averages.</li>
+          </ul>
+          <p><strong>PVTG (Particularly Vulnerable Tribal Groups):</strong> Subgroup of tribal population with extremely limited development resources, scattered in very small groups. PVTG populations (75 groups identified) have worse health, nutrition, and economic indicators than general tribal population. These populations require targeted interventions.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Use NFHS-5 data with specific numbers. Discuss tribal-national disparities: tribal TFR 2.7 vs. national 2.0, tribal IMR higher, tribal stunting 47% vs. 35%. Show state variation in health indicators. Mention PVTG as most vulnerable subgroup. Link to development priorities: tribal health improvement requires multi-sector intervention (health, nutrition, education, sanitation).</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Sex Ratio, Son Preference & Gender Demographic Implications</h3>
+        <div class="acc-body">
+          <p><strong>Sex ratio</strong> (females per 1,000 males) reveals gender imbalances in populations. Natural sex ratio at birth is ~95-98 females per 1,000 males (males have higher mortality). India's census sex ratio is lower than natural: 943 females/1,000 males (2011), indicating 37 million "missing women" (Amartya Sen term). Sex ratios vary dramatically by state: from 858 (Punjab) to 973 (Kerala), reflecting regional variation in son preference and gender discrimination.</p>
+          <p><strong>Son preference mechanisms:</strong> In some Indian communities, sons are economically valuable (inheritance, lineage continuation, old-age security in patrilineal kinship system) while daughters are economic burden (dowry system, patrilocal residence requiring contribution to husband's family). This preference leads to:</p>
+          <ul>
+            <li><strong>Differential healthcare:</strong> Girls receive less healthcare, resulting in higher childhood mortality for girls despite biological female survival advantage</li>
+            <li><strong>Sex-selective abortion:</strong> Access to ultrasound enables identification of fetal sex, leading to selective abortion of female fetuses in some communities (particularly northern India, parts of central/western India)</li>
+            <li><strong>Infanticide:</strong> Historically, female infanticide was practiced; modern context shows extreme neglect of girls in some communities</li>
+            <li><strong>Child marriage:</strong> Girls married young as perceived economic solution, removing them from family burden</li>
+            <li><strong>Early childbearing:</strong> Girls married young begin childbearing early, increasing reproductive and health risks</li>
+          </ul>
+          <p><strong>Consequences of male-skewed sex ratios:</strong> Shortage of marriage partners for men (in some communities, men remain unmarried), increased sexual violence and trafficking (shortage of eligible women), and psychological impacts on sex-ratio-skewed populations. Some research suggests lower fertility in male-skewed populations due to inability of all males to marry.</p>
+          <p><strong>Demographic transition and sex ratio:</strong> Historically, fertility decline and mortality decline improve sex ratios. However, son preference can worsen sex ratio if not addressed—as mortality declines, girls might have survived to adulthood but are prevented from being born through sex selection. Addressing sex ratio requires both demographic transition AND gender equity measures.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Discuss India's unfavorable sex ratio (943/1,000) and variation by state (858-973). Explain son preference mechanisms and consequences. Link to dowry system, patrilineal inheritance, women's economic vulnerability. Mention sex-selective abortion as modern manifestation. Show understanding that demographic transition alone doesn't ensure gender equity; gender discrimination can persist and worsen sex ratios.</div>
+        </div>
+      </div>
+
+    </section>
+
+    <div class="pillar-divider" id="p5"></div>
+    <section id="p5a" class="pillar p5c">
+      <h2 class="pillar-title">Anthropological Relevance of Demography</h2>
+      <p class="pillar-intro">Demography connects to fundamental anthropological concerns: how societies reproduce themselves, how they adapt to environmental constraints, how population pressure drives social change, and how policies affect reproductive and family systems. Demographic data enables testing of anthropological theories.</p>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Malthus, Population Theory & Carrying Capacity</h3>
+        <div class="acc-body">
+          <p><strong>Thomas Malthus</strong> (1766-1834) argued that populations grow exponentially (doubling every 25 years) while food supply grows linearly, inevitably creating overpopulation. Malthus argued population growth is checked by: positive checks (famine, disease, war increasing mortality) and preventive checks (moral restraint, delayed marriage, voluntary fertility reduction).</p>
+          <p><strong>Malthusian theory critiques:</strong> Malthus underestimated agricultural productivity growth and technological innovation. Population growth has slowed through voluntary fertility reduction (contraception), not just through positive checks. However, Malthusian concept of <strong>carrying capacity</strong> (maximum population size environment can sustain) remains relevant for understanding sustainability.</p>
+          <p><strong>Anthropological evidence on population regulation:</strong> Hunter-gatherer and traditional societies showed population stability through various mechanisms: fertility regulation (contraception, lactation, sexual taboos), mortality regulation (infanticide, warfare), and migration. This demonstrates that population growth is culturally regulated, not purely biological inevitability.</p>
+          <p><strong>Population pressure and social organization:</strong> Anthropological theory suggests that population pressure drives social change. Increasing population density may drive: intensification of agriculture (requiring labor), development of social hierarchy (managing resource allocation), development of complex societies (managing conflicts), and military organization (protecting resources). Evidence supports correlation between population density and social complexity cross-culturally.</p>
+          <p><strong>Demographic dividend:</strong> India is experiencing demographic dividend—bulging working-age population (15-64 years) relative to dependents. This creates economic opportunity (abundant labor) and challenge (job creation for millions). Dividend is temporary; will reverse as fertility continues declining and aging increases.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Discuss Malthusian theory and carrying capacity concept. Show that Malthus underestimated agricultural growth but carrying capacity remains relevant. Mention anthropological evidence of cultural population regulation. Link to India's demographic dividend and its implications for development.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Population Policy in India: Family Planning History & Mission Parivar Vikas</h3>
+        <div class="acc-body">
+          <p><strong>India's population policy</strong> has evolved from coercive family planning (1970s) to rights-based approaches emphasizing reproductive choice and health. Understanding this history illuminates how demographic concerns drive policy and how implementation affects populations.</p>
+          <p><strong>Early family planning (1952-1960s):</strong> Independent India established family planning programs early, recognizing that rapid population growth threatened development. Initial programs emphasized male sterilization (vasectomy), promoted by doctors and incentive schemes. Contraceptive access was limited and technology options few.</p>
+          <p><strong>Coercive period (1970s, Emergency):</strong> During Emergency (1975-77), Indira Gandhi's government implemented coercive population control including forced sterilizations (primarily male, but some female). This period caused massive program backlash and public distrust of family planning. Millions were sterilized—estimates range 8-10 million people. Emergency period demonstrated dangers of coercive policy.</p>
+          <p><strong>Post-Emergency reform (1980s-onward):</strong> Post-Emergency governments shifted to voluntary family planning emphasizing female education, reproductive rights, and contraceptive choice. Targeted fertility reduction declined as coercion ended, but contraceptive access expanded and female education advanced fertility decline. This demonstrates that voluntary approaches (with education and opportunity) work better than coercion.</p>
+          <p><strong>Current approach - Mission Parivar Vikas (2016-present):</strong> Focuses on addressing unmet family planning needs through: improving contraceptive access and choice, strengthening reproductive health services, enhancing counseling services, and addressing social determinants of fertility. Emphasizes target-free approach—programs should respond to demand rather than imposing targets. Focus on reproductive rights and informed choice.</p>
+          <p><strong>Policy challenges:</strong> Despite fertility decline nationally, high fertility persists in some regions (northern states, tribal areas). Reasons include: limited female education, limited women's economic opportunity, continued son preference, limited healthcare access, and cultural factors. Policy must address underlying causes, not just provide contraceptives.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Trace India's population policy evolution: early programs → coercive Emergency period → post-Emergency reform → current Mission Parivar Vikas. Discuss how coercion failed and voluntary approach with education works better. Note that policy must address social determinants (education, opportunity) not just provision of contraceptives. Mention current regional variation and strategies to address persistent high fertility.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Reproductive Rights & Development</h3>
+        <div class="acc-body">
+          <p><strong>Reproductive rights</strong> framework recognizes that individuals have right to determine whether/when to have children through access to information, contraception, and safe abortion (where legal). This framework connects reproductive health to human rights and development.</p>
+          <p><strong>Components of reproductive rights:</strong> Right to contraceptive choice and access, right to information about family planning options, right to safe abortion (where legal), right to safe pregnancy and childbirth, right to bodily autonomy (freedom from coerced contraception or sterilization), and right to make reproductive decisions without discrimination.</p>
+          <p><strong>Gender equity and reproductive choice:</strong> Women's ability to control reproductive outcomes is fundamental to gender equality. Where women cannot refuse sex, choose contraception, or decide when/whether to have children, gender inequality is structured into reproductive system. Reproductive autonomy is correlated with women's education, economic opportunity, and political voice.</p>
+          <p><strong>Intergenerational effects of reproductive autonomy:</strong> Women who space births, have planned pregnancies, and have adequate birth spacing have better health outcomes and better prepared for children (economically, educationally, psychologically). Their children have better nutritional and developmental outcomes. Reproductive autonomy thus has intergenerational benefits.</p>
+          <p><strong>Reproductive health and SDG goals:</strong> Sustainable Development Goals (SDGs) include reproductive health targets: universal contraceptive access, reduction of maternal mortality, elimination of child marriage and female genital mutilation. These are population and health challenges requiring anthropologically-informed approaches.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Define reproductive rights and connect to human rights and gender equality. Show that reproductive autonomy (deciding whether/when to have children) is fundamental to women's equality. Link to development outcomes: women with reproductive choice have fewer children, better-spaced births, better maternal health. Mention that reproductive rights approach differs from coercive population control.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Demographic Dividend & Aging Population Anthropology</h3>
+        <div class="acc-body">
+          <p><strong>Demographic dividend</strong> describes the economic opportunity created when working-age population (15-64 years) is proportionally larger than dependent population (children and elderly). This occurs during demographic transition when fertility declines but mortality decline already occurred—creating temporary window of favorable age structure.</p>
+          <p><strong>India's demographic dividend status:</strong> India's working-age population reached 65% of total (2020) and is projected to remain above 63% until 2050. This represents historic opportunity for economic growth IF employment opportunities are created for this population. Conversely, if jobs are not created, large unemployed youth population creates social instability.</p>
+          <p><strong>Demographic dividend capture requirements:</strong> Converting demographic opportunity to economic benefit requires: (1) Education and skill development to make youth employable, (2) Job creation across sectors, (3) Healthcare investment for labor productivity, (4) Infrastructure development, and (5) Gender equality enabling women's labor participation. India has pursued some investments but faces challenges in job creation (youth unemployment remains high).</p>
+          <p><strong>Aging population anthropology:</strong> As fertility declines continue and life expectancy increases, populations age—elderly (65+) comprise increasing proportion. Aging creates challenges: pensions/social security for elderly, healthcare for age-related diseases, changing family structures as nuclear families become more common (elderly cannot rely on multigenerational family support traditional in joint families), and changing kinship systems as intergenerational support becomes less viable.</p>
+          <p><strong>Anthropological perspectives on aging:</strong> In traditional societies, elderly had respected status (knowledge, experience). In modern societies, elderly can become marginalized. Anthropology examines how different cultures construct aging and age roles. India's transition from joint families to nuclear families affects elderly support; some research shows increased elderly isolation and vulnerability.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Define demographic dividend and India's current status. Emphasize that dividend requires job creation and education—opportunity without jobs creates unemployment. Discuss aging population as inevitable consequence of fertility decline and improved life expectancy. Note anthropological concern that cultural changes (nuclear families replacing joint families) reduce traditional elderly care mechanisms.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e40af">FM</div>
+        <div>
+          <div class="scholar-name">Frank Notestein</div>
+          <div class="scholar-tag">American · Demographer — Demographic Transition Theory Refinement</div>
+          <div class="scholar-text">Notestein refined demographic transition theory in 1945, providing the four-stage model that remains standard framework for understanding population change during development. His theoretical contribution enabled comparative population analysis across societies at different development stages and became foundational for development planning.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite demographic transition stages. Notestein's model provides theoretical framework for understanding India's demographic history and current stage in transition.</div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="pyq">
+      <h2 class="section-title">Past Year Questions</h2>
+      <p class="section-intro">Representative UPSC Paper 1 questions on demography and reproductive biology.</p>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Demographic Transition Theory and India</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2019">2019</span>
+              <span>"Explain the demographic transition theory. At what stage is India in the demographic transition, and what are the implications for development and policy?"</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Comprehensive question requiring: (1) Clear explanation of demographic transition stages, (2) Specific data on India's stage, (3) Historical trajectory from independence, (4) Regional variation, (5) Policy implications, (6) Development connections.</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition and Stages (4 marks):</strong> Demographic transition describes how populations move from high fertility-high mortality (pre-transition) to low fertility-low mortality (post-transition). Four stages: Stage 1 (high stationary), Stage 2 (early expansion with declining mortality), Stage 3 (late expansion with declining fertility), Stage 4 (low stationary).</li>
+                <li><strong>Stage characteristics (3 marks):</strong> Stage 1: CBR 40-50, CDR 40-50, slow growth. Stage 2: CBR 40-50, CDR 20-30, rapid growth (2-3%). Stage 3: CBR declining to 15-25, CDR 8-15, moderate growth. Stage 4: CBR <15, CDR <15, slow/stagnant growth.</li>
+                <li><strong>India's current stage (3 marks):</strong> India is in Stage 3 (late expansion). Evidence: CBR 18, CDR 7, TFR 2.0 (at replacement level), declining fertility with mortality already low. Growth rate has declined from 2.5% (1970s) to ~1% currently.</li>
+                <li><strong>Historical trajectory (2 marks):</strong> 1950: Stage 2 (CBR 45, CDR 25, TFR 5.5). 1980-90: Late Stage 2/Early Stage 3 (mortality declined rapidly through public health; fertility decline began). 2024: Stage 3 (mortality already low; fertility approaching replacement).</li>
+                <li><strong>Regional variation (2 marks):</strong> State-level variation: Kerala near Stage 4 (TFR 1.8); Bihar/Uttar Pradesh remain Stage 2-3 (TFR 3.0-3.5). This variation reflects state differences in healthcare, education, women's empowerment, and development.</li>
+                <li><strong>Policy implications (1 mark):</strong> Stage 3 implies: reduced dependence of population on children for old-age security (mortality decline already occurred); needs shift from reducing death rates to managing aging population; requires job creation for working-age population (demographic dividend); education emphasis on quality rather than just enrollment.</li>
+              </ol>
+              <div class="pyq-keywords"><span>Demographic Transition</span><span>Four Stages</span><span>India Stage 3</span><span>Fertility Decline</span><span>Mortality Decline</span><span>CBR</span><span>TFR</span><span>CDR</span><span>Regional Variation</span></div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Clearly explain each stage with specific demographic indicators. Provide India-specific statistics (TFR 2.0, growth rate 1%). Show historical trajectory from 1950 to present. Discuss regional variation and reasons (education, healthcare, women's empowerment). Link demographic stage to development implications (aging, employment).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Tribal Demography and Health Indicators</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2018">2018</span>
+              <span>"Tribal populations in India show distinct demographic profiles compared to the national population. Discuss tribal demographic features and their relationship to health outcomes and development status."</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiner wants: (1) Specific tribal demographic statistics, (2) Comparison to national figures, (3) Understanding of why disparities exist (structural vs. cultural factors), (4) Links to health outcomes, (5) Development implications.</div>
+              <ol class="pyq-steps">
+                <li><strong>Tribal Population Size and Distribution (2 marks):</strong> 104 million STs (8.6% of population). Concentrated in Odisha, Madhya Pradesh, Rajasthan, Jharkhand. State variation: tribal percentage ranges 1-40% depending on state.</li>
+                <li><strong>Demographic Characteristics (4 marks):</strong> TFR tribal 2.7-3.5 (vs. national 2.0). IMR tribal 40-70/1000 (vs. national 40). MMR tribal 150-200/100,000 (vs. national 113). Life expectancy tribal 63-65 years (vs. national 71). Age structure: 40%+ under age 15 (vs. national 31%).</li>
+                <li><strong>Causes of Disparities (2 marks):</strong> Structural: poverty, limited healthcare access, inadequate nutrition. Socioeconomic: lower female education, limited women's economic opportunity. Healthcare system: fewer health facilities, limited trained providers, transportation barriers.</li>
+                <li><strong>Health Outcome Links (1 mark):</strong> High fertility → high maternal mortality (frequent pregnancy), high infant mortality (malnutrition, infections), high maternal morbidity. Young age structure → large dependent population requiring education and healthcare.</li>
+                <li><strong>Development Implications (1 mark):</strong> Tribal populations have high unmet needs for education, healthcare, employment. Development programs must be tailored to tribal contexts and implement with community participation.</li>
+              </ol>
+              <div class="pyq-keywords"><span>Tribal Demography</span><span>TFR</span><span>IMR</span><span>MMR</span><span>Health Disparities</span><span>Structural Factors</span><span>Development</span></div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Use specific statistics comparing tribal and national (not rough approximations). Link high fertility to health outcomes (maternal mortality, child survival). Show understanding that disparities are structural (poverty, healthcare access) not cultural determinism. Discuss development requirements for tribal populations.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Reproductive Biology and Birth Outcomes</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2016">2016</span>
+              <span>"Discuss the biological factors affecting reproductive success and birth outcomes. How do maternal nutritional status and health conditions affect pregnancy outcomes and infant health?"</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiner wants: (1) Reproductive biology processes (conception, implantation, gestation), (2) Maternal factors affecting outcomes (nutrition, health, age, parity), (3) Birth weight determinants, (4) Consequences of poor birth outcomes (infant mortality, developmental delay), (5) India-specific context.</div>
+              <ol class="pyq-steps">
+                <li><strong>Conception and Gestation (2 marks):</strong> Menstrual cycle and fertility window; conception requires timing. Gestation ~280 days divided into three trimesters. First trimester critical for organogenesis; miscarriage risk highest. Placental development crucial for nutrient transfer. Maternal-fetal circulation enables but limits nutrient transfer.</li>
+                <li><strong>Maternal Nutritional Status Effects (3 marks):</strong> Maternal undernutrition (BMI <18.5) reduces placental size and nutrient transfer, affecting fetal growth. Maternal anemia (40-50% prevalence in India) reduces oxygen delivery. Micronutrient deficiencies (iron, calcium, folate, vitamin A, iodine) impair specific developmental pathways. Low maternal weight correlates with low birth weight.</li>
+                <li><strong>Maternal Health Conditions (2 marks):</strong> Infections (malaria, TB, UTI, STIs) during pregnancy affect fetal development and increase miscarriage risk. Hypertension, diabetes, and other conditions worsen pregnancy outcomes. Maternal stress and psychological health affect fetal development. Poor pre-pregnancy health limits ability to support pregnancy.</li>
+                <li><strong>Birth Weight Determinants and Consequences (2 marks):</strong> LBW (<2,500g) results from maternal undernutrition, infections, complications, and socioeconomic factors. LBW increases neonatal mortality (10x higher than normal weight), increases infection risk, increases developmental delays. LBW infants have higher adult disease risk (metabolic syndrome).</li>
+                <li><strong>India Context (1 mark):</strong> 22% of pregnant women underweight (BMI <18.5); 40-50% anemia; 40% LBW (world's highest number). MMR 113 mainly from preventable causes (infection, hemorrhage) related to maternal health and pregnancy complications.</li>
+              </ol>
+              <div class="pyq-keywords"><span>Reproduction</span><span>Maternal Nutrition</span><span>Birth Weight</span><span>Infant Mortality</span><span>Maternal Health</span><span>Gestation</span><span>Placentation</span><span>India</span></div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Explain reproduction biology processes clearly. Link maternal nutrition to specific birth outcomes (anemia → lower oxygen delivery → IUGR). Use India statistics (22% maternal underweight, 40-50% anemia, 40% LBW). Show understanding that birth outcomes depend on maternal health, not just individual behavior.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="quiz">
+      <h2 class="section-title">Practice Quiz</h2>
+      <p class="section-intro">Test your knowledge of demography and reproductive biology.</p>
+      <div class="quiz-frame">
+        <div class="quiz-header">
+          <span id="qctr">1/5</span>
+          <button class="quiz-nav" onclick="showQ(qi-1)">← Previous</button>
+          <button class="quiz-nav" onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox" class="quiz-box"></div>
+      </div>
+    </section>
+
+  
+    
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Menarche &amp; Menopause: Bio-Events, Secular Trends &amp; Cultural Relevance <span style="font-size:11px;background:#ffe4e6;color:#9f1239;border:1px solid #fca5a5;padding:2px 8px;border-radius:4px;margin-left:6px">UPSC 2023 10M | 2020 15M</span></h3>
+        <div class="acc-body">
+          <p>Menarche and menopause are the two key <strong>bio-events</strong> that define the reproductive span of a woman. The period between them represents her fecund period — the years during which she is biologically capable of reproduction. Both events are influenced by genetic, nutritional, socioeconomic, and environmental factors.</p>
+
+          <p style="font-weight:600;color:#1d4ed8;margin:12px 0 6px">▶ MENARCHE — Onset of First Menstrual Cycle</p>
+          <p style="font-size:13px"><strong>Definition:</strong> Menarche is the onset of the first menstrual cycle in girls, marking the transition from childhood to womanhood. Normal age range: 11–15 years. It is the <em>final physical event</em> in the puberty sequence: growth spurt → breast budding (thelarche) → pubic hair (pubarche) → menarche.</p>
+
+          <table style="width:100%;border-collapse:collapse;font-size:13px;margin:10px 0">
+            <thead>
+              <tr style="background:#dbeafe;border-bottom:2px solid #93c3f0">
+                <th style="padding:8px 10px;text-align:left;color:#1e3a8a;font-weight:600">Factor</th>
+                <th style="padding:8px 10px;text-align:left;color:#1e3a8a;font-weight:600">Effect on Menarche</th>
+                <th style="padding:8px 10px;text-align:left;color:#1e3a8a;font-weight:600">Evidence/Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Genetics</td><td style="padding:8px 10px">Primary determinant of menarcheal timing; daughters resemble mothers in timing</td><td style="padding:8px 10px">Pathak et al 2014, Ameade et al 2016</td></tr>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Nutrition &amp; Body Fat</td><td style="padding:8px 10px">Minimum 17% body fat required for menarche (Baker ER et al 1985); 22% needed for regular menses</td><td style="padding:8px 10px">Malnutrition delayed menarche by 1.5-2 years in Luo tribe, Western Kenya vs US reference (Univ. of Nairobi, 2005)</td></tr>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Socioeconomic status</td><td style="padding:8px 10px">Higher SES → earlier menarche (better nutrition, healthcare)</td><td style="padding:8px 10px">Mean age at menarche lower in developed countries (France: 13.05 yrs; USA: 12.8 yrs) vs developing (Nepal: 16.2 yrs, Bangladesh: 15.8 yrs)</td></tr>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Indian tribal variation</td><td style="padding:8px 10px">Wide variation: Bhootia women 16.38 yrs (high altitude, poor nutrition); Punjabi girls 12.30 yrs; South Indian girls 13 yrs</td><td style="padding:8px 10px">Singh &amp; Thapar 1983 (Mundas: 12.76 yrs); Goyal et al 2016</td></tr>
+              <tr><td style="padding:8px 10px;font-weight:600">Starvation/Eating disorder</td><td style="padding:8px 10px">Anorexia nervosa/extreme low BMI → delayed or absent menarche</td><td style="padding:8px 10px">Body fat < 17% prevents ovarian hormone secretion</td></tr>
+            </tbody>
+          </table>
+
+          <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:6px;padding:12px 14px;margin:10px 0;font-size:13px">
+            <strong>📉 Secular Trend in Age at Menarche — UPSC 2020 15M:</strong><br>
+            Global trend: declining age at menarche over successive generations (Bagga et al 2000). In <strong>developed countries</strong>: trend has levelled off (Europe, North America). In <strong>developing countries including India</strong>: trend continues declining.<br><br>
+            <strong>Rate in India:</strong> Bagga &amp; Kulkarni (2000) — declining at ~6 months per decade (vs 3-4 months in Europe). Pathak et al (2014) using IHDS data: ~1 month per decade decline. Trupti Meher &amp; Harihar Sahoo (Scientific Reports, Nature 2024): mean age at menarche 13.49 years; 66.2% attained menarche between ages 13-14.<br><br>
+            <strong>Causes of decline:</strong> (1) Improved nutrition and body composition; (2) Decreased physical work/energy expenditure; (3) Exposure to endocrine-disrupting chemicals; (4) Light exposure and disrupted circadian rhythms; (5) Rising childhood obesity rates; (6) Socioeconomic development and urbanisation<br><br>
+            <strong>Significance:</strong> Earlier menarche = longer reproductive span → higher fertility potential; associated with higher risk of breast/endometrial cancer, cardiovascular disease, and psychological stress due to early puberty in girls not psychologically ready.
+          </div>
+
+          <p style="font-weight:600;color:#be123c;margin:12px 0 6px">▶ MENOPAUSE — Cessation of Menstruation</p>
+          <p style="font-size:13px"><strong>Definition (WHO):</strong> "Permanent cessation of menstruation resulting from the loss of ovarian follicular activity" — recognised after 12 consecutive months of amenorrhea. Natural menopause occurs at 45-50 years. It marks the transition from reproductive to non-reproductive phase with biological, emotional, and sociocultural significance.</p>
+
+          <table style="width:100%;border-collapse:collapse;font-size:13px;margin:10px 0">
+            <thead>
+              <tr style="background:#fff1f2;border-bottom:2px solid #fca5a5">
+                <th style="padding:8px 10px;text-align:left;color:#7f1d1d;font-weight:600">Type</th>
+                <th style="padding:8px 10px;text-align:left;color:#7f1d1d;font-weight:600">Definition</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Natural Menopause</td><td style="padding:8px 10px">Last menstrual cycle ≥ 12 months ago; age 45-50 years</td></tr>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Early Menopause</td><td style="padding:8px 10px">Age 40-45 years</td></tr>
+              <tr><td style="padding:8px 10px;font-weight:600">Premature Menopause</td><td style="padding:8px 10px">Before age 40; associated with illiteracy, poor SES, underweight, early age at first birth (Ahuja 2016 PAN India study)</td></tr>
+            </tbody>
+          </table>
+
+          <p style="font-weight:600;font-size:13px;margin:10px 0 6px">Menopausal Symptoms (UPSC 2023 10M):</p>
+          <p style="font-size:13px">Physiological basis: declining ovarian function → reduced oestrogen and progesterone → gradual decline in fecundity. The 5 most common symptoms and their prevalence: <strong>Hot flashes</strong> (69%), <strong>Gas/bloating</strong> (66%), <strong>Sleep disturbance</strong> (65%), <strong>Mood swings</strong> (64%), <strong>Night sweats</strong> (55%). Additional: vaginal dryness, infertility, urinary symptoms, joint pain, memory lapses.</p>
+
+          <p style="font-weight:600;font-size:13px;margin:10px 0 6px">Factors contributing to premature menopause in India (Kundu &amp; Acharya, Nature 2024, NFHS 2019-21):</p>
+          <p style="font-size:13px">Tobacco use (4%), alcohol (4.1%), widowed/divorced status (4.1%), early age at first birth < 18 yrs (6.3%), overweight/obese women (3.2-3.5%), diabetes (5.1%), late menarche >15 yrs (1.1%), use of unhygienic menstrual methods (0.76%). <em>Case study:</em> Chronic malnutrition in Saharia tribe of Madhya Pradesh → early menopause → shorter fecund period → lower fertility rate.</p>
+
+          <p style="font-weight:600;font-size:13px;margin:10px 0 6px">Cultural Relevance:</p>
+          <p style="font-size:13px"><strong>Ritu Kala Samskara</strong> ceremony in Hindu communities of South India (Karnataka, AP, Tamil Nadu): celebrates menarche as a girl's rite de passage. In Melanesian and Pacific societies, menstrual taboos regulate female behaviour. In the USA: "Hot Flash Mob" celebrates menopause. Indian tribal societies associate menarche with pollution taboos and social transition rituals — reflecting the deep social significance of reproductive bio-events.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tips:</strong><br>
+          <strong>UPSC 2020 15M (Secular decline in menarche):</strong> "Key framework: (1) Global trend — declining in developing countries, levelled off in developed; India: ~6 months/decade decline (Bagga &amp; Kulkarni 2000); (2) Causes — improved nutrition, childhood obesity, endocrine disruptors, urbanisation, socioeconomic development; (3) Indian variation — Bhootia 16.38 yrs (malnutrition/altitude) vs Punjabi 12.30 yrs; (4) Consequences — longer reproductive span, increased cancer risk, psychological impact; (5) Body fat threshold — minimum 17% required (Baker 1985)."<br><br>
+          <strong>UPSC 2023 10M (Menopausal symptoms):</strong> "Five major symptoms: hot flashes (69%), gas (66%), sleep disturbance (65%), mood swings (64%), night sweats (55%). Physiological basis: declining oestrogen/progesterone. Premature menopause prevalent in India: Ahuja 2016 — linked to illiteracy, poor SES, underweight. Kundu &amp; Acharya 2024 — tobacco, early first birth, obesity as risk factors. Cultural: Ritu Kala Samskara (menarche ritual, South India)."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head" onclick="acc(this)">Fecundity vs Fertility — Biological &amp; Socio-Ecological Factors <span style="font-size:11px;background:#dcfce7;color:#14532d;border:1px solid #86efac;padding:2px 8px;border-radius:4px;margin-left:6px">UPSC 2021 15M | 2019 15M | 2018 15M</span></h3>
+        <div class="acc-body">
+          <p><strong>Fecundity</strong> = the biological <em>capacity</em> to bear children (potential reproductive ability). <strong>Fertility</strong> = the actual <em>reproductive performance</em> — the number of live births that actually occur. Fecundity sets the upper biological limit; fertility reflects what actually happens under real social, cultural, and environmental conditions.</p>
+
+          <div style="background:#f0fdf4;border:1px solid #86efac;border-radius:6px;padding:12px 14px;margin:10px 0 14px;font-size:13px">
+            <strong>Key Distinction:</strong> Human fecundity is much lower than most mammals — probability of conception per menstrual cycle ≈ 20-25% (age-dependent); fertility cycle for young couple (&lt;30 yrs) ≤ 30%. The fecund period = years between menarche and menopause (approx 35-40 years). Any factor that shortens this span or impairs conception/gestation reduces fecundity.
+          </div>
+
+          <p style="font-weight:600;color:#374151;margin:12px 0 8px">BIOLOGICAL FACTORS AFFECTING FECUNDITY &amp; FERTILITY:</p>
+          <table style="width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 14px">
+            <thead>
+              <tr style="background:#f0fdf4;border-bottom:2px solid #86efac">
+                <th style="padding:8px 10px;text-align:left;color:#14532d;font-weight:600">Factor</th>
+                <th style="padding:8px 10px;text-align:left;color:#14532d;font-weight:600">Mechanism</th>
+                <th style="padding:8px 10px;text-align:left;color:#14532d;font-weight:600">Indian Example / Evidence</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #f1f5f9">
+                <td style="padding:8px 10px;font-weight:600">Age of menarche &amp; menopause</td>
+                <td style="padding:8px 10px">Reproductive span = menarche to menopause. Earlier menarche + later menopause = longer fecund period = higher fertility potential. Conversely, early menopause drastically shortens fecund years.</td>
+                <td style="padding:8px 10px">Saharia tribe (MP): chronic malnutrition → early menopause → shortened fecund period → lower fertility rate. Kerala: late marriage → fewer years of fecund period used → lower fertility.</td>
+              </tr>
+              <tr style="border-bottom:1px solid #f1f5f9">
+                <td style="padding:8px 10px;font-weight:600">Frequency of sexual intercourse</td>
+                <td style="padding:8px 10px">Direct determinant of conception probability (Bongaarts proximate determinants framework)</td>
+                <td style="padding:8px 10px">Post-partum abstinence practices among many tribal communities reduce fertility</td>
+              </tr>
+              <tr style="border-bottom:1px solid #f1f5f9">
+                <td style="padding:8px 10px;font-weight:600">Contraception &amp; induced abortion</td>
+                <td style="padding:8px 10px">Modern contraception separates fecundity from fertility — high fecundity but low fertility possible</td>
+                <td style="padding:8px 10px">Kerala tribal women: contraceptive use 26.4% vs state average 53% (Sreedevi et al, BMJ 2022)</td>
+              </tr>
+              <tr style="border-bottom:1px solid #f1f5f9">
+                <td style="padding:8px 10px;font-weight:600">Nutrition &amp; body composition</td>
+                <td style="padding:8px 10px">Adequate nutrition essential for ovulation, conception, gestation. Malnutrition → anovulation → infertility</td>
+                <td style="padding:8px 10px">Protein-energy malnutrition in tribal India → delayed menarche and early menopause</td>
+              </tr>
+              <tr style="border-bottom:1px solid #f1f5f9">
+                <td style="padding:8px 10px;font-weight:600">Lactational amenorrhoea</td>
+                <td style="padding:8px 10px">Breastfeeding suppresses ovulation through prolactin — natural birth spacing mechanism. Protects against immediate re-pregnancy.</td>
+                <td style="padding:8px 10px">Lactational amenorrhoea method (LAM): 98% effective when breastfeeding exclusively, amenorrhoeic, &lt;6 months postpartum</td>
+              </tr>
+              <tr style="border-bottom:1px solid #f1f5f9">
+                <td style="padding:8px 10px;font-weight:600">Disease &amp; infections</td>
+                <td style="padding:8px 10px">STIs (chlamydia, gonorrhoea) → pelvic inflammatory disease → infertility. Malaria in pregnancy → foetal loss</td>
+                <td style="padding:8px 10px">High burden of RTIs/STIs in tribal populations contributes to subfecundity</td>
+              </tr>
+              <tr>
+                <td style="padding:8px 10px;font-weight:600">Lethal &amp; sub-lethal genes</td>
+                <td style="padding:8px 10px">Hereditary conditions (PCOS, Turner's syndrome) reduce fecundity; consanguineous marriages in isolates increase expression</td>
+                <td style="padding:8px 10px">Higher consanguinity in South Indian tribal isolates → subfecundity through recessive conditions</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p style="font-weight:600;color:#374151;margin:12px 0 8px">SOCIO-ECOLOGICAL FACTORS AFFECTING FERTILITY IN INDIA:</p>
+          <table style="width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 14px">
+            <thead>
+              <tr style="background:#f8fafc;border-bottom:2px solid #e2e8f0">
+                <th style="padding:8px 10px;text-align:left;color:#374151;font-weight:600">Factor</th>
+                <th style="padding:8px 10px;text-align:left;color:#374151;font-weight:600">Direction of Effect</th>
+                <th style="padding:8px 10px;text-align:left;color:#374151;font-weight:600">India-Specific Evidence</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Age at marriage</td><td style="padding:8px 10px">Early marriage → more fecund years → higher fertility. Late marriage → fewer usable fecund years.</td><td style="padding:8px 10px">Kerala effect: late marriage reduces TFR. Child marriages in Rajasthan, MP increase fertility.</td></tr>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Son preference &amp; patriarchy</td><td style="padding:8px 10px">Desire for male children → continued childbearing until desired number of sons born</td><td style="padding:8px 10px">Economic Survey 2017-18: son meta-preference created 21 million "unwanted" girls aged 0-25</td></tr>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Education of women</td><td style="padding:8px 10px">Higher female education → later marriage, better contraceptive knowledge, higher opportunity cost of childbearing → lower fertility</td><td style="padding:8px 10px">Literate women in India have TFR ~2; illiterate women TFR ~3.5 (NFHS)</td></tr>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Economic conditions</td><td style="padding:8px 10px">Poor families have high fertility to compensate infant mortality and gain agricultural labour</td><td style="padding:8px 10px">High IMR states (UP, Bihar) show high TFR; South India's low IMR correlates with low TFR</td></tr>
+              <tr style="border-bottom:1px solid #f1f5f9"><td style="padding:8px 10px;font-weight:600">Religion &amp; custom</td><td style="padding:8px 10px">Cultural sanctions against contraception; strong pronatalist norms; taboos on widow remarriage reduce fertility</td><td style="padding:8px 10px">Contraceptive use considered "anti-natural" in some communities; Kamayura (Brazil): kill twins — reduces natality</td></tr>
+              <tr><td style="padding:8px 10px;font-weight:600">Access to healthcare &amp; family planning</td><td style="padding:8px 10px">Better healthcare → lower child mortality → motivation to have fewer children</td><td style="padding:8px 10px">Mission Parivar Vikas targets 145 high-fertility districts for intensified family planning services</td></tr>
+            </tbody>
+          </table>
+
+          <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:6px;padding:12px 14px;margin:10px 0;font-size:13px">
+            <strong>📌 Other Demographic Theories on Fertility:</strong><br>
+            • <strong>J.C. Caldwell — Intergenerational Wealth Flow Theory:</strong> If wealth flows <em>from children to parents</em> (traditional/pre-modern societies where children support elderly parents and work on family farm) → high fertility. If wealth flows <em>from parents to children</em> (modern societies where parents invest heavily in each child's education) → low fertility. Explains demographic transition through changing family economic rationality.<br>
+            • <strong>Gary Becker (1960) — Consumer Durable Model:</strong> Parents make rational decisions about number of children based on utility and cost — children treated like consumer durables. Higher income → preference for "quality" (fewer, better-educated children) over "quantity".<br>
+            • <strong>A. Dumont (1890) — Social Capillarity Theory:</strong> Social mobility requires small family size → people in societies with class mobility voluntarily limit fertility. Does not apply to rigid caste systems like India where mobility is restricted.
+          </div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tips:</strong><br>
+          <strong>UPSC 2021 15M (Bio-social determinants of fecundity &amp; fertility):</strong> "Fecundity = biological capacity; fertility = actual performance. Biological factors: menarche-menopause span, frequency of intercourse, nutrition (17% body fat minimum), lactational amenorrhea, disease/STIs, consanguinity. Socio-ecological: age at marriage, son preference, female education, economic conditions, religion, healthcare access. India cases: Saharia (MP) — malnutrition → early menopause → lower fertility; Kerala — late marriage → lower TFR; Economic Survey 2017-18 — 21 million unwanted girls from son preference."<br><br>
+          <strong>UPSC 2018 15M (Define fecundity, factors in India):</strong> "Fecundity = physiological capacity to conceive and bear children (potential). Conception probability per cycle ≈ 20-25%. Factors in India: (1) nutritional deficiency in tribal communities (Saharia, Bhil, Gondii) → early menopause; (2) early marriage in Rajasthan → longer fecund period used; (3) reproductive diseases (RTIs, malaria) → subfecundity; (4) genetic factors (thalassaemia in tribal isolates); (5) lactational amenorrhea → birth spacing."</div>
+        </div>
+      </div>
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-10-human-growth-development.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous Chapter</span>
+        <span class="chapter-nav-title">Human Growth & Development</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-12-applications-anthropology.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next Chapter</span>
+        <span class="chapter-nav-title">Applications of Anthropology</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+{q:"What is the Total Fertility Rate (TFR) and what does India's current TFR of approximately 2.0 indicate?",opts:["Average number of children a woman has per year of reproductive age","Average number of children a woman would have in her lifetime if current age-specific fertility rates continue","Total number of births in a year divided by population","Percentage of women who have completed childbearing"],a:1,exp:"TFR (average children per woman, ages 15-49) is age-structure-independent most important fertility measure. India's TFR 2.0 indicates population is near replacement level (2.1 = replacement). This represents dramatic decline from 5.5 in 1990."},
+{q:"Demographic Transition Stage 2 is characterized by:",opts:["High fertility and high mortality with stagnant growth","Declining mortality, continuing high fertility, and rapid population growth","Declining fertility and already-low mortality with slowing growth","Low fertility and low mortality with stagnant growth"],a:1,exp:"Stage 2 (Early Expansion) shows declining CDR (20-30) from public health improvements while CBR remains high (40-50), creating rapid population growth. Death control achieved before fertility control. India was in this stage 1950-1980."},
+{q:"Lactational amenorrhea affects birth spacing primarily through which mechanism?",opts:["Lactose production blocks hormone synthesis","Suckling stimulates prolactin which suppresses ovulation","Breastfeeding increases maternal weight preventing pregnancy","Milk production increases metabolic rate reducing fertility"],a:1,exp:"Suckling stimulates prolactin release which suppresses GnRH, preventing FSH and LH release, thus inhibiting ovulation. This extends birth intervals naturally. Longer exclusive breastfeeding = longer amenorrhea = wider spacing."},
+{q:"India's sex ratio (943 females per 1,000 males) is lower than natural sex ratio (~950+) primarily due to:",opts:["Biological differences in female mortality rates","Son preference leading to differential healthcare and sex-selective abortion","Economic migration of females to other countries","Higher maternal mortality affecting female survival"],a:1,exp:"Son preference in some Indian communities (due to patrilineal inheritance, dowry system, old-age security expectations) leads to: differential healthcare favoring boys, sex-selective abortion where ultrasound available, infanticide historically. This creates missing women (37 million) compared to natural sex ratio."},
+{q:"In demographic terms, India's demographic dividend refers to:",opts:["Economic benefits of high population growth rate","Governmental payments to families with multiple children","Temporary economic opportunity from large working-age population relative to dependents","Reduced poverty among the oldest segment of population"],a:2,exp:"Demographic dividend is opportunity created when working-age (15-64) population is proportionally large relative to dependents. This occurs during demographic transition when fertility declining but mortality already low. It's temporary—requires job creation to capture benefit."}
+];
+let qi=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family · UPSC Anthropology</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Family</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Concept & Definitions</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Types of Family</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Family Functions</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Theories of Origin</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Modern Changes & Globalization</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Joint Family</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Forms of Family</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Family Functions</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 2.4</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Family</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 2.4</span>
+      <h1 class="chapter-title">Family<br><em>Types · Functions · Theories of Origin · Modern Changes</em></h1>
+      <p class="chapter-intro">Family is the second-most frequently tested unit in Paper 1 (after marriage). The joint family in India is THE dominant exam topic (85% frequency) — candidates must know its structure, functions, changes, and the theoretical debates (Goode, Parsons, Shah, Desai). The universality debate (Murdock, Gough, Nayar) carries over from marriage. Functionalist theories (Malinowski, Parsons) explain why family exists. Conflict theory (Engels, Marx) explains family as patriarchal oppression. Contemporary changes (love marriages, nuclear families, cohabitation) must be connected to modernization and women's agency. This unit tests both classical anthropology and contemporary awareness.</p>
+      <div class="tag-row">
+        <span class="chip">Definitions</span>
+        <span class="chip">Household vs. Family</span>
+        <span class="chip">Nuclear Family</span>
+        <span class="chip">Extended Family</span>
+        <span class="chip c-gold">⭐ Joint Family India</span>
+        <span class="chip c-coral">85% Frequency</span>
+        <span class="chip">Family Functions</span>
+        <span class="chip">Modernization Changes</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Pillar 1 (Definitions) clarifies terminology (family vs. household vs. domestic group — analytically distinct but often overlap). Pillar 2 (Types) is foundational — nuclear, extended, joint, single-parent. Pillar 2 is where most exam questions focus (describe joint family, discuss changes in Indian family). Pillar 3 (Functions) explains WHY family exists (socialization, reproduction, economic). Pillar 4 (Theories) covers evolutionary and conflict theories (mostly for understanding development, less frequently asked). Pillar 5 (Changes) connects anthropological analysis to CONTEMPORARY India (urbanization, love marriages, women's education, NRI families). PYQ panels cover all major question types with model answers.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><h2>Concept & Definitions of Family</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📋 Murdock's Classic Definition & Universality Debate</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">FAMILY</div>
+            <div class="v-def-body"><strong>Murdock (1949):</strong> "A social group characterized by common residence, economic cooperation, and reproduction. It includes adults of both sexes, at least two of whom maintain a socially approved sexual relationship, and one or more children."<br><br>Encodes <strong>5 characteristics:</strong> co-residence · economic cooperation · reproduction · socially approved sexual relationship · kinship bonds</div>
+          </div>
+          <div class="v-section">Universality Debate</div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">Murdock — Universal</div>
+              <div class="v-compare-body"><ul>
+                <li>Family present in <strong>ALL known societies</strong></li>
+                <li>Nuclear family is "basic unit" in all cultures</li>
+                <li>Extended/joint families = multiple nuclear units linked by kinship</li>
+                <li>Based on 250 societies cross-cultural study</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">Gough's Challenge — The Nayar (Kerala)</div>
+              <div class="v-compare-body"><ul>
+                <li><strong>No co-residence:</strong> woman stayed with brother; man visited (sambandham)</li>
+                <li><strong>No economic obligation:</strong> husband had no financial responsibility</li>
+                <li><strong>No legal marriage:</strong> sambandham = visiting union, multiple male partners</li>
+                <li><strong>Ceremonial husband</strong> = legal father — but not biological/economic</li>
+                <li>Conclusion: <strong>No domestic family unit</strong> in Murdock's sense, yet society functioned perfectly</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-highlight"><strong>Revised Understanding:</strong> Family is <strong>functionally universal</strong> (all societies manage reproduction, socialization, cooperation) but <strong>NOT universal in form</strong> — no co-residential conjugal unit is required. Nuclear family is common, not inevitable.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Is family universal? YES in functions, NO in form. Cite Murdock's definition → Gough's Nayar critique. This shows the difference between universal FUNCTIONS and variable FORMS — the key analytical distinction that scores marks."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏠 Family vs. Household vs. Domestic Group — Analytical Distinctions</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">🏠 Family</div>
+              <div class="v-card-body">Based on <strong>kinship</strong> — marriage and descent. Relatives connected by blood or marriage. Can be geographically dispersed. Defined by <em>kin relations</em>, not residence.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">🏡 Household</div>
+              <div class="v-card-body">Based on <strong>co-residence</strong> — people under one roof. Can include servants, lodgers. Defined by <em>residence</em>, not kinship. Not all members are kin.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">👥 Domestic Group (Fortes)</div>
+              <div class="v-card-body">Co-residential unit with <strong>economic cooperation + reproduction</strong>. Bridges family and household. Requires: common residence + economic cooperation + reproduction.</div>
+            </div>
+          </div>
+          <div class="v-section">Where They Diverge — Key Examples</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">⚡</div><div class="v-point-text"><strong>Nayar case:</strong> Family exists (marriage, kinship) but NO domestic group — no co-resident conjugal unit</div></div>
+            <div class="v-point"><div class="v-point-icon">⚡</div><div class="v-point-text"><strong>Extended family household:</strong> One household, multiple conjugal pairs → domestic group ≠ one nuclear family</div></div>
+            <div class="v-point"><div class="v-point-icon">⚡</div><div class="v-point-text"><strong>Servants in household:</strong> Household members who are NOT family</div></div>
+            <div class="v-point"><div class="v-point-icon">⚡</div><div class="v-point-text"><strong>Commuting family:</strong> Married couple across two cities — family (married) but not one domestic group</div></div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Analytical distinction matters for modern India — urban adult children live separately but remain 'family.' Or flatmates share a household without being family. Always specify: kinship (family), residence (household), or function (domestic group). Precision = marks."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">GPM</div>
+        <div>
+          <div class="scholar-name">George Peter Murdock</div>
+          <div class="scholar-tag">Comparative Anthropologist — Cross-Cultural Study (1949)</div>
+          <div class="scholar-text">Conducted systematic cross-cultural analysis of 250 societies and claimed universality of nuclear family based on common residence, economic cooperation, reproduction, and sexual pair bond. His definition became standard but was later challenged by Gough's Nayar case. His claim of universality remains contested.</div>
+          <div class="scholar-use">📝 Use for: Defining family, universality debates, nuclear family structures, cross-cultural comparisons.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">AMS</div>
+        <div>
+          <div class="scholar-name">A.M. Shah</div>
+          <div class="scholar-tag">Anthropologist — Joint Family Studies in India (Gujarat)</div>
+          <div class="scholar-text">Conducted village studies and showed that even in 1950s–60s, many households were nuclear despite ideological emphasis on joint family. Proposed "functional jointness" — families can be joint in property and ritual without being joint in residence. Critiqued the mythologization of the joint family as the universal traditional form. Shah's work is foundational for understanding the disjuncture between ideology and practice in Indian kinship.</div>
+          <div class="scholar-use">📝 Use for: Joint family reality vs. ideal, ideology vs. practice, functional jointness, Indian family modernization.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><h2>Types of Family</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>👨‍👩‍👧 Nuclear Family — Structure, Characteristics & Parsons's Theory</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">NUCLEAR</div>
+            <div class="v-def-body"><strong>Husband + Wife + unmarried children.</strong> Also called: elementary family / conjugal family / simple family. Murdock's "basic unit" of all larger family forms.</div>
+          </div>
+          <div class="v-section">Key Characteristics</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">🔑</div><div class="v-point-text"><strong>Bilineal residence:</strong> Can reside with either husband's or wife's family — flexible, not fixed</div></div>
+            <div class="v-point"><div class="v-point-icon">🔑</div><div class="v-point-text"><strong>Bilateral kinship:</strong> Children recognize both mother's and father's side equally</div></div>
+            <div class="v-point"><div class="v-point-icon">🔑</div><div class="v-point-text"><strong>Conjugal bond primary:</strong> Husband-wife relationship prioritized over parent-child</div></div>
+            <div class="v-point"><div class="v-point-icon">🔑</div><div class="v-point-text"><strong>Emotional intensity:</strong> Love and companionship expected (especially in modern contexts)</div></div>
+          </div>
+          <div class="v-section">Parsons — Why Nuclear Family Suits Industry (1955)</div>
+          <div class="v-cards">
+            <div class="v-card c1"><div class="v-card-head">📦 Occupational Mobility</div><div class="v-card-body">Nuclear family can relocate for work — no extended kin ties anchoring them to one place</div></div>
+            <div class="v-card c2"><div class="v-card-head">⚖️ Universalist Values</div><div class="v-card-body">Industry needs merit-based hiring. Nuclear family avoids nepotism and patronage obligations</div></div>
+            <div class="v-card c3"><div class="v-card-head">🔀 Role Specialization</div><div class="v-card-body"><strong>Father:</strong> instrumental (breadwinning). <strong>Mother:</strong> expressive (nurturance, childcare). Division supports productivity</div></div>
+            <div class="v-card c4"><div class="v-card-head">❤️ Emotional Stabilization</div><div class="v-card-body">"Haven in a heartless world" — workers decompress; family provides warmth after alienating labour</div></div>
+          </div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">Laslett's Counter-Evidence (1960s)</div>
+              <div class="v-compare-body"><ul>
+                <li>Historical analysis: pre-industrial European households were ALREADY nuclear</li>
+                <li>Industrialization did NOT cause nuclear family — it preceded industrialization</li>
+                <li>Undermines Parsons's causal claim entirely</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">India — Goode's Prediction (1963)</div>
+              <div class="v-compare-body"><ul>
+                <li>Predicted joint families would decline with urbanization</li>
+                <li><strong>Partly true</strong> — nuclear residences rising in cities</li>
+                <li>BUT: <strong>functional jointness persists</strong> even in nuclear households (Shah)</li>
+                <li>Joint family remains ideologically valued even when not practiced</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Parsons → always critique with Laslett (pre-industrial Europe was already nuclear). In India: nuclear rising but NOT replacing joint (Goode was wrong). Context matters — same family form can have different causes and meanings across societies."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>👨‍👩‍👧‍👦 Extended Family — Multiple Generations & Collateral Relatives</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">EXTENDED</div>
+            <div class="v-def-body">Multiple nuclear families linked by blood relations, extending to grandparents, uncles, aunts, cousins. Ideally lives under one roof or proximate compound.</div>
+          </div>
+          <div class="v-section">Four Types</div>
+          <div class="v-cards">
+            <div class="v-card c1"><div class="v-card-head">↕ Lineal Extended</div><div class="v-card-body"><strong>Vertical extension</strong> — grandparents + parents + children + grandchildren. Three or more generations in direct line.</div></div>
+            <div class="v-card c2"><div class="v-card-head">↔ Collateral Extended</div><div class="v-card-body"><strong>Horizontal extension</strong> — siblings with their families. Two brothers + wives + children sharing compound.</div></div>
+            <div class="v-card c3"><div class="v-card-head">→ Patrilocal Extended</div><div class="v-card-body">Wife joins husband's family. Multiple sons bring wives in — collateral + lineal extension develops.</div></div>
+            <div class="v-card c4"><div class="v-card-head">← Matrilocal Extended</div><div class="v-card-body">Husband joins wife's family. Daughters remain, sons marry out — matrilineal extended household.</div></div>
+          </div>
+          <div class="v-section">Functions</div>
+          <div class="v-strip">
+            <span class="v-tag"><strong>Economic security:</strong> pooled resources</span>
+            <span class="v-tag"><strong>Childcare:</strong> multiple caretakers</span>
+            <span class="v-tag"><strong>Elder care:</strong> multiple adult children</span>
+            <span class="v-tag"><strong>Mutual insurance:</strong> crop failure / illness buffer</span>
+            <span class="v-tag"><strong>Property:</strong> prevents inheritance fragmentation</span>
+          </div>
+          <div class="v-highlight"><strong>Prevalence:</strong> Extended families are common in <strong>agricultural societies with low geographic mobility.</strong> Less common in urban/industrial settings where occupational mobility favors nuclear separation.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Memorize: Lineal (vertical/generational) vs. Collateral (horizontal/sibling-based). Common exam error: Extended ≠ Joint. Extended = any multi-nuclear family (broad concept). Joint = specific Indian form (undivided property, patrilineal, common chulha)."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>👨‍👩‍👧‍👦 Joint Family in India — Structure, Ideology, Functions & Changes</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">JOINT</div>
+            <div class="v-def-body">The Hindu Joint Family (HUF): <strong>patrilineal + patrilocal + undivided property</strong> held in common by all adult males. The specific Indian form of extended family recognized in Hindu personal law.</div>
+          </div>
+          <div class="v-section">Core Features — The 6 Pillars of Joint Family</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">👴</div><div class="v-point-text"><strong>Patriarch (Karta):</strong> Eldest male manages all property and decisions. Sons have birth-rights (coparcenary) but are subordinate. Karta holds property for the <em>lineage</em>, not himself.</div></div>
+            <div class="v-point"><div class="v-point-icon">🏠</div><div class="v-point-text"><strong>Common Residence:</strong> Ideally all members under one roof or in a compound.</div></div>
+            <div class="v-point"><div class="v-point-icon">🍲</div><div class="v-point-text"><strong>Common Kitchen (Chulha):</strong> Shared meals by senior woman. <em>Partition is marked by establishing separate kitchens</em> — the chulha is the practical marker of jointness.</div></div>
+            <div class="v-point"><div class="v-point-icon">🕉️</div><div class="v-point-text"><strong>Common Worship:</strong> Family deity worship and rituals conducted jointly.</div></div>
+            <div class="v-point"><div class="v-point-icon">🏡</div><div class="v-point-text"><strong>Undivided Property:</strong> Ancestral land, house, business held jointly by all adult males (coparcenary). Changed by Hindu Succession Amendment Act <strong>2005 — daughters now have equal rights.</strong></div></div>
+            <div class="v-point"><div class="v-point-icon">🙏</div><div class="v-point-text"><strong>Filial Piety:</strong> Sons obey father; daughters-in-law serve elders. Women's status = low initially → rises with sons and age.</div></div>
+          </div>
+          <div class="v-section">Functions</div>
+          <div class="v-cards">
+            <div class="v-card c1"><div class="v-card-head">💰 Economic Security</div><div class="v-card-body">Undivided property ensures all members' subsistence. Widows and children protected by lineage obligation.</div></div>
+            <div class="v-card c2"><div class="v-card-head">👶 Childcare</div><div class="v-card-body">Multiple caretakers (aunts, grandmothers) — rich socialization environment.</div></div>
+            <div class="v-card c3"><div class="v-card-head">👵 Elder Care</div><div class="v-card-body">Aged parents cared for by sons and daughters-in-law within household.</div></div>
+            <div class="v-card c4"><div class="v-card-head">🗳️ Political Power</div><div class="v-card-body">Large household = greater labour force, more votes, more village influence.</div></div>
+            <div class="v-card c5"><div class="v-card-head">📜 Cultural Transmission</div><div class="v-card-body">Lineage traditions, rituals, genealogies transmitted across generations.</div></div>
+            <div class="v-card c6"><div class="v-card-head">🌾 Property</div><div class="v-card-body">Prevents inheritance fragmentation — keeps ancestral land intact.</div></div>
+          </div>
+          <div class="v-section">Ideology vs. Reality</div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">A.M. Shah (Gujarat, 1960s–70s)</div>
+              <div class="v-compare-body"><ul>
+                <li>Even in 1950s–60s, <strong>nuclear households were common</strong> alongside joint</li>
+                <li><strong>Functional Jointness:</strong> Families joint in property/ritual WITHOUT joint residence</li>
+                <li><strong>Developmental Cycle:</strong> New couple = nuclear → sons marry = extended → partition = nuclear again. Snapshots mislead.</li>
+                <li><strong>Mythologization:</strong> Joint family idealized in Hindu law, but historically variable</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">I.P. Desai — "Network Family"</div>
+              <div class="v-compare-body"><ul>
+                <li>After industrialization/migration, <strong>joint family values persist</strong></li>
+                <li>Urban couples living apart still: financial transfers to parents, consult on decisions, plan elder care</li>
+                <li>Families are <em>economically dispersed but emotionally/socially joint</em></li>
+                <li>The "network family" is the correct modern Indian reality</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-section">Nuclear vs Extended vs Joint — Quick Comparison</div>
+          <table class="v-table">
+            <thead><tr><th>Aspect</th><th>Nuclear</th><th>Extended</th><th>Joint (Indian)</th></tr></thead>
+            <tbody>
+              <tr><td>Composition</td><td>Husband + wife + children</td><td>Multi-nuclear (grandparents, uncles, cousins)</td><td>Patrilineal extended, undivided property</td></tr>
+              <tr><td>Descent</td><td>Bilateral</td><td>Bilateral or unilineal</td><td>Patrilineal</td></tr>
+              <tr><td>Residence</td><td>Bilocal (flexible)</td><td>Compound/proximate</td><td>Patrilocal — wife joins husband</td></tr>
+              <tr><td>Property</td><td>Individual / conjugal</td><td>Mixed</td><td>Undivided — all adult males coparcenaries</td></tr>
+              <tr><td>Authority</td><td>Egalitarian / husband</td><td>Senior male</td><td>Karta (patriarch) over property</td></tr>
+              <tr><td>Female Status</td><td>More independent</td><td>Variable</td><td>LOW initially → rises with sons and age</td></tr>
+              <tr><td>Modern India</td><td>Rising (urban 70%+)</td><td>Moderate (rural 30–40%)</td><td>Declining structurally; functionally persistent</td></tr>
+            </tbody>
+          </table>
+          <div class="v-strip">
+            <span class="v-tag"><strong>2005 Amendment:</strong> Daughters = equal coparcenary rights</span>
+            <span class="v-tag"><strong>Impact:</strong> Daughters can demand partition, inherit equally, become Karta</span>
+            <span class="v-tag"><strong>HUF:</strong> Still used in income tax for property holding</span>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Five-part joint family essay: (1) Definition + core features; (2) Functions; (3) Shah's functional jointness + Desai's network family; (4) 2005 Amendment for daughters; (5) Contemporary — changing not disappearing. Skip Shah/Desai/legal changes = drop from 20/20 to 12/20."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>👩 Single-Parent & Alternative Family Forms — Matrifocal, Gay/Lesbian, Blended</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">👩 Matrifocal Family</div>
+              <div class="v-card-body"><strong>Context:</strong> Caribbean, African-American communities.<br><strong>Features:</strong> Mother = household head + primary earner. Mother-daughter bond primary. Men's roles peripheral/intermittent.<br><strong>Causes:</strong> Legacy of slavery (men separated; lineages traced through mothers) + economic marginalization of men (Eleanor Smith).<br>⚠️ NOT matriarchal — women are centred, not empowered.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">🌈 Gay & Lesbian Families</div>
+              <div class="v-card-body"><strong>35+ countries</strong> recognize same-sex marriage (Netherlands 2001, Canada 2005, USA 2015).<br><strong>India:</strong> Section 377 decriminalized 2018; marriage not yet legal — court battles ongoing, government invokes "Indian traditions."<br>Challenge: What is "conjugal pair" when same sex? How are children legitimized?</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">🔀 Blended / Reconstituted</div>
+              <div class="v-card-body">Partners bring children from previous relationships. <strong>Challenges:</strong> Ambiguous step-relations, inheritance complications, emotional bonds may not equal biological parent-child bonds.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-head">🚫 Child-Free Couples</div>
+              <div class="v-card-body">Intentional choice not to have children. Challenges Murdock's reproduction criterion. Shows reproduction is NOT always family's purpose.</div>
+            </div>
+            <div class="v-card c5">
+              <div class="v-card-head">📋 Foster & Adoptive</div>
+              <div class="v-card-body">Legal kinship WITHOUT biological relationship. Adoption creates parental rights without genetics. Confirms: <strong>family is socially constructed, not biologically determined.</strong></div>
+            </div>
+          </div>
+          <div class="v-highlight"><strong>Key Insight:</strong> Each alternative form challenges traditional definitions (nuclear, conjugal, reproductive) — yet each performs family FUNCTIONS (socialization, economic cooperation, emotional support). Family = institution with multiple forms, united by functions, not structure.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Alternative forms: show how each challenges definitions, then show it still performs functions. Matrifocal family is particularly common in UPSC — know Caribbean/African-American context. Do NOT confuse matrifocal (woman-centred) with matriarchal (women hold power)."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><h2>Family Functions</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔄 Six Universal Functions of Family — Socialization to Inheritance</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-flow">
+            <div class="v-step">
+              <div class="v-step-num">1</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Regulation of Sexuality</div>
+                <div class="v-step-text">Family establishes who is sexually accessible to whom. Incest taboo universal within nuclear family. Adultery rules define extramarital sex. Family CHANNELS sexuality more than monopolizes it — premarital norms vary cross-culturally.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">2</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Biological Reproduction & Legitimacy</div>
+                <div class="v-step-text">Family provides the <strong>legitimacy framework</strong> for reproduction. Legitimate children inherit, carry forward lineage and property. Family ensures reproduction contributes to <em>social continuity</em>, not just biological continuation.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">3</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Socialization — Primary Enculturation</div>
+                <div class="v-step-text">Family = the <strong>FIRST</strong> institution of socialization. Parents/siblings teach: language, cultural norms, values, skills, religious beliefs. <strong>Primary Socialization</strong> (childhood) vs. Secondary Socialization (school, peers, work). Parsons: emotional + normative transmission, not just informational.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">4</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Economic Functions</div>
+                <div class="v-step-text"><strong>Agricultural societies:</strong> Family = primary productive unit (manages land, livestock, tools). <strong>Industrial societies:</strong> Family = consumption unit (buys goods) + reproduction unit (bears next worker generation). Both dimensions matter across historical periods.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">5</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Psychological & Emotional Support</div>
+                <div class="v-step-text">Parsons's "personality stabilization" — family provides belonging, warmth, love. <em>"Haven in a heartless world"</em> (Lasch, 1977). But: family is also a site of violence, abuse, oppression. Feminist critique challenges the "haven" assumption.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">6</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Legitimacy & Social Status</div>
+                <div class="v-step-text">Family legitimizes children — provides legal identity, inheritance rights, social position. Establishes individual's initial social status (caste in India, class in industrial societies).</div>
+              </div>
+            </div>
+          </div>
+          <div class="v-highlight"><strong>Critical Dimension (Engels/Feminist):</strong> The wife's role within family is where women's <strong>unpaid labour is extracted</strong> — housework, childcare, emotional work, all uncompensated. This "hidden labour" benefits men and capitalism (capitalists do not pay for worker reproduction happening in the home).</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "List all 6 functions — emphasize socialization (most asked). Then add critical dimension: who benefits? Historically: men and capitalists. Women's unpaid domestic labour makes all other functions possible. Connect functions to power relations = complete answer."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚖️ Functional Theory vs. Conflict Theory — Malinowski, Parsons vs. Engels, Marx</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">⚙️ Functional Approach</div>
+              <div class="v-compare-body"><ul>
+                <li><strong>Malinowski (1913):</strong> Family solves universal human problems — regulates sexuality, raises children, transmits culture, organizes economy</li>
+                <li>Explains WHY family EXISTS, but not its specific FORMS (doesn't explain joint vs nuclear, patrilineal vs matrilineal)</li>
+                <li><strong>Parsons (1955):</strong> Nuclear family optimal for industrial society — mobility, meritocracy, role specialization, emotional stabilization</li>
+                <li>Critique: <strong>Ethnocentric</strong> — assumes industrial nuclear family is the universal goal; ignores global diversity</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">⚡ Conflict Approach (Engels 1884)</div>
+              <div class="v-compare-body"><ul>
+                <li>Family is NOT universal — historical product of <strong>private property</strong></li>
+                <li>Pre-property: communal ownership → relatively free sexuality</li>
+                <li>Private property emerges → men need paternity certainty → <strong>monogamy enforced → women's sexuality controlled</strong></li>
+                <li><em>"World historic defeat of the female sex"</em> — monogamy subordinates women to secure male inheritance</li>
+                <li>Solution: abolish private property → end family oppression</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-section">Critiques of Engels</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Speculative:</strong> No evidence for "communist ancestors" — purely hypothetical historical reconstruction</div></div>
+            <div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Not only patrilineal:</strong> Matrilineal societies do NOT necessarily have egalitarian gender relations</div></div>
+            <div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Too narrow:</strong> Women also oppressed through state, religion, economy — not just family</div></div>
+            <div class="v-point"><div class="v-point-icon">✅</div><div class="v-point-text"><strong>Lasting insight:</strong> Family structure DOES relate to property systems — confirmed by modern comparative research</div></div>
+          </div>
+          <div class="v-highlight"><strong>Synthesis:</strong> Family performs real FUNCTIONS (functionalist insight) — but organized through POWER RELATIONS (critical insight). Complete understanding = why families exist + what forms they take + who benefits and who is oppressed.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Theories: Skip speculative 19th-century evolutionary accounts. Focus on Malinowski (universal functions), Parsons (industrial nuclear), Engels (property → monogamy). Always note: theories are Western-centric. Real anthropological insight = questioning their assumptions and showing diversity."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><h2>Speculative Theories of Family Origin</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏛️ Morgan's Evolution & Engels's Materialist Critique</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-section">Morgan's Evolutionary Stages (1877) — Discredited</div>
+          <div class="v-timeline">
+            <div class="v-tl-item">
+              <div class="v-tl-year">Stage 1</div>
+              <div class="v-tl-dot"></div>
+              <div class="v-tl-content"><div class="v-tl-title">Promiscuity</div><div class="v-tl-text">Hypothetical earliest stage — no sexual restrictions, communal mating</div></div>
+            </div>
+            <div class="v-tl-item">
+              <div class="v-tl-year">Stage 2</div>
+              <div class="v-tl-dot"></div>
+              <div class="v-tl-content"><div class="v-tl-title">Consanguine Family</div><div class="v-tl-text">Siblings marry each other — group marriage within generational cohort</div></div>
+            </div>
+            <div class="v-tl-item">
+              <div class="v-tl-year">Stage 3</div>
+              <div class="v-tl-dot"></div>
+              <div class="v-tl-content"><div class="v-tl-title">Punaluan Family</div><div class="v-tl-text">Group marriage — sets of brothers share wives; sets of sisters share husbands</div></div>
+            </div>
+            <div class="v-tl-item">
+              <div class="v-tl-year">Stage 4</div>
+              <div class="v-tl-dot"></div>
+              <div class="v-tl-content"><div class="v-tl-title">Pairing Family</div><div class="v-tl-text">Unstable loose couple bonds — easy divorce; transitional form toward monogamy</div></div>
+            </div>
+            <div class="v-tl-item">
+              <div class="v-tl-year">Stage 5</div>
+              <div class="v-tl-dot"></div>
+              <div class="v-tl-content"><div class="v-tl-title">Monogamous Family</div><div class="v-tl-text">Stable couple bound by property → Morgan's "civilized" apex (ethnocentric endpoint)</div></div>
+            </div>
+          </div>
+          <div class="v-section">Why This Theory Failed</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">❌</div><div class="v-point-text"><strong>No evidence:</strong> No fossil record, no "primitive" societies showing these stages in order</div></div>
+            <div class="v-point"><div class="v-point-icon">❌</div><div class="v-point-text"><strong>Ethnocentric:</strong> Assumes European monogamy is evolutionary apex — unilinear bias</div></div>
+            <div class="v-point"><div class="v-point-icon">❌</div><div class="v-point-text"><strong>Speculative:</strong> Confuses hypothetical reconstruction with actual history</div></div>
+            <div class="v-point"><div class="v-point-icon">✅</div><div class="v-point-text"><strong>Engels's lasting insight:</strong> Even though the narrative is wrong, family structure DOES relate to economic system — patrilocal/patrilineal families do correlate with male-centred property. Engels's error: assuming one-way causation when it's bidirectional.</div></div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Morgan-Engels: always note DISCREDITED. Value is NOT the evolutionary sequence — it's the connection between family and property/economics. Modern anthropology studies this without evolutionary assumptions."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚗️ Westermarck's Naturalism & Modern Critiques</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">WESTERMARCK EFFECT</div>
+            <div class="v-def-body">Sexual aversion develops between people who live together from early childhood. This naturally prevents incest. Westermarck argued therefore that monogamous family is primordial and natural in humans.</div>
+          </div>
+          <div class="v-section">Evidence — Partial Support</div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">🇮🇱 Israeli Kibbutzim</div>
+              <div class="v-card-body">Children raised together in communal peer groups showed <strong>no sexual interest</strong> in each other as adults — even without explicit incest taboo. Effect confirmed by naturalistic study.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">🇹🇼 Shim-pua Marriages (Taiwan)</div>
+              <div class="v-card-body">Adopted daughters raised as sisters and forced to marry — showed <strong>very low fertility, high divorce rates, low sexual satisfaction.</strong> Co-residence produced aversion even with arranged marriage.</div>
+            </div>
+          </div>
+          <div class="v-section">The Problem with Westermarck</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Too narrow:</strong> The effect explains incest AVOIDANCE — does NOT explain why monogamous nuclear family is the specific result</div></div>
+            <div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Doesn't explain polygamy:</strong> 75% of societies permit polygyny — if monogamy were "natural," why is polygamy overwhelmingly more common?</div></div>
+            <div class="v-point"><div class="v-point-icon">⚠️</div><div class="v-point-text"><strong>Applies to any system:</strong> Incest avoidance through co-residence applies equally to matrilineal or any other family system — doesn't point to nuclear monogamy specifically</div></div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Westermarck: acknowledge the EFFECT is real (kibbutz/shim-pua evidence) but explain it covers only incest avoidance, NOT family forms. His conclusion that monogamy is 'natural' is unsupported — polygamy is actually more common cross-culturally (75% of societies permit it)."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><h2>Family Change: Modernization, Globalization & Contemporary India</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌆 Impact of Industrialization & Urbanization on Family</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">GOODE 1963</div>
+            <div class="v-def-body"><strong>"World Revolution in Family Patterns"</strong> — Goode predicted industrialization and urbanization would universally shift extended/joint → nuclear family globally.</div>
+          </div>
+          <div class="v-section">Goode's Four Reasons</div>
+          <div class="v-cards">
+            <div class="v-card c1"><div class="v-card-head">📍 Geographic Mobility</div><div class="v-card-body">Wage work requires moving for jobs — extended kin ties must be left behind</div></div>
+            <div class="v-card c2"><div class="v-card-head">💰 Wage Labour</div><div class="v-card-body">Each member earns separately → weakens family as integrated economic unit</div></div>
+            <div class="v-card c3"><div class="v-card-head">💭 Ideological Shift</div><div class="v-card-body">Individualism replaces familism — personal achievement over family duty</div></div>
+            <div class="v-card c4"><div class="v-card-head">⚙️ Industrial Efficiency</div><div class="v-card-body">Nuclear family is more "efficient" for industrial production and occupational mobility</div></div>
+          </div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">✅ Evidence FOR Goode</div>
+              <div class="v-compare-body"><ul>
+                <li>In Western countries, industrialization correlated with nuclear family rise</li>
+                <li>Urban India/Africa show higher nuclear proportion than rural areas</li>
+                <li>Metro areas in India: 60–70% nuclear households now</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">❌ Evidence AGAINST Goode</div>
+              <div class="v-compare-body"><ul>
+                <li><strong>Laslett:</strong> Pre-industrial Europe was ALREADY nuclear — industrialization did NOT cause the shift</li>
+                <li><strong>India:</strong> Joint family values persist even in urban educated classes (Shah: functional jointness)</li>
+                <li><strong>Japan:</strong> Highly industrialized yet maintains strong extended family ties and filial piety</li>
+                <li>Cultural values operate independently of economic forces</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-highlight"><strong>Revised Understanding:</strong> Industrialization is <em>associated</em> with nuclear family in some contexts but is neither necessary nor sufficient as a cause. Goode underestimated: (1) cultural values, (2) economic rationality of joint family (pooled resources), (3) emotional ties that persist despite separate residence.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Present Goode → critique with Laslett + Indian evidence. In India: nuclear rising but NOT replacing joint — Shah (functional jointness) and Desai (network family) show adaptation, not disappearance. Nuance and critique = marks."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🇮🇳 Family Changes in India — Urbanization, Education, Marriage, Fertility</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-section">Six Dimensions of Change in India</div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">🏙️ Urbanization & Residence</div>
+              <div class="v-card-body"><ul style="padding-left:14px;font-size:12.5px;line-height:1.6">
+                <li>Metro areas: 60–70% nuclear households</li>
+                <li>Rural: 30–50% joint/extended still prevalent</li>
+                <li>Nuclear structure maintains joint FUNCTIONS (financial transfers, consultation, elder care)</li>
+              </ul></div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">🎓 Women's Education & Employment</div>
+              <div class="v-card-body"><ul style="padding-left:14px;font-size:12.5px;line-height:1.6">
+                <li>Rising female literacy → greater economic independence</li>
+                <li>Delayed marriage age: 18–20 → 25–28 in urban areas</li>
+                <li>Marriage rates declining in urban educated women</li>
+              </ul></div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">💑 Marriage Patterns</div>
+              <div class="v-card-body"><ul style="padding-left:14px;font-size:12.5px;line-height:1.6">
+                <li>Urban ~70% "love" (couple chose); Rural ~70% "arranged"</li>
+                <li>"Assisted arrangement" increasingly blurs boundary</li>
+                <li>Inter-caste marriages rising in cities (legally permitted, socially resisted)</li>
+                <li>Honour killings by Khap Panchayats for cross-caste unions</li>
+              </ul></div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-head">📉 Fertility Decline</div>
+              <div class="v-card-body"><ul style="padding-left:14px;font-size:12.5px;line-height:1.6">
+                <li>TFR: 5+ (1970s) → ~2 (now)</li>
+                <li>Urbanization + female education = lower fertility</li>
+                <li>Son preference persists: sex-selective abortion, skewed sex ratios</li>
+              </ul></div>
+            </div>
+            <div class="v-card c5">
+              <div class="v-card-head">⚖️ Divorce & Remarriage</div>
+              <div class="v-card-body"><ul style="padding-left:14px;font-size:12.5px;line-height:1.6">
+                <li>Divorce rates rising (still far below Western countries)</li>
+                <li>Stronger stigma on divorced women than men</li>
+                <li>Hindu, Muslim, Special Marriage Act — different provisions</li>
+              </ul></div>
+            </div>
+            <div class="v-card c6">
+              <div class="v-card-head">🌏 NRI Transnational Families</div>
+              <div class="v-card-body"><ul style="padding-left:14px;font-size:12.5px;line-height:1.6">
+                <li>~30 million Indians abroad (USA, Gulf, UK)</li>
+                <li>Remittances flow back; parents in India, children in diaspora</li>
+                <li>Questions of identity, obligation to aging parents</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-section">Key Legal Reforms</div>
+          <div class="v-strip">
+            <span class="v-tag"><strong>Hindu Marriage Act 1955:</strong> Allowed divorce</span>
+            <span class="v-tag"><strong>Special Marriage Act 1954:</strong> Inter-caste/inter-religious civil marriage</span>
+            <span class="v-tag"><strong>Dowry Prohibition Act 1961:</strong> Ban on dowry (weak enforcement)</span>
+            <span class="v-tag"><strong>DV Act 2005:</strong> Legal recourse for domestic violence</span>
+            <span class="v-tag"><strong>HSA Amendment 2005:</strong> Daughters = equal coparcenary rights</span>
+          </div>
+          <div class="v-section">What Has NOT Changed</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">📌</div><div class="v-point-text"><strong>Arranged marriages:</strong> Still dominant — parents retain major role even in urban educated classes</div></div>
+            <div class="v-point"><div class="v-point-icon">📌</div><div class="v-point-text"><strong>Filial piety:</strong> Expectation that adult children support aging parents remains strong</div></div>
+            <div class="v-point"><div class="v-point-icon">📌</div><div class="v-point-text"><strong>Caste endogamy:</strong> Inter-caste marriage still below 10% even in urban areas</div></div>
+            <div class="v-point"><div class="v-point-icon">📌</div><div class="v-point-text"><strong>Gender roles:</strong> Working wives still perform most housework — "second shift" phenomenon (Hochschild)</div></div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Show multiple dimensions — residence, marriage, education, fertility, law. Conclude: Family is TRANSFORMING, not disappearing. Emphasize women's AGENCY and EDUCATION as drivers of change. Answers that link women's empowerment to family transformation score highest."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌍 Global Trends — Same-Sex Marriage, Cohabitation, Alternative Forms</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">🌈 Same-Sex Marriage</div>
+              <div class="v-card-body"><strong>35+ countries</strong> legalized (Netherlands 2001, Canada 2005, Spain, USA 2015, Australia 2017, Mexico, Brazil).<br><strong>India:</strong> Sec. 377 decriminalized 2018; marriage not yet legal — ongoing court battles, government resistance citing "Indian traditions."</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">🤝 Cohabitation Without Marriage</div>
+              <div class="v-card-body">Rising globally — legal ambiguities persist around inheritance, succession, adoption for cohabiting partners.<br><strong>India:</strong> Live-in relationships legally unclear; Supreme Court rulings create ambiguity.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">🏘️ LAT — Living Apart Together</div>
+              <div class="v-card-body">Committed partners maintaining <strong>separate residences</strong> (career, autonomy). Growing in modern societies. Challenges assumption: marriage = co-residence.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-head">💫 Polyamorous</div>
+              <div class="v-card-body">Multiple consensual partners (NOT traditional polygyny/polyandry). Legally unrecognized in most countries. Challenges monogamy as the only valid relationship form.</div>
+            </div>
+            <div class="v-card c5">
+              <div class="v-card-head">🚫 Child-Free Couples</div>
+              <div class="v-card-body">Intentional choice to not have children. Rising in wealthy countries. Challenges Murdock's reproduction-centred family definition entirely.</div>
+            </div>
+          </div>
+          <div class="v-highlight"><strong>Conclusion:</strong> Family is an institution IN TRANSFORMATION. Core functions (emotional support, economic cooperation, legal recognition) remain. But FORMS are increasingly diverse. No single "natural" or "traditional" form — all family forms are <strong>culturally constructed and historically contingent.</strong></div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Global diversity: (1) Same-sex marriage in 35+ countries — cite Netherlands, Canada, USA; India still debating; (2) Cohabitation rising, legal status unclear; (3) Child-free, LAT challenge definitions. Conclude: family is adaptive — universal FUNCTIONS survive in diverse FORMS. This shows anthropological sophistication."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PYQs -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p5c">PAST YEAR QUESTIONS</span><h2>Previous UPSC Mains Questions — Family</h2></div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Murdock's Universality & Nuclear Family (2022, 20m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2022">2022</span>
+              <span>"Critically examine Murdock's views on universality of the nuclear family."</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants Murdock's full definition + universality claim, then Gough's Nayar challenge, then discussion of later theorists (Parsons, Laslett). Must cite specific authors and evidence.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (2 marks):</strong> Murdock as influential cross-cultural researcher. His definition: "common residence, economic cooperation, reproduction, socially approved sexual relationship." Claim: nuclear family is universal.</li>
+                <li><strong>Murdock's Evidence (3 marks):</strong> Survey of 250 societies — found nuclear family (parents + children) present in all. Argued it is the "basic unit" of all larger family forms. Theoretical implication: nuclear family is natural/universal.</li>
+                <li><strong>Gough's Critique (4 marks):</strong> Nayar of Kerala challenge: (a) No co-residence (woman lived with brother, men visited); (b) No economic cooperation between spouses (husband had no economic role); (c) Ceremonial husband (pater) was distinct from reproductive male; (d) Matrilineal succession (property to daughters, not sons); (e) CONCLUSION: No domestic family unit in Murdock's sense. This forced recognition that family FORMS vary more than Murdock claimed.</li>
+                <li><strong>Parsons's Refinement (2 marks):</strong> Agreed family is universal but argued nuclear form is OPTIMAL for industrial society (mobility, meritocracy, emotional stability). However, this is ethnocentric — assumes industrial society is the standard.</li>
+                <li><strong>Laslett's Historical Critique (2 marks):</strong> Demographic evidence showed pre-industrial European households were ALREADY predominantly nuclear. Industrialization did NOT cause shift from extended to nuclear. This challenges causal theories linking family form to economic system.</li>
+                <li><strong>Contemporary Perspective (3 marks):</strong> Family is functionally universal (all societies manage reproduction, socialization, economic cooperation) but FORMALLY diverse. Nuclear family is COMMON but not universal. Alternative forms exist (Nayar, some matrilineal systems). The universal unit might be the HOUSEHOLD rather than the kinship-defined family.</li>
+                <li><strong>Assessment (2 marks):</strong> Murdock's contribution was establishing cross-cultural patterns (nuclear family IS common). His error was claiming universality of FORM rather than FUNCTION. Anthropology now recognizes: universal functions, diverse forms.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Murdock nuclear family</span><span>universality</span><span>definition</span><span>Gough Nayar</span><span>domestic unit</span><span>Parsons</span><span>Laslett pre-industrial</span><span>common residence</span><span>economic cooperation</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Murdock + Gough + Laslett + contemporary assessment = 18–20/20. Missing Gough or Laslett = 12–14/20. This is a "foundational" question — scoring well here marks you as strong in fundamentals.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Hindu Joint Family — Structure & Changes (2020, 20m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2020">2020</span>
+              <span>"Write an essay on the Hindu joint family, discussing its characteristic features and changes."</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants comprehensive answer: definition → characteristics → functions → evidence for change → contemporary status. THIS IS THE HIGHEST-FREQUENCY FAMILY QUESTION IN UPSC (85% frequency). Must be thorough.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction & Definition (2 marks):</strong> Joint family = patrilineal, patrilocal, undivided property extended family. Also called Hindu Undivided Family (HUF) in legal terms. Rooted in Dharmashastra literature; romanticized as "traditional" Indian institution.</li>
+                <li><strong>Characteristic Features (5 marks):</strong> (a) Patrilineal descent (property through males); (b) Patrilocal residence (wife joins husband's house); (c) UNDIVIDED PROPERTY — most critical feature (all adult males are coparcenaries, property held collectively under Karta); (d) Karta (patriarch) has authority over property and decisions; (e) Common residence (ideally); (f) Common kitchen (chulha) — practical marker; (g) Common worship; (h) Filial piety — sons obey father, wives serve in-laws.</li>
+                <li><strong>Functions (3 marks):</strong> (a) Economic security (undivided property ensures all members subsist); (b) Property consolidation (prevents fragmentation); (c) Childcare (multiple caretakers); (d) Elder care; (e) Political power (large household = greater influence); (f) Cultural transmission.</li>
+                <li><strong>Evidence of Change — A.M. Shah (3 marks):</strong> Village studies showed EVEN IN 1950s–60s, nuclear households were common. Joint family is IDEOLOGICALLY valued but NOT universally PRACTISED. Introduced concept of "functional jointness" — families remain joint in obligations and property without living together. Critiqued mythologization of joint family as timeless tradition.</li>
+                <li><strong>Desai's Network Family (2 marks):</strong> Later studies showed that even in urbanized areas, adult children maintain financial interdependence with parents, consult on major decisions, and expect to support aging parents. Family is "network" — economically dispersed, emotionally/socially connected.</li>
+                <li><strong>Legal Changes — 2005 Amendment (2 marks):</strong> Hindu Succession Amendment Act granted daughters EQUAL coparcenary rights in ancestral property (previously excluded). This is transformation for gender equality — daughters can now demand partition, inherit equally, manage property.</li>
+                <li><strong>Contemporary Status (2 marks):</strong> Joint family is CHANGING, not disappearing. (a) Urban areas show predominance of nuclear households (60–70%); (b) But values persist — arranged marriages, filial duty, joint aspirations; (c) Multi-generational residence still common for elders (especially widowed mothers live with sons); (d) Property ownership often remains joint for tax purposes (HUF designation); (e) Some upper-class families maintain formal joint arrangements.</li>
+                <li><strong>Conclusion (1 mark):</strong> Joint family represents a persistent but EVOLVING institution. The form is changing (nuclear residence rising) but the FUNCTIONS and VALUES continue. Reflects Indian culture's emphasis on extended kinship and filial duty even in modern contexts.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>joint family</span><span>Hindu Undivided Family HUF</span><span>patrilineal patrilocal</span><span>undivided property</span><span>karta</span><span>coparcenary rights</span><span>A.M. Shah</span><span>functional jointness</span><span>network family</span><span>2005 Amendment daughters</span><span>contemporary changes</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Full answer covering: characteristics + functions + Shah's critique + Desai's network family + 2005 Amendment + contemporary status = 19–20/20. Missing any major section = 3–5 mark deduction. This question frequently appears — knowing it thoroughly is critical.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Family Functions — Socialization to Status (2017, 15m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2017">2017</span>
+              <span>"Explain the various functions of family in society."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Straightforward question on functions. Needs list + explanation of each + possibly examples from different societies. Shorter answer format = be concise but comprehensive.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (1 mark):</strong> Family performs multiple universal functions necessary for society survival, though forms vary.</li>
+                <li><strong>Regulation of Sexuality (2 marks):</strong> Incest taboo (nuclear family universal), adultery rules, marriage rules. Channels but doesn't monopolize sexuality.</li>
+                <li><strong>Reproduction & Legitimacy (2 marks):</strong> Provides legitimate framework for bearing and raising children. Illegitimate children lower status. Critical for inheritance systems.</li>
+                <li><strong>Socialization — Primary Enculturation (3 marks):</strong> Family is first institution of socialization. Teaches language, values, norms, skills, religious beliefs. Primary socialization happens in family, secondary in schools.</li>
+                <li><strong>Economic Functions (2 marks):</strong> Pre-industrial: family is productive unit (agriculture, livestock). Industrial: family is consumption unit and reproductive unit (raising next generation of workers).</li>
+                <li><strong>Psychological Support (2 marks):</strong> Emotional warmth, belonging, security. Family stabilizes personality (Parsons). However, also site of violence and oppression.</li>
+                <li><strong>Status Assignment (2 marks):</strong> Family establishes individual's initial social position (caste in India, class in industrial societies). Legitimizes individual in society.</li>
+                <li><strong>Critique — Gender Dimension (1 mark):</strong> Women's unpaid domestic labor (housework, childcare) enables all these functions but is invisible/uncompensated. Feminist critique: family perpetuates patriarchal control and women's oppression.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>functions</span><span>sexuality</span><span>reproduction</span><span>legitimacy</span><span>socialization</span><span>economic</span><span>emotional support</span><span>status assignment</span><span>gender patriarchy</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> All 6 functions listed + brief explanation + gender critique = 14–15/15. Missing functions or critique = 10–12/15. Shorter answer format = need conciseness, not elaboration.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Engels's Theory of Family Origin (2015, 15m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2015">2015</span>
+              <span>"Discuss Engels's theory of the origin of family."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Want Engels's core argument + assessment (both contributions and critiques). Cannot treat it as gospel truth — must show critical understanding.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (1 mark):</strong> Friedrich Engels, "Origin of the Family, Private Property and the State" (1884). Built on Morgan but added materialist analysis — family structure relates to economic system.</li>
+                <li><strong>Engels's Argument (5 marks):</strong> (a) Ancient communal property → communal family (free sexuality, weak paternity concern); (b) Surplus production emerges → private property accumulation; (c) Men want to pass property to KNOWN heirs → require controlling women's sexuality → monogamous marriage imposed; (d) Monogamous family = male strategy to ensure paternity for inheritance; (e) Women's oppression begins when monogamy is enforced — women lose sexual freedom, economic independence.</li>
+                <li><strong>Key Insight — "World Historic Defeat of the Female Sex" (2 marks):</strong> Monogamy is NOT a product of love or romantic choice. It is PATRIARCHAL CONTROL emerging with private property. Women's liberation requires: (1) abolition of private property (communal ownership removes paternity concern); (2) women's participation in social production (economic independence).</li>
+                <li><strong>Strengths of Theory (2 marks):</strong> (a) Connects family structure to economic system (insightful relationship); (b) Explains male dominance as structural, not natural; (c) Suggests that family change is possible if economic system changes; (d) Influenced feminist theory.</li>
+                <li><strong>Critiques of Engels (4 marks):</strong> (a) <strong>Speculative History:</strong> No evidence for "ancient communism" or free sexuality ancestors; (b) <strong>Over-Determinism:</strong> Not all property systems produce monogamous patriarchal families (matrilineal societies exist); (c) <strong>Narrow Focus:</strong> Women's oppression works through multiple systems (state, religion, culture), not just family; (d) <strong>Reductionism:</strong> Reduces complex family dynamics to property transmission; (e) <strong>Contemporary Evidence:</strong> Women's liberation hasn't required abolition of private property (reformed property rights within capitalism can improve women's status).</li>
+                <li><strong>Lasting Value (1 mark):</strong> Despite historical speculations being wrong, Engels's insight that family structure relates to economic organization remains valid. Modern anthropology confirms: property systems and kinship systems are interconnected (though relationship is more complex than Engels's simple causality).</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Engels materialist</span><span>private property</span><span>monogamy patriarchy</span><span>women's oppression</span><span>communal property</span><span>paternity certainty</span><span>female oppression</span><span>inheritance</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Engels's argument + 4 critiques + balanced assessment = 14–15/15. Just presenting theory without critique = 8–10/15. This question tests ability to engage with classical theory CRITICALLY, not just reproduce it.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Family Modernization in India (2013, 15m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2013">2013</span>
+              <span>"Describe the changes in family structure in India under the impact of modernization."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Contemporary question — wants awareness of how modernization has changed Indian family. Multiple dimensions: residence, marriage patterns, fertility, women's roles, legal reforms.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (1 mark):</strong> Modernization (urbanization, industrialization, education) has transformed Indian family from predominantly joint to increasingly nuclear, though values persist.</li>
+                <li><strong>Residential Changes (2 marks):</strong> Joint family declining in urban areas (60–70% of urban households are nuclear). Rural areas retain higher proportion of joint families (30–50%). But "functional jointness" persists — adult children send remittances to parents, maintain contact, expect to support aging parents.</li>
+                <li><strong>Marriage Pattern Changes (3 marks):</strong> (a) Love marriages rising in urban areas (~70%); (b) Arranged marriages persist but taking new forms (parents introduce, couple decides = "assisted arrangement"); (c) Inter-caste marriages increasing in urban areas (though socially resisted); (d) Age at marriage rising (education, career priorities delay marriage); (e) Female education enabling marriage delay and autonomy in spouse choice.</li>
+                <li><strong>Fertility Decline (2 marks):</strong> Total Fertility Rate declining (5+ children 1970s → ~2 today). Urbanization + female education strongly correlate with lower fertility. Contraception adoption increasing.</li>
+                <li><strong>Women's Economic & Social Changes (2 marks):</strong> (a) Rising female education; (b) More women in wage employment; (c) Greater economic independence; (d) Lower age at first wage-earning (delayed marriage); (e) Changing gender roles in housework (some shift, but "second shift" remains — working women still do most household labor).</li>
+                <li><strong>Legal & Institutional Changes (2 marks):</strong> (a) Hindu Marriage Act allows divorce; (b) Special Marriage Act allows inter-caste marriage; (c) Dowry Prohibition Act (enforcement weak); (d) Hindu Succession Amendment 2005 gave daughters equal property rights; (e) Domestic Violence Act 2005 provides legal recourse.</li>
+                <li><strong>Persistence of Traditional Values (2 marks):</strong> Despite structural changes, traditional values persist: (a) Arranged marriages still dominant in many families; (b) Filial duty remains expected; (c) Caste endogamy persists (~90% marriages still inter-caste within broad community); (d) Joint family values ideologically upheld even when structurally nuclear.</li>
+                <li><strong>Conclusion (1 mark):</strong> Indian family is ADAPTING, not disappearing. Nuclear residence rising but emotional/financial interdependence persists (network family). Change is ongoing, multi-dimensional, driven by education and women's agency as much as by economic forces.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>modernization India</span><span>joint family decline</span><span>urbanization</span><span>nuclear family rising</span><span>love marriage arranged</span><span>women's education</span><span>fertility decline</span><span>legal reforms</span><span>network family</span><span>filial duty</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Multiple dimensions covered (residence, marriage, fertility, women's roles, law) + balance between change and continuity = 14–15/15. One-dimensional answer (only residence OR only marriage) = 10–12/15. This is a contemporary question — awareness of current Indian family trends is valued.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Matrifocal Family (2010, 10m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2010">2010</span>
+              <span>"Write a note on matrifocal family."</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Short answer format. Need definition + characteristics + distinction from matriarchy + examples + explanation. Concise but comprehensive.</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition (1 mark):</strong> Matrifocal family = female-headed household where woman is primary authority and economic provider. NOT matriarchal (women do not have general societal power), but centered on women within family.</li>
+                <li><strong>Characteristics (2 marks):</strong> (a) Woman is household head; (b) She is primary economic provider; (c) Husband/partner role is peripheral (absent, intermittent, or economically dependent); (d) Children's primary relationship is with mother; (e) Matrilineal inheritance (property to daughters); (f) Often associated with instability (high separation/divorce rates).</li>
+                <li><strong>Examples (2 marks):</strong> (a) Caribbean societies (Jamaica, Trinidad) — legacy of slavery and plantation economy; (b) African-American communities (esp. low-income urban areas); (c) Some sub-Saharan African matrilineal societies; (d) Increasingly common in modern contexts (female-headed households globally rising).</li>
+                <li><strong>Distinction from Matriarchy (1 mark):</strong> Matrifocal ≠ matriarchy. Matrifocal = women-centered within family. Matriarchy = women's political/social power in society (no clear examples exist; often mythological). Matrifocal family can exist WITHIN patriarchal society (Caribbean matrifocal families exist in male-dominated societies).</li>
+                <li><strong>Explanations (2 marks):</strong> (a) <strong>Historical:</strong> Caribbean — slavery separated men from families, genealogies traced through mothers; (b) <strong>Economic:</strong> Men's economic marginalization (unable to secure stable employment) makes women primary earners; (c) <strong>Cultural:</strong> Women's strong kin networks (sisters, mothers provide support, reducing dependence on partners); (d) <strong>Legal:</strong> Inheritance and guardianship laws may privilege maternal lineage.</li>
+                <li><strong>Gender Relations (1 mark):</strong> Matrifocal families often show: (a) Female economic independence (strength); (b) High female responsibility (burden of single parenthood); (c) Limited male involvement in childcare; (d) Not necessarily egalitarian (women's work is often harder).</li>
+                <li><strong>Contemporary Relevance (1 mark):</strong> Female-headed households rising globally (due to divorce, widowhood, male migration, unmarried motherhood). Matrifocal structure increasingly common but often viewed negatively (Moynihan Report on African-American families — blamed matrifocality for poverty, wrongly). Modern anthropology recognizes matrifocal families are ADAPTIVE responses to economic conditions, not pathological.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>matrifocal</span><span>female-headed household</span><span>mother-centered</span><span>Caribbean Jamaica</span><span>African-American</span><span>matriarchy vs matrifocal</span><span>economic independence</span><span>single parenthood</span><span>slavery legacy</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Definition + characteristics + examples + matriarchy distinction + explanation = 9–10/10. Missing distinction from matriarchy or examples = 7–8/10. Short answer format requires conciseness — don't elaborate unnecessarily.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p5c">PRACTICE QUIZ</span><h2>Test Your Understanding — Family</h2></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- ENRICHMENT: PDF Ch3 additions for Family -->
+
+    <!-- Types of Family by Residence -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🏘️ Types of Family by Residence — Patrilocal, Matrilocal, Avunculocal, Neolocal</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Residence rules</strong> determine where a newly married couple will live after marriage. These rules shape household composition, lineage organisation, and the distribution of authority. They interact closely with descent rules — patrilineal societies tend towards patrilocal residence; matrilineal societies towards matrilocal or avunculocal.</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Type</div><div>Rule</div><div>Definition</div><div>Indian/World Example</div><div>Associated Descent</div></div>
+          <div class="v-table-row"><div><strong>Patrilocal</strong> (Virilocal)</div><div>Wife moves to husband's family</div><div>After marriage, wife leaves her natal home and joins her husband's patrilineal household. Multiple sons bring brides in → collateral + lineal extension.</div><div>Most Hindu communities in India; Yanomami of Venezuela; China; South Korea</div><div>Patrilineal (mainly)</div></div>
+          <div class="v-table-row"><div><strong>Matrilocal</strong> (Uxorilocal)</div><div>Husband moves to wife's family</div><div>After marriage, husband joins wife's matrilineal residence. Daughters remain; sons marry out. The household is built around women of the same lineage.</div><div>Khasi of Meghalaya; Nayar of Kerala; Minangkabau of Sumatra</div><div>Matrilineal</div></div>
+          <div class="v-table-row"><div><strong>Avunculocal</strong></div><div>Couple lives with mother's brother (maternal uncle)</div><div>The married couple resides in the household of the husband's maternal uncle (avuncular). Ensures children are raised within their matrilineal kin group. Common in matrilineal societies where the mother's brother is the authority figure.</div><div>Ashanti of Ghana; Nayar of Kerala (some variants); Naxi of China</div><div>Matrilineal</div></div>
+          <div class="v-table-row"><div><strong>Bilocal</strong> (Ambilocal)</div><div>Alternates between both families</div><div>Couple alternates residence between husband's and wife's families. Both paternal and maternal families are given equal importance. Flexible system.</div><div>Some Inuit communities; Pacific Island societies</div><div>Bilateral</div></div>
+          <div class="v-table-row"><div><strong>Neolocal</strong></div><div>Couple establishes new independent residence</div><div>Couple sets up a completely new home, separate from both families. Associated with high individualism, nuclear family norm, and geographic mobility for employment.</div><div>North American society; modern urban India; Inuit of North America</div><div>Bilateral</div></div>
+          <div class="v-table-row"><div><strong>Duolocal</strong></div><div>Spouses live separately, each in own natal home</div><div>Spouses continue living in their respective natal homes; children live with mother. Most extreme non-co-residence pattern.</div><div>Nayar of Kerala (visiting husbands — <em>sambandham</em>); Mosuo of China</div><div>Matrilineal</div></div>
+        </div>
+        <div class="v-highlight"><strong>Types by Authority:</strong> <strong>Patriarchal family</strong> — eldest male exercises absolute authority (Indian joint family, most traditional societies). <strong>Matriarchal family</strong> — eldest female holds authority (no fully matriarchal contemporary society exists; Mosuo of China comes closest — women head households and make economic decisions, but men hold political power; Khasi, Jaintia of Meghalaya are matrilineal but NOT matriarchal — eldest male still decides). <strong>Egalitarian family</strong> — authority equally distributed between spouses (modern dual-income Western households).</div>
+      </div>
+    </div>
+
+    <!-- Feminist Movement Impact on Family -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>♀️ Impact of Feminist Movements on Family — UPSC 2002/2013/2016/2020</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Feminist movements</strong> refer to organised attempts to gain equal political, economic and cultural rights for women at par with men. Since the mid-20th century, successive waves of feminism have profoundly transformed the institution of the family. <strong>First wave</strong> (suffrage, late 19th–early 20th c.) → <strong>Second wave</strong> (1960s–1980s, family/work/body) → <strong>Third wave</strong> (1990s+, intersectionality). The industrial and urban transformation created the precondition by enabling women's economic independence.</div>
+        <div class="v-compare">
+          <div class="v-compare-col c1">
+            <div class="v-compare-head">✅ Positive Impacts</div>
+            <ul style="padding-left:16px;line-height:1.8;font-size:13px">
+              <li><strong>Equal partnership:</strong> Women no longer accept subordinate roles — demand equal say in family decisions (economic, reproductive, residential)</li>
+              <li><strong>Economic contribution:</strong> Women's paid work improves family income, reduces poverty, better social indicators (literacy, health)</li>
+              <li><strong>Legal reforms:</strong> Equal pay, maternity/paternity leave, family tax credits, domestic violence laws, equal property rights (HSA Amendment 2005)</li>
+              <li><strong>Changing gender roles:</strong> Men more involved in childcare and household work — Katherine R. Allen notes male acceptance of changing roles</li>
+              <li><strong>Reduced domestic violence:</strong> Women's economic independence gives leverage to leave abusive relationships</li>
+              <li><strong>Better child outcomes:</strong> Studies show mother's education is the strongest predictor of child health, nutrition, and school attendance</li>
+            </ul>
+          </div>
+          <div class="v-compare-col c2">
+            <div class="v-compare-head">⚠️ Negative / Contested Impacts</div>
+            <ul style="padding-left:16px;line-height:1.8;font-size:13px">
+              <li><strong>Declining birth rates:</strong> Women prioritising careers → delayed/foregone childbearing. Morgan Stanley projects 45% of women aged 25–44 will be single and childless by 2030.</li>
+              <li><strong>Rise of single-parent households:</strong> Higher divorce rates, more unmarried parents. Sweden has one of the world's highest single-parenthood rates — partly attributed to feminism.</li>
+              <li><strong>Weakening kinship bonds:</strong> Nuclear and sub-nuclear families rising → reduced extended family support networks</li>
+              <li><strong>Double burden:</strong> Arlie Hochschild's "Second Shift" — working wives still perform most household work, creating a double burden that causes stress and exhaustion</li>
+              <li><strong>Ego-clashes:</strong> New-found financial independence has also led to ego conflicts within marriages</li>
+              <li><strong>Socialisation concerns:</strong> With both parents working, children spend less time with parents; outsourced childcare raises socialisation quality concerns</li>
+            </ul>
+          </div>
+        </div>
+        <div class="v-highlight"><strong>The "Second Shift" (Arlie Hochschild, 1989):</strong> Even when women work full-time in paid employment, they continue to perform the majority of domestic work (cooking, cleaning, childcare) at home — an unpaid "second shift." Hochschild estimated women worked an extra month per year compared to men due to the unequal division of household labour. This persists even in relatively egalitarian societies like India's urban professional class. The "stalled revolution" — women entered the workforce but domestic roles haven't been redistributed equally.</div>
+        <div class="v-highlight"><strong>India-Specific Feminist Impact:</strong> Census 2011 data shows 23 million rural households headed by females (often due to male out-migration, not feminist assertion). WeddingWire India reports 24% drop in arranged marriages from 2020. Women's literacy and workforce participation rising. However, patriarchal structures persist — working women still face expectations of domestic work. Honour killings, dowry violence, and sex-selective abortion continue alongside feminist legal advances.</div>
+        <div class="acc-eg">🎯 <strong>Examiner Tip (UPSC 2020, 15M / 2016, 15M):</strong> "This is a frequently repeated question. Structure your answer as: (1) define feminist movements and historical waves; (2) positive impacts (table or bullets: economic, legal, socialization, gender roles); (3) negative/contested impacts (Hochschild's second shift, declining birth rates, single-parent rise); (4) Indian context (Census 2011, HSA 2005, JJ Act). Conclude: feminism has strengthened women's agency within family — transforming but not destroying it."</div>
+      </div>
+    </div>
+
+    <!-- Modern Family Features (J.P. Singh) -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🔮 Modern Family — J.P. Singh's 7 Features, DINK, Single-Parent Households</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def">Sociologist <strong>J.P. Singh</strong> systematically described the features of the modern family that distinguish it from the traditional joint family system. These features reflect the impact of industrialisation, urbanisation, and feminist movements on family structure and function.</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>#</div><div>Feature</div><div>Description</div><div>Indian Example</div></div>
+          <div class="v-table-row"><div>1</div><div><strong>Equal rights of men and women</strong></div><div>Gender egalitarianism within the family — women have equal say in financial, reproductive, and residential decisions</div><div>Hindu Succession Act 2005 Amendment — daughters equal coparcenary rights</div></div>
+          <div class="v-table-row"><div>2</div><div><strong>Decreased control of marriage contract</strong></div><div>Marriage is increasingly a personal choice, not an arrangement between kin groups. Weakening of parental authority over mate selection.</div><div>WeddingWire India: 24% drop in purely arranged marriages by 2020; rise of "assisted arrangement"</div></div>
+          <div class="v-table-row"><div>3</div><div><strong>Increased tendency to be filiocentric</strong></div><div>Focus shifts from extended kinship group to children (filio = children). Child welfare, education, and emotional development become central family concerns.</div><div>Urban professional families increasingly invest in children's education and extracurriculars over maintaining extended kin obligations</div></div>
+          <div class="v-table-row"><div>4</div><div><strong>Decreased religious control</strong></div><div>Religious sanctions over marriage, divorce, and family structure weaken. Civil marriages, divorce laws, and secular courts replace religious authority.</div><div>Special Marriage Act 1954 enables civil marriage across caste and religion</div></div>
+          <div class="v-table-row"><div>5</div><div><strong>Economic independence of both sexes</strong></div><div>Both husband and wife earn independently; financial decisions are joint. Women's economic independence reduces dependency within marriage.</div><div>India's female labour force participation rising — 25% (2021) to projected higher levels</div></div>
+          <div class="v-table-row"><div>6</div><div><strong>Reduced size of family members</strong></div><div>Family size declines — from 6+ members in joint family to 3–4 in nuclear. TFR decline: 5+ (1970s) → ~2 (2022) in India.</div><div>2022 NFHS: 50% of India's 318 million households now nuclear (1–4 members), up from 37% in 2008</div></div>
+          <div class="v-table-row"><div>7</div><div><strong>Increasing divorce and single-parent households</strong></div><div>Weakened emotional bonds and changing values lead to higher divorce rates. Single-parent households — 25% of US families with children — increasingly common.</div><div>India divorce rates rising — still low by global standards but increasing steadily in metros</div></div>
+        </div>
+        <div class="v-highlight"><strong>New Family Forms Emerging:</strong><br>
+        • <strong>DINK (Dual Income No Kids):</strong> Couples deliberately choosing to remain childless while both work. "The Rise of DINKs" study found that in major Indian cities like Delhi, nearly 1 in 4 couples is DINK by choice. Drivers: career priority, financial independence, work-life balance concerns, child-rearing costs.<br>
+        • <strong>LAT (Living Apart Together):</strong> Committed couples maintaining separate residences — particularly common among older adults remarrying.<br>
+        • <strong>Single-parent households:</strong> USA — 25% of households with children are single-parent. India — Census 2011: 23 million female-headed rural households (often de facto single-parent due to male out-migration).<br>
+        • <strong>Blended/Reconstituted families:</strong> Families formed by remarriage, bringing children from previous unions together.</div>
+        <div class="v-highlight"><strong>Joint Family Revival in India (Counter-Trend):</strong> Sociologists Janaki Abraham and Rajni Palriwala document a <em>surprising counter-trend</em> — Census 2011 showed joint family households increased by <strong>26% in urban India</strong> and 2% in rural areas. Reasons: (1) rising cost of housing in cities; (2) psychological and social security of extended family; (3) childcare needs of dual-income couples. Yogendra Singh: "Despite all the changes, the traditional world view of the joint family still prevails in societies like India."</div>
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "J.P. Singh's 7 features are rarely cited in exams — using them will distinguish your answer. DINK is a new trend explicitly mentioned in the PDF. The Census 2011 joint family increase counter-trend is counterintuitive and impressive to mention. Remember: for India, the story is NOT simply 'joint family declining' — it's more complex with urban revival of joint family, DINK families, and functional jointness surviving structural nucleation."</div>
+      </div>
+    </div>
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-2-3-marriage.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Marriage</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-2-5-kinship.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Kinship</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"Murdock's definition of family requires ALL of the following EXCEPT:",opts:["Common residence","Economic cooperation","Reproduction and children present","Patrilineal descent specifically required"],a:3,exp:"Murdock's definition includes: common residence, economic cooperation, reproduction, socially approved sexual relationship. Patrilineal descent is NOT required — families can be patrilineal, matrilineal, or bilateral. His universality claim is about these 4 features being present in all societies, not about descent type. The Nayar case challenged even this definition."},
+  {q:"The concept of 'functional jointness' introduced by A.M. Shah refers to:",opts:["Joint family ritual practices performed without living together","Joint family property that is legally undivided but residentially separate","Adult children maintaining financial interdependence with parents despite separate residence","All of the above"],a:3,exp:"Shah's 'functional jointness' means families can be joint in obligations, property, and emotional ties WITHOUT living in the same household. They may live in different cities, maintain separate budgets, yet still be 'joint' in: inheritance rights (coparcenary), obligation to support parents, consultation on decisions, and expectation of family cohesion. This explains why Indian joint family persists despite nuclear residence."},
+  {q:"The Hindu Succession Amendment Act of 2005 primarily changed family law by:",opts:["Allowing divorce for the first time","Giving daughters equal coparcenary rights in ancestral property","Prohibiting dowry (first law to do so)","Establishing minimum marriage age at 18 for females"],a:1,exp:"The 2005 Amendment SPECIFICALLY granted daughters equal COPARCENARY RIGHTS in ancestral property — previously excluded. This is a major legal transformation for gender equality. Daughters can now: demand partition, inherit equally with brothers, manage ancestral property. The other options address other laws (Divorce 1955, Dowry Prohibition 1961, Marriage Age various)."},
+  {q:"Which of the following statements about matrifocal families is CORRECT?",opts:["Matrifocal families are found only in matriarchal societies","The Caribbean matrifocal family is a legacy of slavery where genealogies traced through enslaved mothers","Matrifocal means the same as matriarchal","Male-headed households are always superior to matrifocal in economic outcomes"],a:1,exp:"Matrifocal ≠ matriarchal. Matrifocal = women-centered within family (woman is primary economic provider and authority). Matriarchy = women's political/social power in society (rare/non-existent). Caribbean matrifocal families DO trace to slavery — enslaved families were separated by sale, genealogies traced through mothers, creating women-centered kinship. This structure persists in modern Caribbean societies despite being male-dominated overall."},
+  {q:"Engels's theory of family origin argues that monogamous marriage arose primarily to:",opts:["Prevent inbreeding and genetic disorders","Ensure men could control women's sexuality and establish paternity for inheritance purposes","Promote romantic love and emotional companionship","Reduce household labor and increase efficiency"],a:1,exp:"Engels argued monogamous marriage is NOT natural or based on love. It arose with PRIVATE PROPERTY accumulation when men wanted to pass property to KNOWN heirs. This required controlling women's sexuality and ensuring paternity — monogamy was imposed by men to secure inheritance rights. This is why Engels called it 'the world historic defeat of the female sex' — monogamy serves patriarchal control, not love."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Indian Village · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Indian Village</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#ef4444"></span>Structure of the Indian Village — Physical and Social Organization</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#ef4444"></span>The Jajmani System — Traditional Village Economic Order</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#ef4444"></span>Village Studies Tradition — Cornerstone of Indian Anthropology</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Land Relations and Post-Independence Reforms</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#ef4444"></span>Globalization and the Transformed Indian Village (Post-1991)</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Village Studies</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Jajmani System</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Green Revolution Impact</span><div class="freq-bar"><div class="freq-fill" style="width:65%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 5.1</div>
+  </nav>
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 2 › Indian Village</div>
+
+    <section id="overview" class="section">
+      <h1>Indian Village: Structure, Land Relations, Jajmani System, Village Studies, Globalization</h1>
+      <p>The Indian village remains the fundamental unit of rural social organization, home to approximately 65% of India's 1.4 billion population. This comprehensive unit examines village structure and social organization, the traditional economic jajmani system, the village studies tradition that has produced some of anthropology's finest ethnography, land relations and post-independence reforms, and contemporary transformations due to globalization, migration, and marketization.</p>
+      <div class="tag-row">
+        <span class="chip">Village Structure</span>
+        <span class="chip">Caste Hierarchy</span>
+        <span class="chip">Jajmani System</span>
+        <span class="chip">Hereditary Service</span>
+        <span class="chip">William Wiser</span>
+        <span class="chip">M.N. Srinivas</span>
+        <span class="chip">Rampura Study</span>
+        <span class="chip">Land Reforms</span>
+        <span class="chip">Globalization Impact</span>
+      </div>
+    </section>
+
+    <section id="p1" class="section">
+      <div class="pillar-divider" id="p1">
+        <span class="pillar-badge p4c">PILLAR 1</span>
+        <h2>Structure of the Indian Village — Physical and Social Organization</h2>
+      </div>
+
+      <div class="acc-item" id="p1a1">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Physical and Social Organization of the Village</h3>
+        </div>
+        <div class="acc-body">
+          <p>The Indian village is the basic territorial and social unit of rural India. Understanding village structure requires examining both physical/spatial organization and social/hierarchical organization — the two dimensions are intimately connected, with physical settlement patterns reflecting and reinforcing social hierarchy.</p>
+
+          <h4>Physical Structure and Settlement Patterns</h4>
+          <p><strong>Village Components:</strong> (1) <strong>Abadi (Residential Area)</strong> — the main settlement where houses cluster. Settlement pattern is NOT random but highly organized according to caste hierarchy. Upper-caste communities (especially Brahmins and landowning castes) occupy central, more secure locations. Lower castes, backward castes, and untouchables (Dalits) are settled peripherally or in completely separate hamlets. Untouchable settlements have specific names in different regions: <em>cheri</em> in Tamil Nadu, <em>vasti</em> in Marathi regions, <em>basti</em> in many North Indian villages. These settlements are often outside the main village boundary, sometimes across a river or beyond a boundary line, physically embodying social segregation. (2) <strong>Agricultural Land</strong> — fields surrounding the settlement, divided into private holdings, common grazing lands (shared pasture and forest), and sometimes tank-irrigated areas. Land tenure varies: individual ownership (now dominant), collective ownership (in some traditional systems), or village community ownership. (3) <strong>Common Spaces</strong> — well (traditional water source), tank (artificial pond), threshing floor, temple, panchayat ghat (meeting place of traditional village council). (4) <strong>Forest and Waste Land</strong> — commons traditionally used for firewood, grazing, wild food collection, though increasingly enclosed or degraded.</p>
+
+          <h4>Social Organization</h4>
+          <p><strong>Demographic Characteristics:</strong> Average Indian village population ranges 700-1,500 people. Rural India has ~600,000 villages. Village identity is strong — "our village" vs. "outsiders" is fundamental social boundary. <strong>Regional Variations in Kinship and Marriage:</strong> Dramatically different north-south patterns: (1) <strong>North Indian Pattern</strong> — Village exogamy predominates: members cannot marry within the village; marriage partners must come from outside. This creates networks of affinal (marriage-based) ties across villages. (2) <strong>South Indian Pattern</strong> — Village endogamy preferred in some regions: cousin marriage (parallel and cross-cousin) desirable, keeping wealth and property within family and village. This reflects Dravidian kinship systems. These different kinship patterns generate fundamentally different social structures and alliance networks.</p>
+
+          <h4>Administrative and Territorial Concepts</h4>
+          <p>(1) <strong>Revenue Village</strong> — administrative unit for taxation and governance purposes, delineated by government. (2) <strong>Habitation or Settlement</strong> — the actual physical settlement (may differ from revenue village). (3) <strong>Hamlet</strong> — smaller settlement attached to main village, often housing lower castes or tribals. The distinction matters because what is administratively one "village" may actually be multiple physical settlements or habitations with distinct caste and social organizations.</p>
+
+          <h4>Critical Point: Physical Layout Mirrors Caste Hierarchy</h4>
+          <p>This cannot be overemphasized: the village's SPATIAL organization is a map of its SOCIAL hierarchy. The physical location of a caste (central, peripheral, outside boundary) directly reflects its ritual status and social power. Untouchable settlements positioned outside main village literally embodies social exclusion. Spatial segregation is not accidental — it's the physical manifestation of caste hierarchy. Any answer on villages must start with this spatial dimension.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> Start ANY village answer with spatial organization. The physical layout mirrors social hierarchy — this is fundamental to understanding villages. Many students overlook this spatial dimension; mentioning it shows sophisticated understanding.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a2">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>North Indian vs. South Indian Villages — Regional Variations</h3>
+        </div>
+        <div class="acc-body">
+          <p>Indian villages are not uniform. Anthropological village studies reveal systematic regional differences between North and South that shape social organization, kinship, marriage, settlement, and even the nature of caste hierarchy itself. Understanding regional variation is crucial for comprehending India's social diversity.</p>
+
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>North India</th>
+                <th>South India</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Marriage Pattern</strong></td>
+                <td>Village exogamy — cannot marry within village; spouse comes from outside</td>
+                <td>Village/Caste endogamy — cousin marriage preferred; marrying within or caste</td>
+              </tr>
+              <tr>
+                <td><strong>Kinship System</strong></td>
+                <td>Iroquois-type systems common; different terms for parallel and cross-cousins</td>
+                <td>Dravidian systems; symmetric cross-cousin marriage prescribed</td>
+              </tr>
+              <tr>
+                <td><strong>Family Structure</strong></td>
+                <td>Patrilineal joint family traditional; property inherited through male line</td>
+                <td>More flexible — joint families but also matrilineal property in some castes</td>
+              </tr>
+              <tr>
+                <td><strong>Caste Hierarchy</strong></td>
+                <td>Pronounced caste boundaries; "twice-born" castes (Brahmin, Kshatriya) distinctly separated</td>
+                <td>More fluid hierarchy; non-Brahmin dominant castes challenge Brahmin dominance</td>
+              </tr>
+              <tr>
+                <td><strong>Land Tenure Legacy</strong></td>
+                <td>Zamindari system legacy — historically intermediary landlords; more fragmentation</td>
+                <td>Ryotwari system legacy — direct peasant-state relationship; different land ownership patterns</td>
+              </tr>
+              <tr>
+                <td><strong>Panchayat Tradition</strong></td>
+                <td>Strong caste panchayats (biradari councils); caste-based authority structures</td>
+                <td>Traditional panchayats; gram sabha (village assembly) more institutionalized</td>
+              </tr>
+              <tr>
+                <td><strong>Religious Dominant Castes</strong></td>
+                <td>Brahmin ritual dominance often corresponds to political/economic power</td>
+                <td>Non-Brahmin agricultural/merchant castes often dominant economically and politically</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h4>Deeper Implications of Regional Variations</h4>
+          <p>These regional differences are not superficial. They generate fundamentally different social structures, gender relations, inheritance patterns, and political organization. Northern villages' village exogamy creates vast networks of affinal ties and alliance relationships stretching across regions (important for understanding Indian marriage practices and alliance networks). Southern villages' endogamy/cousin marriage keeps property and women within family/community, generating different economic and kinship structures. Southern non-Brahmin dominance in many areas reflects different historical processes and caste dynamics compared to North India's frequently Brahmin-dominant villages. These variations make Indian anthropology distinctive — it requires regional understanding rather than pan-Indian generalizations.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> Avoid treating "Indian village" as uniform entity. Regional variations (especially North vs. South) are significant. Mentioning regional differences shows you understand India's diversity. If your home state is South Indian, use South Indian examples; if North, use North examples — but show awareness of regional differences.
+          </div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#1e40af"></div>
+        <div class="scholar-name">Oscar Lewis (1914-1970)</div>
+        <div class="scholar-tag">Village Restudies & Method</div>
+        <div class="scholar-text">American anthropologist known for village restudies methodology. Lewis restudied Robert Redfield's Tepoztlan village in Mexico, challenging the "harmony and stability" thesis. His methodology influenced Indian village studies.</div>
+        <div class="scholar-use">Lewis's work demonstrated that villages are sites of conflict, inequality, and poverty — not harmonious communities. His intensive family case studies revealed individual experiences and strategies. While Lewis didn't directly study Indian villages, his methodological approach and findings influenced how Indian anthropologists (like Srinivas) approached villages. For exams: Lewis represents critique of village "harmony myth" that structural-functionalist village studies sometimes perpetuated. His method of intensive family studies provides alternative to purely structural analysis.
+        </div>
+      </div>
+    </section>
+
+    <section id="p2" class="section">
+      <div class="pillar-divider" id="p2">
+        <span class="pillar-badge p4c">PILLAR 2</span>
+        <h2>The Jajmani System — Traditional Village Economic Order</h2>
+      </div>
+
+      <div class="acc-item" id="p2a1">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Jajmani System — Structure and Function</h3>
+        </div>
+        <div class="acc-body">
+          <p>The Jajmani system is the traditional economic arrangement integrating the Indian village through caste-based hereditary service relationships and in-kind payments. Understanding jajmani is crucial for understanding how traditional villages functioned economically and socially. <strong>Important note:</strong> Jajmani is already largely defunct in contemporary India, but understanding it reveals pre-modern village economic organization and persists in some ritual contexts.</p>
+
+          <h4>Core Concepts and Actors</h4>
+          <p><strong>JAJMAN (Patron):</strong> Typically land-owning, upper-caste families (often Brahmin, Raj put, or dominant cultivating caste). The jajman employs service providers and provides them: (1) Grain payments at harvest — fixed share of harvest (often 1/12 to 1/8). (2) Cash payments (increasingly in modern times). (3) Food at festivals. (4) Cloth or clothing. (5) Sometimes land use or usufruct rights. (6) Protection and patronage. The jajman-relationship also involved social status elevation of jajman — employing many service providers indicated wealth and status.</p>
+
+          <p><strong>KAMIN or PRAJA (Service Provider):</strong> Lower-caste families providing hereditary services to jajman families. Key services and castes: (1) <strong>Brahmin (Purohit)</strong> — priestly services: conducting rituals, performing pujas, presiding over life-cycle ceremonies. (2) <strong>Barber (Nai/Hajjam)</strong> — haircuts, massage, ritual bathing services. Also performed important ritual roles in life-cycle ceremonies (birth, death, marriage). (3) <strong>Carpenter (Badhai/Suthar)</strong> — making and repairing agricultural implements, tools, furniture. (4) <strong>Blacksmith (Lohar)</strong> — creating and maintaining metal agricultural implements, tools. (5) <strong>Potter (Kumhar/Prajapati)</strong> — making clay vessels for storage and cooking. (6) <strong>Washerman (Dhobi)</strong> — laundry services, washing clothes, ritual purification. (7) <strong>Sweeper/Scavenger (Bhangi/Mehtar)</strong> — cleaning, waste removal, handling animal remains — most polluting occupation in caste hierarchy. (8) Other services: oil-pressing, leather-working, musical performance.</p>
+
+          <h4>Characteristics of Jajmani Relationships</h4>
+          <p>(1) <strong>HEREDITARY:</strong> Relationships were hereditary — a kamin family served the same jajman family for generations. When a jajman died, service relationship often transferred to his son. When a kamin family relocated, they might lose their jajman's patronage. (2) <strong>RECIPROCAL BUT ASYMMETRIC:</strong> Both parties had obligations: jajman provided payments and protection; kamin provided services. But it was asymmetrically balanced — jajman held power. (3) <strong>VILLAGE-LEVEL INTEGRATION:</strong> Jajmani bound together village's different castes through networks of service and exchange, creating village-wide interdependence. (4) <strong>RITUALISTIC DIMENSION:</strong> Beyond economic exchange, jajmani involved ritual relationships. Jajman's status was partly based on employing many service providers. (5) <strong>IN-KIND RATHER THAN CASH:</strong> Traditional jajmani used in-kind payment (grain, food, cloth) rather than money. This meant kamins were not strictly paid — they received share of produce and goods. (6) <strong>OCCUPATIONAL SPECIALIZATION:</strong> Jajmani reinforced caste-based occupational specialization. Each caste traditionally had specific services.</p>
+
+          <h4>William Wiser's Theory of Jajmani</h4>
+          <p>American anthropologist William Wiser coined the term "Jajmani System" in his 1936 work <em>Hindu Jajmani System</em>, based on fieldwork in a North Indian (UP) village. Wiser presented jajmani as a harmonious, integrated system where: (1) Different castes and occupations are mutually dependent. (2) Services and payments are equitable exchanges. (3) The system maintains village cohesion and stability. (4) Each caste has role, and the system functions smoothly. Wiser's work became influential in portraying jajmani as an elegant, self-regulating economic system.</p>
+
+          <h4>Critical Assessment — Exploitation Within Jajmani</h4>
+          <p>Later anthropologists, particularly Thomas O. Beidelman and Marxist scholars, critiqued Wiser's harmonious portrayal. They argued: (1) <strong>Asymmetric Power:</strong> Though reciprocal, relationships heavily favored jajman. Service providers had little bargaining power. (2) <strong>Legitimizing Inequality:</strong> Jajmani portrayed caste-based work division as natural, inevitable, and beneficial — legitimizing caste hierarchy and occupational restriction. (3) <strong>Exploitative Payments:</strong> In-kind payments were often insufficient for survival. Service-provider castes were typically poor. (4) <strong>Jajman Control:</strong> Jajman could terminate relationships, denying kamins livelihood. (5) <strong>Ritual Domination:</strong> Jajmani used ritual purity notions to justify low status of service castes. The system did provide some security and integration, but at cost of perpetuating caste exploitation.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> Wiser saw harmony; Beidelman and Marxists saw exploitation. In exams, mention both perspectives. Don't take one-sided view. Jajmani did integrate the village economically but did so through caste hierarchy and occupational restriction. Show nuanced understanding.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2a2">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Decline of Jajmani System in Modern India</h3>
+        </div>
+        <div class="acc-body">
+          <p>The jajmani system is largely defunct in contemporary India. Understanding its decline reveals how modernization and market integration have transformed rural India. The causes of jajmani decline are interconnected: they represent broader forces of modernization, commodification, and urbanization.</p>
+
+          <h4>Key Causes of Jajmani Decline</h4>
+          <p><strong>1. MARKET PENETRATION AND CASH ECONOMY:</strong> Cash economy replaced in-kind relationships. As money became standard medium, payments shifted from grain and goods to cash. This was consequential: (a) Kamins no longer dependent on specific jajman's harvest — they could sell services to anyone paying cash. (b) Payments became negotiable in way in-kind payments were not. (c) Kamins could compare their cash wages to market alternatives — if jajman's payment was below market rate, they would seek other employment. (d) The personal relationship characteristic of jajmani was replaced by impersonal market transaction. (e) Jajman lost ability to control kamins through restricting alternative sources of income.</p>
+
+          <p><strong>2. MIGRATION AND URBANIZATION:</strong> Rural-urban migration meant: (a) Kamins moved to cities seeking better-paying urban employment. (b) Jajmans' families migrated or sent sons to cities for education/employment. (c) Young people increasingly unwilling to follow hereditary occupations. (d) Traditional jajmani relationships required stable residence — migration disrupted these relationships.</p>
+
+          <p><strong>3. GREEN REVOLUTION (1960s-1970s):</strong> Technological change dramatically reduced demand for traditional artisans: (a) Tractors replaced bullocks — reduced need for blacksmiths repairing animal-drawn plows. (b) Tubewells replaced hand-wells and traditional water systems — carpenters no longer needed for well maintenance. (c) Plastic buckets and containers replaced pottery — potters' work eliminated. (d) Chemical fertilizers reduced need for traditional farming knowledge. (e) Mechanized mills ground grain — hand-operated mills no longer needed. (f) Modern clothing reduced need for tailors and hand-weavers. Green Revolution thus reduced demand for traditional artisan services even where jajmani relationships technically persisted.</p>
+
+          <p><strong>4. RESERVATION POLICY AND EDUCATION:</strong> Constitutional reservation policy (affirmative action for SCs/STs and later OBCs) opened government employment and higher education to service castes. Kamins' children could now access jobs beyond hereditary occupations. Government jobs offered: (a) Better pay than jajmani relationships. (b) Social prestige. (c) Escape from occupational restriction. (d) Education reducing occupational necessity.</p>
+
+          <p><strong>5. DALIT AND CASTE ASSERTION MOVEMENTS:</strong> Dalit assertion and rights movements challenged jajmani's servile dimension. (a) Dalit movements rejected occupational restriction and caste-based service obligations. (b) Movements demanding dignity and equality undermined jajmani's legitimacy. (c) Service castes increasingly refused to perform polluting rituals and tasks. (d) Strikes and protests by service workers (especially sweepers) challenged jajmani arrangements.</p>
+
+          <p><strong>6. PANCHAYATI RAJ AND FORMAL GOVERNANCE:</strong> Formal village government (panchayati raj) reduced jajman's political authority: (a) Formal elections replaced traditional leadership. (b) Reserved seats for SCs/STs in panchayats gave service castes political voice. (c) Formal law and courts replaced jajman-based justice. (d) Government welfare schemes reduced dependence on jajman patronage.</p>
+
+          <h4>Current Status of Jajmani</h4>
+          <p><strong>Vestigial Persistence:</strong> In many villages, jajmani relationships are not completely dead but vestigial — surviving in attenuated form or for specific purposes. Where jajmani persists: (1) <strong>Ritual Services</strong> — priests (Brahmin) still provide priestly services for rituals. Barbers still involved in death rituals. (2) <strong>Symbolic Relationships</strong> — some families maintain nominal jajmani relationships for cultural continuity, even if services are not regularly used. (3) <strong>Certain Castes More Than Others</strong> — Brahmin priestly jajmani more persistent than other service relationships because ritual services are culturally essential. Sweeper and untouchable service relationships largely defunct. (4) <strong>Regional Variations</strong> — jajmani more persistent in some regions (conservative areas) than others (more commercialized regions). <strong>Overall Conclusion:</strong> Economic jajmani — the systematic exchange of services for in-kind payment integrating village economy — is largely defunct. Ritual jajmani for specific ceremonial purposes persists in some areas but is declining.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> If asked about jajmani's contemporary relevance, discuss its decline while noting vestigial ritual persistence. Emphasize that decline is due to interconnected forces (market, migration, technology, education, social movements) rather than single cause. Avoid romanticizing jajmani as "lost traditional harmony" — it was also exploitative. Emphasize that jajmani's decline represents Dalit and lower-caste empowerment and reduced occupational restriction.
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)">
+          <span class="pyq-toggle">▶</span>
+          <h3>PYQ: "Critically evaluate the Jajmani system and its contemporary relevance." (2019, 15 marks)</h3>
+        </div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="examiner-pattern"><strong>Pattern:</strong> "Critically evaluate" wants structure + positive functions + critiques + contemporary status. Not just description.</div>
+            <ol class="pyq-steps">
+              <li><strong>Define Jajmani:</strong> Traditional economic system based on caste-based hereditary service relationships where kamins provided services to jajmans in exchange for in-kind payments (grain, food, cloth). Integrated village economy through occupational specialization and mutual dependence.</li>
+              <li><strong>Structure:</strong> Jajman (patron, usually landowning upper-caste) employs kamins (service providers: Brahmin priests, barbers, carpenters, blacksmiths, potters, washermen, sweepers). Relationships hereditary, reciprocal but asymmetric, tied to caste hierarchy.</li>
+              <li><strong>Functions and Wiser's Harmonious View:</strong> Jajmani functioned to: (a) integrate village economically through service provision, (b) ensure basic security for artisans, (c) provide occupational stability, (d) create village cohesion. Wiser portrayed it as elegant mutual-aid system.</li>
+              <li><strong>Beidelman's Critique — Exploitation:</strong> Later scholars showed jajmani also: (a) legitimized caste hierarchy through occupational restriction, (b) provided insufficient income for lower-caste service providers, (c) allowed jajman to exploit kamins' dependence, (d) perpetuated ritual pollution concepts, (e) denied lower castes occupational freedom.</li>
+              <li><strong>Causes of Decline:</strong> Market penetration (cash replacing kind), migration, Green Revolution technology, education/reservation opening non-traditional jobs, Dalit assertion rejecting servile relationships, panchayati raj reducing jajman's authority.</li>
+              <li><strong>Contemporary Relevance:</strong> Largely defunct in economic dimension. Ritual jajmani vestigially persists for specific ceremonies (priestly services, ritual roles). Overall: jajmani's decline represents modernization but also liberation from caste-based occupational restriction. Contemporary relevance limited; important mainly historically for understanding pre-modern village economy.</li>
+            </ol>
+            <div class="pyq-keywords">
+              <span class="kw-tag">Jajman-kamin</span>
+              <span class="kw-tag">Hereditary service</span>
+              <span class="kw-tag">In-kind payment</span>
+              <span class="kw-tag">William Wiser</span>
+              <span class="kw-tag">Beidelman</span>
+              <span class="kw-tag">Exploitation</span>
+              <span class="kw-tag">Market penetration</span>
+              <span class="kw-tag">Green Revolution</span>
+              <span class="kw-tag">Dalit assertion</span>
+              <span class="kw-tag">Decline factors</span>
+            </div>
+            <div class="score-tip">
+              <strong>Scoring:</strong> Define clearly. Present Wiser's positive view AND Beidelman's critique — show both perspectives. Detail decline causes (6-7 interconnected factors — don't list superficially). Assess contemporary relevance honestly: largely defunct economically, ritual forms persist. Full marks require showing jajmani was both integrative AND exploitative, and that decline represents progress even if some social cohesion was lost.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">History of Village Studies in India (1830–1987) — UPSC Scholar Reference</div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Village Studies Tradition</div>
+            <div class="v-def-body">India has a rich tradition of village studies, stretching from colonial officers' descriptive accounts to post-independence anthropologists' ethnographic fieldwork. These studies formed the backbone of Indian anthropology and social science, creating theoretical concepts (dominant caste, jajmani, sanskritisation) that define the discipline. F.G. Bailey's dictum: <em>"If you know one village, you know no village in India"</em> — capturing the heterogeneity that demands comprehensive study.</div>
+          </div>
+
+          <div class="v-table">
+            <div class="v-table-title">Landmark Village Studies in India (Chronological)</div>
+            <table>
+              <thead><tr><th>Year</th><th>Scholar</th><th>Study / Work</th><th>Key Contribution</th></tr></thead>
+              <tbody>
+                <tr><td>1830</td><td><strong>Sir Charles Metcalfe</strong></td><td>Articles on India</td><td>Described Indian villages as "little republics" — autonomous, self-sufficient socio-political units</td></tr>
+                <tr><td>1881</td><td><strong>Edwin Thomas Atkinson</strong></td><td>North-Western Provinces of India</td><td>Initiated systematic village studies in India during colonial period</td></tr>
+                <tr><td>1909</td><td><strong>Imperial Gazetteer</strong></td><td>Imperial Gazetteer of India</td><td>Detailed descriptions of village geography, economy, and culture across India</td></tr>
+                <tr><td>1955</td><td><strong>S.C. Dube</strong></td><td>Indian Village</td><td>Examined tradition and modernity in Indian rural life; religious and social dynamics</td></tr>
+                <tr><td>1957</td><td><strong>F.G. Bailey</strong></td><td>Studies on economic structures</td><td>Explored interconnected caste and economic factors; "caste and the economic frontier"</td></tr>
+                <tr><td>1958</td><td><strong>Oscar Lewis</strong></td><td>Village Life in Northern India</td><td>Explored social change and modernity; documented Tepoztlan-Rampur comparison</td></tr>
+                <tr><td>1960</td><td><strong>Adrian C. Mayer</strong></td><td>Caste and Kinship in Central India</td><td>Examined effects of economic differentiation and caste hierarchy in Rajasthan/Punjab</td></tr>
+                <tr><td>1960</td><td><strong>A.R. Desai</strong></td><td>Rural Sociology in India</td><td>Significant contributions to understanding agrarian structure and class dynamics</td></tr>
+                <tr><td>1963</td><td><strong>G.S. Ghurye</strong></td><td>Family and Kin in Indo-European Culture</td><td>Comprehensive study of family and kinship ties in Indian village settings</td></tr>
+                <tr><td>1965</td><td><strong>André Béteille</strong></td><td>Caste, Class and Power (Sripuram village)</td><td>Unveiled changes due to socio-economic development; changing power dynamics in Tanjore</td></tr>
+                <tr><td>1965</td><td><strong>Bernard S. Cohn</strong></td><td>Anthropological studies on Indian villages</td><td>Cultural, historical, and social aspects of village life in colonial and post-colonial India</td></tr>
+                <tr><td>1971</td><td><strong>Francine R. Frankel</strong></td><td>India's Green Revolution: Economic Gains and Political Costs</td><td>Analysed socio-political consequences of the Green Revolution on agrarian relations</td></tr>
+                <tr><td>1976</td><td><strong>M.N. Srinivas</strong></td><td>The Remembered Village (Rampura)</td><td>Provided nuanced understanding of social structure; introduced "dominant caste" concept</td></tr>
+                <tr><td>1987</td><td><strong>Harold Gould</strong></td><td>The Hindu Caste System: Vol 1</td><td>Examined caste dynamics, religious beliefs, and their influence on village social structure</td></tr>
+              </tbody>
+            </table>
+            <div class="v-table-note">André Béteille's warning: "We have, at the most, another ten years to record facts about a type of society which is changing fundamentally and with great rapidity" (Srinivas, 1955). Village studies are thus historically urgent.</div>
+          </div>
+        </div>
+      </div>
+
+    <section id="p3" class="section">
+      <div class="pillar-divider" id="p3">
+        <span class="pillar-badge p4c">PILLAR 3</span>
+        <h2>Village Studies Tradition — Cornerstone of Indian Anthropology</h2>
+      </div>
+
+      <div class="acc-item" id="p3a1">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Classic Village Studies — Foundational Ethnographies</h3>
+        </div>
+        <div class="acc-body">
+          <p>The village studies tradition is the cornerstone of Indian anthropological scholarship. These intensive, long-term ethnographies of particular villages have produced some of the finest anthropological literature anywhere. Studying individual villages allowed deep understanding of social organization, kinship, caste, ritual, and social change. Here are the major village studies that defined Indian anthropology.</p>
+
+          <h4>M.N. Srinivas — Rampura (Karnataka, Multi-Visit Study)</h4>
+          <p><strong>Location:</strong> Rampura village in Karnataka. <strong>Method:</strong> Repeated visits over decades rather than single extended stay — longitudinal study. <strong>Major Publication:</strong> <em>The Remembered Village</em> (1976). <strong>Key Findings:</strong> Srinivas documented: (1) Dominant caste of village — analyzing how power derives from numerical strength, landholding, and political position, not ritual rank. (2) Sanskritization — how lower castes emulate upper-caste practices for status mobility. (3) Secular tendencies and social change in modern village. <strong>Methodological Innovation:</strong> Srinivas lost his original field notes and tragically reconstructed the monograph from memory — demonstrating extraordinary ethnographic precision and commitment. Rampura studies became model for Indian village ethnography.</p>
+
+          <h4>McKim Marriott — Kishan Garhi (Uttar Pradesh, 1955)</h4>
+          <p><strong>Location:</strong> Kishan Garhi in Uttar Pradesh. <strong>Theoretical Focus:</strong> Marriott developed structural-functionalist analysis but also contributed important concepts: (1) <strong>Sacred Complex</strong> — integration of ritual, kinship, and caste organization. (2) <strong>Universalization and Parochialization</strong> — how village communities relate to larger regional and national systems while maintaining local identity. <strong>Contribution:</strong> Showed that villages are not isolated — they connect to larger systems through pilgrimage, trade, marriage networks, and state administration.</p>
+
+          <h4>Oscar Lewis — Rampur (Punjab, 1958)</h4>
+          <p><strong>Location:</strong> Rampur village in Punjab. <strong>Approach:</strong> Oscar Lewis conducted restudy using intensive family case studies, revealing: (1) Internal inequality and conflict within village (contra harmonious village assumptions). (2) Poverty and economic strain despite land availability. (3) Individual and family strategies for survival. (4) Gender relations and tensions. <strong>Methodological Significance:</strong> Lewis demonstrated limitations of structural-functionalist village studies that emphasized harmony and integration. His family-focused approach revealed experiences otherwise invisible in structural analysis.</p>
+
+          <h4>André Béteille — Sripuram (Tamil Nadu, 1965)</h4>
+          <p><strong>Location:</strong> Sripuram village in Tamil Nadu. <strong>Major Work:</strong> <em>Caste, Class and Power</em>. <strong>Revolutionary Finding:</strong> Béteille's research showed that in Sripuram: (1) Brahmins retained ritual status but had lost economic and political power. (2) Non-Brahmin agriculturalist castes had gained economic and political dominance. (3) Dalit landlessness persisted. <strong>Key Insight:</strong> Caste, class, and political power do NOT always coincide — they can be distributed among different groups. This was revolutionary for understanding modern Indian stratification and supported Srinivas's "dominant caste" concept.</p>
+
+          <h4>A.C. Mayer — Ramkheri (Madhya Pradesh, 1960)</h4>
+          <p><strong>Location:</strong> Ramkheri in Madhya Pradesh. <strong>Major Work:</strong> <em>Caste and Kinship in Central India</em>. <strong>Focus:</strong> Marriage networks and caste ranking — how actual marriage alliances reveal (and sometimes contradict) formal caste hierarchies. <strong>Contribution:</strong> Detailed analysis of how marriage alliances structure village society and relate villages through bride exchange.</p>
+
+          <h4>G.G. Wiser and Charlotte Wiser — Karimpur (Uttar Pradesh, 1930s+)</h4>
+          <p><strong>Location:</strong> Karimpur village in Uttar Pradesh. <strong>Major Work:</strong> <em>Behind Mud Walls</em> (1930). <strong>Significance:</strong> One of the earliest intensive village studies. Documented village life over extended period. Provided rare historical depth — returned to village for restudies showing change over time. <strong>Gender Dimension:</strong> Charlotte Wiser's work particularly important for documenting women's lives and perspectives (unusual for that era).</p>
+
+          <h4>F.G. Bailey — Bisipara (Odisha, 1950s)</h4>
+          <p><strong>Location:</strong> Bisipara village in Odisha. <strong>Major Work:</strong> <em>Caste and the Economic Frontier</em>. <strong>Focus:</strong> How caste hierarchy articulates with economic mobility and frontier conditions. <strong>Contribution:</strong> Showed that caste is not rigid but mobile under certain economic conditions — lower castes could move up through economic advancement.</p>
+
+          <h4>Overall Significance of Village Studies Tradition</h4>
+          <p>These village studies collectively: (1) Produced some of anthropology's finest ethnographic literature. (2) Developed distinctive Indian anthropological methodology — intensive village study. (3) Contributed major concepts (dominant caste, Sanskritization, sacred complex, universalization/parochialization). (4) Showed that understanding India required understanding villages — the repositories of Indian social organization. (5) Demonstrated that Indian anthropologists could conduct research of world-class quality. (6) Created a comparative database of villages across regions, allowing analysis of regional variation and pan-Indian patterns.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> Village studies are CENTRAL to Indian anthropology. If asked on village studies, explain: (a) intensive, long-term fieldwork approach, (b) major concepts developed (dominant caste, Sanskritization, sacred complex), (c) key studies and regions, (d) methodological innovations (family case studies, longitudinal approach). Show familiarity with at least 2-3 major studies.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3a2">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Village Studies — Critiques and New Theoretical Directions</h3>
+        </div>
+        <div class="acc-body">
+          <p>While village studies produced magnificent ethnography, later anthropologists critiqued certain assumptions and methods. These critiques have generated new directions in contemporary anthropology of Indian villages and rural areas.</p>
+
+          <h4>Major Critiques of Village Studies Tradition</h4>
+          <p><strong>1. VILLAGE AS BOUNDED UNIT MYTH:</strong> Early village studies often treated villages as bounded, self-sufficient units relatively isolated from broader systems. <strong>Critique:</strong> Villages are NOT isolated or self-contained. They connect to regional markets, state administration, caste networks, pilgrimage centers, and national/global economic systems. Treating villages as bounded units misses how they are embedded in larger systems. <strong>Implication:</strong> Contemporary studies emphasize village-city connections, migration networks, market integration, and state penetration rather than treating villages as isolated communities.</p>
+
+          <p><strong>2. GENDER INVISIBILITY:</strong> Classical village studies were conducted by male anthropologists focusing on male public life — rituals, politics, economics. <strong>Gender Critique:</strong> Women's domestic sphere, women's rituals, women's economic activities, women's perspectives were largely ignored. <strong>Correction:</strong> Scholars like Leela Dube, Susan Wadley, and others have conducted gender-sensitive village anthropology documenting women's roles, experiences, agency. Contemporary village studies increasingly include gender analysis.</p>
+
+          <p><strong>3. 'VILLAGE HARMONY' MYTH:</strong> Structural-functionalist village studies sometimes portrayed villages as harmonious, internally integrated communities. <strong>Critique:</strong> Villages contain constant conflict — over land, water, caste disputes, factional politics, gender relations, wealth inequality. Oscar Lewis and others showed that harmony was myth; conflict is reality. <strong>Implication:</strong> Contemporary studies analyze village conflict, factional politics, and inequality rather than assuming harmony.</p>
+
+          <p><strong>4. CLASS DYNAMICS UNDER-ANALYZED:</strong> Structural-functionalist approaches emphasized caste but gave insufficient attention to class — wealth inequality, property relations, surplus extraction. <strong>Marxist Critique:</strong> Village studies needed to analyze how capitalism and landlordism exploited peasants and landless laborers. <strong>Response:</strong> Contemporary village anthropology increasingly incorporates class analysis alongside caste analysis.</p>
+
+          <h4>New Directions in Village Anthropology</h4>
+          <p><strong>1. VILLAGE AS FIELD SITE, NOT BOUNDED UNIT:</strong> Contemporary anthropology studies villages as field sites embedded in larger systems. Researchers trace connections: urban migration networks, market connections, state programs, caste networks crossing multiple villages.</p>
+
+          <p><strong>2. VILLAGE-CITY CONNECTIONS:</strong> Studies examine how villages and cities are interconnected through: (a) Circular migration — rural people moving seasonally to cities. (b) Remittances — migrants sending money home. (c) Information flows. (d) Market integration. (e) Urban relatives' influence on village decisions. <strong>Key insight:</strong> Rural-urban is not binary but continuum.</p>
+
+          <p><strong>3. GENDER-SENSITIVE ANTHROPOLOGY:</strong> Documenting women's economic roles, domestic work, ritual roles, agency, and constraints. Understanding how gender intersects with caste and class. Analyzing gender violence and women's resistance.</p>
+
+          <p><strong>4. POLITICAL ECONOMY PERSPECTIVE:</strong> Analyzing how villages are integrated into regional and national economies. Studying land relations, agrarian change, agricultural commodification. Understanding how capitalist markets and state policies transform villages.</p>
+
+          <p><strong>5. GLOBALIZATION AND MODERNITY:</strong> How globalization transforms village life: (a) Penetration of global brands and consumer goods. (b) International migration and transnational connections. (c) Communication technology transforming information access and aspirations. (d) Mobile phones and internet changing social relations.</p>
+
+          <p><strong>6. HISTORICAL DEPTH:</strong> Longer historical perspective on villages — not just contemporary snapshot. Understanding colonial impact, historical change, how villages have transformed over centuries.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> When discussing village studies, balance appreciation of classic studies with awareness of their limitations. Show you understand both what they contributed and what they missed. Contemporary anthropology has moved beyond village isolation assumption while still valuing intensive village ethnography.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">Indian Village as a Social System — 7 Defining Features</div>
+        <div class="acc-body">
+          <div class="v-cards v-cards-2">
+            <div class="v-card c1">
+              <div class="v-card-title">1. Relative Self-Sufficiency</div>
+              <div class="v-card-body">Historically, Indian villages functioned as nearly self-sufficient units in production and consumption. However, never truly isolated — interaction was necessitated by multi-caste composition (outside interactions for functional roles), caste endogamy (matrimonial alliances requiring outreach), local markets (inter-village commerce), and pilgrimages (broader societal exposure).</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">2. Microcosm of Caste Society</div>
+              <div class="v-card-body">Indian villages typically housed multiple castes where interactions were dictated by ritualistic hierarchies. The village was not merely a settlement but a caste map in which each caste had its designated space, occupation, and ritual role — making it a microcosm of the broader Hindu social order.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">3. Hierarchy of Settlement Pattern</div>
+              <div class="v-card-body">A village's geographical composition follows caste distinctions. The high-caste settlement is in the centre; lower castes and untouchables on the periphery. Regional terms reflect this: "Phaliya" in Gujarat, "Keri" in Karnataka, "Wada" in Maharashtra — each refers to the segregated caste cluster within a single village.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">4. Jajmani System</div>
+              <div class="v-card-body">A unique exchange system underlying the village's socio-economic cohesion, delineating roles of patrons (Jajman) and service providers (Kamin/Praja). Each caste had hereditary duties to perform for specific families; payment was in kind (grain, clothing). This was the economic backbone of the traditional Indian village.</div>
+            </div>
+            <div class="v-card c5">
+              <div class="v-card-title">5. Village Solidarity</div>
+              <div class="v-card-body">Villagers, bound by common experiences and shared environments, showcase strong unity. As <strong>Mandelbaum</strong> states: <em>"The villagers have separate hearths and common homes."</em> This solidarity transcends caste — in inter-village disputes, all castes unite against outsiders.</div>
+            </div>
+            <div class="v-card c6">
+              <div class="v-card-title">6. Religion as Social Fabric</div>
+              <div class="v-card-body">Religion intertwines with daily life. While major deities (Durga, Kali, Lakshmi) are venerated universally, there are also <em>village deities</em> specific to the settlement, worship of trees (Pipal, Tulsi), and belief in spirits. Temples serve as spiritual hubs AND community gathering spaces. Local festivals solidify communal bonds.</div>
+            </div>
+          </div>
+
+          <div class="v-cards v-cards-1">
+            <div class="v-card c2">
+              <div class="v-card-title">7. Factionalism</div>
+              <div class="v-card-body">Modern times have seen rising factionalism in villages, rooted in economic disparities, political affiliations, land disputes, and caste rivalries. Unlike village solidarity (which unites against outsiders), factionalism is internal. As Srinivas noted, dominant caste competition has made factional politics a defining feature of contemporary village life — often paralyzing Gram Panchayat functioning.</div>
+            </div>
+          </div>
+
+          <div class="v-highlight">
+            <strong>Village Types Classification:</strong> <em>Pura</em> (close settlement, nucleus area); <em>Khas</em> (main village from which expansion happens); <em>Kalan</em> (large, heterogeneous population); <em>Khurd</em> (small village); <em>Khera</em> (small colony, significant social value as gathering venue); <em>Nangley</em> (group of small villages surrounding one main village — "satellite settlements").
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">7 Settlement Patterns in Rural India — With Regional Examples</div>
+        <div class="acc-body">
+          <div class="v-table">
+            <div class="v-table-title">Traditional Settlement Patterns in Indian Villages</div>
+            <table>
+              <thead><tr><th>Pattern</th><th>Topography</th><th>Characteristics</th><th>Regional Examples</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Rectangular/Square</strong></td><td>Uniform topography</td><td>Cultivated fields give rise to this shape; village lanes intersect at right angles</td><td>Rajasthan's Marwar region, Madhya Pradesh's Nimar region</td></tr>
+                <tr><td><strong>Linear</strong></td><td>Parallel to railways, roads, waterfronts</td><td>Main street runs in line with significant landmarks</td><td>Villages along NH-58 in UP, coastal villages in Kerala</td></tr>
+                <tr><td><strong>L-Shaped (T-Shaped)</strong></td><td>Junctions of main roads</td><td>Houses in rectangular blocks meet at an intersection</td><td>Settlements at road intersections in Punjab or Haryana</td></tr>
+                <tr><td><strong>Circular</strong></td><td>Around ponds or lakes</td><td>Settlements take shape based on water bodies; sometimes horseshoe-shaped</td><td>Villages around lakes in UP's Braj region</td></tr>
+                <tr><td><strong>Triangular</strong></td><td>River confluences</td><td>Houses expand laterally, constrained by rivers</td><td>Settlements at Ganga-Yamuna confluence at Prayagraj</td></tr>
+                <tr><td><strong>Star-Like</strong></td><td>Junctions of multiple roads</td><td>Houses spread along roadsides in all directions</td><td>Crossroad towns in Gujarat where highways intersect</td></tr>
+                <tr><td><strong>Nebular</strong></td><td>Around significant landmarks</td><td>Settlements with almost circular road arrangements converging at central location</td><td>Villages built around temples or ancestral homes in UP's Ganga-Yamuna doab</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-points">
+            <div class="v-points-title">Changing Settlement Patterns — Modern Forces</div>
+            <div class="v-point">
+              <div class="v-point-icon">🏙️</div>
+              <div class="v-point-content"><strong>Expansion & Sprawl:</strong> Population growth → outward expansion, sometimes merging two or more settlements into one</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">🏗️</div>
+              <div class="v-point-content"><strong>Planned Rural Settlements:</strong> Introduced for better management — houses built in specific design, supported by governmental initiatives (resettlement colonies)</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">⬆️</div>
+              <div class="v-point-content"><strong>Vertical Expansion:</strong> Land scarcity → rural areas witnessing vertical growth (multi-storey pucca houses replacing single-storey mud homes)</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">🔄</div>
+              <div class="v-point-content"><strong>De-urbanisation:</strong> Some people migrate from cities to rural areas, introducing urban housing and living patterns — NRI-built pucca houses in home villages</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">Agrarian Relations — Scholar Studies, Daniel Thorner & Green Revolution Impact</div>
+        <div class="acc-body">
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-header">Agrarian Class Structures</div>
+              <ul class="v-compare-list">
+                <li><strong>A.R. Desai's 3 Classes:</strong> Landowners (~22%); Tenants (~27%); Peasants/Agricultural labourers (~31%)</li>
+                <li><strong>Daniel Thorner's Classification:</strong> Maliks (landlords) → Kisans (farmer-peasants) → Mazadoors (labourers). Thorner used this to study agrarian class consciousness in post-independence India.</li>
+                <li><strong>Land Possession Classification:</strong> Big farmers (&gt;4 ha) → Medium (2-4 ha) → Small (1-2 ha) → Marginal (&lt;1 ha) → Agricultural labourers</li>
+                <li><strong>NSSO 2018-19:</strong> Cultivator households declined to 48.9%; agricultural labour households = 24.3%. Clear shift to non-farm employment.</li>
+              </ul>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-header">P.C. Joshi's Observations (1971)</div>
+              <ul class="v-compare-list">
+                <li><strong>Decline of Feudal Tenancies:</strong> Traditional tenancies replaced by more exploitative lease arrangements — sharecroppers' vulnerability increased</li>
+                <li><strong>Rise of Commercial Peasant Class:</strong> Rich peasants emerged who saw agriculture as a business, not just subsistence</li>
+                <li><strong>Commercial Farmers:</strong> New-age farmers oriented towards market, input-intensive, mechanised agriculture — contrasting with traditional agricultural ethos</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="v-table">
+            <div class="v-table-title">Renowned Studies on Agrarian Relations — 6 Scholars</div>
+            <table>
+              <thead><tr><th>Scholar</th><th>Period</th><th>Location</th><th>Key Finding</th></tr></thead>
+              <tbody>
+                <tr><td><strong>M.N. Srinivas</strong></td><td>1950s</td><td>Rampura village, Karnataka</td><td>Introduced "dominant caste" concept — their comprehensive economic, social, and political control of village life</td></tr>
+                <tr><td><strong>B.S. Baviskar</strong></td><td>1970s</td><td>Budaun district, UP</td><td>Green Revolution widened class disparities between rich landowners and landless labourers — inter-caste conflict intensified</td></tr>
+                <tr><td><strong>André Béteille</strong></td><td>1960s</td><td>Sripuram, Tanjore, Tamil Nadu</td><td>Changing power dynamics among agrarian classes — emergence of affluent farmers (from intermediate castes) challenging Brahmin dominance</td></tr>
+                <tr><td><strong>D.N. Dhanagare</strong></td><td>1980s</td><td>Marathwada, Maharashtra</td><td>Agrarian movements rooted in land rights and challenges from dominant landowning caste exploitation — Shetkari Sanghatna</td></tr>
+                <tr><td><strong>Jan Breman</strong></td><td>Late 20th C</td><td>Rural Gujarat</td><td>Seasonal migratory labour patterns — documented landless labourers' vulnerability and the "footloose labourer" phenomenon</td></tr>
+                <tr><td><strong>Arild Ruud</strong></td><td>1990s</td><td>West Bengal</td><td>Land reforms (Operation Barga) transformed power dynamics — tenants gained security, weakening landlord dominance</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-cards v-cards-3">
+            <div class="v-card c1">
+              <div class="v-card-title">Green Revolution — 3 Key Social Impacts</div>
+              <div class="v-card-body">
+                1. <strong>Commercial Landlords Emerged:</strong> 1960s Green Revolution created commercially oriented landlords replacing traditional zamindars<br><br>
+                2. <strong>Rich Farmers Prospered:</strong> Upper and intermediate castes benefited; Punjab, Haryana, Western UP wheat farmers became wealthy<br><br>
+                3. <strong>Poor Peasantry Stagnated:</strong> Poor peasants and agricultural labourers saw little improvement — class conflicts and tensions intensified
+              </div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">Post-Independence Land Reforms</div>
+              <div class="v-card-body">
+                1. <strong>Eviction of Small Tenants:</strong> Many small tenants evicted due to land reforms paradoxically<br><br>
+                2. <strong>Rise of Intermediate Castes:</strong> Ahir, Kurmi in Bihar/UP gained land and political stature<br><br>
+                3. <strong>Decline of Feudal Powers:</strong> Old feudal landed families lost dominance; new agrarian bourgeoisie emerged
+              </div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Arjun Appadurai's 5 Scapes (Globalization)</div>
+              <div class="v-card-body">
+                <strong>Ethnoscapes:</strong> Movement of people across borders<br>
+                <strong>Technoscapes:</strong> Spread of technology globally<br>
+                <strong>Financescapes:</strong> Rapid, unpredictable capital flows<br>
+                <strong>Mediascapes:</strong> Global media and information spread<br>
+                <strong>Ideoscapes:</strong> Flow of ideologies and political ideas<br>
+                <em>These scapes explain how Indian villages integrate into global flows, transforming local culture and economy.</em>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <section id="p4" class="section">
+      <div class="pillar-divider" id="p4">
+        <span class="pillar-badge p4c">PILLAR 4</span>
+        <h2>Land Relations and Post-Independence Reforms</h2>
+      </div>
+
+      <div class="acc-item" id="p4a1">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Post-Independence Land Reforms and Agrarian Restructuring</h3>
+        </div>
+        <div class="acc-body">
+          <p>Post-Independence India attempted comprehensive land reforms to restructure agrarian relations inherited from colonialism. These reforms represent one of independent India's major policy initiatives but with mixed implementation and contested outcomes.</p>
+
+          <h4>Pre-Independence Agrarian Structures</h4>
+          <p><strong>Colonial Land Systems:</strong> British India created two major systems: (1) <strong>Zamindari System</strong> (esp. North and Eastern India) — large landholders (zamindars) held rights to collect revenue; they were intermediaries between peasants and state. (2) <strong>Ryotwari System</strong> (esp. South and Western India) — direct relationship between peasant (ryot) and state; state collected revenue directly from peasants who were presumed owners. Both systems extracted revenue while leaving peasants insecure in tenure and vulnerable to dispossession.</p>
+
+          <h4>Post-Independence Land Reforms — Major Components</h4>
+          <p><strong>1. ZAMINDARI ABOLITION (1950s):</strong> Zamindari system was abolished in most states during 1950s. <strong>Principle:</strong> Eliminate intermediaries; connect peasants directly to state. <strong>Implementation:</strong> Zamindars were compensated (inadequately) for lost rights; their lands transferred to peasants/state. <strong>Outcomes:</strong> (a) Many zamindars used legal loopholes to retain land under family members' names. (b) Landed gentry transitioned to "big peasant" status. (c) Landless peasants often remained landless despite zamindari abolition. (d) Compensation to zamindars was often adequate while tenant security was weak.</p>
+
+          <p><strong>2. LAND CEILING LAWS:</strong> Maximum landholding limits set (varying by state: 10-35 acres typically, higher in some states). <strong>Principle:</strong> Surplus land above ceiling confiscated and distributed to landless peasants. <strong>Implementation:</strong> Widely evaded through: (a) Benami (dummy) holdings registered to family members. (b) Partition of holdings among family members. (c) Conversion to orchards/gardens with higher ceilings. (d) Weak enforcement. <strong>Outcome:</strong> Negligible land redistribution; landlessness persists.</p>
+
+          <p><strong>3. TENANCY REFORMS:</strong> Tenant security and rent control measures. <strong>Components:</strong> (a) Security of tenure — tenants' right to cultivate land for long term or permanently. (b) Rent limits — maximum rent fixed. (c) Purchase rights — tenants' right to purchase land they cultivate. <strong>Variation:</strong> Kerala and West Bengal implemented tenancy reforms most effectively. Most states weak implementation.</p>
+
+          <p><strong>4. BHOODAN MOVEMENT (Vinoba Bhave, 1951+):</strong> <strong>Concept:</strong> Voluntary gifting of land by large holders to landless poor, based on Gandhian philosophy. <strong>Scale:</strong> Over 4.4 million acres donated over time. <strong>Outcome:</strong> Most land was infertile/disputed; minimal impact on landlessness.</p>
+
+          <h4>Overall Outcomes of Land Reforms</h4>
+          <p><strong>Successes:</strong> (a) Eliminated zamindari as institutional form. (b) Increased peasant proprietorship. (c) In Kerala and West Bengal, tenancy reforms significantly improved tenant position. <strong>Failures:</strong> (a) Landlessness not significantly reduced — 30-40% of rural population landless. (b) Land concentration persists — rich peasants and former zamindars accumulated land. (c) Loopholes allowed evasion. (d) Weak state capacity for enforcement. (e) Landless laborers' condition not substantially improved.</p>
+
+          <h4>Contemporary Agrarian Issues</h4>
+          <p><strong>1. FARMER SUICIDES:</strong> Since 1995, approximately 280,000+ farmer suicides documented (NCRB data). Causes: debt trap, input cost increases, crop failures, volatile prices, psychological stress.</p>
+
+          <p><strong>2. DEBT TRAP:</strong> Small farmers caught in cycles of debt to moneylenders due to high input costs (seeds, fertilizers, pesticides) and unpredictable harvests.</p>
+
+          <p><strong>3. FRAGMENTATION:</strong> Average landholding size declining — approximately 1.1 hectares average, making economically unviable farms.</p>
+
+          <p><strong>4. CONTRACT FARMING:</strong> Increasing corporate involvement in agriculture; contract farming arranges peasant production for corporations. Debate: does it secure prices or lock peasants into unfavorable terms?</p>
+
+          <p><strong>5. AGRARIAN INPUT DEPENDENCY:</strong> Green Revolution created dependency on chemical inputs (fertilizers, pesticides) and hybrid seeds, reducing peasant autonomy and increasing costs.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> Land reforms are frequently asked. Structure answer to show: (a) colonial agrarian systems' problems, (b) post-independence reform objectives, (c) reform mechanisms (zamindari abolition, tenancy reforms, land ceilings), (d) mixed implementation and limited outcomes, (e) contemporary agrarian issues. Show that while reforms had some success, they didn't fundamentally restructure agrarian inequality.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="p5" class="section">
+      <div class="pillar-divider" id="p5">
+        <span class="pillar-badge p4c">PILLAR 5</span>
+        <h2>Globalization and the Transformed Indian Village (Post-1991)</h2>
+      </div>
+
+      <div class="acc-item" id="p5a1">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Globalization's Impact on Village Society and Economy</h3>
+        </div>
+        <div class="acc-body">
+          <p>Since India's 1991 economic liberalization, globalization has dramatically transformed village life. These changes represent departure from both pre-industrial and post-colonial developmental models, integrating villages into global commodity markets and consumption patterns.</p>
+
+          <h4>Key Dimensions of Globalization's Village Impact</h4>
+
+          <p><strong>1. AGRICULTURAL COMMODIFICATION AND MARKET VOLATILITY:</strong> (a) <strong>Green Revolution</strong> (1960s-70s) initially modernized agriculture but created input dependency. (b) Post-1991 globalization exposed Indian agriculture to global commodity markets. (c) Farmers now price-takers for international cotton, soybean, sugar markets. (d) Price volatility — international price fluctuations (e.g., Bt cotton prices, soybean prices) directly affect farmer incomes. (e) Input costs increase (petroleum-based fertilizers expensive; Bt cotton seed costly). (f) Market-facing agriculture differs from subsistence production — farmers must produce for sale, creating vulnerability.</p>
+
+          <p><strong>2. MIGRATION AND REMITTANCE ECONOMY:</strong> (a) <strong>Rural-Urban Migration</strong> — economic migration to cities (manufacturing, construction, services). (b) <strong>International Migration</strong> — Gulf migration creates remittance flows. (c) <strong>Remittance Impact</strong> — migrant income transforms village economy: (1) "NRI Houses" — large, architecturally distinctive houses built by non-resident Indians, often empty; (2) Changed consumption patterns — migrants and their families consume branded goods, motorcycles, modern appliances; (3) Reduced agricultural labor — migration of young men creates labor shortage; (4) Changed aspirations — younger generation seeing urban/international possibilities. (d) Remittances can stabilize villages economically but also create class differentiation (migrant families vs. non-migrants).</p>
+
+          <p><strong>3. COMMUNICATION REVOLUTION:</strong> (a) <strong>Mobile Phones</strong> — rural mobile penetration ~80%; dramatically transformed information access and social relations. (b) <strong>Internet</strong> — PM-WANI scheme, BharatNet initiative expanding rural broadband. (c) <strong>Television</strong> — satellite TV broadcasts aspirational content; village youth see consumption patterns and lifestyles of urban/global consumers. (d) <strong>Impact</strong> — information access reducing rural-urban information gap; aspirations changing; marriage prospects expanding beyond village networks; entertainment and consumption orientation increasing.</p>
+
+          <p><strong>4. WOMEN'S CHANGING ECONOMIC ROLES:</strong> (a) <strong>Self-Help Groups (SHGs)</strong> — women's microfinance groups provide credit and income opportunities. (b) <strong>MGNREGS (Mahatma Gandhi National Rural Employment Guarantee Scheme)</strong> — guarantees 100 days wage employment; provides alternative income. (c) <strong>Impact on Women</strong> — some economic autonomy from male control; improved negotiating position within household. (d) <strong>Limitations</strong> — MGNREGS wages low; SHGs variable quality; patriarchal control persists.</p>
+
+          <p><strong>5. IDENTITY POLITICS AND CASTE MOBILIZATION:</strong> (a) <strong>Caste-Based Political Movements</strong> — Backward Caste (BC) and Other Backward Caste (OBC) movements intensified post-1991. (b) <strong>Dalit Assertion</strong> — Dalit movements strengthened; Dalit political presence increased. (c) <strong>Religious Identity</strong> — communal politics increasingly penetrating villages. (d) <strong>Land and Caste</strong> — land disputes increasingly caste-politicized; upper-caste landholding threatened by Dalit assertion and egalitarian politics.</p>
+
+          <p><strong>6. MATERIAL CULTURE TRANSFORMATION:</strong> (a) <strong>Packaged Goods</strong> — branded consumer goods increasingly available and consumed (soap, tea, snacks, sugar). (b) <strong>Clothing</strong> — branded clothing replacing homespun/local weaving. (c) <strong>Transportation</strong> — motorcycles/scooters becoming village norm; bicycles becoming child vehicle. (d) <strong>Consumption Patterns</strong> — shift from subsistence to market consumption.</p>
+
+          <h4>Is the "Village Community" Still Meaningful?</h4>
+          <p>Dipankar Gupta argues that globalization has made "village community" concept obsolete. <strong>His argument:</strong> (a) Villages no longer self-sufficient or economically self-contained. (b) Migration and remittances mean village economy depends on external income. (c) Global commodity prices determine agricultural profitability. (d) Communication technology destroys village informational uniqueness. (e) Consumption patterns increasingly global rather than locally differentiated. (f) <strong>Conclusion:</strong> The "village" as bounded social/economic unit is no longer meaningful; "rurban" transition is occurring.</p>
+
+          <h4>Counter-Arguments and Complexities</h4>
+          <p>(a) <strong>Local Agency Persists</strong> — villages not passively receiving globalization; local actors actively appropriating, adapting, resisting global forces. (b) <strong>Caste and Kinship Persistence</strong> — despite global integration, caste and kinship remain organizing principles. (c) <strong>Village Identity</strong> — despite economic integration, village social identity and political organization remain important. (d) <strong>Uneven Globalization</strong> — globalization's effects vary dramatically by region, village, caste, gender. Some villages more integrated than others. (e) <strong>Agriculture Still Important</strong> — despite non-agricultural income, agriculture remains livelihood for majority.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> For globalization questions, structure answer: (a) Pre-1991 village society (caste, jajmani vestigially, agricultural), (b) Post-1991 transformations (commodification, migration, communication), (c) New features (consumption, global integration), (d) Debates about whether "village community" still meaningful. Avoid simple "modernization = loss" narrative. Show complexity — globalization brings both opportunities and vulnerabilities.
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)">
+          <span class="pyq-toggle">▶</span>
+          <h3>PYQ: "Examine the impact of globalization on the Indian village community." (2021, 15 marks)</h3>
+        </div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="examiner-pattern"><strong>Pattern:</strong> "Examine impact" wants analysis of how globalization specifically changed villages. Not just description of globalization.</div>
+            <ol class="pyq-steps">
+              <li><strong>Traditional Village Structure (Baseline):</strong> Caste-based occupational specialization (jajmani vestigially), land-based economy, village self-sufficiency ideal, social hierarchy, kinship ties organizing society.</li>
+              <li><strong>Pre-1991 Changes:</strong> Land reforms (mixed outcomes), Green Revolution (technology, input dependency), initial urbanization waves, Panchayati Raj (formal governance), reservation policy opening government jobs.</li>
+              <li><strong>Post-1991 Globalization Impacts:</strong> Agricultural commodification (price volatility), market integration, migration (rural-urban and international), remittances, communication revolution (mobile, internet, TV), consumption patterns changing, women's SHGs and MGNREGS employment, caste politicization.</li>
+              <li><strong>Social Dimensions:</strong> Gender relations changing (SHGs, MGNREGS, migration autonomy), caste dynamics shifting (Dalit assertion, OBC mobilization), class differentiation increasing (migrants vs. non-migrants), identity politics intensifying.</li>
+              <li><strong>Debate — Is "Village Community" Still Meaningful?</strong> Dipankar Gupta argues village as bounded unit is obsolete; economic self-sufficiency gone; rurban transition. Others argue village identity and caste/kinship persistence show local agency.</li>
+              <li><strong>Conclusion:</strong> Globalization has fundamentally transformed villages from agricultural, caste-based, village-self-sufficient communities to market-integrated, consumption-oriented, globally-connected settlements. Whether "village community" retains meaning is debated, but villages remain important social units.</li>
+            </ol>
+            <div class="pyq-keywords">
+              <span class="kw-tag">Agricultural commodification</span>
+              <span class="kw-tag">Migration remittances</span>
+              <span class="kw-tag">Communication revolution</span>
+              <span class="kw-tag">SHGs MGNREGS</span>
+              <span class="kw-tag">Identity politics</span>
+              <span class="kw-tag">Consumption patterns</span>
+              <span class="kw-tag">Dipankar Gupta</span>
+              <span class="kw-tag">Rurban</span>
+              <span class="kw-tag">Village self-sufficiency</span>
+            </div>
+            <div class="score-tip">
+              <strong>Scoring:</strong> Structure as: pre-globalization baseline → post-1991 changes → social/economic impacts → debate on village community. Specific examples strengthen answer (Green Revolution, BharatNet, NRI houses, Bt cotton prices). Show understanding that globalization brings both opportunities (migration options, market access, women's economic roles) and vulnerabilities (price volatility, debt, migration disruption).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <h2>Practice Quiz</h2>
+      <div class="quiz-container">
+        <div class="quiz-header">
+          <span id="qctr">1/4</span>
+          <button onclick="score=0;qi=0;showQ(0)" style="padding:6px 12px;background:#ff6b35;color:white;border:none;cursor:pointer;border-radius:4px">Reset</button>
+        </div>
+        <div id="qbox"></div>
+        <div style="display:flex;gap:8px;margin-top:16px">
+          <button onclick="if(qi>0){qi--;showQ(qi)}" style="padding:6px 12px;background:#ddd;cursor:pointer;border:none;border-radius:4px">← Prev</button>
+          <button onclick="if(qi<QUIZ.length-1){qi++;showQ(qi)}" style="padding:6px 12px;background:#ddd;cursor:pointer;border:none;border-radius:4px">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="callout coral">
+      <strong>Key Takeaway:</strong> The Indian village has undergone dramatic transformation from a caste-based, agriculturally self-sufficient, jajmani-integrated community to a market-integrated, consumption-oriented, globally-connected settlement. Village studies tradition contributed foundational ethnography and concepts (dominant caste, Sanskritization) but later critiques showed villages are not isolated but deeply embedded in broader systems. Globalization post-1991 has accelerated transformation through agricultural commodification, migration, communication technology, and changing identity politics. Whether the "village community" remains a meaningful analytical category is now debated.
+    </div>
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-4-anthropology-in-india.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous Chapter</span>
+        <span class="chapter-nav-title">Anthropology in India</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-5-2-linguistic-religious-minorities.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next Chapter</span>
+        <span class="chapter-nav-title">Linguistic & Religious Minorities</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);if(!el)return;const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+const QUIZ=[{q:"What is the Jajmani system?",opts:["Caste-based ritual hierarchy","Hereditary service relationships for in-kind payment","Tribal governance system","Land tenure system"],a:1,exp:"Jajmani was a caste-based economic system where kamins (service providers) provided hereditary services to jajmans (patrons) in exchange for in-kind payment (grain, food, cloth). William Wiser studied it; later scholars like Beidelman critiqued its exploitative dimensions."},{q:"M.N. Srinivas's village study was in:",opts:["Rampura, Karnataka","Kishan Garhi, UP","Sripuram, Tamil Nadu","Bisipara, Odisha"],a:0,exp:"Srinivas conducted repeated visits to Rampura village in Karnataka, publishing The Remembered Village (1976). He lost his original field notes and reconstructed the monograph from memory, demonstrating extraordinary ethnographic precision."},{q:"The Ghurye-Elwin debate concerned tribal policy:",opts:["Integration vs. isolation","Economic development","Linguistic preservation","Conversion resistance"],a:0,exp:"G.S. Ghurye favored integration of tribes into mainstream civilization ('Backward Hindus'). Verrier Elwin advocated isolation/preservation. This debate defined Indian tribal policy for decades."},{q:"Post-1991 globalization most dramatically impacted villages through:",opts:["Zamindari abolition","Agricultural commodification, migration, and communication revolution combined","Land ceiling laws","Forest conservation policies"],a:1,exp:"Globalization's village impact came from multiple interconnected forces: agricultural integration into global commodity markets (price volatility), migration and remittances, communication technology (mobile, internet, TV) transforming information access and aspirations."}];
+let qi=0;function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q" style="font-weight:bold;margin-bottom:16px">'+Q.q+'</div>'+'<div class="quiz-opts" style="display:flex;flex-direction:column;gap:8px">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')" style="padding:10px;background:#f5f5f5;border:1px solid #ddd;cursor:pointer;border-radius:4px;text-align:left">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none;margin-top:16px;padding:12px;background:#f0f8ff;border-left:4px solid #2563eb;border-radius:4px">'+Q.exp+'</div>';}function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct){b.style.background='#d4edda';b.classList.add('correct');}else if(j===chosen){b.style.background='#f8d7da';b.classList.add('wrong');}});document.getElementById('qexp').style.display='block';}document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.1 Pillar 2 — Cytogenetic Methods · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;--tmid:#14b8a6;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#0f766e,#6d28d9,#1d4ed8,#15803d,#b45309,#be123c,#0f766e);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}
+.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--t)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--tbg);border-left-color:var(--t)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--t)}
+.tt{padding:8px 10px 8px 2px;font-size:10px;color:var(--tx3);cursor:pointer;transition:transform .2s;user-select:none}
+.tt.open{transform:rotate(90deg)}
+.tc{display:none;border-left:1px dashed var(--bdr2);margin-left:22px}
+.tc.open{display:block}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px;font-size:12px;color:var(--tx3);text-decoration:none;transition:all .12s}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--t);font-weight:500}
+.tcd{width:4px;height:4px;border-radius:50%;background:var(--bdr2);flex-shrink:0}
+.tch.active .tcd{background:var(--t)}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--t),var(--p),var(--b),var(--g));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--t);text-decoration:none}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--t);background:var(--tbg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--tbdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(24px,4vw,36px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{color:var(--t);font-style:italic}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:640px;margin-bottom:24px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--tbdr),var(--bbdr),transparent) 1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.ct{background:var(--tbg);color:var(--t);border:1px solid var(--tbdr)}
+.cb{background:var(--bbg);color:var(--b);border:1px solid var(--bbdr)}
+.cg{background:var(--gbg);color:var(--g);border:1px solid var(--gbdr)}
+.co{background:var(--obg);color:var(--o);border:1px solid var(--obdr)}
+.cr{background:var(--rbg);color:var(--r);border:1px solid var(--rbdr)}
+.cp{background:var(--pbg);color:var(--p);border:1px solid var(--pbdr)}
+.div{height:2px;background:linear-gradient(90deg,var(--tbg),var(--pbg),var(--gbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+p.pr strong{color:var(--tx)}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+blockquote.sq{border-left:3px solid var(--t);margin:20px 0;padding:12px 20px;background:var(--white);border-radius:0 var(--rr) var(--rr) 0}
+blockquote.sq .qt{font-family:var(--fh);font-style:italic;font-size:16px;line-height:1.6;margin-bottom:5px}
+blockquote.sq .qa{font-size:12px;color:var(--tx3)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct2{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct2 th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct2 td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct2 tr:last-child td{border-bottom:none}
+table.ct2 tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.aci:hover{border-color:var(--bdr2)}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acs{font-size:12px;color:var(--tx3)}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:16px}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.vbtn{padding:7px 14px;border-radius:8px;border:1px solid var(--bdr);background:var(--bg);font-size:12px;font-weight:600;cursor:pointer;transition:all .15s;font-family:var(--fb);color:var(--tx2)}
+.vbtn:hover{border-color:var(--t);color:var(--t);background:var(--tbg)}
+.vbtn.active{background:var(--t);color:#fff;border-color:var(--t)}
+/* disorder cards */
+.dis-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:16px 0}
+.dis-card{border:1px solid var(--bdr);border-radius:var(--rl);background:var(--white);overflow:hidden;transition:all .2s;cursor:pointer}
+.dis-card:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.dis-head{padding:14px 16px 10px;border-bottom:1px solid var(--bdr)}
+.dis-kary{font-size:11px;font-weight:700;font-family:monospace;padding:2px 8px;border-radius:12px;display:inline-block;margin-bottom:6px;letter-spacing:.5px}
+.dis-name{font-size:15px;font-weight:600;margin-bottom:2px}
+.dis-alt{font-size:12px;color:var(--tx3)}
+.dis-body{padding:12px 16px}
+.dis-row{display:flex;gap:8px;margin-bottom:8px;font-size:13px;color:var(--tx2)}
+.dis-icon{font-size:13px;flex-shrink:0;margin-top:1px}
+.dis-expand{padding:10px 16px;border-top:1px solid var(--bdr);font-size:12px;color:var(--tx3);display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.dis-expand:hover{background:var(--bg)}
+.dis-more{display:none;padding:12px 16px;background:var(--bg);border-top:1px solid var(--bdr);font-size:13px;color:var(--tx2);line-height:1.7}
+.dis-card.open .dis-more{display:block}
+.dis-card.open .dis-expand span:last-child{transform:rotate(180deg)}
+/* chromosome visual */
+.chrom-pair{display:inline-flex;align-items:flex-end;gap:3px;margin:0 4px}
+.chrom{display:inline-block;border-radius:3px;position:relative}
+.chrom-label{font-size:10px;color:var(--tx3);text-align:center;margin-top:2px;display:block}
+/* step process */
+.steps-wrap{margin:16px 0}
+.step-item{display:flex;gap:14px;margin-bottom:16px;align-items:flex-start}
+.step-num{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;flex-shrink:0;color:#fff}
+.step-body{flex:1;padding-top:4px}
+.step-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.step-desc{font-size:13px;color:var(--tx2);line-height:1.7}
+.step-note{font-size:12px;margin-top:6px;padding:6px 10px;border-radius:6px;font-style:italic}
+/* pyq */
+.pyq{margin:28px 0 0;border:1.5px solid var(--obdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--obg);border-bottom:1px solid var(--obdr);cursor:pointer;user-select:none}
+.pyq-hdr-t{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-c{font-size:11px;color:var(--tx3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-a{font-size:10px;color:var(--tx3);transition:transform .2s}
+.pyq.open .pyq-hdr-a{transform:rotate(180deg)}
+.pyq-body{display:none}
+.pyq.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--bdr)}
+.pyq-card:last-child{border-bottom:none}
+.pyq-ch{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-ch:hover{background:var(--bg)}
+.yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.y24{background:#1e3a5f;color:#bfdbfe}.y22{background:#14532d;color:#dcfce7}.y17{background:#134e4a;color:#ccfbf1}.y15{background:#78350f;color:#fef3c7}.y20{background:#3b0764;color:#ede9fe}.yold{background:#374151;color:#f3f4f6}
+.marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--rbg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;line-height:1.5;flex:1}
+.pyq-cv{font-size:10px;color:var(--tx3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-cv{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--bdr);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.en{margin:10px 0 12px;padding:10px 13px;background:var(--tbg);border:1px solid var(--tbdr);border-radius:8px;font-size:13px;color:#134e4a;line-height:1.6}
+.en-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--t);margin-bottom:4px;display:block}
+.pstep{display:flex;gap:10px;margin-bottom:12px}
+.psn{width:22px;height:22px;border-radius:50%;background:var(--o);color:#3d1a00;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.pst{font-size:13px;font-weight:600;margin-bottom:2px}
+.psd{font-size:13px;color:var(--tx2);line-height:1.65}
+.pse{margin-top:6px;padding:7px 11px;background:var(--gbg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;border:1px solid var(--gbdr)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--bbg);color:var(--b);border:1px solid var(--bbdr);font-weight:500}
+.stip{display:inline-flex;align-items:center;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+.sec-pt{display:inline-flex;align-items:center;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase;letter-spacing:.5px}
+.qwrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin:22px 0}
+.qq{font-size:15px;font-weight:600;line-height:1.5;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{padding:10px 15px;border-radius:var(--rr);border:1px solid var(--bdr);background:var(--bg);font-size:14px;cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb);color:var(--tx)}
+.qopt:hover{border-color:var(--tmid);background:var(--tbg);color:var(--t)}
+.qopt.correct{background:#dcfce7;border-color:var(--gbdr);color:var(--g);font-weight:500}
+.qopt.wrong{background:var(--rbg);border-color:var(--rbdr);color:var(--r)}
+.qfb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--rr);font-size:14px;line-height:1.65}
+.qfb.show{display:block}
+.qfb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--gbdr)}
+.qfb.no{background:var(--rbg);color:#881337;border:1px solid var(--rbdr)}
+.qnxt{display:none;margin-top:11px;padding:9px 20px;background:var(--t);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.qnxt:hover{background:var(--tmid)}
+.qnxt.show{display:inline-block}
+.qsbig{font-family:var(--fh);font-size:52px;font-weight:600;color:var(--t)}
+.prog{height:3px;background:var(--bdr);border-radius:2px;margin:10px 0 16px;overflow:hidden}
+.prog-f{height:100%;background:var(--t);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--rr);font-size:13px;font-weight:600;text-decoration:none;background:var(--t);color:#fff;transition:background .15s;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn:hover{background:var(--tmid)}
+a.btn.ghost{background:transparent;border:1px solid var(--bdr2);color:var(--tx2)}
+a.btn.ghost:hover{border-color:var(--t);color:var(--t);background:var(--tbg)}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}
+  .sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+  .dis-grid{grid-template-columns:1fr}
+}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.u1{animation:up .4s ease both}.u2{animation:up .4s .07s ease both}.u3{animation:up .4s .14s ease both}
+</style>
+</head>
+<body>
+
+<div class="rbar"></div>
+<button class="ham" onclick="toggleSb()">☰</button>
+<div class="ovl" id="ovl" onclick="toggleSb()"></div>
+
+<div class="shell">
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Cytogenetic Methods</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Paper 1 · 9.1 · Pillar 2</div>
+    <div class="tr active"><a href="#top">Cytogenetic methods</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Contents</div>
+    <div class="tr"><a href="#what">What is cytogenetics?</a></div>
+    <div class="tr"><a href="#karyotype">Karyotype analysis</a><span class="tt" onclick="toggleTree('tc1')">▶</span></div>
+    <div class="tc" id="tc1">
+      <a class="tch" href="#kary-steps"><span class="tcd"></span>Step-by-step procedure</a>
+      <a class="tch" href="#kary-normal"><span class="tcd"></span>Normal human karyotype</a>
+      <a class="tch" href="#kary-nomenclature"><span class="tcd"></span>ISCN nomenclature</a>
+    </div>
+    <div class="tr"><a href="#banding">Chromosome banding</a><span class="tt" onclick="toggleTree('tc2')">▶</span></div>
+    <div class="tc" id="tc2">
+      <a class="tch" href="#banding-types"><span class="tcd"></span>G, Q, R, C banding</a>
+      <a class="tch" href="#fish"><span class="tcd"></span>FISH technique</a>
+      <a class="tch" href="#cgh"><span class="tcd"></span>CGH & Array CGH</a>
+    </div>
+    <div class="tr"><a href="#aberrations">Chromosomal aberrations</a><span class="tt" onclick="toggleTree('tc3')">▶</span></div>
+    <div class="tc" id="tc3">
+      <a class="tch" href="#numerical"><span class="tcd"></span>Numerical aberrations</a>
+      <a class="tch" href="#structural"><span class="tcd"></span>Structural aberrations</a>
+      <a class="tch" href="#disorders"><span class="tcd"></span>All major disorders</a>
+    </div>
+    <div class="tr"><a href="#mechanisms">How aberrations arise</a></div>
+    <div class="tr"><a href="#pyqs">All PYQs</a></div>
+    <div class="tr"><a href="#quiz">Quiz</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-1-pillar1-family-methods.html">← Pillar 1</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">P1 · 9.1 · Pillar 2 of 5<br>PYQs: 2017, 2015, 2020</div>
+</nav>
+
+<main class="main" id="top">
+<div class="cbar u1"></div>
+<div class="bc u1"><a href="dashboard.html">Neanderthals</a><span>/</span><span>Paper 1</span><span>/</span><span>9.1</span><span>/</span><span>Pillar 2</span></div>
+
+<section id="overview" style="scroll-margin-top:20px">
+  <span class="ctag u1">Paper 1 · Topic 9.1 · Pillar 2 of 5</span>
+  <h1 class="cht u2">Cytogenetic<br><em>Methods</em></h1>
+  <p class="ch-intro u3">The study of chromosomes — their structure, number, and behaviour — using microscopy and molecular tools. Cytogenetics gives us direct visual evidence of a person's entire genomic constitution in a single photograph.</p>
+  <div class="tags u3">
+    <span class="chip ct">Karyotype</span>
+    <span class="chip co">PYQs: 2017 · 2015 · 2020</span>
+    <span class="chip cb">5 disorder types</span>
+    <span class="chip cg">Draw karyotype = bonus marks</span>
+    <span class="chip cp">FISH · CGH · Banding</span>
+  </div>
+  <div class="call tv" style="margin-top:20px">
+    <span class="call-lbl">What cytogenetics adds that family methods cannot</span>
+    Pedigree analysis tells you a trait is inherited; twin studies tell you it is heritable. But only cytogenetics tells you <strong>exactly which chromosome is abnormal, in what way</strong>. It moves from statistical inference to direct visual evidence — from the family tree to the chromosome itself.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- WHAT IS CYTOGENETICS -->
+<section id="what" style="scroll-margin-top:20px">
+  <h3 class="sub">What cytogenetics studies — the chromosome</h3>
+  <p class="pr">Cytogenetics = cyto (cell) + genetics. It studies chromosomes as carriers of genetic information. The human cell contains 46 chromosomes arranged in 23 pairs — 22 autosomes + 1 pair of sex chromosomes (XX female, XY male). Each chromosome contains thousands of genes arranged in a specific, identifiable order.</p>
+
+  <!-- CHROMOSOME STRUCTURE VISUAL -->
+  <div class="viz-wrap">
+    <div class="viz-title">Anatomy of a chromosome — what you must know</div>
+    <svg width="100%" viewBox="0 0 680 290" style="display:block">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </marker>
+      </defs>
+
+      <!-- Chromosome shape (metacentric) -->
+      <!-- Short arm (p) -->
+      <rect x="180" y="30" width="40" height="100" rx="6" fill="#5DCAA5" stroke="#0F6E56" stroke-width="1"/>
+      <!-- Centromere constriction -->
+      <rect x="180" y="126" width="40" height="22" rx="4" fill="#1D9E75" stroke="#0F6E56" stroke-width="1"/>
+      <!-- Long arm (q) -->
+      <rect x="180" y="144" width="40" height="120" rx="6" fill="#5DCAA5" stroke="#0F6E56" stroke-width="1"/>
+      <!-- Telomere caps -->
+      <rect x="180" y="28" width="40" height="10" rx="5" fill="#085041" stroke="#0F6E56" stroke-width="0.5"/>
+      <rect x="180" y="256" width="40" height="10" rx="5" fill="#085041" stroke="#0F6E56" stroke-width="0.5"/>
+
+      <!-- Labels with leader lines -->
+      <!-- Telomere -->
+      <line x1="220" y1="33" x2="270" y2="33" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <text x="275" y="37" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#085041">Telomere</text>
+      <text x="275" y="51" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Protective end cap; shortens with age</text>
+
+      <!-- Short arm p -->
+      <line x1="220" y1="80" x2="270" y2="80" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <text x="275" y="84" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#0F6E56">Short arm (p)</text>
+      <text x="275" y="98" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">p = petit (French for small)</text>
+
+      <!-- Centromere -->
+      <line x1="220" y1="137" x2="270" y2="137" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <text x="275" y="141" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#1D9E75">Centromere</text>
+      <text x="275" y="155" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Where spindle attaches; divides p from q</text>
+
+      <!-- Long arm q -->
+      <line x1="220" y1="210" x2="270" y2="210" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <text x="275" y="214" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#0F6E56">Long arm (q)</text>
+      <text x="275" y="228" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">q = queue (French for tail)</text>
+
+      <!-- Telomere bottom -->
+      <line x1="220" y1="261" x2="270" y2="261" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <text x="275" y="265" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#085041">Telomere</text>
+
+      <!-- Chromosome types panel -->
+      <text x="30" y="28" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#8a8478">Types by centromere position</text>
+
+      <!-- Metacentric -->
+      <rect x="30" y="42" width="20" height="45" rx="4" fill="#9FE1CB" stroke="#1D9E75" stroke-width="1"/>
+      <rect x="30" y="84" width="20" height="8" rx="3" fill="#1D9E75" stroke="#0F6E56" stroke-width="1"/>
+      <rect x="30" y="89" width="20" height="45" rx="4" fill="#9FE1CB" stroke="#1D9E75" stroke-width="1"/>
+      <text x="40" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0F6E56">Meta-</text>
+      <text x="40" y="164" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0F6E56">centric</text>
+      <text x="40" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">p ≈ q</text>
+      <text x="40" y="190" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Chr 1,3</text>
+
+      <!-- Submetacentric -->
+      <rect x="68" y="50" width="20" height="35" rx="4" fill="#9FE1CB" stroke="#1D9E75" stroke-width="1"/>
+      <rect x="68" y="82" width="20" height="8" rx="3" fill="#1D9E75" stroke="#0F6E56" stroke-width="1"/>
+      <rect x="68" y="87" width="20" height="55" rx="4" fill="#9FE1CB" stroke="#1D9E75" stroke-width="1"/>
+      <text x="78" y="160" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0F6E56">Sub-</text>
+      <text x="78" y="172" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0F6E56">metacentric</text>
+      <text x="78" y="186" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">p &lt; q</text>
+      <text x="78" y="198" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Chr 2,4,5</text>
+
+      <!-- Acrocentric -->
+      <rect x="106" y="68" width="20" height="14" rx="4" fill="#9FE1CB" stroke="#1D9E75" stroke-width="1"/>
+      <rect x="106" y="79" width="20" height="7" rx="3" fill="#1D9E75" stroke="#0F6E56" stroke-width="1"/>
+      <rect x="106" y="83" width="20" height="68" rx="4" fill="#9FE1CB" stroke="#1D9E75" stroke-width="1"/>
+      <text x="116" y="170" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0F6E56">Acro-</text>
+      <text x="116" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0F6E56">centric</text>
+      <text x="116" y="196" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">very short p</text>
+      <text x="116" y="208" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Chr 13–15</text>
+      <text x="116" y="220" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">21,22 Y</text>
+
+      <!-- Normal karyotype facts -->
+      <rect x="430" y="30" width="235" height="230" rx="10" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="547" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#085041">Normal human karyotype</text>
+      <text x="447" y="76" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#085041">46 chromosomes total</text>
+      <text x="447" y="94" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#085041">23 pairs (diploid: 2n = 46)</text>
+      <text x="447" y="112" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#085041">22 autosome pairs (1–22)</text>
+      <text x="447" y="130" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#085041">1 sex chromosome pair:</text>
+      <text x="462" y="148" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#0F6E56">XX = female</text>
+      <text x="462" y="166" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#0F6E56">XY = male</text>
+      <text x="447" y="188" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1D9E75">Dendrogram grouping (Denver, 1960):</text>
+      <text x="447" y="204" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1D9E75">A: 1–3 · B: 4–5 · C: 6–12,X</text>
+      <text x="447" y="220" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1D9E75">D: 13–15 · E: 16–18 · F: 19–20</text>
+      <text x="447" y="236" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1D9E75">G: 21–22,Y</text>
+
+      <text x="340" y="280" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478" font-style="italic">Haploid number = 23 (n) | Gametes (sperm, egg) have 23 chromosomes each</text>
+    </svg>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- KARYOTYPE PROCEDURE -->
+<section id="karyotype" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--tbg),#99f6e4);color:var(--t)">A</div>
+    <div style="flex:1">
+      <h2 class="stitle">Karyotype Analysis <span class="sec-pt">📋 2017 · 2015</span></h2>
+      <p class="ssub">The gold standard chromosomal method — photographing, counting and arranging all 46 chromosomes</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+  <p class="pr">A karyotype is a systematic arrangement of all chromosomes of a cell, photographed during metaphase (when chromosomes are most condensed and visible), sorted into homologous pairs, and examined for abnormalities in number or structure.</p>
+</section>
+
+<section id="kary-steps" style="scroll-margin-top:20px">
+  <h3 class="sub">Step-by-step karyotyping procedure</h3>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Karyotyping: from blood sample to diagnosis</div>
+    <svg width="100%" viewBox="0 0 680 130" style="display:block">
+      <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Step boxes -->
+      <rect x="10" y="20" width="90" height="70" rx="8" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="55" y="43" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#085041">1. Sample</text>
+      <text x="55" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">Blood / amniotic</text>
+      <text x="55" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">fluid / CVS /</text>
+      <text x="55" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">bone marrow</text>
+
+      <line x1="100" y1="55" x2="116" y2="55" stroke="#5DCAA5" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+      <rect x="116" y="20" width="90" height="70" rx="8" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="161" y="43" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#085041">2. Culture</text>
+      <text x="161" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">72 hrs in</text>
+      <text x="161" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">medium with</text>
+      <text x="161" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">PHA stimulant</text>
+
+      <line x1="206" y1="55" x2="222" y2="55" stroke="#5DCAA5" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+      <rect x="222" y="20" width="100" height="70" rx="8" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="272" y="43" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#085041">3. Arrest</text>
+      <text x="272" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">Colchicine stops</text>
+      <text x="272" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">cells at metaphase</text>
+      <text x="272" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">(most condensed)</text>
+
+      <line x1="322" y1="55" x2="338" y2="55" stroke="#5DCAA5" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+      <rect x="338" y="20" width="100" height="70" rx="8" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="388" y="43" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#085041">4. Hypotonic</text>
+      <text x="388" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">Dilute salt swells</text>
+      <text x="388" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">cells; chromosomes</text>
+      <text x="388" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">spread apart</text>
+
+      <line x1="438" y1="55" x2="454" y2="55" stroke="#5DCAA5" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+      <rect x="454" y="20" width="90" height="70" rx="8" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="499" y="43" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#085041">5. Stain</text>
+      <text x="499" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">Giemsa / quinacrine</text>
+      <text x="499" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">creates banding</text>
+      <text x="499" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">pattern</text>
+
+      <line x1="544" y1="55" x2="560" y2="55" stroke="#5DCAA5" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+      <rect x="560" y="20" width="110" height="70" rx="8" fill="#9FE1CB" stroke="#1D9E75" stroke-width="0.5"/>
+      <text x="615" y="43" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#085041">6. Karyotype</text>
+      <text x="615" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#085041">Photo → cut &amp; sort</text>
+      <text x="615" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#085041">by size, shape into</text>
+      <text x="615" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#085041">23 homologous pairs</text>
+
+      <text x="340" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478" font-style="italic">PHA = phytohaemagglutinin (stimulates lymphocyte division) | Colchicine = spindle poison from Colchicum plant</text>
+    </svg>
+  </div>
+
+  <div class="steps-wrap">
+    <div class="step-item">
+      <div class="step-num" style="background:var(--t)">1</div>
+      <div class="step-body">
+        <div class="step-title">Cell source — what sample to use?</div>
+        <div class="step-desc">
+          <strong>Peripheral blood (most common):</strong> lymphocytes from venous blood. Easy to collect, non-invasive.<br>
+          <strong>Amniotic fluid:</strong> for prenatal diagnosis — foetal cells shed into amniotic fluid. Collected by amniocentesis (16–20 weeks).<br>
+          <strong>Chorionic villus sampling (CVS):</strong> foetal trophoblast cells, earlier in pregnancy (10–12 weeks), faster result.<br>
+          <strong>Bone marrow:</strong> for haematological malignancies (leukaemia) — rapidly dividing cells are already in metaphase.<br>
+          <strong>Skin fibroblasts:</strong> for postnatal cases when blood karyotype is inconclusive.
+        </div>
+        <div class="step-note" style="background:var(--tbg);color:#134e4a">CVS vs Amniocentesis: CVS is earlier (10-12 wks) but slightly higher miscarriage risk. Amniocentesis is later (16-20 wks) but more established and safer. Both carry ~0.5–1% procedure-related pregnancy loss risk — key fact for genetic counselling questions.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num" style="background:var(--t)">2</div>
+      <div class="step-body">
+        <div class="step-title">Culture with PHA (Phytohaemagglutinin)</div>
+        <div class="step-desc">Lymphocytes are normally non-dividing (G0 phase). PHA (a plant lectin from red kidney beans) stimulates them to enter cell division (mitosis). Cells are cultured for 72 hours in a nutrient medium at 37°C. This gives enough dividing cells to harvest chromosomes.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num" style="background:var(--t)">3</div>
+      <div class="step-body">
+        <div class="step-title">Metaphase arrest with colchicine</div>
+        <div class="step-desc">Colchicine (or colcemid, a derivative) disrupts the mitotic spindle — it binds tubulin and prevents spindle fibre formation. Without a spindle, cells cannot progress past metaphase. The chromosomes remain maximally condensed and visible. This is when chromosomes are clearest for photography.</div>
+        <div class="step-note" style="background:var(--tbg);color:#134e4a">Why metaphase? Chromosomes are most compact (shortest, thickest) in metaphase — easier to see, photograph, and count. In other phases they are long, thin threads indistinguishable from each other.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num" style="background:var(--t)">4</div>
+      <div class="step-body">
+        <div class="step-title">Hypotonic treatment → spread chromosomes</div>
+        <div class="step-desc">Cells are placed in hypotonic (dilute) salt solution (0.075M KCl). Osmosis causes water to enter the cell → cell swells and lyses → chromosomes spread out in 2D plane. Without this step, chromosomes would be piled on top of each other, impossible to count or sort.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num" style="background:var(--t)">5</div>
+      <div class="step-body">
+        <div class="step-title">Fixation, staining, and microscopy</div>
+        <div class="step-desc">Cells fixed with Carnoy's fixative (3:1 methanol:acetic acid). Spread on glass slides. Stained with Giemsa (for G-banding), quinacrine (Q-banding), or propidium iodide. Photographed under oil-immersion microscopy (1000× magnification).</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num" style="background:var(--g)">6</div>
+      <div class="step-body">
+        <div class="step-title">Karyotyping — sort and analyse</div>
+        <div class="step-desc">Chromosome photograph is digitised. Computer software (or manually) cuts and arranges chromosomes in homologous pairs, ordered 1–22 by size, with sex chromosomes last. The final arranged image is the <strong>karyotype</strong>. Examine for: correct count (46), correct sex chromosome pair, any extra/missing chromosomes, any structural changes.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kary-nomenclature" style="scroll-margin-top:20px">
+  <h3 class="sub">ISCN nomenclature — how karyotypes are written</h3>
+  <p class="pr">The International System for Human Cytogenomic Nomenclature (ISCN) provides standard notation. Knowing this lets you read any karyotype description in an exam or textbook.</p>
+  <div class="call bv">
+    <span class="call-lbl">Reading karyotype notation — common examples</span>
+    <strong>46,XX</strong> → Normal female (46 chromosomes, XX sex)<br>
+    <strong>46,XY</strong> → Normal male (46 chromosomes, XY sex)<br>
+    <strong>47,XX,+21</strong> → Down syndrome female (47 chromosomes, extra chromosome 21)<br>
+    <strong>47,XXY</strong> → Klinefelter syndrome (47 chromosomes, XXY sex)<br>
+    <strong>45,X</strong> → Turner syndrome (45 chromosomes, only one X, no Y)<br>
+    <strong>47,XY,+13</strong> → Patau syndrome male (extra chromosome 13)<br>
+    <strong>46,XY,del(5p)</strong> → Cri-du-chat syndrome (deletion of short arm of chromosome 5)<br><br>
+    Format: [total chromosome number], [sex chromosomes], [aberration description]
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- BANDING TECHNIQUES -->
+<section id="banding" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--pbg),#ddd6fe);color:#3C3489">B</div>
+    <div style="flex:1">
+      <h2 class="stitle">Chromosome Banding Techniques</h2>
+      <p class="ssub">Creating unique "fingerprints" for each chromosome to identify subtle abnormalities</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+  <p class="pr">Without banding, chromosomes of similar size are indistinguishable. Banding techniques produce characteristic light and dark bands along each chromosome — each chromosome has a unique banding pattern, like a barcode. This allows identification of every chromosome and detection of structural rearrangements too small to see in a plain karyotype.</p>
+</section>
+
+<section id="banding-types" style="scroll-margin-top:20px">
+  <h3 class="sub">The 4 main banding techniques</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">G-banding (Giemsa banding) — the workhorse of clinical cytogenetics</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Method:</strong> Chromosomes treated with trypsin (partial protein digestion) then stained with Giemsa stain.<br>
+        <strong>Result:</strong> Dark G-bands = AT-rich heterochromatin (late-replicating, gene-poor regions). Light bands = GC-rich euchromatin (early-replicating, gene-rich regions).<br>
+        <strong>Reveals:</strong> ~400–850 bands per haploid genome. Each chromosome has a unique banding pattern allowing definitive identification. Standard for routine karyotyping worldwide.<br>
+        <strong>Used to detect:</strong> Translocations, deletions, inversions, duplications, marker chromosomes.
+        <div style="margin-top:8px;padding:8px 12px;background:var(--tbg);border-radius:6px;font-size:12px;color:#134e4a">Example: Philadelphia chromosome (chronic myeloid leukaemia) — G-banding reveals translocation t(9;22) creating an abnormally small chromosome 22.</div>
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--p)"></span><span class="acn">Q-banding (Quinacrine banding) — the first banding technique</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Method:</strong> Stained with quinacrine mustard (fluorescent dye); viewed under UV fluorescence microscope.<br>
+        <strong>Result:</strong> Fluorescent bright bands (same pattern as G-dark bands). AT-rich regions fluoresce brightly.<br>
+        <strong>Historical importance:</strong> First banding technique developed by Caspersson (1970) — allowed identification of individual chromosomes for the first time.<br>
+        <strong>Special use:</strong> Y chromosome — intense Q-fluorescence of Y's long arm (Yq) = "Y-body" or "F-body" visible in interphase cells. Used for rapid Y chromosome detection in forensics and sex determination.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">R-banding (Reverse banding) — complement of G-banding</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Method:</strong> Chromosomes heated then stained with Giemsa or acridine orange.<br>
+        <strong>Result:</strong> R-dark bands = GC-rich (gene-rich) regions — the REVERSE pattern of G-banding.<br>
+        <strong>Advantage:</strong> Makes chromosome ends (telomeric regions) dark — better for detecting terminal deletions and rearrangements at chromosome ends that G-banding misses because ends appear light.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">C-banding (Constitutive heterochromatin banding)</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Method:</strong> Barium hydroxide treatment + Giemsa staining.<br>
+        <strong>Result:</strong> Stains only constitutive heterochromatin (repetitive DNA around centromeres and Y chromosome).<br>
+        <strong>Used for:</strong> Identifying centromere regions, polymorphic variants in centromeric heterochromatin, Y chromosome short arm. Useful in marker chromosome identification.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="fish" style="scroll-margin-top:20px">
+  <h3 class="sub">FISH — Fluorescence In Situ Hybridisation</h3>
+  <p class="pr">FISH is the bridge between classical cytogenetics and molecular genetics. It uses fluorescent DNA probes that bind to specific chromosomal sequences, allowing detection of abnormalities too small for banding to see.</p>
+
+  <div class="viz-wrap">
+    <div class="viz-title">How FISH works — step by step</div>
+    <svg width="100%" viewBox="0 0 680 160" style="display:block">
+      <defs><marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <rect x="10" y="20" width="115" height="80" rx="8" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+      <text x="67" y="46" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#3C3489">1. Denature</text>
+      <text x="67" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">Heat chromosome</text>
+      <text x="67" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">DNA to single</text>
+      <text x="67" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">strands (in situ)</text>
+
+      <line x1="125" y1="60" x2="141" y2="60" stroke="#7F77DD" stroke-width="1.5" marker-end="url(#arr3)"/>
+
+      <rect x="141" y="20" width="115" height="80" rx="8" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+      <text x="198" y="46" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#3C3489">2. Fluorescent probe</text>
+      <text x="198" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">Labelled DNA probe</text>
+      <text x="198" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">complementary to</text>
+      <text x="198" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">target sequence</text>
+
+      <line x1="256" y1="60" x2="272" y2="60" stroke="#7F77DD" stroke-width="1.5" marker-end="url(#arr3)"/>
+
+      <rect x="272" y="20" width="115" height="80" rx="8" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+      <text x="329" y="46" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#3C3489">3. Hybridise</text>
+      <text x="329" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">Probe binds to its</text>
+      <text x="329" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">complementary</text>
+      <text x="329" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">chromosome region</text>
+
+      <line x1="387" y1="60" x2="403" y2="60" stroke="#7F77DD" stroke-width="1.5" marker-end="url(#arr3)"/>
+
+      <rect x="403" y="20" width="115" height="80" rx="8" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+      <text x="460" y="46" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#3C3489">4. Visualise</text>
+      <text x="460" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">UV fluorescence</text>
+      <text x="460" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">microscopy reveals</text>
+      <text x="460" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">glowing signals</text>
+
+      <line x1="518" y1="60" x2="534" y2="60" stroke="#7F77DD" stroke-width="1.5" marker-end="url(#arr3)"/>
+
+      <rect x="534" y="20" width="136" height="80" rx="8" fill="#CECBF6" stroke="#7F77DD" stroke-width="0.5"/>
+      <text x="602" y="46" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#26215C">Result / diagnosis</text>
+      <text x="602" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#3C3489">Count signal dots:</text>
+      <text x="602" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#3C3489">2 = normal | 3 = trisomy</text>
+      <text x="602" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#3C3489">1 = monosomy | 0 = deletion</text>
+
+      <text x="340" y="130" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478" font-style="italic">Works on interphase cells (not just metaphase) — faster, can be done on uncultured cells overnight</text>
+      <text x="340" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478" font-style="italic">Resolution: down to 100–200 kb — detects microdeletions invisible to banding (e.g., DiGeorge syndrome: del 22q11)</text>
+    </svg>
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--p)"></span><span class="acn">FISH probe types and their uses</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Locus-specific probes:</strong> Target a specific gene or chromosomal region. Used to detect microdeletions (e.g., DiGeorge syndrome at 22q11.2, Williams syndrome at 7q11.23, Prader-Willi/Angelman at 15q11-13).<br><br>
+        <strong>Centromeric/satellite probes:</strong> Target repetitive sequences near centromeres. Used for rapid aneuploidy detection (trisomy 21, 18, 13, sex chromosomes). Results in hours, not days.<br><br>
+        <strong>Whole chromosome painting probes (WCP):</strong> Hundreds of probes covering an entire chromosome, each labelled with same fluorophore. Paints entire chromosome one colour — identifies translocations and marker chromosomes.<br><br>
+        <strong>Multi-colour FISH (M-FISH / SKY):</strong> 24 different colour combinations for all 24 chromosome types simultaneously. Creates a "spectral karyotype" — each chromosome glows a unique colour. Detects complex rearrangements missed by conventional banding.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cgh" style="scroll-margin-top:20px">
+  <h3 class="sub">Comparative Genomic Hybridisation (CGH) &amp; Array CGH</h3>
+  <div class="call pv">
+    <span class="call-lbl">The most advanced chromosomal technique — increasingly tested in UPSC</span>
+    <strong>CGH:</strong> Two DNA samples (test + reference) labelled with different fluorophores (red and green) and co-hybridised to normal metaphase chromosomes. Where test DNA is amplified → more red. Where deleted → more green. Gives whole-genome copy number variation in one experiment.<br><br>
+    <strong>Array CGH (microarray):</strong> Instead of chromosomes, thousands of DNA probes are arrayed on a chip. Resolution 10–100× higher than classical CGH. Detects submicroscopic copy number variants (CNVs) across the entire genome simultaneously. Can identify gains and losses as small as 5–10 kb — invisible to all banding methods.<br><br>
+    <strong>Clinical use:</strong> Now standard for investigating intellectual disability, autism spectrum disorder, and congenital abnormalities with normal karyotype — detects CNVs in ~15% of such cases.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- CHROMOSOMAL ABERRATIONS -->
+<section id="aberrations" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--rbg),#fecaca);color:#7f1d1d">C</div>
+    <div style="flex:1">
+      <h2 class="stitle">Chromosomal Aberrations <span class="sec-pt">📋 2017 · 2015 · 2020</span></h2>
+      <p class="ssub">The disorders karyotype detects — every one is in the UPSC syllabus. Memorise each.</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<section id="numerical" style="scroll-margin-top:20px">
+  <h3 class="sub">Numerical aberrations — wrong number of chromosomes</h3>
+  <div class="call tv">
+    <span class="call-lbl">How numerical aberrations arise — non-disjunction</span>
+    During meiosis I or II, homologous chromosomes (or sister chromatids) fail to separate properly — <strong>non-disjunction</strong>. One gamete receives 2 copies of a chromosome; the other receives 0. When fertilised by a normal gamete: 47 chromosomes (trisomy) or 45 chromosomes (monosomy). Risk increases with maternal age — most important factor for Down syndrome.
+  </div>
+
+  <!-- NON-DISJUNCTION DIAGRAM -->
+  <div class="viz-wrap">
+    <div class="viz-title">Non-disjunction during Meiosis II — how trisomy arises</div>
+    <svg width="100%" viewBox="0 0 680 200" style="display:block">
+      <defs><marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Normal division left side -->
+      <text x="120" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#0F6E56">Normal Meiosis II</text>
+      <!-- Parent cell with 2 chromatids each -->
+      <rect x="90" y="34" width="60" height="50" rx="6" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <rect x="100" y="40" width="10" height="30" rx="2" fill="#1D9E75" stroke="#0F6E56" stroke-width="0.5"/>
+      <rect x="115" y="40" width="10" height="30" rx="2" fill="#1D9E75" stroke="#0F6E56" stroke-width="0.5"/>
+      <rect x="130" y="40" width="10" height="30" rx="2" fill="#9FE1CB" stroke="#5DCAA5" stroke-width="0.5"/>
+
+      <line x1="100" y1="84" x2="80" y2="114" stroke="#5DCAA5" stroke-width="1" marker-end="url(#arr4)"/>
+      <line x1="140" y1="84" x2="160" y2="114" stroke="#5DCAA5" stroke-width="1" marker-end="url(#arr4)"/>
+
+      <!-- Two normal gametes -->
+      <rect x="50" y="114" width="50" height="40" rx="5" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <rect x="62" y="121" width="8" height="22" rx="2" fill="#1D9E75" stroke="#0F6E56" stroke-width="0.5"/>
+      <rect x="75" y="121" width="8" height="22" rx="2" fill="#9FE1CB" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="75" y="165" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">n gamete (23)</text>
+
+      <rect x="130" y="114" width="50" height="40" rx="5" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <rect x="142" y="121" width="8" height="22" rx="2" fill="#1D9E75" stroke="#0F6E56" stroke-width="0.5"/>
+      <rect x="155" y="121" width="8" height="22" rx="2" fill="#9FE1CB" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="155" y="165" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0F6E56">n gamete (23)</text>
+
+      <!-- Divider -->
+      <line x1="260" y1="20" x2="260" y2="185" stroke="#e2ddd4" stroke-width="1" stroke-dasharray="4 3"/>
+
+      <!-- Non-disjunction right side -->
+      <text x="460" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#881337">Non-disjunction — chromatids fail to separate</text>
+
+      <rect x="430" y="34" width="60" height="50" rx="6" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <rect x="440" y="40" width="10" height="30" rx="2" fill="#E24B4A" stroke="#A32D2D" stroke-width="0.5"/>
+      <rect x="455" y="40" width="10" height="30" rx="2" fill="#E24B4A" stroke="#A32D2D" stroke-width="0.5"/>
+      <rect x="470" y="40" width="10" height="30" rx="2" fill="#F09595" stroke="#fca5a5" stroke-width="0.5"/>
+
+      <!-- Both chromatids go same direction (non-disjunction) -->
+      <line x1="450" y1="84" x2="400" y2="114" stroke="#E24B4A" stroke-width="1.5" marker-end="url(#arr4)"/>
+      <line x1="470" y1="84" x2="530" y2="114" stroke="#E24B4A" stroke-width="1.5" marker-end="url(#arr4)"/>
+      <!-- Cross line showing abnormal -->
+      <text x="447" y="104" font-family="'Plus Jakarta Sans',sans-serif" font-size="14" font-weight="700" fill="#E24B4A">✕</text>
+
+      <!-- n+1 gamete -->
+      <rect x="364" y="114" width="72" height="44" rx="5" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <rect x="374" y="121" width="8" height="28" rx="2" fill="#E24B4A" stroke="#A32D2D" stroke-width="0.5"/>
+      <rect x="387" y="121" width="8" height="28" rx="2" fill="#E24B4A" stroke="#A32D2D" stroke-width="0.5"/>
+      <rect x="400" y="121" width="8" height="28" rx="2" fill="#F09595" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="400" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#E24B4A">n+1 (24 chr)</text>
+
+      <!-- n-1 gamete -->
+      <rect x="498" y="114" width="60" height="44" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="528" y="144" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="20" fill="#8a8478">∅</text>
+      <text x="528" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">n-1 (22 chr)</text>
+
+      <!-- Result annotation -->
+      <text x="460" y="184" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#E24B4A">n+1 + normal sperm (23) → 47 = TRISOMY | n-1 + normal sperm → 45 = MONOSOMY</text>
+    </svg>
+  </div>
+</section>
+
+<!-- ALL DISORDERS — INTERACTIVE CARDS -->
+<section id="disorders" style="scroll-margin-top:20px">
+  <h3 class="sub">All major chromosomal disorders — click each card to expand</h3>
+  <p class="pr">Every disorder below is directly mentioned in the UPSC syllabus (Topic 9.4) and asked in exams. Learn karyotype, features, and 2–3 clinical points for each.</p>
+
+  <div class="dis-grid">
+
+    <!-- Down syndrome -->
+    <div class="dis-card">
+      <div class="dis-head">
+        <div class="dis-kary" style="background:#fef3c7;color:#78350f">47,XX/XY,+21</div>
+        <div class="dis-name">Down syndrome</div>
+        <div class="dis-alt">Trisomy 21 · Mongolism (historical, now offensive)</div>
+      </div>
+      <div class="dis-body">
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Cause:</strong> Extra copy of chromosome 21 (trisomy 21 in 95% of cases). 4% are Robertsonian translocations — familial risk. 1% mosaic (some cells normal, some trisomic).</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Key features:</strong> Intellectual disability (mild-moderate), flat facial profile, upward slanting eyes, epicanthal folds, single palmar crease (simian crease), hypotonia, short stature.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Frequency:</strong> ~1 in 700 live births overall; risk rises sharply with maternal age — 1:1000 at age 30, 1:100 at age 40, 1:30 at age 45.</span></div>
+      </div>
+      <div class="dis-expand" onclick="toggleDis(this)"><span>Anthropological significance + India context</span><span>▼</span></div>
+      <div class="dis-more">Most common autosomal trisomy compatible with survival. <strong>India:</strong> ~32,000 children born with Down syndrome annually. Trisomy 21 first described by Langdon Down (1866) who incorrectly associated features with "Mongolian race" — a colonial, racist misinterpretation now fully rejected. Cytogenetic basis proved by Lejeune et al. (1959). Robertsonian translocation form (t(14;21) or t(21;21)) carries up to 100% recurrence risk — critical for genetic counselling.
+      </div>
+    </div>
+
+    <!-- Turner syndrome -->
+    <div class="dis-card">
+      <div class="dis-head">
+        <div class="dis-kary" style="background:#dbeafe;color:#1e3a8a">45,X</div>
+        <div class="dis-name">Turner syndrome</div>
+        <div class="dis-alt">Monosomy X · 45,XO (older notation)</div>
+      </div>
+      <div class="dis-body">
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Cause:</strong> Loss of one sex chromosome — usually paternal X is lost (non-disjunction in sperm production). Only monosomy compatible with live birth.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Key features:</strong> Phenotypically female. Short stature (final height ~143 cm without treatment). Webbed neck (pterygium colli). Shield-shaped chest. Primary amenorrhoea (no menstruation). Streak gonads → infertility. Coarctation of aorta (heart defect). Normal intelligence.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Frequency:</strong> 1 in 2,500 female births. The most common cause of primary amenorrhoea.</span></div>
+      </div>
+      <div class="dis-expand" onclick="toggleDis(this)"><span>Variants + treatment</span><span>▼</span></div>
+      <div class="dis-more"><strong>Variants:</strong> 45,X (50%) | mosaic 45,X/46,XX (15% — milder features) | 46,X,i(Xq) — isochromosome for long arm | 46,X,del(Xp) — deletion of short arm. <strong>Barr body:</strong> Turner females have NO Barr body (0 inactive X chromosomes). Normal females have 1 Barr body (n-1 rule). <strong>Treatment:</strong> Growth hormone to increase final height. Oestrogen replacement at puberty for secondary sexual development. Fertility possible with donor egg IVF in mosaic forms.</div>
+    </div>
+
+    <!-- Klinefelter syndrome -->
+    <div class="dis-card">
+      <div class="dis-head">
+        <div class="dis-kary" style="background:#dcfce7;color:#14532d">47,XXY</div>
+        <div class="dis-name">Klinefelter syndrome</div>
+        <div class="dis-alt">XXY male · Most common sex chromosome disorder in males</div>
+      </div>
+      <div class="dis-body">
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Cause:</strong> Extra X chromosome in males. Origin: maternal non-disjunction (56%) more common than paternal (44%). Risk increases with maternal age.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Key features:</strong> Phenotypically male. Tall stature with long legs. Small, firm testes (hypogonadism). Infertility (azoospermia — no sperm). Gynaecomastia (breast development in 50%). Reduced facial/body hair. Mild intellectual disability in some.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Frequency:</strong> 1 in 500–1,000 male births. Most common sex chromosome disorder in males.</span></div>
+      </div>
+      <div class="dis-expand" onclick="toggleDis(this)"><span>Barr body + variants + treatment</span><span>▼</span></div>
+      <div class="dis-more"><strong>Barr body:</strong> Klinefelter males have 1 Barr body (one inactive X = n-1 = 2-1 = 1). <strong>Variants:</strong> 48,XXXY; 49,XXXXY — increasingly severe intellectual disability with more X chromosomes. Mosaic 46,XY/47,XXY — milder phenotype, some fertility. <strong>Diagnosis:</strong> Often missed until infertility evaluation in adulthood — only 25% diagnosed during lifetime. <strong>Treatment:</strong> Testosterone replacement from puberty for secondary sexual characteristics. Assisted reproduction with ICSI (intracytoplasmic sperm injection) possible in some cases.</div>
+    </div>
+
+    <!-- Patau syndrome -->
+    <div class="dis-card">
+      <div class="dis-head">
+        <div class="dis-kary" style="background:#ffe4e6;color:#881337">47,XX/XY,+13</div>
+        <div class="dis-name">Patau syndrome</div>
+        <div class="dis-alt">Trisomy 13 · Named after Klaus Patau (1960)</div>
+      </div>
+      <div class="dis-body">
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Cause:</strong> Extra copy of chromosome 13. Mostly de novo non-disjunction; ~20% Robertsonian translocation.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Key features:</strong> Microcephaly. Holoprosencephaly (brain fails to divide into hemispheres). Cleft lip and palate. Polydactyly (extra fingers/toes). Cyclopia (single eye — rare). Cardiac defects. Severe intellectual disability.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Frequency:</strong> 1 in 10,000–16,000 births. <strong>Prognosis:</strong> 80–90% die within the first year. Median survival 7–10 days. Very severe.</span></div>
+      </div>
+      <div class="dis-expand" onclick="toggleDis(this)"><span>Memory hook + exam tip</span><span>▼</span></div>
+      <div class="dis-more"><strong>Memory hook (Trisomy mnemonics):</strong><br>
+      Trisomy <strong>13</strong> → Patau → <strong>P</strong>olydactyly, <strong>P</strong>rosencephaly → "13 is unlucky" (most lethal)<br>
+      Trisomy <strong>18</strong> → Edwards → <strong>E</strong>ighteen = <strong>E</strong>xtremely severe<br>
+      Trisomy <strong>21</strong> → Down → most common, most survivable<br>
+      UPSC often asks to compare these three — remember the severity order: 13 > 18 > 21 (most severe to least).</div>
+    </div>
+
+    <!-- Edwards syndrome -->
+    <div class="dis-card">
+      <div class="dis-head">
+        <div class="dis-kary" style="background:#fce7f3;color:#831843">47,XX/XY,+18</div>
+        <div class="dis-name">Edwards syndrome</div>
+        <div class="dis-alt">Trisomy 18 · Named after John Edwards (1960)</div>
+      </div>
+      <div class="dis-body">
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Cause:</strong> Extra chromosome 18. Mostly non-disjunction. Strong maternal age effect.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Key features:</strong> Severe intellectual disability. Clenched hands with overlapping fingers (characteristic). Rocker-bottom feet. Congenital heart defects (90%). Low birth weight. Prominent occiput.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Frequency:</strong> 1 in 3,000–8,000 live births. 50% die within first week. &lt;10% survive first year. 80% female (males die more often in utero).</span></div>
+      </div>
+      <div class="dis-expand" onclick="toggleDis(this)"><span>Clenched fist sign + prenatal screening</span><span>▼</span></div>
+      <div class="dis-more">The <strong>clenched fist with overlapping fingers</strong> (index over third, fifth over fourth) is pathognomonic of trisomy 18 — the single most distinctive clinical sign. Visible on ultrasound in the second trimester. Prenatal diagnosis: Combined first-trimester screening (NT ultrasound + PAPP-A + free β-hCG) + non-invasive prenatal testing (NIPT/NIPS) by cell-free fetal DNA in maternal blood detects trisomy 18 with >98% sensitivity.</div>
+    </div>
+
+    <!-- Cri-du-chat -->
+    <div class="dis-card">
+      <div class="dis-head">
+        <div class="dis-kary" style="background:#ccfbf1;color:#134e4a">46,XX/XY,del(5p)</div>
+        <div class="dis-name">Cri-du-chat syndrome</div>
+        <div class="dis-alt">Cat cry syndrome · 5p- syndrome</div>
+      </div>
+      <div class="dis-body">
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Cause:</strong> Deletion of the short arm of chromosome 5. Most are de novo (87%); ~13% from a parent carrying a balanced rearrangement. Size of deletion correlates with severity.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Key features:</strong> High-pitched cat-like cry in infancy (from laryngeal abnormality — the name's origin). Microcephaly. Widely spaced eyes (hypertelorism). Low birth weight. Severe intellectual disability. Round face in infancy.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Frequency:</strong> 1 in 15,000–50,000 births. More common in females (60%). Life expectancy near normal with care.</span></div>
+      </div>
+      <div class="dis-expand" onclick="toggleDis(this)"><span>Structural aberration context + why it matters</span><span>▼</span></div>
+      <div class="dis-more">Cri-du-chat is a <strong>structural aberration</strong> (deletion) — not a numerical one. This is the key difference from Down, Turner, Klinefelter, Patau, and Edwards. It demonstrates that even a small deletion on one chromosome can cause profound intellectual disability. The gene responsible: CTNND2 and SEMA5A in the 5p15.2 critical region. <strong>FISH probe for 5p15.2</strong> confirms the diagnosis definitively — a good FISH application example for exams.</div>
+    </div>
+
+    <!-- Super female -->
+    <div class="dis-card">
+      <div class="dis-head">
+        <div class="dis-kary" style="background:#ede9fe;color:#3C3489">47,XXX</div>
+        <div class="dis-name">Triple X syndrome</div>
+        <div class="dis-alt">Super female · Trisomy X · 47,XXX</div>
+      </div>
+      <div class="dis-body">
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Cause:</strong> Extra X chromosome in females. Non-disjunction during maternal meiosis I. Maternal age effect observed.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Key features:</strong> Usually normal phenotype — most women are undiagnosed. Tall stature. Slightly reduced fertility. Mild learning difficulties in some. Normal intelligence in most.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Frequency:</strong> 1 in 900–1,000 female births. <strong>Barr bodies:</strong> 2 Barr bodies (n-1 = 3-1 = 2).</span></div>
+      </div>
+      <div class="dis-expand" onclick="toggleDis(this)"><span>Barr body rule + higher aneuploidies</span><span>▼</span></div>
+      <div class="dis-more"><strong>Barr body rule:</strong> Barr bodies = (number of X chromosomes) − 1. Normal XX female: 1 Barr body. Turner 45,X: 0 Barr bodies. Klinefelter 47,XXY: 1 Barr body. Triple X 47,XXX: 2 Barr bodies. This rule applies to ALL cells regardless of sex.<br><br>Why? All but one X chromosome is inactivated (Lyon hypothesis, 1961). The inactivated X condenses into a Barr body. Only one X remains active in any cell — this is dosage compensation.<br><br><strong>Higher aneuploidies:</strong> 48,XXXX (tetrasomy X) and 49,XXXXX (pentasomy X) show increasingly severe intellectual disability. Each additional X chromosome carries more mental and physical disability.</div>
+    </div>
+
+    <!-- XYY -->
+    <div class="dis-card">
+      <div class="dis-head">
+        <div class="dis-kary" style="background:#f1f5f9;color:#334155">47,XYY</div>
+        <div class="dis-name">Jacob's syndrome</div>
+        <div class="dis-alt">XYY male · Super male (historical)</div>
+      </div>
+      <div class="dis-body">
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Cause:</strong> Non-disjunction during paternal meiosis II — both Y chromatids go to same cell. Always paternal origin (only males have Y chromosome).</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Key features:</strong> Tall stature. Severe acne in adolescence. Mild learning difficulties. Normal fertility. Largely normal phenotype — 97% are never diagnosed.</span></div>
+        <div class="dis-row"><span class="dis-icon">◈</span><span><strong>Frequency:</strong> 1 in 1,000 male births. One of the most common sex chromosome aneuploidies.</span></div>
+      </div>
+      <div class="dis-expand" onclick="toggleDis(this)"><span>Criminality claim + correction + anthropological ethics</span><span>▼</span></div>
+      <div class="dis-more"><strong>Controversial history:</strong> In the 1960s–70s, studies claimed XYY males were over-represented in prisons and had higher rates of violent crime ("super male" theory). This led to calls for prenatal screening and selective abortion of XYY foetuses.<br><br><strong>The reality:</strong> Subsequent large population studies (Witkin et al., 1976 — Danish cohort of 4,591 males) showed XYY males had marginally higher rates of criminal convictions — but ONLY for property crimes, NOT violent crime. The difference disappeared when controlled for lower IQ and socioeconomic status.<br><br><strong>Anthropological significance:</strong> The XYY case is a key example of the <strong>genetic determinism fallacy</strong> — attributing complex social behaviours (crime) to a single genetic variant. Used in bioethics discussions about stigmatisation of chromosomal variants.</div>
+    </div>
+
+  </div>
+</section>
+
+<section id="structural" style="scroll-margin-top:20px">
+  <h3 class="sub">Structural aberrations — changes in chromosome architecture</h3>
+  <div class="call tv">
+    <span class="call-lbl">Types of structural aberrations</span>
+    All arise from chromosome breakage and abnormal rejoining. They change the amount or arrangement of genetic material:
+  </div>
+
+  <div class="tw">
+    <table class="ct2">
+      <tr><th>Type</th><th>What happens</th><th>Effect on gene dosage</th><th>Example</th></tr>
+      <tr><td><strong>Deletion</strong></td><td>Segment of chromosome lost</td><td>Loss of genes (haploinsufficiency)</td><td>Cri-du-chat del(5p); DiGeorge del(22q11)</td></tr>
+      <tr><td><strong>Duplication</strong></td><td>Segment copied — present twice</td><td>Extra copy of genes</td><td>Charcot-Marie-Tooth neuropathy dup(17p12)</td></tr>
+      <tr><td><strong>Inversion</strong></td><td>Segment reversed in orientation</td><td>No gene dosage change; may disrupt gene</td><td>inv(9) — common polymorphism; pericentric inv(9)</td></tr>
+      <tr><td><strong>Translocation (balanced)</strong></td><td>Segment moves to different chromosome; no gain/loss</td><td>No change in gene dosage (usually unaffected carrier)</td><td>Reciprocal t(9;22) — Philadelphia chromosome in CML</td></tr>
+      <tr><td><strong>Translocation (unbalanced)</strong></td><td>Translocation results in extra or missing material</td><td>Gain or loss of genes</td><td>Down syndrome from Robertsonian t(14;21)</td></tr>
+      <tr><td><strong>Isochromosome</strong></td><td>Chromosome with two copies of same arm (both p or both q)</td><td>Duplication of one arm, deletion of other</td><td>i(Xq) in Turner syndrome variant</td></tr>
+      <tr><td><strong>Ring chromosome</strong></td><td>Both ends of chromosome fuse in a ring</td><td>Loss of telomeric regions</td><td>Ring chromosomes 14, 15, 20 — various syndromes</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="mechanisms" style="scroll-margin-top:20px">
+  <h3 class="sub">How chromosomal aberrations arise — mechanisms to know</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">Non-disjunction — the cause of most numerical aberrations</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Failure of homologous chromosomes (Meiosis I) or sister chromatids (Meiosis II) to separate. Produces n+1 and n-1 gametes.<br><br>
+        <strong>Meiosis I non-disjunction:</strong> Both homologues go to same cell. All gametes are abnormal (all either n+1 or n-1).<br>
+        <strong>Meiosis II non-disjunction:</strong> Sister chromatids don't separate. Half normal gametes + abnormal gametes.<br><br>
+        <strong>Maternal age effect:</strong> Human oocytes are arrested in Prophase I from foetal life until ovulation — this can be 12–50 years. Extended arrest = accumulation of cohesin degradation → chromosomes lose their "glue" → non-disjunction more likely. This is why risk of trisomy 21, 18, 13 all increase with maternal age.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">Chromosome breakage — cause of structural aberrations</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Caused by: ionising radiation (X-rays, gamma rays), chemical mutagens (benzene, alkylating agents), viruses, replication errors.<br><br>
+        Broken ends are "sticky" — they tend to rejoin. Usually they rejoin correctly. But sometimes: (1) broken ends of different chromosomes join → translocation; (2) broken end doesn't rejoin → deletion; (3) segment inverts before rejoining → inversion.<br><br>
+        <strong>Radiation and genetics:</strong> Muller (1927) showed X-rays increase mutation rate in Drosophila — Nobel Prize 1946. Applied to humans: nuclear bomb survivors (Hiroshima, Nagasaki) had elevated chromosomal aberrations, leukaemia, and hereditary conditions.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">Robertsonian translocation — special type causing familial Down syndrome</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Two acrocentric chromosomes (13, 14, 15, 21, or 22) fuse at their centromeres, losing the short arms (which contain only redundant rRNA genes). The carrier has 45 chromosomes but is phenotypically normal (balanced).<br><br>
+        <strong>Inheritance risk:</strong> A carrier of t(14;21) has ~10% risk (if carrier mother) or 2–3% risk (if carrier father) of having a Down syndrome child with each pregnancy. This is familial/hereditary Down syndrome — distinct from the sporadic form (where the extra chr 21 is free, not translocated).<br><br>
+        This is the most important structural aberration for genetic counselling — always check whether a Down syndrome diagnosis is trisomy 21 (low recurrence risk) or Robertsonian translocation (HIGH recurrence risk requiring family cascade testing).
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- BARR BODY SUMMARY -->
+<section id="barr" style="scroll-margin-top:20px">
+  <h3 class="sub">Barr body — the examiner's quick test of X chromosome knowledge</h3>
+  <div class="viz-wrap">
+    <div class="viz-title">Barr body count across all sex chromosome conditions</div>
+    <svg width="100%" viewBox="0 0 680 200" style="display:block">
+      <!-- Table header -->
+      <rect x="10" y="10" width="660" height="32" rx="6" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="90" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#085041">Condition</text>
+      <text x="220" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#085041">Karyotype</text>
+      <text x="350" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#085041">X count</text>
+      <text x="460" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#085041">Barr bodies (X-1)</text>
+      <text x="600" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#085041">Sex</text>
+
+      <!-- Rows -->
+      <text x="90" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">Turner syndrome</text>
+      <text x="220" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#E24B4A">45,X</text>
+      <text x="350" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">1</text>
+      <text x="460" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="600" fill="#E24B4A">0</text>
+      <text x="600" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#be185d">Female</text>
+      <line x1="10" y1="70" x2="670" y2="70" stroke="#e2ddd4" stroke-width="0.5"/>
+
+      <text x="90" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">Normal female</text>
+      <text x="220" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#15803d">46,XX</text>
+      <text x="350" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">2</text>
+      <text x="460" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="600" fill="#15803d">1</text>
+      <text x="600" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#be185d">Female</text>
+      <line x1="10" y1="100" x2="670" y2="100" stroke="#e2ddd4" stroke-width="0.5"/>
+
+      <text x="90" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">Normal male</text>
+      <text x="220" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#15803d">46,XY</text>
+      <text x="350" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">1</text>
+      <text x="460" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="600" fill="#15803d">0</text>
+      <text x="600" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#6d28d9">Male</text>
+      <line x1="10" y1="130" x2="670" y2="130" stroke="#e2ddd4" stroke-width="0.5"/>
+
+      <text x="90" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">Klinefelter syndrome</text>
+      <text x="220" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#E24B4A">47,XXY</text>
+      <text x="350" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">2</text>
+      <text x="460" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="600" fill="#E24B4A">1</text>
+      <text x="600" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#6d28d9">Male</text>
+      <line x1="10" y1="160" x2="670" y2="160" stroke="#e2ddd4" stroke-width="0.5"/>
+
+      <text x="90" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">Triple X (super female)</text>
+      <text x="220" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#E24B4A">47,XXX</text>
+      <text x="350" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">3</text>
+      <text x="460" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="600" fill="#E24B4A">2</text>
+      <text x="600" y="182" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#be185d">Female</text>
+    </svg>
+    <div style="font-size:12px;color:var(--tx3);text-align:center;margin-top:8px">Rule: Barr bodies = X chromosomes − 1 (Lyon hypothesis — all but one X is inactivated)</div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- PYQs -->
+<section id="pyqs" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">Q</div>
+    <div style="flex:1"><h2 class="stitle">All PYQs — Pillar 2</h2><p class="ssub">2017 · 2015 · 2020 — with full answer frameworks</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="pyq open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span style="font-size:14px">📋</span>
+      <span class="pyq-hdr-t">PYQs — Cytogenetic methods</span>
+      <span class="pyq-hdr-c">4 questions · 2015–2020</span>
+      <span class="pyq-hdr-a">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <div class="pyq-card open">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y17">2017</span><span class="marks">20M</span>
+          <div class="pyq-q">Briefly describe the various methods used in the genetic study of man.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">Cytogenetic section of the 20M master answer</span>For the cytogenetic section of this comprehensive question, you need: karyotyping procedure (5 steps) + what banding adds + FISH + what chromosomal disorders are detectable. 3–4 sentences per method is sufficient within the larger answer.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Cytogenetic method — definition</div><div class="psd">Study of chromosome number and structure using karyotype analysis. Cells arrested in metaphase with colchicine, chromosomes spread by hypotonic treatment, stained with Giemsa (G-banding), and arranged in homologous pairs photographically.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">What it reveals</div><div class="psd">Chromosomal number (detects aneuploidy: trisomy, monosomy) and structural abnormalities (translocations, deletions, inversions). Identifies chromosomal syndromes: Down (47,+21), Turner (45,X), Klinefelter (47,XXY), Patau (47,+13), Edwards (47,+18).</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">FISH — molecular cytogenetics</div><div class="psd">Fluorescent DNA probes hybridise to specific chromosomal sequences. Detects microdeletions invisible to banding — DiGeorge syndrome (del 22q11), Prader-Willi (del 15q11). Works on interphase cells. Multi-colour FISH creates a spectral karyotype of all 24 chromosome types simultaneously.</div><div class="pse">Examiner tip: In a 20M answer, cytogenetics section should be 50–60 words. Save length for all 6 method families.</div></div></div>
+          <div class="kws"><span class="kw">Colchicine</span><span class="kw">G-banding</span><span class="kw">Aneuploidy</span><span class="kw">Trisomy 21</span><span class="kw">FISH</span><span class="kw">DiGeorge</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y15">2015</span><span class="marks">15M</span>
+          <div class="pyq-q">Discuss the chromosomal basis of sex determination and sex-linked disorders in humans.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Two parts: (1) sex determination mechanism (XX/XY, SRY gene, Lyon hypothesis/Barr body) + (2) sex-linked chromosomal disorders (Turner, Klinefelter, Triple X, XYY). Each disorder needs karyotype notation + 3 clinical features. The Barr body table is perfect to draw here.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Sex determination — XX/XY system</div><div class="psd">Normal female: 46,XX. Normal male: 46,XY. Sex determined by presence of Y chromosome (specifically the SRY gene — Sex-determining Region on Y chromosome). SRY encodes TDF (Testis Determining Factor) which initiates testicular development. Without SRY → default female development pathway.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Lyon hypothesis and Barr bodies</div><div class="psd">Mary Lyon (1961): in every female cell, one X chromosome is randomly inactivated during embryogenesis — becomes condensed Barr body. Ensures X-linked gene dosage between XX and XY is equalised. Rule: Barr bodies = X chromosomes − 1. Normal female (46,XX): 1 Barr body. Turner (45,X): 0 Barr bodies. Klinefelter (47,XXY): 1 Barr body. Triple X (47,XXX): 2 Barr bodies.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Sex chromosome disorders — all four</div><div class="psd"><strong>Turner (45,X):</strong> short stature, webbed neck, primary amenorrhoea, streak gonads, coarctation of aorta. <br><strong>Klinefelter (47,XXY):</strong> tall male, small testes, azoospermia, gynaecomastia. <br><strong>Triple X (47,XXX):</strong> tall female, mostly normal, mild learning difficulties. <br><strong>XYY (47,XYY):</strong> tall male, acne, normal fertility; XYY-crime link is not supported by evidence.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Prenatal diagnosis methods</div><div class="psd">Karyotype from amniotic fluid (amniocentesis, 16-20 weeks) or CVS (10-12 weeks). FISH for rapid prenatal sex chromosome aneuploidy detection (same day result). NIPT (non-invasive prenatal testing) using cell-free fetal DNA in maternal blood — newest approach, no procedural risk.</div></div></div>
+          <div class="kws"><span class="kw">SRY gene</span><span class="kw">Lyon hypothesis</span><span class="kw">Barr body</span><span class="kw">TDF</span><span class="kw">Amniocentesis</span><span class="kw">NIPT</span></div>
+          <span class="stip">✓ Draw the Barr body table (5 conditions × 4 columns) = guaranteed +3 marks</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y20">2020</span><span class="marks">15M</span>
+          <div class="pyq-q">Discuss the chromosomal aberrations and their significance in understanding human variation.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Types of aberrations (numerical + structural) → specific examples (at least 4) → mechanisms (non-disjunction, breakage) → significance for understanding human variation (genetic counselling, evolutionary perspective, population genetics). The word "significance" requires an analytical conclusion beyond mere description.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Define chromosomal aberration + types</div><div class="psd">Deviations from the normal chromosomal constitution (46,XX or 46,XY). Two categories: <strong>Numerical</strong> (wrong number of chromosomes — aneuploidy, polyploidy) and <strong>Structural</strong> (altered chromosome architecture — deletion, duplication, translocation, inversion).</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Numerical aberrations — 4 examples</div><div class="psd">Down syndrome (47,+21) — intellectual disability, most common autosomal trisomy. Turner (45,X) — primary amenorrhoea, short stature. Klinefelter (47,XXY) — male infertility. Patau (47,+13) — lethal in most cases. Mechanism: non-disjunction. Maternal age effect for autosomes.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Structural aberrations — 3 examples</div><div class="psd">Cri-du-chat del(5p) — cat cry, intellectual disability. Philadelphia chromosome t(9;22) — chronic myeloid leukaemia. Robertsonian t(14;21) — familial Down syndrome (recurrence risk up to 100% for t(21;21)). Mechanism: chromosome breakage → abnormal rejoining.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Significance — 3 dimensions</div><div class="psd"><strong>Medical:</strong> Karyotype is essential for genetic counselling — distinguishes sporadic (low recurrence) from familial (high recurrence) forms. Guides prenatal diagnosis decisions. <strong>Evolutionary:</strong> Chromosomal rearrangements drive speciation — humans have 46 chromosomes, chimps have 48 (two chimp chromosomes fused to form human chromosome 2). <strong>Population genetics:</strong> Non-disjunction frequency varies with maternal age — explains demographic patterns of chromosomal disorders. XYY case shows danger of genetic determinism in social science.</div><div class="pse">"Chromosomal aberrations illuminate both the mechanisms of human genetic disease and the evolutionary history of the human karyotype." — good concluding line.</div></div></div>
+          <div class="kws"><span class="kw">Non-disjunction</span><span class="kw">Maternal age effect</span><span class="kw">Robertsonian translocation</span><span class="kw">Philadelphia chromosome</span><span class="kw">Chromosome fusion</span><span class="kw">Speciation</span></div>
+          <span class="stip">✓ The human chromosome 2 fusion (chimp ch.12+13 fused) is a powerful evolutionary example — use it</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr yold">Earlier</span><span class="marks">10M</span>
+          <div class="pyq-q">Karyotype analysis. / Chromosomal basis of Down syndrome.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">Short note pattern for karyotype / Down syndrome questions</span>For a 10M short note: Definition → procedure (6 steps condensed to 3) → ISCN notation example → what it detects → one clinical example with full karyotype written out. For Down syndrome specifically: karyotype + cause + maternal age + 3 clinical features + counselling implication.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Karyotype definition + procedure</div><div class="psd">Systematic arrangement of all chromosomes photographed during metaphase, sorted into 23 homologous pairs. Procedure: cell culture with PHA → metaphase arrest with colchicine → hypotonic spreading → Giemsa G-banding → photography → digital sorting.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Down syndrome (if specifically asked)</div><div class="psd">Karyotype: 47,XX/XY,+21. Cause: trisomy 21 from non-disjunction (95%) or Robertsonian translocation (4%). Maternal age: risk doubles for each 5-year increase after 30; 1:30 at age 45. Features: intellectual disability, flat face, upward-slanting eyes, single palmar crease, hypotonia, congenital heart defects. Screening: maternal serum triple test + NT ultrasound; confirmation by karyotype.</div></div></div>
+          <div class="kws"><span class="kw">47,XX,+21</span><span class="kw">Trisomy 21</span><span class="kw">Maternal age</span><span class="kw">Robertsonian</span><span class="kw">G-banding</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- QUIZ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--gbg);color:var(--g)">✓</div>
+    <div style="flex:1"><h2 class="stitle">Quiz — 10 questions · Pillar 2</h2></div>
+    <div class="sline"></div>
+  </div>
+  <div class="qwrap">
+    <div id="qa">
+      <div class="prog"><div class="prog-f" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--tx3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="qq" id="qt"></div>
+      <div class="qopts" id="qo"></div>
+      <div class="qfb" id="qf"></div>
+      <button class="qnxt" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div style="text-align:center;padding:24px">
+        <div class="qsbig" id="qfin"></div>
+        <div style="font-size:15px;color:var(--tx2);margin-top:6px" id="qpct"></div>
+        <div style="font-size:13px;color:var(--tx3);margin-top:4px" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="qnxt show" onclick="rst()">Retake quiz</button>
+        <a href="p1-9-1-pillar1-family-methods.html" class="btn ghost">← Pillar 1</a>
+        <a href="dashboard.html" class="btn ghost">Dashboard</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+function toggleSb(){document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')}
+function toggleTree(id){const c=document.getElementById(id);c.classList.toggle('open');c.previousElementSibling.classList.toggle('open')}
+function acc(h){h.parentElement.classList.toggle('open')}
+function togglePyq(h){h.parentElement.classList.toggle('open')}
+function togglePyqCard(h){h.parentElement.classList.toggle('open')}
+function toggleDis(btn){
+  const card=btn.parentElement;
+  card.classList.toggle('open');
+  card.querySelector('.dis-expand span:last-child').textContent=card.classList.contains('open')?'▲':'▼';
+}
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch,.tr a').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+
+const QS=[
+  {q:"Colchicine is used in karyotyping to arrest cells at metaphase. What is its mechanism of action?",o:["It stains chromosomes with Giemsa dye","It disrupts spindle fibre formation by binding tubulin — chromosomes cannot separate and remain maximally condensed","It stimulates lymphocytes to divide","It causes cells to swell by osmosis"],a:1,e:"Colchicine (from the plant Colchicum autumnale) binds to tubulin subunits and prevents their polymerisation into spindle fibres. Without a spindle, cells are trapped in metaphase — when chromosomes are shortest, thickest, and most visible. This is why metaphase chromosomes are used for karyotyping."},
+  {q:"Down syndrome (trisomy 21) karyotype is written as 47,XX,+21. What does the '+21' signify?",o:["Deletion of chromosome 21","Extra copy of chromosome 21","Inversion in chromosome 21","Translocation to chromosome 21"],a:1,e:"In ISCN notation: + before a chromosome number means extra copy present. 47,XX,+21 = 47 total chromosomes, XX sex (female), extra chromosome 21. For males it would be 47,XY,+21. The + can also indicate a structural addition when placed after the chromosome number and arm designation."},
+  {q:"The Barr body rule states: number of Barr bodies = X chromosomes − 1. How many Barr bodies does a Klinefelter (47,XXY) male have?",o:["0","1","2","3"],a:1,e:"47,XXY has 2 X chromosomes. Barr bodies = 2 − 1 = 1. One X is active, one is inactivated as a Barr body (Lyon hypothesis, 1961). Compare: Turner 45,X → 0 Barr bodies; Normal female 46,XX → 1; Triple X 47,XXX → 2. This rule applies to any cell regardless of sex."},
+  {q:"FISH (Fluorescence In Situ Hybridisation) has a critical advantage over conventional G-banding karyotyping. What is it?",o:["It requires no microscope","It can detect microdeletions below 5 Mb — invisible to banding — and works on interphase cells, giving results overnight","It replaces the need for chromosome culture entirely","It only works on cancer cells"],a:1,e:"G-banding resolution is ~5–10 Mb — smaller changes are invisible. FISH detects regions down to 100–200 kb using labelled DNA probes. It also works on interphase nuclei (uncultured cells) giving rapid results (hours vs days). Used to detect DiGeorge syndrome (del 22q11), Williams syndrome (del 7q11), Prader-Willi (del 15q11) — all invisible to banding."},
+  {q:"Turner syndrome (45,X) causes primary amenorrhoea and infertility. What is the chromosomal cause?",o:["Extra X chromosome","Loss of one sex chromosome — usually the paternal X is missing","An inversion on the X chromosome","Deletion of X long arm"],a:1,e:"Turner syndrome: 45,X — only one sex chromosome (usually a maternal X retained; paternal X lost during spermatogenesis non-disjunction in 80% of cases). Streak gonads — dysgenetic ovaries replaced by fibrous tissue → no oestrogen → no puberty, no menstruation. Coarctation of aorta is the most dangerous cardiac defect. Webbed neck (pterygium colli) is pathognomonic."},
+  {q:"Robertsonian translocation between chromosomes 14 and 21 can cause Down syndrome. What is the key genetic counselling implication that makes it different from standard trisomy 21?",o:["It is less severe than standard trisomy 21","A carrier parent has up to 100% recurrence risk (for t21;21 carrier) or 10% risk (for t14;21 carrier mother) — much higher than sporadic trisomy 21 (~1%)","It cannot be detected prenatally","It only occurs in males"],a:1,e:"Sporadic trisomy 21 (free extra chromosome) has low recurrence risk (~1% above maternal age risk). But Robertsonian translocation Down syndrome is familial — the carrier parent (45 chromosomes, phenotypically normal) produces unbalanced gametes. Risk: t(14;21) carrier mother: ~10%; carrier father: ~2–3%; t(21;21) carrier: ~100% of live-born children with Down syndrome. This is why karyotyping parents after a Down syndrome diagnosis is essential."},
+  {q:"Cri-du-chat syndrome is caused by del(5p). What type of chromosomal aberration is this, and what distinguishes it from Down syndrome?",o:["Numerical aberration — same type as Down syndrome","Structural aberration (deletion) — different from Down syndrome which is numerical (trisomy)","Mitochondrial inheritance","An inversion, not a deletion"],a:1,e:"Down syndrome = numerical aberration (extra chromosome 21 = trisomy). Cri-du-chat = structural aberration (deletion of short arm of chromosome 5 = del(5p)). The cat-like cry (from which the syndrome gets its French name) results from laryngeal abnormalities. Structural aberrations arise from chromosome breakage + abnormal rejoining, not non-disjunction."},
+  {q:"The XYY syndrome (47,XYY) was historically claimed to cause violent criminal behaviour. What does the scientific evidence actually show?",o:["XYY males have significantly higher rates of violent crime","Population studies (Witkin et al., 1976) showed marginally higher property crimes only — no violent crime increase — attributable to lower IQ and socioeconomic factors, not the extra Y","XYY males have no increased crime rate whatsoever","XYY males have 5× higher violent crime rates"],a:1,e:"Witkin et al. (1976) studied 4,591 Danish males. XYY males had marginally higher criminal convictions — but only for property crimes, not violence. The difference disappeared when controlled for IQ and socioeconomic status. The 'super male' theory was a classic example of genetic determinism — attributing complex social behaviour to a single genetic variant. Important for anthropological ethics and critiques of biosocial determinism."},
+  {q:"Why does the risk of Down syndrome increase with maternal age?",o:["Older mothers have weaker immune systems","Human oocytes are arrested in Prophase I from foetal life — extended arrest causes cohesin protein degradation, reducing chromosome cohesion and increasing non-disjunction risk","Older fathers produce more defective sperm","Advanced maternal age causes dietary deficiencies that cause chromosome errors"],a:1,e:"Human oocytes complete the first meiotic division only at ovulation — they can be arrested in Prophase I for 12–50 years. During this long arrest, cohesin proteins (which hold homologous chromosomes together) degrade progressively. Weakened chromosome cohesion → higher rate of non-disjunction at Meiosis I → more n+1 eggs → more trisomy 21 conceptions. This explains why risk rises from 1:1500 (age 20) to 1:30 (age 45)."},
+  {q:"In the karyotyping procedure, PHA (Phytohaemagglutinin) is added to the cell culture. What is its purpose?",o:["It arrests cells at metaphase","It stimulates non-dividing lymphocytes to enter mitosis so enough dividing cells are available","It stains the chromosomes for photography","It causes hypotonic swelling of cells"],a:1,e:"Peripheral blood lymphocytes are normally in G0 (non-dividing) phase. PHA (a lectin from red kidney beans) binds to lymphocyte surface receptors and stimulates mitosis — cells re-enter the cell cycle and begin dividing. After 72 hours of culture, there are enough metaphase cells for chromosome harvest. Without PHA, blood cells would not divide and no karyotype could be obtained."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw()}
+function draw(){
+  if(qi>=QS.length){done();return}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='qopt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b)});
+  document.getElementById('qf').className='qfb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='qnxt';
+}
+function ans(i,btn){
+  document.querySelectorAll('.qopt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='qfb show ok';fb.textContent='✓ '+q.e;sc++}
+  else{btn.classList.add('wrong');document.querySelectorAll('.qopt')[q.a].classList.add('correct');fb.className='qfb show no';fb.textContent='✗ '+q.e}
+  document.getElementById('qn').className='qnxt show';
+}
+function nxt(){qi++;draw()}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% — '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review karyotype procedure and disorder features.','Revisit Barr body rule and ISCN notation.','Good — core concepts solid.','Strong — nearly exam-ready.','Excellent — ready for any cytogenetics question.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init()}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

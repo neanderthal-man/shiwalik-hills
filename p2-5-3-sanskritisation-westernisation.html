@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5.3 Sanskritisation, Westernisation & Modernisation | P2 Anthropology</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Sanskritisation, Westernisation & Modern</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Sanskritisation: M.N. Srinivas's Theory</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Critiques of Sanskritisation</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Westernisation: Srinivas's Second Concept</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Modernisation Theories & India-Specific Challenges</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Dominant Caste & Political Mobilisation in Social Change</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Sanskritisation</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Westernisation</span><div class="freq-bar"><div class="freq-fill" style="width:65%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Modernisation</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 5.3</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 2 › Sanskritisation, Westernisation & Modernisation</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 2 · Unit 5.3</span>
+      <h1 class="chapter-title">Sanskritisation, Westernisation & Modernisation<br><em>Social Change in India · Srinivas & Beyond</em></h1>
+      <p class="chapter-intro">This unit explores three interconnected concepts of social change developed by M.N. Srinivas and refined by subsequent scholars. Sanskritisation explains how lower castes emulate upper-caste practices; Westernisation captures the impact of 150 years of British rule on Indian society and institutions; Modernisation represents the broader secular transformation of Indian tradition. These concepts frame UPSC's understanding of social mobility, caste dynamics, and post-Independence transformation. The unit integrates theoretical critiques (Béteille, Yogendra Singh, feminist scholars, Dalit perspectives) and contemporary applications (globalization, media, new middle class).</p>
+      <div class="tag-row">
+        <span class="chip">Sanskritisation</span>
+        <span class="chip">Westernisation</span>
+        <span class="chip">Modernisation</span>
+        <span class="chip">Srinivas</span>
+        <span class="chip c-gold">⭐ High PYQ Freq</span>
+        <span class="chip">Critique of Hierarchies</span>
+        <span class="chip">Social Mobility</span>
+        <span class="chip">Dominant Caste</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Pillar 1 is foundational — master Srinivas's definition and Coorg/Nadar examples. Pillar 2 provides critical frameworks you must know (Béteille, feminist, Dalit perspectives). Pillar 3 distinguishes Westernisation from Modernisation. Use the compare tables for 10-mark answers. PYQ cards have complete frameworks.</div>
+    </section>
+
+    <!-- PILLAR 1: SANSKRITISATION -->
+    <section id="p1">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Sanskritisation: M.N. Srinivas's Theory</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📖 Definition & Srinivas's Fieldwork</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition (Srinivas 1952):</strong> "The process by which a low Hindu caste or tribal or other group changes its customs, rituals, ideology, and way of life in the direction of a higher, and frequently twice-born caste." (Religion and Society among the Coorgs of South India, Oxford University Press)</p>
+          <p><strong>Srinivas's Fieldwork:</strong> Conducted over 15 years in Rampura village, Mysore (1948-1952) and among the Coorgs of Karnataka. In both settings, observed lower castes abandoning meat-eating, alcohol consumption, and animal sacrifice — adopting instead the "vegetarian, teetotal" lifestyle of Brahmin or other high castes. This was the empirical foundation for the theory.</p>
+          <p><strong>Reference Group Concept:</strong> Lower castes do not aspire to become Brahmins universally. Rather, they adopt practices of a LOCAL reference group — which may be Brahmin, Kshatriya, Vaishya, or in some regions, a dominant agricultural caste. The reference group is typically the locally dominant landholding caste.</p>
+          <p><strong>Two-Way Process (crucial insight):</strong> Sanskritisation is NOT a one-directional ladder. As lower castes rise and adopt higher-caste practices, the reference group itself CHANGES. Higher castes may adopt practices from the lower castes or from new sources (Western, modern). This is why Srinivas speaks of a "two-way process."</p>
+          <p><strong>"Book View" vs "Field View":</strong> Srinivas distinguished between textual Hindu hierarchy (the varna system of Brahmin > Kshatriya > Vaishya > Shudra) and empirical reality. His fieldwork showed that actual jati hierarchies in villages are more fluid, context-dependent, and subject to mobility through Sanskritisation.</p>
+          <div class="acc-eg">🎯 <strong>Key Example:</strong> Coorgs of Karnataka — traditionally beef-eaters and alcohol consumers. Over time, high-caste Hindu practices (vegetarianism, abstinence, Brahmin rituals) were adopted. Some Coorgs performed Vedic rituals they historically did not perform. This was Sanskritisation in action.</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏛️ Types of Sanskritisation</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>Sanskritisation operates through different models depending on regional contexts and dominant local castes:</p>
+          <table class="compare">
+            <thead><tr><th>Model</th><th>Reference Group</th><th>Example</th><th>Practice Change</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Brahminic Model</strong></td><td>Brahmins (Vedic, ritual-centered)</td><td>Coorgs, many South Indian castes</td><td>Vegetarianism, sacred thread, rituals</td></tr>
+              <tr><td><strong>Kshatriya Model</strong></td><td>Kshatriyas (warrior, martial virtues)</td><td>Jats, Marwaris in North India</td><td>Martial language, landholding, ritual</td></tr>
+              <tr><td><strong>Vaishya Model</strong></td><td>Vaishyas (merchant, trading)</td><td>Banias in various regions</td><td>Commercial practices, ritual sponsorship</td></tr>
+              <tr><td><strong>Dominant Caste Model</strong></td><td>Locally powerful caste (often agricultural)</td><td>Kammas/Reddis in Andhra, Jats in Punjab</td><td>Landholding practices, political behavior</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Regional Variation:</strong> In South India, Brahminic Sanskritisation dominates. In North India, Kshatriya or dominant-caste models are more common. In tribal areas, Sanskritisation may involve adopting Hindu ritual from ANY reference group.</p>
+          <p><strong>Contemporary Sanskritisation:</strong> Modern Sanskritisation also includes adopting symbols of modernity — formal education, English language, "civilized" manners — as markers of status similar to how vegetarianism was once a marker.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>💡 Nadars of Tamil Nadu: Classic Sanskritisation Case</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Historical Context:</strong> Nadars were traditionally engaged in palm-tapping, an occupation considered low-status. In the 19th-20th centuries, they underwent significant Sanskritisation.</p>
+          <p><strong>Process:</strong> Nadars adopted <strong>sacred thread ceremonies</strong> (traditionally a Brahmin/twice-born privilege), began wearing tilaka (religious mark), and established educational institutions claiming Brahmin status. They rejected occupational designations and claimed Kshatriya or merchant status.</p>
+          <p><strong>Result:</strong> Nadars successfully improved their ritual status and social standing. By the mid-20th century, they were recognized as a relatively higher caste in many Tamil Nadu villages. This was Sanskritisation creating SOCIAL MOBILITY within the caste framework itself.</p>
+          <p><strong>Examiner Perspective:</strong> The Nadar case shows that Sanskritisation is NOT a failure of social change — it is a real mechanism of upward mobility within the caste hierarchy. Modern critiques argue that while it improves individual caste standing, it perpetuates the hierarchy itself.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⭐ UPSC Hot Topic Alert</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Frequency:</strong> Sanskritisation has appeared in UPSC Mains Paper 2 at least 6+ times since 2008. It is among the MOST TESTED concepts in Paper 2 Section 5.</p>
+          <p><strong>What examiners expect:</strong></p>
+          <ul>
+            <li>Precise definition from "Religion and Society among the Coorgs" (1952)</li>
+            <li>Fieldwork context (Rampura, Coorg) — shows Srinivas's empirical approach</li>
+            <li>Reference group concept — understanding that Sanskritisation varies by region and dominant caste</li>
+            <li>Types of Sanskritisation (Brahminic, Kshatriya, Dominant Caste models)</li>
+            <li>Critical perspectives (Béteille, Yogendra Singh, feminist, Dalit) — NOT just the theory in isolation</li>
+            <li>Distinction from Westernisation and Modernisation</li>
+          </ul>
+          <p><strong>Common question pattern:</strong> "Define Sanskritisation. Discuss its scope and limitations as a mechanism of social change" (20M) or "How is Sanskritisation different from Westernisation? Illustrate with examples" (15M).</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📊 Exam Frequency Bar</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p style="text-align:center;"><strong>Sanskritisation in UPSC Papers (2008-2024)</strong></p>
+          <div class="freq-bar-wrap" style="margin:1rem 0;">
+            <span class="freq-label">Appearance Frequency</span>
+            <div class="freq-bar">
+              <div class="freq-fill gold" style="width:80%"></div>
+            </div>
+          </div>
+          <p style="text-align:center;"><strong>80% (Very High Frequency)</strong> — Almost guaranteed in your exam. Master this concept fully.</p>
+        </div>
+      </div>
+
+      <div class="callout gold">
+        <strong>UPSC Hot Topic — Sanskritisation Examination Pattern</strong><br>
+        Sanskritisation has appeared 6+ times since 2008 in 20-mark and 15-mark questions. Must-know definition, examples, critiques, distinction from Westernisation and Modernisation. Reference group concept is critical.
+      </div>
+    </section>
+
+    <!-- PILLAR 2: CRITIQUES -->
+    <section id="p2">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Critiques of Sanskritisation</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚖️ André Béteille: Reinforcing Hierarchy</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Béteille's Central Critique (1965, Caste, Class and Power):</strong> Sanskritisation, while appearing to enable upward mobility, fundamentally REINFORCES the ideological basis of the caste hierarchy. It does not challenge the system itself; it merely changes WHO is at the top and who is at the bottom.</p>
+          <p><strong>The Core Argument:</strong> When a low caste Sanskritises (adopts high-caste practices), it validates the original hierarchy. The lower caste is saying, implicitly: "The practices of the upper caste ARE superior. We aspire to be like them." This reinforces the very ideology of purity-pollution, ritual superiority that sustains caste.</p>
+          <p><strong>No Structural Change:</strong> Sanskritisation creates INDIVIDUAL mobility — one caste rises — but the STRUCTURE of hierarchy remains intact. There is still a pure-impure axis. There are still exclusions. The system perpetuates itself.</p>
+          <p><strong>Comparison with Ambedkar:</strong> Ambedkar (and Dalit movements) rejected Sanskritisation entirely, arguing that adopting upper-caste practices is CAPITULATION to oppression, not liberation. True social change requires REJECTING the caste system altogether, not climbing within it.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔄 Yogendra Singh: Modernisation vs Sanskritisation</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Yogendra Singh's Position (Modernization of Indian Tradition, 1973):</strong> Sanskritisation is fundamentally COUNTER to modernization. Modernisation requires a break from tradition; Sanskritisation deepens engagement with traditional (caste) frameworks.</p>
+          <p><strong>Partial Transformation:</strong> Sanskritisation involves "partial rather than complete transformation" — lower castes change SOME practices while maintaining caste endogamy, social distance, and ritual hierarchy. This is NOT genuine modernisation, which would involve secularization, breaking endogamy, and egalitarianism.</p>
+          <p><strong>Traditional Framework Persistence:</strong> Sanskritisation moves people from one level to another WITHIN the traditional hierarchical framework. It does not exit the framework. Modernisation requires exiting traditional structures (caste, kinship-based occupation) and entering modern ones (achievement-based, secular).</p>
+          <p><strong>India's Dilemma:</strong> Singh argues India's peculiarity is that both Sanskritisation AND Modernisation happen simultaneously. Some communities modernize (secularize, adopt modern education). Others Sanskritise (remain within traditional hierarchy but improve status). The result is a complex, hybrid society.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🚫 Feminist & Dalit Critiques</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Feminist Critique:</strong> When lower castes Sanskritise, they adopt NOT just high-caste rituals but also high-caste PATRIARCHAL norms. This includes: seclusion of women (purdah), widow immolation or widow celibacy, restrictions on widow remarriage, devaluation of widow labor. Sanskritisation thus imposes patriarchal oppression ON lower-caste women who previously had more freedom. Women's liberation is set back in the name of "respectability."</p>
+          <p><strong>Historical Example:</strong> When certain lower castes adopted Brahminic practices, they also adopted restrictions on widow remarriage. Previously, remarriage was common and economically necessary. The adoption of "Brahminic widow celibacy" standards reduced women's autonomy and economic participation.</p>
+          <p><strong>Dalit Critique (Ambedkar):</strong> B.R. Ambedkar and Dalit movements argued that Sanskritisation is subjugation, not liberation. Copying upper-caste practices means accepting the moral and ideological superiority of those practices. The Dalit movement, by contrast, REJECTED Sanskritisation entirely and called for a break with Hindu caste society. Ambedkar converted to Buddhism, explicitly rejecting Hinduism and its caste foundation.</p>
+          <p><strong>Dalit Perspective:</strong> True equality comes through REJECTING the caste system, not by climbing within it. Sanskritisation perpetuates caste consciousness and hierarchy. It is, from this view, a form of false consciousness.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📊 Sanskritisation vs Parochialization vs Desanskritisation</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Three Processes of Social Change (Srinivas & Singer):</strong></p>
+          <table class="compare">
+            <thead><tr><th>Concept</th><th>Direction</th><th>Mechanism</th><th>Example</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Sanskritisation</strong></td><td>Upward (low → high caste practices)</td><td>Adopt high-caste rituals, vegetarianism, purity norms</td><td>Nadars wearing sacred thread; Coorgs abandoning beef</td></tr>
+              <tr><td><strong>Parochialization</strong></td><td>Localization of pan-Indian traditions</td><td>Local communities develop distinct versions of Hinduism, devotional practices</td><td>Regional Bhakti movements; local goddess worship incorporating pan-Indian mythology</td></tr>
+              <tr><td><strong>Desanskritisation</strong></td><td>Downward (high → low caste practices, or rejection of caste altogether)</td><td>Rejection of caste observance; adoption of egalitarian/modern practices; inter-caste movements</td><td>Dalit movements; contemporary educated class rejecting caste endogamy</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Contemporary Desanskritisation:</strong> In modern India, we also observe DESANSKRITISATION — high castes abandoning caste endogamy, women's seclusion, and ritual restrictions. This is facilitated by urbanization, education, and globalization. Some scholars view this as movement toward genuine modernity.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🎯 M.S.A. Rao: Regional Variation</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Rao's Empirical Finding:</strong> Sanskritisation is NOT a uniform process across India. Different regions have different reference groups, different practices, and different rates of Sanskritisation. Brahminic Sanskritisation dominates in South India; Kshatriya or dominant-caste models dominate in North India.</p>
+          <p><strong>Confined to Certain Aspects:</strong> Sanskritisation also applies selectively. A caste may adopt vegetarianism and ritual practices (religious Sanskritisation) but maintain occupational specialization or political autonomy (NOT fully Sanskritising in these domains). Sanskritisation is not total transformation but selective adoption.</p>
+          <p><strong>Exam Relevance:</strong> When discussing Sanskritisation's limitations, always mention regional variation and selective adoption as empirical complications to Srinivas's theory.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏛️ Louis Dumont: Hierarchy Within Hierarchy</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Dumont's Structural Critique:</strong> Sanskritisation is movement within a hierarchy that remains INTACT. It does not challenge the purity-pollution axis that is the foundation of the entire system. The system can absorb Sanskritisation (allowing low castes to rise) without fundamentally changing the hierarchical structure.</p>
+          <p><strong>The Pure-Impure Axis Persists:</strong> No matter how much a low caste Sanskritises, the IDEA that there is a pure-impure distinction (and that ritual purity ranks people) persists. Sanskritisation affirms this ideology even as it enables mobility.</p>
+          <p><strong>Structural Stability Through Mobility:</strong> Paradoxically, allowing Sanskritisation (upward mobility) STABILIZES the caste system by providing a "valve" for discontent. If the system were completely rigid, it might face revolutionary pressure. By allowing some mobility through Sanskritisation, the system releases pressure and maintains itself.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3: WESTERNISATION -->
+    <section id="p3">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Westernisation: Srinivas's Second Concept</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌏 Definition of Westernisation (Srinivas 1966)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Srinivas's Definition:</strong> "The changes brought about in Indian society and culture as a result of over 150 years of British rule." Westernisation encompasses technological, institutional, ideological, and cultural changes introduced through colonialism.</p>
+          <p><strong>Scope:</strong> Westernisation is not just adoption of Western things; it is internalization of Western institutions, ideas, and values. It affects technology, administration, law, education, and ideology.</p>
+          <p><strong>CRITICAL Distinction from Modernisation:</strong> Westernisation is specifically BRITISH/WESTERN. Modernisation is broader — it includes secular transformation, technological progress, and institutional change that may come from multiple sources. India could modernize WITHOUT Westernising (e.g., adopting Chinese or Japanese industrial models). But in colonial India, Western impact was the PRIMARY driver of both Westernisation and modernisation.</p>
+          <p><strong>Timeline:</strong> British rule in India (1757-1947, 190 years) is the period of Westernisation. Post-Independence, Westernisation may continue through cultural diffusion, but it is no longer administratively imposed.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📊 Three Levels of Westernisation (Srinivas 1966)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Srinivas distinguished three LEVELS of Westernisation based on depth and spread:</strong></p>
+          <table class="compare">
+            <thead><tr><th>Level</th><th>Description</th><th>Extent</th><th>Examples</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1. Technological Level</strong></td><td>Adoption of Western technology, machines, and technical practices</td><td>MOST WIDESPREAD — nearly universal in modern India</td><td>Railways, telegraph, telephone, electricity, steam power, irrigation, factories, modern agriculture, Western medicine</td></tr>
+              <tr><td><strong>2. Institutional Level</strong></td><td>Adoption of Western institutions and organizational structures</td><td>MODERATELY WIDESPREAD — especially among educated classes and bureaucracy</td><td>Parliamentary democracy, judicial system (courts, law), universities and modern education, civil service, police, military, print media</td></tr>
+              <tr><td><strong>3. Ideological Level</strong></td><td>Adoption of Western ideas, values, and worldviews</td><td>LEAST WIDESPREAD — confined to educated classes, intellectuals, urban cosmopolitans</td><td>Ideas of liberty, equality, individualism, secularism, rationalism, human rights, scientific thinking, nationalism</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Key Insight:</strong> Most Indians have adopted Western TECHNOLOGY (use phones, drive cars, take trains) without adopting Western IDEOLOGY (secularism, individualism, etc.). This explains why India has modern technology but remains traditional in values — a common UPSC theme.</p>
+          <p><strong>Variation by Class:</strong> Technological Westernisation is universal. Institutional Westernisation is most among bureaucrats, lawyers, engineers. Ideological Westernisation is concentrated among intellectuals, urban cosmopolitans, and English-educated elite.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📚 British Impact on Caste (Colonial Hardening)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Nicholas Dirks's Thesis (2001, Castes of Mind):</strong> The colonial administrative project HARDENED and formalized caste into a rigid, bounded category. Pre-colonial caste was more fluid, context-dependent. Colonial census (1871 onwards) attempted to classify all Indians into fixed caste categories, treating caste as a countable, measurable variable.</p>
+          <p><strong>Census Impact:</strong> By asking "What is your caste?" in census forms, the British forced Indians to define themselves within caste categories. This INSTITUTIONALIZED caste identity. Caste became a government administrative category rather than a fluid social practice.</p>
+          <p><strong>Criminal Tribes Act 1871:</strong> Nomadic tribes (Banjara, Bhil, Koli, etc.) were classified by the British as "Criminal Tribes" — inherently criminal by birth. This was Westernised racial/biological thinking applied to Indian populations. This act persisted (renamed Habitual Offenders Act) even post-Independence until 1952.</p>
+          <p><strong>Paradox of Westernisation:</strong> While Westernisation brought ideas of equality and individual rights (ideological level), it also hardened caste through administrative categorization. This is an example of how Westernisation can have contradictory effects.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🎓 Western Education & Social Reform</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Macaulay's Minute on Education (1835):</strong> Lord Macaulay's educational policy aimed to create a class of English-educated Indians who would serve as intermediaries between British rulers and Indian masses. His goal: "a class of persons Indian in blood and colour, but English in taste, opinions, and intellect."</p>
+          <p><strong>Impact:</strong> English education created a modern, Western-educated elite. This elite was exposed to Enlightenment ideas — liberalism, egalitarianism, nationalism, rationalism. These ideas became seeds for social reform movements and, eventually, nationalist movements.</p>
+          <p><strong>Social Reform Movements (enabled by Westernisation):</strong></p>
+          <ul>
+            <li><strong>Brahmo Samaj (Ram Mohan Roy, 1828):</strong> Western-influenced monotheism; reform of caste, widow remarriage, female education. Sought to REFORM Hinduism using Western rational critique.</li>
+            <li><strong>Prarthana Samaj (Keshab Chandra Sen):</strong> Similar reform agenda in South India and Bengal.</li>
+            <li><strong>Widow Remarriage Reform:</strong> Influenced by Western ideas about women's rights (though limited by Victorian gender norms).</li>
+            <li><strong>Abolition of Sati (widow immolation):</strong> Result of Western moral critique combined with Indian reform voices.</li>
+          </ul>
+          <p><strong>Paradox:</strong> Westernisation enabled ANTI-caste and anti-patriarchal thinking in India. But it also introduced Victorian gender notions that were, in some ways, MORE restrictive of women than pre-colonial practices.</p>
+        </div>
+      </div>
+
+      <div class="callout blue">
+        <strong>CRITICAL DISTINCTION: Westernisation ≠ Modernisation</strong><br>
+        Westernisation is adoption of BRITISH/WESTERN specifically. Modernisation is broader — secular, technological, institutional transformation. India could theoretically modernize via Japanese, Chinese, or independent Indian paths. But colonial history made Westernisation and modernisation occur together. Srinivas insisted on this distinction.
+      </div>
+    </section>
+
+    <!-- PILLAR 4: MODERNISATION -->
+    <section id="p4">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Modernisation Theories & India-Specific Challenges</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📡 Daniel Lerner: Empathy Theory (The Passing of Traditional Society, 1958)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Lerner's Central Thesis:</strong> Modernisation occurs through EMPATHY and MEDIA EXPOSURE. As people gain access to mass media (radio, newspapers, television), they develop "psychic empathy" — the ability to imagine themselves in different social roles and contexts. This empathy drives modernisation.</p>
+          <p><strong>Mechanism:</strong> Traditional person → Media exposure → Empathy (ability to imagine change) → Modernisation (adoption of modern roles, values, behavior)</p>
+          <p><strong>Concept of "Mobile Personality":</strong> The modernised person has a "mobile personality" — flexible, adaptable, capable of moving between roles, locations, and value systems. Traditional person is "fixed" in role and place.</p>
+          <p><strong>India Application:</strong> Expansion of mass media (newspapers, radio, then TV, internet) has exposed Indians to diverse lifestyles, ideas, and possibilities. This has created empathy and desire for change, driving modernisation.</p>
+          <p><strong>Critique:</strong> Lerner's theory is WESTERN-CENTRIC — assumes Western media, Western models of modernity as the goal. It doesn't account for India's own modernisation paths or the persistence of tradition.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚡ Talcott Parsons: Pattern Variables</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Parsons's Framework of Modernisation:</strong> Modernisation involves shift across FIVE "pattern variables" — dichotomies that distinguish traditional from modern societies:</p>
+          <table class="compare">
+            <thead><tr><th>Pattern Variable</th><th>Traditional Society</th><th>Modern Society</th><th>Indian Example</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Ascription ↔ Achievement</strong></td><td>Status by birth (caste, family)</td><td>Status by achievement (education, job)</td><td>Traditional: Brahmin by birth. Modern: Engineer by qualification</td></tr>
+              <tr><td><strong>Particularism ↔ Universalism</strong></td><td>Rules apply differently by person/caste</td><td>Universal rules apply to all (law, merit)</td><td>Traditional: Brahmin can do X, Shudra cannot. Modern: same law for all</td></tr>
+              <tr><td><strong>Diffuseness ↔ Specificity</strong></td><td>Role encompasses whole person</td><td>Roles are specific and compartmentalized</td><td>Traditional: Caste determines occupation, marriage, diet. Modern: job ≠ marriage partner choice</td></tr>
+              <tr><td><strong>Affectivity ↔ Affective Neutrality</strong></td><td>Emotions dominate relationships</td><td>Rational, impersonal relationships</td><td>Traditional: Family/kinship bonds. Modern: professional relationships</td></tr>
+              <tr><td><strong>Diffuse Responsibility ↔ Specific Responsibility</strong></td><td>Responsible to kinship group</td><td>Responsible to specific role/contract</td><td>Traditional: Family honor. Modern: Job contract accountability</td></tr>
+            </tbody>
+          </table>
+          <p><strong>India's Paradox:</strong> India has shifted on SOME pattern variables (achievement > ascription in education, universalism in law) but remains traditional on others (affectivity in family, particularism in politics through caste, diffuseness in village relations). This incomplete modernisation is distinctly Indian.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🇮🇳 Yogendra Singh: Reflexive Modernisation of Indian Tradition (1973)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Singh's Core Argument:</strong> India's modernisation is NOT a straightforward transition from tradition to modernity (as Western models assume). Instead, it is "REFLEXIVE" — traditional values PERSIST and COEXIST with modern ones. Indians compartmentalize: modern in public/work, traditional in private/family.</p>
+          <p><strong>Specificity of Indian Modernisation:</strong> Unlike Western modernisation, where tradition recedes, Indian modernisation involves:</p>
+          <ul>
+            <li>RETENTION of caste consciousness even among educated moderns</li>
+            <li>PERSISTENCE of religious faith alongside secular education</li>
+            <li>COEXISTENCE of democratic values with hierarchical family structures</li>
+            <li>ADAPTATION of traditional institutions (caste associations, joint families) to modern contexts</li>
+          </ul>
+          <p><strong>Key Book:</strong> Modernization of Indian Tradition (1973) — landmark study arguing that India's path is NOT linear toward Western modernity but a SYNTHESIS of tradition and modernity.</p>
+          <p><strong>Exam Relevance:</strong> Singh is frequently tested on modernisation questions because he provides an INDIA-SPECIFIC framework, not a universal Western model.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏛️ Lloyd & Susanne Rudolph: The Modernity of Tradition (1967)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Rudolph Thesis:</strong> Traditional institutions (like caste) are not DISAPPEARING but are MODERNISING themselves. Caste associations, for instance, have become modern interest groups that mobilize politically, negotiate with government, and engage in democratic processes.</p>
+          <p><strong>Example — Caste Associations:</strong> Modern caste associations maintain caste identity but function as modern political organizations with bylaws, formal meetings, political lobbying. They help members migrate to cities, find jobs, and navigate modern bureaucracy. Caste has ADAPTED to modernity.</p>
+          <p><strong>Implication:</strong> Modernity does NOT require the disappearance of tradition. Tradition can modernise while remaining tradition. This explains why caste persists in modern India — it has ADAPTED.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏙️ Milton Singer: Compartmentalization (When a Great Tradition Modernizes, 1972)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Singer's Study of Madras Entrepreneurs:</strong> In his fieldwork with business people in Madras, Singer found that they COMPARTMENTALIZED tradition and modernity. At work, they were modern entrepreneurs (rationality, profit, competition). At home, they performed elaborate Hindu rituals, maintained caste endogamy, and adhered to traditional gender roles.</p>
+          <p><strong>Compartmentalization as Modern Strategy:</strong> This is not hypocrisy but a STRATEGY of managing two worlds simultaneously. Urban, educated Indians maintain this compartmentalization. They can be modern in professional contexts and traditional in personal contexts.</p>
+          <p><strong>Critique:</strong> Some scholars argue compartmentalization is psychologically unstable and represents a transitional state. Others argue it is a stable, modern Indian norm.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚠️ Critique of Modernisation Theory: Western Ethnocentrism</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Andre Gunder Frank's Dependency Theory (1960s):</strong> Modernisation theory assumes Western path is universal and desirable. Frank argued this is ETHNOCENTRIC. Western development occurred BECAUSE of colonialism and exploitation of the Third World. Third World countries cannot follow the same path because their development is BLOCKED by Western dominance.</p>
+          <p><strong>Implication for India:</strong> India cannot simply "follow" the Western path. Colonial extraction damaged India's economy. Independent India must develop through a DIFFERENT path — national self-sufficiency, Gandhian ideals, mixed economy, etc. Not all aspects of Western modernity (consumerism, individualism, inequality) are desirable.</p>
+          <p><strong>Yogendra Singh's Alternative:</strong> Rather than linear progression to Western modernity, India develops through "reflexive modernisation" — selecting which modern elements to adopt and adapting them to Indian contexts.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🇮🇳 India-Specific Modernisation Challenges</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Why India's modernisation is distinctive:</strong></p>
+          <ul>
+            <li><strong>Religion remains strong:</strong> Unlike Western secularisation, religion persists as a powerful social force in modern India. Temple building, pilgrimage, and Hindu nationalism are modern phenomena.</li>
+            <li><strong>Caste adapts rather than disappears:</strong> Caste survives modernisation through adaptation (associations, political mobilisation, endogamy in marriages). It does not fade as predicted by linear modernisation theory.</li>
+            <li><strong>Democracy without secularization:</strong> India has functional parliamentary democracy, but WITHOUT the religious decline seen in Western democracies. Hindu nationalism is rising in modern India, not declining.</li>
+            <li><strong>Persistent hierarchies:</strong> Despite egalitarian ideology in constitution and democracy, hierarchies (caste, gender, class) persist. Modernisation has not flattened social structures as Western theory predicted.</li>
+            <li><strong>Hybrid institutions:</strong> Indian institutions blend traditional and modern — laws based on individual rights but administered through caste-informed bureaucracy; universal education but religious content; democratic representation but kinship-based politics.</li>
+          </ul>
+          <p><strong>Conclusion:</strong> India's modernisation is PARTIAL, ADAPTIVE, and REFLEXIVE. It is not a clean transition from tradition to modernity. This is India-specific and explains both India's achievements (functional democracy despite caste) and continued challenges (caste discrimination, gender inequality).</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📋 Westernisation vs Modernisation: Quick Comparison</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <table class="compare">
+            <thead><tr><th>Aspect</th><th>Westernisation</th><th>Modernisation</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Initiator</strong></td><td>Western (colonial) power</td><td>Autonomous, internal or external forces</td></tr>
+              <tr><td><strong>Scope</strong></td><td>Specifically British/Western culture, institutions, values</td><td>Broader: secular, technological, institutional transformation</td></tr>
+              <tr><td><strong>Reference</strong></td><td>Western models as superior</td><td>May draw from multiple models</td></tr>
+              <tr><td><strong>Timeline in India</strong></td><td>1757-1947 (colonial), continues post-Independence</td><td>Initiated by colonial impact but autonomous post-Independence</td></tr>
+              <tr><td><strong>India Example</strong></td><td>Railways, English education, parliamentary system (British imports)</td><td>Industrial development, technological innovation, education matching Indian needs</td></tr>
+              <tr><td><strong>Relationship to Tradition</strong></td><td>Often presented as alternative to Indian tradition</td><td>Can coexist with and adapt tradition (reflexive modernisation)</td></tr>
+              <tr><td><strong>Can India reject it?</strong></td><td>Yes — Gandhi argued for indigenous path, rejecting Westernisation</td><td>No — some modernisation seems inevitable in connected world</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5: DOMINANT CASTE & POLITICAL MOBILISATION -->
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">Little & Great Traditions (Redfield) + Universalisation & Parochialization (Marriott)</div>
+        <div class="acc-body">
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-header">Great Tradition</div>
+              <ul class="v-compare-list">
+                <li><strong>Definition:</strong> The formal, literate tradition of a civilization — philosophical, scriptural, scholarly aspects</li>
+                <li><strong>Carriers:</strong> Societal elite — scholars, priests, educated members</li>
+                <li><strong>Characteristics:</strong> Elitist origin; recorded and institutionalised; standardised across regions</li>
+                <li><strong>Examples:</strong> The Vedas in Hindu tradition; works of Confucian scholars in China; Sanskrit literary tradition</li>
+                <li><strong>Spread mechanism:</strong> Texts, temples, gurukuls, pilgrimage centres</li>
+              </ul>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-header">Little Tradition</div>
+              <ul class="v-compare-list">
+                <li><strong>Definition:</strong> The localised, everyday culture of the majority — primarily the rural populace</li>
+                <li><strong>Carriers:</strong> Ordinary people — peasants, artisans, local communities</li>
+                <li><strong>Characteristics:</strong> Local and diverse; oral transmission; fluid and adaptive to local conditions</li>
+                <li><strong>Examples:</strong> Local folktales, regional festivals (Chhath, Teej), local deity worship, agrarian rituals</li>
+                <li><strong>Spread mechanism:</strong> Folk performances, oral narratives, local shrines</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="v-def">
+            <div class="v-def-term">Universalisation & Parochialization (McKim Marriott, Kishangarhi)</div>
+            <div class="v-def-body">In his seminal work <em>"Little Communities in an Indigenous Civilization"</em>, McKim Marriott studied the village of Kishangarhi to analyse the dynamic interplay between Great and Little Traditions. He identified two processes:<br><br>
+            <strong>Universalisation:</strong> Absorption of elements from Little Tradition into Great Tradition. Local deity Saurti (associated with prosperity in Kishangarhi) → transformed into universally revered goddess Lakshmi in Sanskrit texts.<br><br>
+            <strong>Parochialization:</strong> Adoption of elements from Great Tradition by local communities, moulded to fit local contexts. Pan-Indian festival of Navratri → localised as "Naurtha" (derived from "nava ratra") with local deity forms and regional rituals.</div>
+          </div>
+
+          <div class="v-flow">
+            <div class="v-step">Great Tradition (Sanskrit texts, pan-Indian)<span class="v-step-sub">Brahmin scholars, pilgrimage centres, temples spread universal Hindu culture</span></div>
+            <div class="v-step">Parochialization ↓<span class="v-step-sub">Pan-Indian elements localised (Durga → Naurtha; Sanskrit rites → vernacular versions)</span></div>
+            <div class="v-step">Little Tradition (regional, oral, local)<span class="v-step-sub">Village deities, folk songs, local festivals, vernacular customs</span></div>
+            <div class="v-step">Universalisation ↑<span class="v-step-sub">Local deities elevated to pan-Indian status (Vitthoba → Vishnu; Saraswati locally worshipped → national goddess)</span></div>
+          </div>
+
+          <div class="v-highlight">
+            <strong>UPSC Significance:</strong> Redfield-Marriott framework explains how India maintains both a unified "Hindu" civilisational identity AND extraordinary regional diversity — through constant mutual exchange between Great and Little Traditions. This bidirectional flow distinguishes Indian civilisation from cultures with more rigid high/low tradition separation.
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">Folk Society, Peasant Society & Folk-Urban Continuum (Robert Redfield)</div>
+        <div class="acc-body">
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-header">Folk Society Characteristics</div>
+              <ul class="v-compare-list">
+                <li><strong>Isolation:</strong> Own territories, generally immobile</li>
+                <li><strong>Size:</strong> Small; members maintain direct, personal relationships</li>
+                <li><strong>Group Sentiment:</strong> Distinct 'we' (insiders) vs 'they' (outsiders) identity</li>
+                <li><strong>Labour Division:</strong> Based on gender and age, NOT specialisation</li>
+                <li><strong>Economy:</strong> Subsistence-based, status-oriented rather than market-oriented</li>
+                <li><strong>Tradition:</strong> Customs and tradition dominate all aspects of life</li>
+                <li><strong>Magic:</strong> Prominent role in beliefs and practices</li>
+                <li><strong>Kinship:</strong> Deep-rooted family ties, patriarchal/matriarchal systems</li>
+                <li><strong>Uniformity:</strong> Similar attire, customs, and lifestyles across community</li>
+              </ul>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-header">Peasant Society Characteristics</div>
+              <ul class="v-compare-list">
+                <li><strong>Connection to Land:</strong> Regard land with reverence as one would a mother</li>
+                <li><strong>Economic Output:</strong> Produce surplus, retaining what's necessary, trading excess in urban centres</li>
+                <li><strong>Self-sufficiency:</strong> Distinct culture, structure, and value system</li>
+                <li><strong>Trade:</strong> Developed market systems and connections to urban traders</li>
+                <li><strong>Shared with Folk:</strong> 'We-they' sentiments, personal relations, role of magic</li>
+                <li><strong>Urban Influence:</strong> Due to urban connections, inherit some urban traits — intermediate position</li>
+                <li><strong>Status:</strong> Half-way between pure folk and urban society</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="v-def">
+            <div class="v-def-term">Folk-Urban Continuum (Redfield, 1941 — "The Folk Culture of Yucatan")</div>
+            <div class="v-def-body">Redfield explored the relations between city society, town society, peasant society, and folk/simple society. He posited folk and urban societies at <strong>opposite ends of a continuum</strong>.<br><br>
+            <strong>Folk end:</strong> Moral order through shared convictions and ideals; values the "good life" and inherent virtues. Small, isolated, homogeneous.<br><br>
+            <strong>Urban end:</strong> Bonds based on practicality, necessity, and sometimes coercion — not shared virtues. Complex division of labour, impersonal relationships.<br><br>
+            <strong>Critique (Oscar Lewis):</strong> Lewis restudied Tepoztlan (Redfield's folk community) and found tension, conflict, and exploitation — challenging Redfield's idyllic portrait of folk society. Lewis introduced the "Culture of Poverty" concept to explain how marginality persists even as societies urbanise.</div>
+          </div>
+
+          <div class="v-highlight">
+            <strong>India Application:</strong> Indian villages occupy different positions on the Folk-Urban Continuum. A Santhal village in Jharkhand (more isolated, traditional) vs. a village on the outskirts of Pune (commercially integrated, urban-influenced). UPSC exams often ask about where Indian tribes fall on the Tribe-Caste Continuum (Srinivas) — which parallels the Folk-Urban Continuum concept.
+          </div>
+        </div>
+      </div>
+
+    <section id="p5">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Dominant Caste & Political Mobilisation in Social Change</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🎭 Social Mobility Mechanisms: Integrated Framework</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Five Overlapping Mechanisms of Social Change in Modern India:</strong></p>
+          <table class="compare">
+            <thead><tr><th>Mechanism</th><th>Agent</th><th>Process</th><th>Example</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Sanskritisation</strong></td><td>Lower caste group</td><td>Adopt higher-caste rituals, practices, ideology</td><td>Nadars wearing sacred thread</td></tr>
+              <tr><td><strong>Westernisation</strong></td><td>Colonial/Western influence</td><td>Adopt Western technology, institutions, values</td><td>Railways, English education, democratic law</td></tr>
+              <tr><td><strong>Modernisation</strong></td><td>Secular transformation</td><td>Shift from ascription to achievement; tradition adapts</td><td>Caste associations as modern political groups</td></tr>
+              <tr><td><strong>Dominant Caste Mobilisation</strong></td><td>Numerically/politically dominant caste</td><td>Dominant caste uses political power and landholding to influence society</td><td>Jats in Punjab, Marathas in Maharashtra, Kammas in Andhra</td></tr>
+              <tr><td><strong>Reservation & Legislative Reform</strong></td><td>Government policy</td><td>Constitutional protection and positive discrimination for SCs/STs/OBCs</td><td>Constitutional abolition of untouchability; Mandal Commission</td></tr>
+            </tbody>
+          </table>
+          <p><strong>These mechanisms interact:</strong> Sanskritisation + Modernisation + Democratic politics = Caste mobilisation. Dominant castes use democratic politics to advance their interests. Backward castes use Sanskritisation to claim higher status OR use democratic mobilisation (like OBC movements) to demand reservations.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>💪 Dominant Caste Concept (Srinivas)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> A caste that possesses three qualities: (1) numerical strength, (2) control of land/economic resources, (3) political and administrative power. A dominant caste may be of any ritual status (Brahmin, Kshatriya, Shudra) but exercises practical dominance at village level.</p>
+          <p><strong>Key Examples:</strong></p>
+          <ul>
+            <li><strong>Karnataka:</strong> Lingayat caste is ritually "outside" varna system but is DOMINANT due to land control and political power</li>
+            <li><strong>North India (Jats):</strong> Ranked as Shudra ritually but are economically dominant through land ownership and numerically strong; wield significant political power</li>
+            <li><strong>Andhra Pradesh (Kammas, Reddis):</strong> Agricultural castes with dominant landholding; provide reference group for other castes (not Brahmins)</li>
+          </ul>
+          <p><strong>Dominant Caste as Reference Group for Sanskritisation:</strong> Lower castes tend to Sanskritise toward the LOCALLY DOMINANT caste, not toward the ritually highest (Brahmin). This is why Sanskritisation varies by region — depends on who is dominant locally.</p>
+          <p><strong>Green Revolution Impact:</strong> Post-1960s Green Revolution empowered dominant agricultural castes (Jats, Marathas, Kammas, Reddis) by giving them capital, modern technology, political voice. These "Voilets" (backward castes) became economically and politically dominant, reshaping rural India.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🗳️ Castification of Politics & Politicization of Caste (Rajni Kothari)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Rajni Kothari, "Caste in Indian Politics" (1970):</strong> Two simultaneous processes define modern Indian democracy:</p>
+          <p><strong>1. Castification of Politics:</strong> Political parties and government decisions are increasingly organized around caste lines. Elections are fought on caste-based reservations, caste-specific welfare, caste quotas. Political power flows to caste groups. Modern Indian politics USES caste as an organizing principle.</p>
+          <p><strong>2. Politicization of Caste:</strong> Traditional caste groups are mobilizing as POLITICAL INTEREST GROUPS. Caste associations form political wings, contest elections, demand reservations. Caste becomes a vehicle for political power and state resources rather than just a ritual category.</p>
+          <p><strong>Result:</strong> Caste has become more important in modern India (post-Independence) than it was in some pre-modern contexts. Democracy ACTIVATED caste because political parties could mobilize caste blocks for votes. Universal adult suffrage meant even backward castes had voting power — and they organized politically.</p>
+          <p><strong>Exam Pattern:</strong> Kothari's concept is frequently asked in 10-15 mark questions: "Discuss how caste and democracy interact in modern India" or "How has Mandal Commission reflected the politicization of caste?"</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌆 New Middle Class: Post-Caste Meritocracy?</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Globalization & Post-Caste Claims:</strong> With globalization, liberalization, and IT boom (since 1990s), a new URBAN, ENGLISH-EDUCATED, PROFESSIONAL class has emerged in India. This class claims to be POST-CASTE — selection based on merit (education, job performance), not caste.</p>
+          <p><strong>Silicon Valley India Phenomenon:</strong> In IT industry, MNCs, and urban workplaces, caste seems irrelevant. Job selection based on qualification and performance. This has led some to argue caste is DECLINING in modern, globalized India.</p>
+          <p><strong>André Béteille's Critique:</strong> Béteille argues this is an ILLUSION. Class and caste OVERLAP. Upper castes are overrepresented in English education, IT jobs, and professional class due to historical advantage. The "post-caste" meritocracy exists only for those already educated — and upper castes dominate higher education.</p>
+          <p><strong>Data Reality:</strong> While caste discrimination is less visible in urban, formal sectors, it PERSISTS: in marriage and kinship (endogamy still strong); in access to education (upper castes get better schooling); in social networks (caste networks provide job opportunities). The new middle class may be relatively merit-based, but its COMPOSITION is still caste-skewed.</p>
+          <p><strong>Exam Angle:</strong> When discussing social change in modern India, acknowledge the new middle class but critique the "post-caste" myth with evidence of persistence.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📱 Media, Technology & Social Change</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Pre-Independence (Print Media):</strong> Newspapers and print media enabled reform movements (Ram Mohan Roy, Jyotirao Phule) and nationalist movements. Media exposed Indians to egalitarian ideologies.</p>
+          <p><strong>Post-Independence (Radio, TV):</strong> Doordarshan (state TV, 1976+) brought news, education, and entertainment to villages, exposing rural populations to modern ideas, lifestyles, and values. This supported Lerner's empathy theory.</p>
+          <p><strong>Satellite TV Era (1990s+):</strong> Satellite channels brought diverse content, regional language programming, and exposure to global culture. This accelerated Westernisation and modernisation but also enabled traditional content (Hindu mythological serials, regional content). Media is HYBRID.</p>
+          <p><strong>Internet & Social Media (2000s+):</strong> Internet enables BOTH modernising forces (exposure to global ideas, feminism, individualism) AND traditionalist/communal forces (caste-based matrimony sites, communal mobilisation). Social media amplifies both progressive and regressive movements.</p>
+          <p><strong>Impact on Caste:</strong> Media has both reduced caste visibility (shown egalitarian models) and reinforced caste (through matrimony sites, regional identity). Media is a COMPLEX FORCE in social change.</p>
+        </div>
+      </div>
+
+      <div class="callout purple">
+        <strong>Rajni Kothari's Concepts: Castification & Politicization</strong><br>
+        Frequently asked in 10-mark questions on democracy and caste. Understand both processes operate simultaneously: politics increasingly uses caste (castification) AND caste groups increasingly act politically (politicization). This explains caste's INCREASED importance in modern India despite constitutional abolition.
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <h2 style="border-bottom:3px solid #d4a574;padding-bottom:0.5rem;margin:2rem 0;">Past Year Questions & Examiner Framework</h2>
+
+      <div class="pyq-section">
+        <div class="pyq-card">
+          <div class="pyq-head" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge">2022 · 20 Marks</span>
+            <span class="pyq-text">"What is Sanskritisation? Discuss its scope and limitations as a concept of social change."</span>
+            <span class="pyq-arrow">▼</span>
+          </div>
+          <div class="pyq-body">
+            <div class="examiner-pattern">
+              <strong>Examiner Pattern:</strong> Define Sanskritisation → fieldwork basis (Srinivas's empirical approach) → types of Sanskritisation → scope (enables mobility, explains caste change) → limitations (Béteille critique, feminist critique, doesn't change hierarchy, Ambedkar's Dalit perspective) → balanced conclusion
+            </div>
+            <div class="pyq-steps">
+              <strong>5 Steps to 18+ marks:</strong>
+              <ol>
+                <li><strong>Introduction (2 marks):</strong> "Srinivas (1952) defined Sanskritisation as 'the process by which a low Hindu caste or tribal or other group changes its customs, rituals, ideology, and way of life in the direction of a higher, and frequently twice-born caste.'" Give source.</li>
+                <li><strong>Fieldwork & Empirical Basis (3 marks):</strong> Srinivas's 15-year fieldwork in Rampura, Mysore, and Coorg. Example: Coorgs abandoning beef-eating, adopting Brahmin vegetarian norms. This is empirical foundation for theory.</li>
+                <li><strong>Types & Mechanism (4 marks):</strong> Reference group concept — varies by region. Brahminic vs Kshatriya vs Dominant Caste models. Two-way process (lower castes rise, reference group changes).</li>
+                <li><strong>Scope (4 marks):</strong> Enables upward mobility; explains caste mobility without system collapse; accounts for social change; enables persistence of caste through selective mobility.</li>
+                <li><strong>Limitations (5 marks):</strong> (a) Béteille — reinforces hierarchy ideology, doesn't change structure; (b) Feminist — imposes patriarchal norms on lower castes; (c) Dalit — Ambedkar rejected it as capitulation; (d) Yogendra Singh — counter to modernisation; (e) doesn't explain all social change (political, economic, legislative changes also occur)</li>
+              </ol>
+            </div>
+            <div class="pyq-keywords">
+              <strong>Keywords to use:</strong> Sanskritisation, Srinivas, Religion and Society among Coorgs (1952), Rampura, Coorg, reference group, Brahminic model, purity-pollution, Béteille, feminist critique, Ambedkar, Dalit movement, two-way process, ritual status, endogamy
+            </div>
+            <div class="score-tip">
+              <strong>Scoring Tip:</strong> Mention "Religion and Society among the Coorgs" (1952) by name and publication — shows deep knowledge. Include 2-3 critiques minimum to show balanced analysis. Conclude: "Sanskritisation explains SOME social mobility but perpetuates hierarchy and doesn't represent genuine social transformation toward equality."
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-card">
+          <div class="pyq-head" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge">2019 · 10 Marks</span>
+            <span class="pyq-text">"Distinguish between Sanskritisation and Westernisation with suitable examples."</span>
+            <span class="pyq-arrow">▼</span></div>
+          <div class="pyq-body">
+            <div class="examiner-pattern">
+              <strong>Examiner Pattern:</strong> Define both briefly → comparison table approach (initiator, scope, mechanism, example) → 3 clear differences → Indian examples for each → conclusion on relationship
+            </div>
+            <div class="pyq-steps">
+              <strong>Framework for 8-10 marks:</strong>
+              <ol>
+                <li><strong>Definitions (2 marks):</strong> Sanskritisation: adoption of high-caste practices (Srinivas). Westernisation: changes due to 150 years British rule (Srinivas).</li>
+                <li><strong>Comparison Table (4 marks):</strong><br>
+                  Initiator: Sanskritisation = internal (caste groups); Westernisation = external (British)<br>
+                  Scope: Sanskritisation = high-caste practices only; Westernisation = technology, institutions, ideology<br>
+                  Agent: Sanskritisation = lower castes; Westernisation = colonial power, Western influence<br>
+                  Timeline: Sanskritisation = continuous; Westernisation = 1757-1947, continues post-Indep</li>
+                <li><strong>Examples (2 marks):</strong> Sanskritisation: Nadars (sacred thread), Coorgs (vegetarianism). Westernisation: Railways, English education, parliamentary democracy, modern medicine.</li>
+                <li><strong>Key Distinction (2 marks):</strong> Sanskritisation reinforces caste hierarchy (Béteille). Westernisation introduces egalitarian ideology AND hierarchical institutions. Both coexist in modern India.</li>
+              </ol>
+            </div>
+            <div class="score-tip">
+              <strong>Answer Structure:</strong> Use a clear comparison table. Start with definitions. Then differentiate on 3-4 dimensions. Use 1 example for each. Conclude: "Both occur in modern India; Sanskritisation within caste framework, Westernisation from outside; impact different but often simultaneous."
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-card">
+          <div class="pyq-head" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge">2021 · 15 Marks</span>
+            <span class="pyq-text">"How does modernisation theory explain social change in India? Examine with reference to Yogendra Singh's concept of reflexive modernisation."</span>
+            <span class="pyq-arrow">▼</span></div>
+          <div class="pyq-body">
+            <div class="examiner-pattern">
+              <strong>Examiner Pattern:</strong> Outline modernisation theory (Parsons, Lerner) → Singh's critique (reflexive modernisation) → mechanisms (compartmentalization, adaptation) → Indian examples (caste adapts, religion persists) → assess strengths and weaknesses
+            </div>
+            <div class="pyq-steps">
+              <strong>Framework for 12-15 marks:</strong>
+              <ol>
+                <li><strong>Modernisation Theory Overview (3 marks):</strong> Parsons's pattern variables (ascription→achievement, particularism→universalism, diffuseness→specificity). Lerner's empathy theory (media exposure drives change).</li>
+                <li><strong>Singh's Critique (3 marks):</strong> Linear Western-model modernisation does NOT apply to India. India's modernisation is "reflexive" — tradition PERSISTS alongside modernity. Singh argues this is distinctive to India, not a deficiency.</li>
+                <li><strong>Reflexive Modernisation Mechanisms (4 marks):</strong> Compartmentalization (Singer's entrepreneurs), adaptation (caste associations modernize), synthesis (education + tradition), selective adoption (technology yes, individualism no).</li>
+                <li><strong>Evidence from India (3 marks):</strong> Caste persists in modern India through adaptation; religion strong despite secularization; family-based politics despite democracy; gender roles traditional despite women's education.</li>
+                <li><strong>Assessment (2 marks):</strong> Singh provides better India-specific model than universal modernisation theory. Explains BOTH change AND persistence. Limitation: doesn't fully explain which aspects modernize and which persist.</li>
+              </ol>
+            </div>
+            <div class="pyq-keywords">
+              <strong>Keywords:</strong> Modernisation, pattern variables, Yogendra Singh, Modernization of Indian Tradition (1973), reflexive modernisation, compartmentalization, Singer, adaptation, caste associations, tradition persistence, selective modernity
+            </div>
+            <div class="score-tip">
+              <strong>Key Point:</strong> Don't just describe Singh's theory — EXAMINE it critically. Acknowledge strengths (explains India-specific path) AND limitations (perhaps oversimplifies compartmentalization, doesn't predict which aspects change). This critical stance gets higher marks.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHOLAR SPOTLIGHT -->
+    <section id="scholars" style="margin:2rem 0;">
+      <h2 style="border-bottom:3px solid #d4a574;padding-bottom:0.5rem;">Key Scholars & Their Contributions</h2>
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background: linear-gradient(135deg, #8B4513, #D2691E); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.5rem;">MS</div>
+        <div class="scholar-info">
+          <h3>M.N. Srinivas (1916-1999)</h3>
+          <p><strong>Region:</strong> Karnataka; <strong>Fieldwork:</strong> Rampura village (1948-1952), Coorg region</p>
+          <p><strong>Key Work:</strong> <em>Religion and Society among the Coorgs of South India</em> (1952); <em>Caste in Modern India</em> (1962)</p>
+          <p><strong>Contributions:</strong> Coined and defined Sanskritisation, Westernisation, Dominant Caste concepts. Pioneered empirical fieldwork approach to caste ("field view" vs "book view"). Showed caste is not rigidly hierarchical but subject to mobility through Sanskritisation. FOUNDATIONAL theorist for understanding social change in India.</p>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background: linear-gradient(135deg, #1a5490, #3498db); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.5rem;">YS</div>
+        <div class="scholar-info">
+          <h3>Yogendra Singh (1932-2008)</h3>
+          <p><strong>Field:</strong> Modernisation theory in India; <strong>Key Region:</strong> Pan-India perspective</p>
+          <p><strong>Key Work:</strong> <em>Modernization of Indian Tradition</em> (1973)</p>
+          <p><strong>Contributions:</strong> Developed "reflexive modernisation" concept — argues India's modernisation is distinctive, not linear Western path. Showed tradition and modernity COEXIST in India. Provided theoretical framework for understanding compartmentalization and selective adoption. MAJOR UPSC examiner favorite for modernisation questions.</p>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background: linear-gradient(135deg, #7B3C3C, #A0522D); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.5rem;">AB</div>
+        <div class="scholar-info">
+          <h3>André Béteille (1934-)</h3>
+          <p><strong>Fieldwork:</strong> Sripuram village, Tamil Nadu (1960s); <strong>Specialization:</strong> Caste and inequality</p>
+          <p><strong>Key Work:</strong> <em>Caste, Class and Power: Changing Patterns of Stratification in a Tanjore Village</em> (1965)</p>
+          <p><strong>Contributions:</strong> Critical perspective on Sanskritisation — argues it reinforces hierarchy ideology rather than challenging system. Distinguishes between individual mobility and structural change. Critiques "post-caste" myths. Key figure for CRITICAL analysis of caste theories.</p>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background: linear-gradient(135deg, #2E5090, #4169E1); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.5rem;">DL</div>
+        <div class="scholar-info">
+          <h3>Daniel Lerner (1917-1980)</h3>
+          <p><strong>Affiliation:</strong> MIT; <strong>Region:</strong> Middle East studies, applied to modernisation theory</p>
+          <p><strong>Key Work:</strong> <em>The Passing of Traditional Society</em> (1958)</p>
+          <p><strong>Contributions:</strong> Developed "empathy theory" of modernisation — media exposure creates psychic empathy driving change. "Mobile personality" as marker of modernisation. Important for understanding media's role in social change but criticized as Western-centric.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRACTICE QUIZ -->
+    <section id="quiz" style="margin:2rem 0;">
+      <h2 style="border-bottom:3px solid #d4a574;padding-bottom:0.5rem;">Practice Quiz: Test Your Knowledge</h2>
+      <div id="quiz-container" style="background:#f9f5f0;padding:1.5rem;border-radius:0.5rem;">
+        <div id="quiz-display"></div>
+        <div id="quiz-nav" style="margin-top:1rem;display:flex;gap:1rem;justify-content:center;">
+          <button style="padding:0.5rem 1rem;background:#8B4513;color:white;border:none;border-radius:0.25rem;cursor:pointer;" onclick="showQ()">Start Quiz</button>
+        </div>
+      </div>
+    </section>
+
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-5-2-linguistic-religious-minorities.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Linguistic & Religious Minorities</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-6-1-tribal-situation-india.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Tribal Situation in India</span>
+      </a>
+    </div>
+  
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">Panchayati Raj & Social Change — 73rd Amendment & Transformative Impact</div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">73rd Amendment (1992) — Panchayati Raj</div>
+            <div class="v-def-body">Introduced via the 73rd Constitutional Amendment, the Panchayati Raj Institutions (PRIs) have not only revolutionised governance in India but have also spearheaded social transformation, especially for marginalised sections. The amendment mandated: three-tier structure (Village, Block, District); minimum 1/3 reservation for women; reservation for SC/ST/OBC; direct elections; 5-year terms; Gram Sabha as foundational democratic unit.</div>
+          </div>
+
+          <div class="v-cards v-cards-3">
+            <div class="v-card c1">
+              <div class="v-card-title">Gender Transformation</div>
+              <div class="v-card-body">Malini Nambiar's study in Kerala highlighted positive outcomes of increased female representation: improved maternal health, higher literacy rates among girls, reduction in child marriages (71% of women representatives intervened against child marriages in AC Nielson ORG Marg Survey), combating alcoholism (40% households benefited), emphasis on girls' school enrollment.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">SC/ST/OBC Empowerment</div>
+              <div class="v-card-body">Dr. Abhay Bang's work in Gadchiroli district, Maharashtra, showcased empowerment of tribal communities — assertion of their rights and resources through PRIs. Reserved seats created a new class of politically empowered lower-caste and tribal leaders, transforming traditional power hierarchies in villages.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Gram Panchayat as Development Catalyst</div>
+              <div class="v-card-body">Gram Panchayats now deliver essential services (MGNREGS, PDS, PMAY), channel developmental resources, promote participatory democracy through Gram Sabha. 80% pradhans in AC Nielson survey pushed for higher school enrolments, especially for girls — showing social change potential of decentralised governance.</div>
+            </div>
+          </div>
+
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-header">PRIs as Instruments of Social Change</div>
+              <ul class="v-compare-list">
+                <li>Decentralization of power — dismantles traditional dominant caste monopoly on governance</li>
+                <li>Mandatory representation creates new political class from marginalised communities</li>
+                <li>Gram Sabha provides platform for collective decision-making, previously denied to lower castes</li>
+                <li>Women's leadership in PRIs challenges patriarchal power structures in villages</li>
+                <li>PESA (1996) extended Panchayati Raj to tribal areas — respecting tribal governance traditions</li>
+              </ul>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-header">Limitations & Critiques</div>
+              <ul class="v-compare-list">
+                <li><em>Proxy elections:</em> Dominant caste members rule through reserved-category proxies (wives, relatives of powerful men)</li>
+                <li>Capture by dominant castes continues despite reservations</li>
+                <li>Lack of adequate financial devolution — "panchayats without purse"</li>
+                <li>Gram Sabha remains weak in practice — low attendance, elite domination</li>
+                <li>Administrative capacity gap — elected members lack skills for effective governance</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">Ethnic Media, Digital Social Change & Digitisation of Rural Economy (UPSC 2024)</div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Ethnic Media</div>
+            <div class="v-def-body">In India's diverse landscape, ethnic media channels cater to its myriad linguistic, cultural, and regional communities. They serve minorities, tribal groups, and regional cultures that mainstream media ignores or misrepresents. Significance: (1) Representation — platform for regional voices; (2) Cultural Preservation — safeguard regional traditions, languages, and narratives; (3) Empowerment — local-level political and social advocacy.</div>
+          </div>
+
+          <div class="v-cards v-cards-2">
+            <div class="v-card c2">
+              <div class="v-card-title">Case Study: Eenadu (Telugu Media)</div>
+              <div class="v-card-body">A Telugu-language daily newspaper, Eenadu stands out in Andhra Pradesh and Telangana. Not just a news source — it has promoted Telugu language and culture, highlighted region-specific issues (farmer crises, governance challenges), ensuring concerns of Telugu-speaking population reach national discourse. Example of how regional language media becomes a cultural institution.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Case Study: Asur Radio (Jharkhand)</div>
+              <div class="v-card-body">Established in Jharkhand, Asur Radio amplifies the voices of the vulnerable Asur tribe (a PVTG). Focusing on preserving the tribe's linguistic and cultural heritage, the radio broadcasts traditional folk stories and songs in the native Asur dialect. Despite challenges of remote accessibility, it sustains tribal identity, leverages technology for community engagement, and fosters cultural pride. <strong>Anthropological insight:</strong> Study by Abhirup Bhadra et al (2022) among Sabar tribe found limited mass media exposure contributed to preservation of traditional knowledge — complex media-tribal relationship.</div>
+            </div>
+          </div>
+
+          <div class="v-cards v-cards-2">
+            <div class="v-card c1">
+              <div class="v-card-title">Digitisation of Rural Economy (UPSC 2024)</div>
+              <div class="v-card-body">
+                <strong>Digital Agriculture:</strong> Reetika Khera (2017) — digital platforms and mobile applications used by farmers for market prices, weather forecasts, direct benefit transfers. Promotes transparency in farming practices.<br><br>
+                <strong>Case Study — Dharnai, Bihar:</strong> Since 2014, Dharnai village has been generating and distributing power locally through a solar mini-grid (100 kW) — joint initiative of Greenpeace India, BASIX, and Bihar government. Powers 2,400+ residents.<br><br>
+                <strong>Thamna, Gujarat:</strong> Raman Parmar — first Indian farmer to sell power harvested from his own farm (June 2015), selling 1,500 units to the grid for Rs. 7,500.
+              </div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">Scholarly Insights on Media & Social Change</div>
+              <div class="v-card-body">
+                <strong>Arjun Appadurai:</strong> Global cultural flows through digital media → formation of hybrid identities blending traditional and global influences<br><br>
+                <strong>Arvind Rajagopal:</strong> TV serials (especially <em>Ramayan</em>) shaped religious and nationalistic identities — media as cultural unifier<br><br>
+                <strong>Shilpa Phadke:</strong> Media's potential to empower marginalised groups — farmers' protests used digital platforms to amplify demands<br><br>
+                <strong>Daniel Miller:</strong> Digital media as space where new social identities and communities are formed (not just communication tool)
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+
+var QUIZ=[
+  {q:"Srinivas introduced the concept of Sanskritisation in which book?",o:["Religion and Society among the Coorgs","Caste in Modern India","The Social System of the Coorgs","Dominant Caste in South India"],a:0},
+  {q:"Westernisation refers to changes due to how many years of British rule?",o:["100 years","150 years","200 years","50 years"],a:1},
+  {q:"Which scholar wrote 'Modernization of Indian Tradition'?",o:["M.N. Srinivas","André Béteille","Yogendra Singh","Daniel Lerner"],a:2},
+  {q:"Feminist critique of Sanskritisation argues it:",o:["empowers lower castes","imposes patriarchal norms on lower castes","strengthens women's agency","enables widow remarriage"],a:1},
+  {q:"Rajni Kothari coined which two complementary processes?",o:["Sanskritisation and Desanskritisation","Castification of politics and Politicization of caste","Tradition and Modernity","Westernisation and Modernisation"],a:1}
+];
+var qi=0;
+function showQ(){
+  if(qi>=QUIZ.length){qi=0;}
+  let q=QUIZ[qi];
+  let html=`<div style="margin:1rem 0;"><p style="font-weight:bold;color:#333;">Question ${qi+1}/${QUIZ.length}</p><p style="font-size:1.1rem;margin:1rem 0;">${q.q}</p>`;
+  q.o.forEach((opt,idx)=>{html+=`<button style="display:block;width:100%;text-align:left;padding:0.75rem;margin:0.5rem 0;background:white;border:2px solid #ccc;border-radius:0.25rem;cursor:pointer;transition:all 0.2s;" onmouseover="this.style.borderColor='#8B4513'" onmouseout="this.style.borderColor='#ccc'" onclick="checkAns(${idx})">${opt}</button>`;});
+  html+=`</div>`;
+  document.getElementById('quiz-display').innerHTML=html;
+}
+function checkAns(idx){
+  let isCorrect=idx===QUIZ[qi].a;
+  let feedback=`<div style="padding:1rem;border-radius:0.25rem;margin:1rem 0;background:${isCorrect?'#d4edda':'#f8d7da'};color:${isCorrect?'#155724':'#721c24'};"><strong>${isCorrect?'✓ Correct!':'✗ Incorrect'}</strong><p style="margin:0.5rem 0;font-size:0.9rem;">${isCorrect?'Well done! ':'The correct answer is: '+QUIZ[QUIZ[qi].a].o[QUIZ[qi].a]}</p></div>`;
+  document.getElementById('quiz-display').innerHTML+=feedback;
+  setTimeout(()=>{qi++;if(qi<QUIZ.length){showQ();}else{document.getElementById('quiz-display').innerHTML+='<p style="text-align:center;font-weight:bold;color:#8B4513;">Quiz Complete! Review the content above to strengthen weak areas.</p>';}},2000);
+}
+</script>
+</body>
+</html>

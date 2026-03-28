@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nature of Culture & Civilization · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Nature of Culture & Civilization</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Concept & Definitions of Culture</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Components of Culture</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Culture vs Civilization</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Cultural Dynamics: Change & Diffusion</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Culture Theories Summary</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Tylor's Culture Definition</span><div class="freq-bar"><div class="freq-fill" style="width:90%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Culture vs Civilization</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Acculturation</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 2.1</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Nature of Culture & Civilization</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 2.1</span>
+      <h1 class="chapter-title">Nature of Culture & Civilization<br><em>Tylor's Culture · Components · Culture vs Civilization · Diffusion & Change</em></h1>
+      <p class="chapter-intro">Culture is the foundational concept in anthropology. From Tylor's 1871 definition as "that complex whole which includes knowledge, belief, art, morals, law, custom..." to contemporary theories of cultural evolution, diffusion, and change, the study of culture encompasses how humans learn, share, adapt, and transmit systems of meaning. This unit covers Tylor's original definition and its development through Kroeber & Kluckhohn's 164-definition survey, the distinction between material and non-material culture, the contested relationship between culture and civilization, and the mechanisms of cultural change (diffusion, acculturation, innovation). Tylor's Culture Definition, Culture vs Civilization, and Acculturation appear in approximately 90%, 75%, and 80% of UPSC Mains questions respectively.</p>
+      <div class="tag-row">
+        <span class="chip">Tylor Definition</span>
+        <span class="chip">Kroeber & Kluckhohn</span>
+        <span class="chip">Material Culture</span>
+        <span class="chip">Non-Material Culture</span>
+        <span class="chip c-gold">⭐ Tylor — Very High PYQ</span>
+        <span class="chip c-coral">20 marks asked (2022)</span>
+        <span class="chip">Diffusion</span>
+        <span class="chip">Acculturation</span>
+        <span class="chip">Cultural Change</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Start with Pillar 1 for conceptual foundations — Tylor's definition is non-negotiable for any culture question. Pillar 2 (Components) provides the anatomical framework. Pillar 3 (Culture vs Civilization) addresses a key distinction that appears in 15-mark questions. Pillars 4–5 cover change mechanisms (diffusion, acculturation) and theoretical approaches. The scholar rows give you citation-ready names and key contributions. PYQ panels have complete model answer frameworks drawn from examiner expectations.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><h2>Concept & Definitions of Culture</h2></div>
+
+      <div class="acc-item" id="p1a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Tylor's Definition & Scientific Foundation</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>E.B. Tylor's Definition (1871):</strong> "Culture or Civilization, taken in its wide ethnographic sense, is that complex whole which includes knowledge, belief, art, morals, law, custom, and any other capabilities and habits acquired by man as a member of society." This appeared in the opening lines of <em>Primitive Culture</em> (1871).</p>
+          <p><strong>Why this definition is revolutionary:</strong></p>
+          <ul>
+            <li><strong>First scientific definition:</strong> Treats culture as an object of rational investigation, not mere exotic curiosity or moral judgment.</li>
+            <li><strong>Holistic:</strong> Culture is a "complex whole" — not isolated traits but an integrated system of knowledge, beliefs, practices, and objects.</li>
+            <li><strong>Acquired, not innate:</strong> "Acquired by man as a member of society" — distinguishes cultural inheritance (learned) from biological inheritance (genetic).</li>
+            <li><strong>Universal applicability:</strong> Uses "ethnographic sense" — culture is a property of ALL human societies, not just "civilized" ones. The primitive/advanced distinction becomes methodological, not moral.</li>
+            <li><strong>Inclusive scope:</strong> Encompasses knowledge, belief, art, morals, law, custom — the breadth signals that anthropology can study ANYTHING human societies do.</li>
+          </ul>
+          <p><strong>Impact:</strong> Tylor's definition became the foundation of professional anthropology. It established culture as the core concept and created a discipline to study it scientifically. Despite over 150 years of refinement, modern anthropology rarely strays far from Tylor's core insight: culture is learned, shared, symbolic, and constitutive of human behavior.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Tylor's definition is so important that a 20-mark question asking 'Define culture' almost always expects Tylor as the opening. Quote directly or very close to the exact wording. Then discuss developments (Kroeber & Kluckhohn survey, characteristics like learned/shared/symbolic). This opening move immediately signals exam literacy."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Kroeber & Kluckhohn Survey (1952) & Culture Definitions</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Context:</strong> By mid-20th century, anthropologists had proposed hundreds of definitions of culture. A.L. Kroeber and Clyde Kluckhohn, in <em>Culture: A Critical Review of Concepts and Definitions</em> (1952), systematically surveyed 164 published definitions and grouped them into categories.</p>
+          <p><strong>Typology of Definitions:</strong></p>
+          <ul>
+            <li><strong>Descriptive Definitions:</strong> List what culture includes — knowledge, beliefs, arts, customs, law. Tylor's definition is prototypically descriptive. Example: Murdock's definition adds "folklore, conventions, and language."</li>
+            <li><strong>Historical Definitions:</strong> Emphasize culture as accumulated, transmitted heritage. Culture is "the social heritage" transmitted across generations. Ogburn and Nimkoff's approach.</li>
+            <li><strong>Normative Definitions:</strong> Emphasize values, ideals, standards of behavior. Culture is "a set of norms and values." Reflects functionalist concern with how culture maintains social order.</li>
+            <li><strong>Psychological Definitions:</strong> Culture as learned behavioral patterns, habits, adjustments to environment. Focus on individual psychology — culture shapes perception and response.</li>
+            <li><strong>Structural Definitions:</strong> Culture as patterned, systematic relationships — structural anthropologists (Lévi-Strauss, Radcliffe-Brown) emphasize underlying organizational principles, not surface traits.</li>
+            <li><strong>Genetic/Evolutionary Definitions:</strong> Culture as adaptation to environment; culture as the human species' survival mechanism. Focus on origin and function rather than content.</li>
+          </ul>
+          <p><strong>Consensus Elements (Kroeber & Kluckhohn):</strong> Despite diversity, all definitions agreed culture is: (1) learned (not innate), (2) social (shared), (3) transmitted (hereditary in non-biological sense), (4) adaptive (helps group survive), (5) integrated (parts relate coherently).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked 'How has the definition of culture evolved since Tylor?' — mention Kroeber & Kluckhohn's survey as the mid-century consolidation effort. Mention 2–3 types of definitions (descriptive, normative, psychological, structural) and cite a name if possible (e.g., 'Murdock expanded Tylor descriptively'). This shows familiarity with the secondary literature."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Key Characteristics of Culture</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Learned vs. Innate:</strong> Culture is learned through socialization, observation, instruction. Not genetic. A human raised in isolation from culture (the "wild child" scenario) would lack language, customs, moral knowledge. Learning implies malleability — cultures can change as practices are learned differently or new practices adopted.</p>
+          <p><strong>Shared & Social:</strong> Culture is not individual psychology but shared patterns within a social group. Members of the same culture recognize shared meanings, values, behaviors. This sharing creates group identity and enables coordination. Violation of shared norms creates social consequences.</p>
+          <p><strong>Symbolic:</strong> Culture operates through symbols — arbitrary signs with conventionally agreed meanings. Language is the primary symbol system, but all culture is fundamentally symbolic. A red octagon means "stop" in traffic-driven cultures; a crucifix represents the cross-centered redemption narrative in Christianity. Symbols enable abstraction — we think about concepts, not just immediate perceptions.</p>
+          <p><strong>Integrated:</strong> Culture is not a random collection of traits but an integrated system where parts relate to a coherent whole. The values emphasized by a culture tend to be reflected in its kinship system, economic practices, religious beliefs. The integration is usually not perfect (contradictions exist), but the coherence is characteristic.</p>
+          <p><strong>Adaptive:</strong> Culture helps groups survive in their environment. Technology, food-getting strategies, shelter, social organization all represent adaptations to ecological and social challenges. This does NOT mean cultures are perfectly adapted or that adaptation is the only function of cultural practices. But adaptive value is a key reason practices persist.</p>
+          <p><strong>Cumulative:</strong> Culture builds on the past. Each generation inherits cultural knowledge, skills, objects, and institutions from predecessors, then modifies, preserves, or abandons them. This cumulative quality gives culture its historical dimension and allows the extraordinary complexity of modern societies.</p>
+          <p><strong>Ideational vs. Material Aspects:</strong> Culture includes both ideas/values/beliefs (ideational) and physical objects/artifacts (material). The distinction is analytic — they are deeply intertwined. Material objects embody ideas (a religious icon); ideational systems justify material practices (religious beliefs support fasting practices).</p>
+          <p><strong>Universal vs. Relative:</strong> All human societies have culture (universal aspect), but the specific content varies tremendously across societies (relative aspect). This is the "relativism" problem — if all cultures are equally valid expressions of human adaptation, on what grounds can we critique practices like infanticide or honor killing?</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For a question on 'characteristics of culture,' structure your answer using these dimensions: learned/shared/symbolic/integrated/adaptive/cumulative. Give a brief example for 2–3 of them (e.g., 'Language as symbolic system shows how abstract meaning is shared'). This demonstrates systematic understanding rather than recitation."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a4">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Culture as Superorganic & Critique</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Superorganic Concept (A.L. Kroeber):</strong> Kroeber argued that culture has a reality sui generis — it exists at a level above and beyond individual human beings. Culture is "superorganic" — above the organic/biological level. Cultural phenomena follow their own laws of evolution and diffusion; they are not reducible to individual psychology or biology.</p>
+          <p><strong>Spencer's Organism Analogy:</strong> Spencer used the organism as an analogy for society: just as organisms have cells that are replicable and interchangeable, societies have members who are replaceable. The social organism persists even as individual members are born and die. Culture is the "substance" that persists; individuals are the temporary carriers.</p>
+          <p><strong>Implications:</strong> If culture is superorganic, then anthropology is a science of culture independent of psychology. Cultural traits diffuse, evolve, combine according to their own logic. This justified treating culture as the proper domain of anthropology.</p>
+          <p><strong>Critique — Reification & Human Agency:</strong> Critics argue the superorganic concept "reifies" culture — treats an abstraction as if it were a real, independent thing. In reality, culture is created and recreated through the actions of human beings. Individuals are not mere carriers of culture; they actively interpret, resist, modify, and create culture through their practices and meanings. The superorganic perspective risks treating culture as deterministic force acting on passive individuals, ignoring human agency, creativity, and resistance.</p>
+          <p><strong>Practice Theory Response:</strong> Bourdieu, Giddens, and others developed "practice theory" which treats culture and agency as dialectically related — culture shapes action, but action creates culture. This avoids both the reification of the superorganic view and the individualism of purely psychological approaches.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "The superorganic concept is less frequently asked than other topics, but if you're answering a question on 'relationship between individual and culture,' it's worth mentioning. State Kroeber's position → give the critique about reification and agency → conclude with practice theory as synthesis. Shows theoretical sophistication."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a5">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Emic vs Etic Approaches to Culture</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Terms Coined by Kenneth Pike (1954):</strong> Pike, a linguist, drew an analogy between phonemics/phonetics and cultural analysis. <strong>Emic</strong> (from phonemic) = the insider's perspective, how people understand their own culture. <strong>Etic</strong> (from phonetic) = the outsider's, observer's, analytical perspective.</p>
+          <p><strong>Emic Approach:</strong></p>
+          <ul>
+            <li>Seeks to understand culture "from within" — how people categorize, value, and make sense of their world.</li>
+            <li>Uses indigenous categories and concepts — e.g., studying Indian caste system using Hindu philosophical categories (Varna, Jati, Dharma) rather than imposed external categories.</li>
+            <li>Associated with interpretive anthropology (Geertz) — culture as meaningful systems that people create and navigate.</li>
+            <li>Strength: Captures subjective experience and local rationality. Weakness: May be parochial, accepting subjects' justifications uncritically.</li>
+          </ul>
+          <p><strong>Etic Approach:</strong></p>
+          <ul>
+            <li>Seeks objective, comparative analysis — identifying universal patterns and causal explanations.</li>
+            <li>Uses analytical categories developed by the observer — e.g., Marvin Harris's cultural materialism analyzes culture using concepts like "mode of production," "energy flow," "adaptation," which may not exist in the subjects' consciousness.</li>
+            <li>Associated with scientific anthropology — seeks generalizations and universal laws.</li>
+            <li>Strength: Enables cross-cultural comparison and causal explanation. Weakness: May distort local meanings in pursuit of external explanatory schemes.</li>
+          </ul>
+          <p><strong>Marvin Harris's Cultural Materialism (Etic Approach):</strong> Harris argued that the external, material conditions of life (environment, technology, economy) primarily determine culture. The "sacred cow" in India, understood emically as religiously forbidden to eat, is understood etically by Harris as an ecologically rational adaptation — cattle provide labor, milk, dung for fuel; killing them would reduce these resources. The religious prohibition reinforces the ecological logic.</p>
+          <p><strong>Integration:</strong> Most contemporary anthropology uses both approaches together. Ethnographic fieldwork requires emic understanding (rapport, participant observation). But rigorous analysis benefits from etic perspective (comparison, theory, identifying patterns that locals may not consciously recognize). The tension between emic and etic remains productive.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked about emic/etic, define both clearly, give concrete examples (e.g., 'Sacred cow: emic = religious law; etic = ecological adaptation'), mention Harris, and conclude that modern anthropology integrates both. This shows you understand methodological sophistication."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#1e40af">EB</div>
+        <div>
+          <div class="scholar-name">Edward B. Tylor (1832–1917)</div>
+          <div class="scholar-tag">British Anthropologist — Founder of Scientific Anthropology</div>
+          <div class="scholar-text">Tylor's 1871 definition of culture as "that complex whole which includes knowledge, belief, art, morals, law, custom..." became the foundational definition in anthropology. He established culture as the proper object of scientific study, inaugurating the discipline. His evolutionary approach (from "savagery" to "civilization") is critiqued as unilineal, but his basic insight that culture could be studied scientifically remains valid.</div>
+          <div class="scholar-use">📝 Use for: culture definition, scientific anthropology, ethnographic inquiry, cultural evolution (with caveats).</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#7c3aed">AK</div>
+        <div>
+          <div class="scholar-name">A.L. Kroeber (1876–1960)</div>
+          <div class="scholar-tag">American Anthropologist — Superorganic Concept, Culture Patterns</div>
+          <div class="scholar-text">Kroeber developed the "superorganic" concept arguing culture is a phenomenon sui generis, irreducible to individual psychology or biology. His 1952 survey with Clyde Kluckhohn catalogued 164 definitions of culture, grouped by type (descriptive, historical, normative, psychological, structural, genetic). Moved anthropology toward culture as an independent domain of inquiry.</div>
+          <div class="scholar-use">📝 Use for: culture definitions, superorganic concept (and its critique), relationship between individual and culture, culture change mechanisms.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#dc2626">FB</div>
+        <div>
+          <div class="scholar-name">Franz Boas (1858–1942)</div>
+          <div class="scholar-tag">German-American Anthropologist — Historical Particularism, Relativism</div>
+          <div class="scholar-text">Boas critiqued Tylor's unilineal evolutionary framework, arguing each culture is a unique product of its particular history (historical particularism). Emphasized cultural relativism — understanding each culture on its own terms rather than judging by external standards. Advocated the four-field approach (physical, cultural, linguistic, archaeological anthropology). Trained multiple generations of American anthropologists.</div>
+          <div class="scholar-use">📝 Use for: critique of cultural evolution, historical particularism, cultural relativism, methodology (fieldwork, participant observation).</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p1c">PILLAR 2</span><h2>Components of Culture</h2></div>
+
+      <div class="acc-item" id="p2a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Material Culture: Objects, Tools, Artifacts</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Material culture refers to all the physical objects made, used, or valued by a society — tools, weapons, buildings, clothing, food, art, decorative objects, vehicles, technology. Material culture is observable, durable (can be preserved), and directly connected to human needs and activities.</p>
+          <p><strong>Archaeological Perspective:</strong> Archaeologists distinguish between: <strong>artifact</strong> (object made or modified by human action), <strong>ecofact</strong> (natural object used or valued by humans, e.g., gathered seeds, hunted bones), <strong>feature</strong> (evidence of human activity that cannot be moved, e.g., hearth, posthole, wall).</p>
+          <p><strong>Examples Across Cultures:</strong></p>
+          <ul>
+            <li>Weapons: spear, bow-and-arrow, gun — reflect hunting strategies and warfare technology, but also concepts of masculinity, power, prestige.</li>
+            <li>Shelter: igloo, teepee, mud house, skyscraper — adapt to environment but also express social values (communal vs. private, decoration, status).</li>
+            <li>Food: diet reflects available resources, but also religion (Hindu vegetarianism, Jewish kosher, Muslim halal), aesthetics, identity.</li>
+            <li>Dress: protective function, but also signals gender, age, status, group identity, religious affiliation.</li>
+            <li>Art: cave paintings, sculpture, music instruments — express meaning, tell stories, facilitate ritual, signal creativity.</li>
+          </ul>
+          <p><strong>Material Culture Reflects & Shapes Non-Material Culture:</strong> The relationship is dialectical. Material objects embody and communicate non-material meanings. A temple's architecture embodies theological concepts. A weapon's design reflects military strategy and power relations. Conversely, non-material values shape material production — religious values drive artistic effort; gender ideologies shape clothing design.</p>
+          <p><strong>Material Culture Change as Indicator of Social Change:</strong> Archaeologists use material culture change to track social transformations (e.g., shift from hunting to agriculture shown in toolkit changes, settlement patterns, bone/plant remains).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked about material culture, define it, give examples from 2–3 domains (weapons, shelter, dress, art), and most importantly, explain how material culture reflects and reinforces non-material culture. This shows understanding of culture as integrated system."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Non-Material Culture: Values, Norms, Beliefs, Knowledge</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Non-material culture consists of intangible elements — values, norms, beliefs, ideologies, knowledge systems, language, rituals, myths. These are not directly observable as objects but inferred from behavior, speech, and practice.</p>
+          <p><strong>Values:</strong> Broadly shared ideas about what is desirable, good, right. "Courage is a value" means most members of the society believe courage is desirable and worthy of pursuit. Values provide motivations and standards. Examples: individualism (U.S.), collectivity (many Asian societies), honor (Mediterranean), karma-dharma (Hindu/Buddhist). Values differ across societies and change over time.</p>
+          <p><strong>Norms:</strong> Rules of conduct — standardized, expected behaviors. Violation invokes social sanction. Types:</p>
+          <ul>
+            <li><strong>Folkways:</strong> Customary behaviors with mild social sanction for violation (e.g., how to greet; eating utensils; dress norms). Violation is impolite but not immoral.</li>
+            <li><strong>Mores:</strong> Norms invested with moral significance — violation is seen as deeply wrong. Examples: incest prohibition, truth-telling, faithfulness. More stringent punishment for violation.</li>
+            <li><strong>Taboos:</strong> Strong prohibitions with ritual/supernatural justification. Violation brings ritual danger or spiritual pollution. Examples: food taboos (pork in Islam/Judaism; beef in Hinduism), menstrual taboos, touch taboos (caste system).</li>
+            <li><strong>Laws:</strong> Formal, written (usually), enforced by state authority. Violation brings legal punishment. Modern societies increasingly codify norms as laws.</li>
+          </ul>
+          <p><strong>Beliefs & Worldview:</strong> Shared understandings about how the world works, ultimate meaning, supernatural entities. Religious beliefs (monotheism, polytheism, ancestor veneration), cosmological beliefs (flat earth, spherical earth), causal beliefs (germ theory vs. humoral theory of disease).</p>
+          <p><strong>Knowledge Systems:</strong> How a society understands and explains the world. Scientific knowledge (empirical, systematic, falsifiable), traditional ecological knowledge (accumulated wisdom about local environment), folk medicine, classification systems (how people categorize plants, animals, kinship).</p>
+          <p><strong>Ideology:</strong> Systems of belief that justify and legitimize power relations. Example: caste ideology justifies hierarchy through karma doctrine; nationalism justifies state power through collective identity.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Distinguishing values, norms, and beliefs is important. Values are desires (what is good); norms are rules (what you must do); beliefs are understandings (what is true). In a question on non-material culture, organize your answer around these distinctions with examples from 1–2 societies."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Symbols & Language as Culture Foundation</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Culture is Fundamentally Symbolic:</strong> A symbol is a sign where the relationship between the signifier (the form) and the signified (the meaning) is arbitrary and conventional. A red light is a symbol for "stop" in traffic cultures — the color red has no inherent connection to stopping, but through convention, it signals this meaning. Meaning must be shared for the symbol to work.</p>
+          <p><strong>Language as Primary Symbolic System:</strong> Language is the most complex and fundamental symbol system. Words are arbitrary sounds (or written marks) that signify concepts, objects, actions through shared convention. Language enables: (1) abstraction — we can discuss things not present; (2) transmission — we can pass knowledge across time and space; (3) precision — we can make fine distinctions.</p>
+          <p><strong>Leslie White's Definition:</strong> "Culture is symbolic behavior." White argued that the capacity for symbolic thought and behavior is uniquely human and the foundation of culture. Only humans can attach arbitrary meanings to symbols and understand those meanings through learning.</p>
+          <p><strong>Non-Verbal Symbols:</strong> Beyond language, cultures use symbols in gesture, ritual, color, objects. Examples: The cross as symbol of Christianity; hand gestures vary in meaning across cultures (thumbs up is insulting in some cultures, positive in others); colors have cultural meanings (white = purity in Western contexts, death in some Asian contexts).</p>
+          <p><strong>Ekman's Facial Expressions:</strong> Psychologist Paul Ekman demonstrated that certain facial expressions (happiness, sadness, anger, fear, disgust, surprise) are universal — suggesting a biological basis. However, the <em>display rules</em> (when and where one appropriately shows emotions) vary culturally. This shows the universal-cultural tension: humans share basic emotional expressions, but cultures regulate their display.</p>
+          <p><strong>Meaning-Making & Interpretation:</strong> Clifford Geertz argued that studying culture is studying the meanings people create and share. Anthropology is "thick description" — dense, detailed interpretation of cultural practices and their meanings. The same behavior may mean radically different things in different contexts (winking can be flirtation, conspiracy, or accidental eye movement).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "When discussing culture, emphasize that it is SYMBOLIC. This differentiates humans from other animals. Give an example of a symbol (language word, gesture, ritual object) and explain how meaning is shared and learned. This shows understanding of culture's essence."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2a4">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Cultural Institutions & Organized Patterns</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> A cultural institution is an organized pattern of behavior and beliefs centered around a fundamental social need or activity. Institutions are: (1) patterned (predictable, repeated), (2) structured (organized around core functions), (3) persistent (enduring), (4) shared (recognized by group members).</p>
+          <p><strong>Primary Institutions (Meeting Basic Needs):</strong></p>
+          <ul>
+            <li><strong>Family:</strong> Reproductive, child-rearing, economic cooperation, socialization institution. Varies in structure (nuclear, extended, matrilineal, patrilineal) and functions.</li>
+            <li><strong>Religion:</strong> Addresses meaning, mortality, morality, community ritual. Integrates diverse beliefs into coherent worldview. Provides psychological comfort, social solidarity, moral authority.</li>
+            <li><strong>Economy:</strong> Production, distribution, consumption of goods and services. Involves technology, labor organization, exchange systems (barter, money, gift), property concepts.</li>
+            <li><strong>Polity:</strong> Authority, power, law, governance. Ensures order, makes decisions, enforces rules. Varies from acephalous (no formal hierarchy) to centralized state.</li>
+            <li><strong>Education:</strong> Transmission of knowledge, skills, values across generations. Formal (schools, institutions) and informal (family, peers, observation).</li>
+          </ul>
+          <p><strong>Malinowski's Functionalism:</strong> Bronislaw Malinowski argued every cultural institution exists because it fulfills a biological or psychological need. The family institution meets reproductive needs; religion meets psychological needs (meaning, comfort); economic institutions meet material survival needs. This provides a functional explanation for why institutions exist.</p>
+          <p><strong>Integration of Institutions:</strong> Institutions are not isolated but interconnected. Economic systems affect family structure and inheritance patterns. Religious beliefs justify political authority. Educational institutions train people for economic and political roles. Understanding a culture requires seeing these interconnections.</p>
+          <p><strong>Critique of Functionalism:</strong> Not all cultural practices directly meet needs. Some persist through tradition or serve elite interests rather than group survival. Functionalism can be teleological (assuming everything that exists serves a necessary function) and may ignore conflict, resistance, and change.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Institutions questions usually want you to identify the major institutions (family, religion, economy, polity, education), explain their basic functions, and show how they interrelate. Mention Malinowski for functionalist perspective, but also note that not all cultural practices have obvious functions."</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p1c">PILLAR 3</span><h2>Culture vs Civilization</h2></div>
+
+      <div class="acc-item" id="p3a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Historical Distinctions & Tylor's Usage</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Tylor's Position (1871):</strong> E.B. Tylor used "culture" and "civilization" interchangeably. His famous definition opens with "Culture or Civilization..." treating them as synonyms. Both refer to the complex whole of knowledge, beliefs, practices that humans acquire as members of society.</p>
+          <p><strong>Lewis H. Morgan's Evolutionary Stages (1877):</strong> In <em>Ancient Society</em>, Lewis Henry Morgan proposed a unilineal evolutionary sequence: savagery → barbarism → civilization. This became influential but is now heavily critiqued for its implicit ethnocentrism and evolutionary assumptions.</p>
+          <p><strong>Definitions:</strong></p>
+          <ul>
+            <li><strong>Savagery:</strong> Hunting and gathering societies; no writing; minimal technology.</li>
+            <li><strong>Barbarism:</strong> Societies with agriculture or pastoral herding; developing government; no writing (or early writing).</li>
+            <li><strong>Civilization:</strong> Societies with writing, urban centers, state organization, advanced technology, complex division of labor.</li>
+          </ul>
+          <p><strong>Morgan's work provided the framework for "civilization" as a stage marked by writing and urbanism — this terminology persisted long after the unilineal evolutionary theory was discredited.</strong></p>
+          <p><strong>German Intellectual Tradition (Kultur vs Zivilisation):</strong> German thinkers (Spengler, Herder, others) distinguished sharply between:
+          <ul>
+            <li><strong>Kultur (Culture):</strong> Deep, spiritual, authentic expression of a people — their innermost values, arts, philosophy, unique character.</li>
+            <li><strong>Zivilisation (Civilization):</strong> Surface, material, technological progress — refinement, urbanity, but lacking soul or authenticity.</li>
+          </ul>
+          Oswald Spengler's <em>The Decline of the West</em> (1918–1922) argued that Western Zivilisation had reached a peak of material/technological achievement but was in spiritual/cultural decline. This tradition valorized Kultur over Zivilisation, suggesting civilization can be spiritually hollow.</p>
+          <p><strong>Impact on Anthropology:</strong> This German distinction influenced anthropologists to be wary of equating "civilized" with "better." The anthropological position became: all societies have culture (including "uncivilized" ones); civilization is a specific stage marked by particular features (writing, cities, states), not a measure of superiority.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For a question explicitly asking about 'culture vs. civilization,' mention: (1) Tylor treated them as synonymous; (2) Morgan's evolutionary stages (savagery → barbarism → civilization); (3) German Kultur vs. Zivilisation distinction; (4) modern anthropology rejects hierarchical implications — civilization refers to a stage/type of organization, not superiority."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Markers of Civilization & V.G. Childe's Criteria</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>What Marks a "Civilized" Society?</strong> Though the distinction is ethnocentric, certain features cluster in societies called "civilized":
+          <ul>
+            <li><strong>Writing:</strong> Formal symbolic recording system (not just symbols, but systematic writing enabling record-keeping, administration, literature).</li>
+            <li><strong>Urban Centers:</strong> Cities with concentrated population, diverse occupations, specialized roles.</li>
+            <li><strong>State Organization:</strong> Centralized authority, bureaucracy, law, taxation, monopoly on legitimate force.</li>
+            <li><strong>Monumental Architecture:</strong> Large-scale constructions (pyramids, temples, walls) requiring organized labor and resources.</li>
+            <li><strong>Surplus Economy:</strong> Production exceeds immediate subsistence, allowing some people to do non-food-producing work (priests, artisans, scribes, soldiers).</li>
+            <li><strong>Specialized Occupations:</strong> Division of labor beyond subsistence farming — smiths, potters, weavers, merchants, priests, administrators.</li>
+            <li><strong>Long-Distance Trade:</strong> Exchange of goods and ideas across vast distances, indicating developed commercial networks.</li>
+            <li><strong>Complex Technology:</strong> Metallurgy, wheeled vehicles, advanced architecture.</li>
+          </ul>
+          </p>
+          <p><strong>V.G. Childe's Urban Revolution (1950):</strong> Vere Gordon Childe, an archaeologist, proposed a set of criteria defining the "urban revolution" (emergence of civilization):
+          <ol>
+            <li>Considerable increase in population — large cities concentrate people.</li>
+            <li>Development of monumental public buildings — temples, palaces, administrative centers.</li>
+            <li>Concentration of surplus wealth in hands of ruling elite.</li>
+            <li>Employment of full-time specialists — scribes, priests, soldiers, craftspeople not dependent on agriculture.</li>
+            <li>Invention of writing (or at least the idea of it — recording-keeping systems).</li>
+            <li>Monumental or representational art — beyond utilitarian objects.</li>
+            <li>Growth of exact and predictive sciences — astronomy, mathematics, accounting.</li>
+            <li>Complex religious ideology — formalized priesthood, temples, elaborate rituals.</li>
+            <li>State organization — centralized authority replacing kinship-based organization.</li>
+          </ol>
+          </p>
+          <p><strong>Implications:</strong> Childe's criteria treat civilization as an archaeological/organizational phenomenon, not a value judgment. A society "is" or "is not" civilized by these criteria, independent of moral assessment. The criteria are useful for archaeology but don't imply civilization is superior — some societies choose not to be civilized (e.g., maintaining kinship-based organization and smaller settlements).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked about markers of civilization, mention Childe's urban revolution criteria (writing, cities, states, monumental architecture, surplus, specialists, trade). This is more nuanced than just saying 'civilization = technology.' Show you understand civilization as organizational/structural, not ethical, category."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Critiques of the Civilization Concept</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Problem 1: Ethnocentrism & Hierarchy</strong> The civilization/savagery distinction is inherently hierarchical. "We are civilized; they are savage/primitive." This implicit ranking justified colonialism, slavery, forced assimilation. Morgan's stages enshrined this hierarchy as natural evolution. Modern anthropology rejects this completely.</p>
+          <p><strong>Franz Boas's Critique:</strong> Boas demonstrated that the European criterion (writing, technology) was not a universal measure of advancement. Non-literate societies had sophisticated art, complex social organization, elaborate knowledge systems. Each culture should be evaluated on its own terms (relativism), not against European standards. This critique fundamentally shifted anthropology away from evolutionary hierarchies.</p>
+          <p><strong>Problem 2: False Binary</strong> The civilization/non-civilization dichotomy masks continuity and variation. Many societies fall between extremes — they have states but no writing, or cities but limited hierarchy. The concept oversimplifies reality.</p>
+          <p><strong>Problem 3: Imposition of Western Criteria</strong> Civilization is defined by features that Western societies happened to develop (writing, states, industrial technology). But there's nothing inherently superior about these features. Other societies developed different solutions (oral tradition instead of writing; consensus decision-making instead of hierarchical states; sustainable practices instead of industrial extraction).</p>
+          <p><strong>Problem 4: Ignores Internal Diversity & Complexity</strong> Non-civilized (i.e., non-state) societies can be internally complex — complex kinship systems, elaborate rituals, sophisticated ecological knowledge. Conversely, civilized societies can be in decline or internally chaotic. The binary doesn't capture this.</p>
+          <p><strong>Contemporary Position:</strong> Anthropologists prefer terms like "state societies" vs. "non-state societies," "literate" vs. "oral," "sedentary" vs. "nomadic" — specific descriptive terms rather than the evaluative hierarchy implied by civilization/non-civilization. This acknowledges that societies vary along multiple dimensions, not a single evolutionary line.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If a question criticizes the civilization concept, structure your answer: (1) state what the concept claims (Morgan's stages, Childe's criteria), (2) give 2–3 critiques (Boas on ethnocentrism, false binary, Western criteria imposition), (3) conclude with contemporary alternative terminology. This shows critical understanding."</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p1c">PILLAR 4</span><h2>Cultural Dynamics: Change, Diffusion & Acculturation</h2></div>
+
+      <div class="acc-item" id="p4a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Cultural Diffusion: Theories & Mechanisms</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Cultural Diffusion:</strong> The spread of cultural traits (ideas, practices, objects) from one society or region to another, usually through contact and exchange.</p>
+          <p><strong>Three Major Theoretical Approaches:</strong></p>
+          <p><strong>1. Hyperdiffusionism (Elliott Smith, Rivers, Grafton Elliot Smith):</strong> Early 20th-century theory claiming that all significant cultural features originated in one place (usually ancient Egypt or a single civilization) and spread outward through diffusion. Culture was not independently invented in multiple places; it was borrowed and transmitted.</p>
+          <ul>
+            <li>Extreme version: all pyramids, mummification, organized religion, writing trace to Egypt.</li>
+            <li>Implied: human capacity for invention is limited; most societies borrow rather than invent.</li>
+            <li>Problem: ignores independent invention; makes too many speculative long-distance connections; underestimates human creativity.</li>
+          </ul>
+
+          <p><strong>2. Kulturkreise / Culture Circles (German Diffusionist School: Graebner, Schmidt):</strong> Modified the hyperdiffusionist idea. Rather than a single diffusion center, multiple culture circles spread from different centers. Each circle had a characteristic set of features, and overlapping circles created the observed cultural variation.</p>
+          <ul>
+            <li>More plausible than hyperdiffusionism but still speculative.</li>
+            <li>Attempted to reconstruct historical diffusions through trait clustering.</li>
+            <li>Problem: difficult to verify without historical evidence; assumed traits spread as packages rather than individually.</li>
+          </ul>
+
+          <p><strong>3. American Diffusionism (Boas and Students):</strong> Boas rejected unilineal evolution but embraced diffusion as an explanation for trait distribution. His approach: study specific traits historically (when did this trait appear in each society?), identify contact routes and mechanisms (trade, migration, warfare), and document how traits change through diffusion.</p>
+          <ul>
+            <li>Trait-by-trait analysis rather than whole-culture diffusion.</li>
+            <li>Required careful historical and archaeological evidence.</li>
+            <li>Acknowledged independent invention but emphasized contact and borrowing.</li>
+            <li>More methodologically rigorous than German diffusionism.</li>
+          </ul>
+
+          <p><strong>Mechanisms of Diffusion:</strong></p>
+          <ul>
+            <li><strong>Trade:</strong> Merchants and goods move; so do ideas, techniques, objects. Silk Road transmitted not just goods but Buddhism, technologies, artistic styles.</li>
+            <li><strong>Migration:</strong> Peoples move to new regions carrying their culture; also encounter and adopt local practices.</li>
+            <li><strong>Warfare/Conquest:</strong> Victors impose, borrow, or merge with defeated peoples' cultures. Norman conquest of England blended Norman French and Anglo-Saxon.</li>
+            <li><strong>Communication/Education:</strong> Missionaries, scholars, travelers transmit ideas. Buddhist missionaries spread Buddhism across Asia; European Enlightenment spread through intellectual networks.</li>
+            <li><strong>Prestige & Emulation:</strong> Societies with power or prestige diffuse their culture because others want to emulate them (e.g., global spread of Western technology, language, entertainment).</li>
+          </ul>
+
+          <p><strong>Selective Adoption:</strong> Societies don't accept all traits offered through diffusion. They selectively adopt those that fit their needs, values, or environment. Early Japanese adopted Chinese writing but adapted it to their language. Many societies adopt technology but not the ideology behind it (e.g., adoption of firearms but maintenance of traditional warfare concepts).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Diffusion questions typically want you to: (1) define diffusion, (2) distinguish the three theoretical approaches (hyperdiffusionism, Kulturkreise, Boasian), (3) give mechanisms (trade, migration, conquest, communication), (4) emphasize selective adoption. Show that diffusion is not passive copying but active selective integration."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Acculturation: Process & Outcomes</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Definition (Redfield, Linton, Herskovits, 1936):</strong> "Acculturation comprehends those phenomena which result when groups of individuals having different cultures come into continuous first-hand contact, with subsequent changes in the original cultural patterns of either or both groups."</p>
+          <p><strong>Key Points:</strong></p>
+          <ul>
+            <li><strong>Continuous Contact:</strong> Not one-time encounter but ongoing interaction.</li>
+            <li><strong>First-Hand:</strong> Direct face-to-face contact, not mediated through third parties.</li>
+            <li><strong>Both Directions:</strong> Change can occur in both groups, though often unequally (dominant group influences subordinate more).</li>
+            <li><strong>Both Groups Affected:</strong> "Either or both" — acculturation is not unidirectional.</li>
+          </ul>
+
+          <p><strong>Distinction: Acculturation vs. Assimilation vs. Enculturation:</strong></p>
+          <ul>
+            <li><strong>Enculturation:</strong> Learning one's own culture as a child (primary socialization). Normal cultural transmission within a group.</li>
+            <li><strong>Acculturation:</strong> Culture change due to contact with another culture. Can happen at individual, group, or societal level.</li>
+            <li><strong>Assimilation:</strong> Acculturation that results in the minority group losing its distinct identity and merging into dominant group. More extreme outcome of acculturation.</li>
+          </ul>
+
+          <p><strong>Outcomes of Acculturation (Different Researchers):</strong></p>
+          <ul>
+            <li><strong>Assimilation:</strong> Minority group adopts dominant group's culture and identity; original culture fades. Example: European immigrants to U.S. adopting English, American customs, losing original language/practices (though recent scholarship shows this is slower and less complete than earlier thought).</li>
+            <li><strong>Incorporation:</strong> Minority group is incorporated into larger society but retains some cultural distinctiveness. More plural than assimilation.</li>
+            <li><strong>Syncretism:</strong> Blending of elements from both cultures into new synthesis. Example: Caribbean religions mixing African and Christian elements (Santería, Vodou). Brazilian samba mixing African rhythms, Portuguese language, indigenous instruments.</li>
+            <li><strong>Rejection/Resistance:</strong> Group rejects dominant culture and reinforces own traditions. Example: Amish in U.S. explicitly reject "English" culture and modern technology.</li>
+            <li><strong>Revitalization Movements:</strong> Response to acculturation stress, movements seek to restore or reinvent traditional culture. Example: Ghost Dance among Native Americans in late 19th century, seeking to restore traditional ways and supernatural aid against dominant society.</li>
+          </ul>
+
+          <p><strong>Acculturation at Individual Level:</strong> Individuals in contact situation can respond differently: full adoption of new culture, maintaining original culture while learning new, creating hybrid identity, or experiencing psychological stress (culture shock, identity confusion). These individual outcomes vary by generation, personality, and opportunity.</p>
+
+          <p><strong>Power Dynamics:</strong> Acculturation is not neutral exchange. Colonial situations, slavery, forced displacement involve power imbalances where dominant group's culture pressures subordinate group. Understanding acculturation requires attention to whose culture is pressuring whom and what resistance or agency subordinate groups exercise.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Acculturation is a high-frequency PYQ topic. Structure: (1) give Redfield et al. definition emphasizing continuous contact, (2) distinguish assimilation, incorporation, syncretism, resistance, revitalization, (3) give 2–3 specific examples (Caribbean Santería for syncretism, Amish for resistance, Ghost Dance for revitalization), (4) emphasize power dynamics and human agency. This comprehensive answer scores well."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Cultural Change Mechanisms & Ogburn's Cultural Lag</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Mechanisms of Cultural Change:</strong></p>
+          <ul>
+            <li><strong>Innovation:</strong> Creation of new traits. Distinction: <strong>invention</strong> (conscious, deliberate creation) vs. <strong>discovery</strong> (finding something previously unknown). Examples: invention of writing system, discovery of penicillin (already in nature), invention of wheel.</li>
+            <li><strong>Diffusion:</strong> Adoption of traits from other cultures (covered above).</li>
+            <li><strong>Acculturation:</strong> Culture change through contact with other culture (covered above).</li>
+            <li><strong>Directed Change:</strong> Deliberate effort to change culture — development programs, education campaigns, policy changes. Example: government programs to shift subsistence farmers to cash crops.</li>
+          </ul>
+
+          <p><strong>Internal vs. External Change:</strong></p>
+          <ul>
+            <li><strong>Internal:</strong> Change originating within the society — new ideas, innovations, generational shifts, social movements.</li>
+            <li><strong>External:</strong> Change originating outside — diffusion, colonialism, globalization, contact with dominant power.</li>
+            <li>Most actual change mixes internal and external factors.</li>
+          </ul>
+
+          <p><strong>Ogburn's Cultural Lag Theory (1922):</strong> William F. Ogburn observed that material culture (technology, economy) changes faster than non-material culture (values, beliefs, institutions). This creates a "cultural lag" — a lag between technological possibility and cultural acceptance.</p>
+          <ul>
+            <li><strong>Material Culture Leads:</strong> Technology changes rapidly — computers, smartphones, internet, genetic modification appear constantly.</li>
+            <li><strong>Non-Material Culture Lags:</strong> Values, laws, ethics, family structures change more slowly. We lack ethical frameworks for genetic engineering; legal systems slow in regulating internet; family values in flux regarding divorce, sexuality, gender roles.</li>
+            <li><strong>Results:</strong> Misalignment, stress, social problems. Example: we have contraceptive technology but many religious traditions resist its use. We have surveillance technology but lack clear privacy values/laws.</li>
+          </ul>
+
+          <p><strong>Critique:</strong> The lag model assumes material culture is independent driver and non-material is passive follower. But non-material cultural movements (religions, political ideologies, social movements) can drive technological change. Example: environmental values drive renewable technology development. The relationship is more reciprocal than lag theory suggests.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For cultural change questions, mention the four mechanisms (innovation, diffusion, acculturation, directed change) with brief examples. If asked about cultural lag, define it (material faster than non-material), give concrete examples (technology vs. ethics, values), and note it's not purely one-directional. Shows sophisticated understanding."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4a4">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Culture Shock & Cultural Relativism</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Culture Shock (Oberg, 1960):</strong> Kalvero Oberg described "culture shock" as the disorientation and stress experienced when entering an unfamiliar culture. Symptoms include: anxiety, confusion, frustration, homesickness, difficulty with language and customs, questioning own values.</p>
+          <p><strong>Stages (General Pattern):</strong></p>
+          <ul>
+            <li><strong>Honeymoon Phase:</strong> Initial excitement and interest in new culture. Everything is novelty; differences are charming.</li>
+            <li><strong>Frustration Phase:</strong> Reality sets in. Language is hard; customs confuse; food is different; homesickness emerges. This is culture shock proper — the disorientation peaks.</li>
+            <li><strong>Adjustment Phase:</strong> Gradually adapts. Learns language, understands customs, develops relationships. Stress decreases.</li>
+            <li><strong>Acceptance/Integration Phase (if it occurs):</strong> Becomes comfortable, may develop bicultural identity. Can switch between cultures or blend them.</li>
+          </ul>
+
+          <p><strong>Cultural Relativism (Boas, Benedict, Herskovits):</strong> The anthropological approach that each culture must be understood on its own terms, within its own context, using its own values as reference frame. Contrast to ethnocentrism (evaluating other cultures by your own culture's standards).</p>
+          <ul>
+            <li><strong>Franz Boas:</strong> Founder of American anthropology, pioneered fieldwork and relativism. "Each culture is a unique historical product; it cannot be ranked on a universal scale."</li>
+            <li><strong>Ruth Benedict:</strong> In <em>Patterns of Culture</em> (1934), showed how different cultures developed different normal personality types and values. Emphasized that each culture's patterns are internally coherent and adaptive.</li>
+            <li><strong>Melville Herskovits:</strong> Advocated "ethical relativism" — recognizing that different cultures have different values and that anthropologists should study cultures without imposed moral judgment.</li>
+          </ul>
+
+          <p><strong>Methodological vs. Moral Relativism:</strong></p>
+          <ul>
+            <li><strong>Methodological Relativism:</strong> For purposes of study/understanding, treat each culture as having its own internal logic. This is an analytical tool — helps us understand practices we might otherwise dismiss as irrational or immoral.</li>
+            <li><strong>Moral Relativism:</strong> The philosophical claim that no culture is morally superior; all moral systems are equally valid. This is more extreme and anthropologists don't universally accept it.</li>
+          </ul>
+
+          <p><strong>Limits & Critiques:</strong> While relativism corrects ethnocentrism, it raises difficult questions about universal human rights. How do we critique practices like female genital mutilation, honor killings, or slavery if we accept cultural relativism? Most contemporary anthropologists advocate <strong>critical relativism</strong> — understanding practices in context while maintaining ability to critique on grounds of human dignity, rights, or harm.</p>
+
+          <p><strong>Feminist Anthropology Critique:</strong> Feminist scholars argue that uncritical cultural relativism can excuse patriarchal practices (forced marriage, female genital mutilation) in the name of "cultural respect." They argue anthropology must balance contextual understanding with feminist ethics.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For relativism questions, explain the concept, distinguish methodological from moral relativism, give Boas/Benedict/Herskovits as pioneers. Mention the limits (human rights critiques, feminist perspectives). Conclude that modern anthropology tries to balance understanding with critical judgment. This avoids caricaturing relativism while showing critical thinking."</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p1c">PILLAR 5</span><h2>Culture Theories: Summary & Comparison</h2></div>
+
+      <div class="acc-item" id="p5a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Evolutionism: Tylor, Morgan, Spencer & Developments</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>19th-Century Evolutionism:</strong> Early anthropologists viewed cultures as evolving from simple to complex through universal stages.</p>
+          <ul>
+            <li><strong>E.B. Tylor:</strong> Culture evolves through stages. Primitive beliefs (animism) evolve into more sophisticated religion (polytheism, then monotheism). Practices that persist across cultures suggest they're adaptive at certain evolutionary stages.</li>
+            <li><strong>Lewis Henry Morgan:</strong> Proposed explicit three-stage model: Savagery (hunting-gathering) → Barbarism (agriculture/pastoralism) → Civilization (writing, states). Saw history as progressive movement through these stages.</li>
+            <li><strong>Herbert Spencer:</strong> Applied biological evolution (survival of the fittest) to society. Societies compete; advanced societies outcompete primitive ones. Saw this as natural law.</li>
+          </ul>
+
+          <p><strong>Problems with Unilineal Evolutionism:</strong></p>
+          <ul>
+            <li>Assumes all societies follow the same sequence — not supported. Many societies developed writing but not centralized states; others had complex political systems but no writing.</li>
+            <li>Assumes simpler societies are earlier in an evolutionary path — but "simple" by what measure? A hunting-and-gathering society's kinship system may be extremely complex.</li>
+            <li>Ethnocentric — values Western features (writing, technology, states) as evolutionary advances. Ignores societies' own achievements and values.</li>
+            <li>Ignores diffusion — assumes independent invention. But much cultural transmission is diffusion, not independent development.</li>
+            <li>Functionalist fallacy — assumes that what exists must be adaptive/advanced. But cultures have contradictions, inefficiencies, practices maintained by tradition rather than function.</li>
+          </ul>
+
+          <p><strong>Neo-Evolutionism (20th Century):</strong> Some anthropologists revised evolutionism to avoid worst problems:</p>
+          <ul>
+            <li><strong>Julian Steward's Multilineal Evolution:</strong> Rejected the single universal sequence. Instead, cultures evolve along multiple paths depending on environmental pressures and cultural circumstances. Adaptation to specific environments produces different developmental trajectories.</li>
+            <li><strong>Leslie White's General Evolution:</strong> Cultures advance through increased energy capture and processing. Measure of cultural advancement = amount of energy a culture harnesses (from sun, animals, fuels). This gives objective metric without evaluative implications. But critics note energy use ≠ advancement (some low-energy societies are happy; high-energy use causes environmental damage).</li>
+          </ul>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Evolutionism questions usually ask you to explain the theory and its critiques. Structure: (1) state the 19th-century theory (stages from Tylor/Morgan/Spencer), (2) give 4–5 major critiques (not universal, ethnocentric, ignores diffusion, functionalist fallacy, complexity of non-literate societies), (3) mention neo-evolutionism as attempted refinement. This balanced treatment shows sophistication."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Historical Particularism: Boas & the Critique of Evolution</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Franz Boas (1858–1942):</strong> German-trained anthropologist who fundamentally challenged evolutionism and established American anthropology's focus on empirical fieldwork, historical documentation, and cultural relativism.</p>
+          <p><strong>Historical Particularism:</strong> The core of Boas's approach — each culture is a unique product of its particular history. You cannot understand a culture by fitting it into universal stages; you must study its historical trajectory, the specific events and contacts that shaped it.</p>
+          <ul>
+            <li><strong>Against Universal Stages:</strong> Rejected the idea that all cultures progress through the same sequence. Instead, each culture has its own unique history.</li>
+            <li><strong>Emphasis on Diffusion:</strong> Many similarities across cultures arise from diffusion, not independent invention or evolutionary stage. Therefore, study the history of contact, trade routes, migrations that explain trait distribution.</li>
+            <li><strong>Against Functionalism:</strong> Rejected the assumption that every cultural practice has a function. Some practices persist because of historical contingency or tradition, not because they currently serve a function.</li>
+          </ul>
+
+          <p><strong>Methodological Contributions:</strong></p>
+          <ul>
+            <li><strong>Intensive Fieldwork:</strong> Boas pioneered participant observation and long-term ethnographic fieldwork (spending years with a people learning their language and studying their culture firsthand).</li>
+            <li><strong>Language Study:</strong> He emphasized learning the local language as key to understanding categories and meanings. Many concepts cannot be understood through interpreter.</li>
+            <li><strong>Emic Perspective:</strong> Study the culture from the people's perspective using their categories and values, not external frameworks.</li>
+            <li><strong>Four-Field Approach:</strong> Integrated physical anthropology, cultural anthropology, archaeology, and linguistics. Understood that these subdisciplines are interconnected.</li>
+          </ul>
+
+          <p><strong>Cultural Relativism:</strong> Boas insisted each culture should be judged on its own terms, not against Western or evolutionary standards. This was revolutionary — it meant anthropologists couldn't dismiss non-Western practices as primitive or illogical; they had to understand the internal logic and context.</p>
+
+          <p><strong>Rejection of Race Science:</strong> Boas used anthropology to critique racist science of his time. He showed that race was a social category, not a biological fact determining culture or intelligence. This was controversial and made him enemies in periods of rising racism.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Boas is the single most important figure in American anthropology. Mention: (1) critique of evolutionism and universal stages, (2) emphasis on historical particularity and diffusion, (3) intensive fieldwork methodology, (4) cultural relativism as corrective to ethnocentrism, (5) critique of race science. Any question on methodology or theory should reference Boas."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Functionalism: Malinowski & Radcliffe-Brown</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Bronislaw Malinowski (1884–1942):</strong> Polish anthropologist who pioneered intensive fieldwork among the Trobriand Islanders of Papua New Guinea. His work established ethnography as the core methodology of anthropology.</p>
+          <p><strong>Malinowski's Functionalism:</strong> Every cultural practice, belief, or institution serves a function — it fulfills a biological or psychological need.</p>
+          <ul>
+            <li><strong>Biological Needs:</strong> Food, shelter, reproduction, safety — cultural practices provide ways of meeting these needs (food-getting technology, kinship systems, housing).</li>
+            <li><strong>Psychological Needs:</strong> Meaning, identity, community — religion, ritual, art fulfill these needs.</li>
+            <li><strong>Derived Needs:</strong> Beyond basic needs, culture creates derived needs (for status, prestige) which generate further institutions (gift exchange, feasting, ranking systems).</li>
+          </ul>
+
+          <p><strong>Implications:</strong> If every practice functions to meet a need, then all practices are rational and adaptive. This validated studying even seemingly irrational practices (taboos, rituals, beliefs) — they make sense when you understand what need they fulfill.</p>
+
+          <p><strong>A.R. Radcliffe-Brown (1881–1955):</strong> British anthropologist who developed structural-functionalism. While Malinowski emphasized how institutions meet individual needs, Radcliffe-Brown emphasized how institutions maintain social structure.</p>
+          <ul>
+            <li><strong>Social Structure:</strong> Culture and social organization maintain the stability of social relationships and group identity.</li>
+            <li><strong>Structural Analysis:</strong> Anthropology should map the structure of social relationships (kinship, hierarchy, roles) and show how institutions maintain this structure.</li>
+            <li><strong>Equilibrium Model:</strong> Society functions like an organism — parts work together to maintain stability. Cultural change happens to restore equilibrium (though this assumption is problematic).</li>
+          </ul>
+
+          <p><strong>Critiques of Functionalism:</strong></p>
+          <ul>
+            <li><strong>Static:</strong> Functionalism explains how society maintains itself but poorly explains change. If every practice is functional, why do societies change? Functionalism is better at explaining stability than transformation.</li>
+            <li><strong>Teleological:</strong> Assumes that what exists serves a function. But practices can be dysfunctional, persist through inertia, or serve elite interests while harming others.</li>
+            <li><strong>Ignores Conflict:</strong> Treats society as integrated harmonious whole. Ignores conflicts between groups, exploitation, resistance, oppression.</li>
+            <li><strong>Ignores History:</strong> Focuses on present functioning, ignores historical origins and trajectories of practices.</li>
+            <li><strong>Circular Reasoning:</strong> "This practice exists; therefore it must be functional; therefore every society needs it." Unfalsifiable logic.</li>
+          </ul>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Functionalism questions: (1) define Malinowski's version (every practice meets a biological/psychological need) and Radcliffe-Brown's version (institutions maintain social structure), (2) give an example where functionalism explains well (e.g., religious ritual providing group solidarity), (3) give a strong critique (ignores conflict/history/change, functionalist fallacy). Shows balanced understanding."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5a4">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Structuralism: Lévi-Strauss & Deep Structures</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Claude Lévi-Strauss (1908–2009):</strong> French anthropologist who developed structuralism — the approach that culture reflects deep, unconscious structures of the human mind.</p>
+          <p><strong>Core Idea:</strong> Beneath the surface variation of cultural practices and institutions lies a limited set of deep structures reflecting how the human mind organizes experience. By analyzing language, kinship, myth, art, we can uncover these universal mental structures.</p>
+          <ul>
+            <li><strong>Binary Oppositions:</strong> Human thought organizes reality through binary contrasts: nature/culture, raw/cooked, male/female, life/death. These appear across cultures because they reflect mind's fundamental organization.</li>
+            <li><strong>Example — Raw/Cooked:</strong> In his analysis of myth, Lévi-Strauss showed that cultures use the raw/cooked opposition symbolically. Raw = natural, uncultered, wild; cooked = cultural, refined, socialized. Analyzing the raw/cooked axis reveals a culture's conception of nature vs. culture.</li>
+            <li><strong>Language as Model:</strong> Lévi-Strauss saw language as the model for understanding culture. Just as language consists of sounds that mean nothing individually but gain meaning through relationships and oppositions, culture consists of practices that mean nothing individually but gain meaning through structures.</li>
+            <li><strong>Kinship as Language-Like System:</strong> In his analysis of kinship terminology, Lévi-Strauss showed that kinship systems, like languages, consist of a limited set of elements combined according to rules. The rules vary but follow universal principles.</li>
+          </ul>
+
+          <p><strong>Implications:</strong> Different cultures are variations on universal mental structures. Cultural diversity is vast, but it's limited diversity — infinite variation within constraints set by mind structure. This explains why some cultural patterns are common across very different societies.</p>
+
+          <p><strong>Critiques:</strong></p>
+          <ul>
+            <li><strong>Too Abstract:</strong> By focusing on deep structures, Lévi-Strauss often ignores concrete social context, power relations, historical specifics. His structural analyses can seem disconnected from lived experience.</li>
+            <li><strong>Ignores Agency & History:</strong> Structures seem to determine culture; little room for human agency or historical change. People appear as passive bearers of structural patterns.</li>
+            <li><strong>Unprovable:</strong> Deep structures are unconscious — how do we verify them? Structuralist analyses can seem like interpretations imposed on data rather than discoveries of actual structures.</li>
+            <li><strong>Universalism Assumption:</strong> Assumes deep structures are universal. But maybe different cultures have different mental structures? Cross-cultural psychology has found cultural variations in cognition.</li>
+            <li><strong>Reductionism:</strong> Reduces cultural diversity to permutations of universal binary oppositions. Seems to lose the rich specificity of actual cultures.</li>
+          </ul>
+
+          <p><strong>Enduring Contributions:</strong> Despite critiques, Lévi-Strauss influenced how anthropologists think about meaning, symbol, and structure. The idea that seemingly diverse phenomena can be analyzed through structural principles has been productive.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Structuralism questions are relatively rare but important when they appear. Explain: (1) deep structures of mind underlying surface variation, (2) binary oppositions as fundamental (nature/culture, raw/cooked, male/female), (3) example like kinship or myth analysis, (4) critique about abstraction/ignoring history. Shows familiarity with major theory."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5a5">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Cultural Materialism: Marvin Harris & Etic Analysis</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Marvin Harris (1927–2001):</strong> American anthropologist who developed cultural materialism — a theoretical approach emphasizing that material conditions (ecology, technology, economy, energy) determine culture.</p>
+          <p><strong>Core Argument:</strong> Culture is fundamentally shaped by material/environmental pressures and adaptive responses. Differences between cultures can be explained by differences in their material conditions.</p>
+          <ul>
+            <li><strong>Etic Analysis:</strong> Cultural materialism is an etic approach — analyzing culture from external, materialist perspective rather than from the culture's own concepts.</li>
+            <li><strong>Material Base determines Superstructure:</strong> Echoing Marx, Harris argued that material conditions (mode of production, energy availability, ecological constraints) determine ideology, beliefs, values. Culture doesn't determine material conditions; material conditions determine culture.</li>
+            <li><strong>Adaptation is Key:</strong> Cultures that persist are those adapted to their environment. Maladapted cultures disappear or transform. Understanding culture is understanding adaptation.</li>
+          </ul>
+
+          <p><strong>Famous Example — The Sacred Cow in India:</strong></p>
+          <ul>
+            <li><strong>Emic Explanation:</strong> Hindus revere cows for religious reasons — the goddess Lakshmi is associated with cows; the sacred texts describe cows as gift from gods.</li>
+            <li><strong>Harris's Etic Explanation:</strong> The cow prohibition makes material sense. In India's agricultural economy, cattle provide: (1) labor for plowing, (2) milk for nutrition, (3) dung for fuel (critical in deforested areas) and fertilizer, (4) hides for leather (though untouchables handle). Killing cattle would be economically irrational — you'd lose these resources. The religious ideology (sacred cow) develops to protect the economic rationality of cow preservation. Religion = cultural adaptation to ecological necessity.</li>
+          </ul>
+
+          <p><strong>Critics' Response:</strong> While the cow explanation is insightful, it doesn't fully explain why cows became sacred (couldn't the same economic value be maintained without religion?). Also, materialism can seem to reduce rich symbolic meanings to mere economic function.</p>
+
+          <p><strong>Other Materialist Explanations:</strong></p>
+          <ul>
+            <li><strong>Cannibalism:</strong> In his book <em>Cannibals and Kings</em>, Harris argued that ritual cannibalism in some societies was driven by protein scarcity — human flesh became a resource in protein-poor environments. Ritual cannibalism was the culturally justified form of resource harvesting. This controversial claim highlights materialism's edge.</li>
+            <li><strong>Taboos & Prohibitions:</strong> What foods are taboo often reflects ecological rationality. Pork prohibition (Islamic/Jewish) in Middle East makes sense — pigs are inefficient to raise in hot climates. Beef prohibition (Hindu) makes sense in agriculture — cattle are more valuable as labor/milk than meat. The taboos are ideologically justified but materially motivated.</li>
+          </ul>
+
+          <p><strong>Strengths of Cultural Materialism:</strong></p>
+          <ul>
+            <li>Explains why material conditions constrain culture — cannot ignore ecology, technology, economics.</li>
+            <li>Provides causal explanations rather than just descriptions.</li>
+            <li>Accounts for cross-cultural patterns — similar material conditions → similar cultural adaptations.</li>
+            <li>Pragmatic — useful for applied anthropology and development work.</li>
+          </ul>
+
+          <p><strong>Weaknesses:</strong></p>
+          <ul>
+            <li>Reductionist — explains culture entirely by material base; leaves little room for ideology, resistance, creativity.</li>
+            <li>Deterministic — implies culture is determined by material conditions; ignores human agency and choice.</li>
+            <li>Ignores meaning — may correctly identify material correlates but misses the meaning people find in practices.</li>
+            <li>Not all cultural variation correlates with material conditions — similar environments have different cultures; different environments share cultural traits.</li>
+          </ul>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Materialism questions should get: (1) basic definition (material conditions determine culture), (2) Harris as key figure, (3) key example (sacred cow or another taboo), (4) balanced assessment (explains some things well — ecology-culture fit — but reductionist about meaning/agency). Avoid strawman; don't dismiss materialism as obviously wrong, but also don't accept determinism uncritically."</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p1c">PYQ</span><h2>Past Year Questions — Nature of Culture & Civilization</h2></div>
+
+      <div id="p1pyq">
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Define Culture & Characteristics (2022, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2022">2022</span>
+                <span>"Define culture. Discuss the characteristics of culture that make it unique to humans."</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants Tylor's definition verbatim or very close, full discussion of 5–6 characteristics (learned, shared, symbolic, integrated, adaptive, cumulative), and explanation of why these make culture unique to humans. Students who only list characteristics without explaining uniqueness lose 4–6 marks.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Definition (3–4 marks):</strong> Quote or closely paraphrase Tylor (1871): "that complex whole which includes knowledge, belief, art, morals, law, custom, and any other capabilities and habits acquired by man as a member of society." Note this was first scientific definition of culture. Mention Kroeber & Kluckhohn survey showed many subsequent definitions, but consensus on core elements.</li>
+                  <li><strong>Characteristic 1 — Learned (2 marks):</strong> Culture is acquired through socialization, observation, instruction — not genetic/innate. Humans have long dependency period during which culture is transmitted. Even language, which requires biological capacity, must be learned. A child isolated from culture would lack language, knowledge, moral understanding.</li>
+                  <li><strong>Characteristic 2 — Shared (2 marks):</strong> Culture is social — shared patterns within group enable coordination and understanding. Shared meanings allow coordination; violation of norms creates group consequences. Unique to humans: we maintain shared symbolic systems across generations and across geographical space (we can understand ancient texts, other cultures).</li>
+                  <li><strong>Characteristic 3 — Symbolic (2 marks):</strong> Culture operates through arbitrary symbols (language, gesture, ritual objects) with conventionally agreed meanings. Symbols enable abstraction — thinking about non-present, hypothetical, abstract concepts. Other animals have signals (alarm calls, dominance displays) but humans have complex, arbitrary symbolic systems. Language is the primary cultural symbol system.</li>
+                  <li><strong>Characteristic 4 — Integrated (2 marks):</strong> Culture is a system where parts relate coherently. Values reflected in institutions; economic systems related to family structure; religious beliefs justify social hierarchy. This integration is not perfect but characteristic. Unique aspect: humans can reflect on and deliberately modify their cultural systems (though change is usually gradual).</li>
+                  <li><strong>Characteristic 5 — Adaptive (2 marks):</strong> Culture helps groups survive in their environment. Technology, shelter, food-getting, social organization represent adaptations to ecological and social challenges. Unique to humans: we adapt through culture (changing our practices) rather than only biological evolution. We can adapt to any environment through cultural innovation.</li>
+                  <li><strong>Characteristic 6 — Cumulative (1–2 marks):</strong> Culture builds on the past. Each generation inherits and modifies cultural knowledge. This cumulative quality allows increasing complexity and allows knowledge to persist even when individual members die. Unique to humans: we maintain cultural history and consciously build on past achievements.</li>
+                  <li><strong>Uniqueness Synthesis (2–3 marks):</strong> Together these characteristics are unique to humans. No other animal has language, shared symbolic systems, cumulative cultural knowledge. Even our closest genetic relatives (chimpanzees) have minimal culture — simple tool-making, local traditions — but nothing approaching human culture's complexity, symbolism, or cumulativity. Our capacity for culture is what defines humanity. Culture is how we adapt — we are the cultural animal.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Tylor definition</span><span>1871</span><span>learned</span><span>shared</span><span>symbolic</span><span>integrated</span><span>adaptive</span><span>cumulative</span><span>Kroeber & Kluckhohn</span><span>language</span><span>socialization</span><span>human uniqueness</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> The Tylor definition + 6 characteristics explained + human uniqueness synthesis = 19–20/20. Most students score 12–15 by giving characteristics without explaining what makes them unique to humans or without citing Tylor explicitly.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Culture vs Civilization Distinction (2019, 15 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2019">2019</span>
+                <span>"Critically examine the distinction between 'culture' and 'civilization'."</span>
+                <span class="pyq-marks">15 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants historical evolution of the distinction (Tylor interchangeable → Morgan's stages → German Kultur/Zivilisation → modern critiques). Emphasize modern anthropology's rejection of the hierarchical implication. Students who only say "civilization means writing/cities" without historical context lose 3–4 marks.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (1–2 marks):</strong> The distinction between culture and civilization is historically significant but now largely abandoned by anthropology. Earlier it implied hierarchy (civilization = advanced); modern usage recognizes all societies have culture but differ in organizational features.</li>
+                  <li><strong>Tylor's Position (2 marks):</strong> E.B. Tylor used "culture" and "civilization" interchangeably in his 1871 definition. Both refer to the complex whole acquired by humans. No hierarchical distinction intended — just synonyms.</li>
+                  <li><strong>Morgan's Evolutionary Stages (2–3 marks):</strong> Lewis H. Morgan (1877) distinguished savagery → barbarism → civilization. Civilization marked by writing, urban centers, state organization. This created a hierarchical distinction — civilization as the advanced stage. Widely influential but now critiqued as ethnocentric.</li>
+                  <li><strong>German Kultur vs Zivilisation (2 marks):</strong> German intellectual tradition (Spengler, Herder, others) distinguished Kultur (deep, spiritual, authentic expression of a people) from Zivilisation (surface, material, technological but spiritually hollow). This inverted the hierarchy — civilization could be spiritually inferior. This tradition influenced anthropology to appreciate "primitive" cultures' spiritual sophistication.</li>
+                  <li><strong>Markers of Civilization (2 marks):</strong> If civilization is a distinct category, it's marked by: writing, urban centers, state organization, monumental architecture, surplus economy, specialized occupations, long-distance trade. V.G. Childe's urban revolution criteria (1950) formalized these markers.</li>
+                  <li><strong>Critique 1 — Ethnocentrism & Hierarchy (2 marks):</strong> The civilization/savagery distinction is inherently hierarchical and ethnocentric. It privileges Western/European features (writing, technology, states) as markers of advancement. Non-Western societies are judged by external standards rather than their own values. Justified colonialism and cultural suppression.</li>
+                  <li><strong>Critique 2 — Boas's Historical Particularism (2 marks):</strong> Franz Boas demolished evolutionary stages by showing each culture is unique historical product. Non-literate societies have sophisticated art, complex social organization, elaborate knowledge. "Primitive" is not a stage on path to civilization; it's a description based on European criteria. Different, not deficient.</li>
+                  <li><strong>Critique 3 — False Binary (1–2 marks):</strong> The civilization/non-civilization dichotomy masks actual variation. Many societies fall between extremes. Some have states but no writing; others have cities but minimal hierarchy. The binary oversimplifies reality.</li>
+                  <li><strong>Contemporary Position (1–2 marks):</strong> Modern anthropology avoids the distinction. Uses specific descriptive terms: "literate" vs. "oral," "state" vs. "non-state," "urban" vs. "rural," "sedentary" vs. "nomadic." These describe organizational features without implying hierarchy. All societies have culture; they differ in structure, not advancement.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Tylor interchangeable</span><span>Morgan's stages</span><span>Kultur/Zivilisation</span><span>writing</span><span>urbanism</span><span>state</span><span>Childe's criteria</span><span>ethnocentrism</span><span>Boas critique</span><span>historical particularism</span><span>false binary</span><span>modern alternatives</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> Full mark answer traces historical development (Tylor → Morgan → German tradition → Boas critique) and explains why the distinction is problematic. Most students score 9–11 by listing markers of civilization without historical context or critique.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Cultural Diffusion Theories (2017, 15 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2017">2017</span>
+                <span>"What is cultural diffusion? Discuss the theories of cultural diffusion."</span>
+                <span class="pyq-marks">15 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants definition of diffusion + three major theoretical approaches (hyperdiffusionism, Kulturkreise, Boasian) with brief history and critiques. Then mechanisms of diffusion (trade, migration, conquest, communication) with examples. Students who discuss only one theory or forget mechanisms lose 4–5 marks.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Definition (2 marks):</strong> Cultural diffusion = spread of cultural traits (ideas, practices, objects) from one society to another, usually through contact and exchange. Explains why different societies have similar practices without invoking universal evolution or independent invention.</li>
+                  <li><strong>Hyperdiffusionism (2–3 marks):</strong> Elliott Smith, Rivers, early 20th century: all major cultural traits originated in one place (Egypt) and spread outward. Extreme but shows emphasis on diffusion. Problem: ignores independent invention; speculative connections; underestimates human creativity.</li>
+                  <li><strong>Kulturkreise / Culture Circles (2–3 marks):</strong> German school (Graebner, Schmidt): multiple culture circles from different centers. Traits spread in circles that overlap. More plausible than hyperdiffusionism. Problem: difficult to verify without historical evidence; assumes traits spread as packages; speculative reconstructions.</li>
+                  <li><strong>American Diffusionism (Boas) (2–3 marks):</strong> Trait-by-trait analysis with historical evidence. Study each trait: when did it appear in each society? What are the contact routes? Boas rejected unilineal evolution but embraced diffusion with rigorous methodology. More academically respectable than earlier diffusionism. Emphasized selective adoption — societies accept traits that fit their needs.</li>
+                  <li><strong>Mechanisms of Diffusion (3–4 marks):</strong> (a) Trade: merchants move; goods move; ideas move. Example: Silk Road trade routes transmitted Buddhism, technologies, artistic styles. (b) Migration: peoples move to new areas carrying culture; encounter local practices. (c) Warfare/Conquest: victors impose, borrow, or merge with defeated peoples. Example: Norman conquest of England. (d) Communication: missionaries, scholars, travelers transmit ideas. Example: European missionaries spread Christianity to colonies. (e) Prestige: powerful societies' culture diffuses because others want to emulate. Example: global spread of Western technology/language/entertainment.</li>
+                  <li><strong>Selective Adoption (2 marks):</strong> Key point: societies don't passively accept all diffused traits. They selectively adopt what fits their needs, values, environment. Early Japanese adopted Chinese writing but adapted it to their language. Many societies adopt technology but not ideology behind it. Diffusion is active process, not passive copying.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>diffusion definition</span><span>hyperdiffusionism</span><span>Kulturkreise</span><span>Boasian</span><span>trait-by-trait</span><span>mechanisms</span><span>trade</span><span>migration</span><span>conquest</span><span>selective adoption</span><span>Silk Road</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> Definition + three theories + five mechanisms + selective adoption + concrete examples = 14–15/20. Most students score 9–11 by discussing diffusion vaguely without naming theories or giving specific mechanisms.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Acculturation Concept (2015, 10 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2015">2015</span>
+                <span>"Explain the concept of acculturation with suitable examples."</span>
+                <span class="pyq-marks">10 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Short answer wants: definition with key features (continuous contact, first-hand, both directions), distinguish acculturation from assimilation/enculturation, outcomes (5 types), 2–3 concrete examples. Students who define but give no examples lose 2–3 marks.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Definition (2 marks):</strong> Redfield, Linton, Herskovits (1936): "Acculturation comprehends those phenomena which result when groups of individuals having different cultures come into continuous first-hand contact, with subsequent changes in the original cultural patterns of either or both groups." Key features: continuous contact, first-hand, bilateral possibility.</li>
+                  <li><strong>Distinction from Similar Concepts (2 marks):</strong> Enculturation = learning one's own culture (normal); Acculturation = culture change due to contact with different culture; Assimilation = acculturation resulting in minority group losing distinct identity and merging into dominant. Acculturation is broader — can result in many outcomes, not necessarily assimilation.</li>
+                  <li><strong>Outcomes of Acculturation (2–3 marks):</strong> (a) Assimilation: minority adopts dominant culture, loses identity. (b) Incorporation: minority included in larger society but retains cultural distinctiveness (pluralism). (c) Syncretism: blend of elements from both cultures into new synthesis. Example: Caribbean Santería mixes African, Christian, indigenous elements. (d) Rejection/Resistance: group rejects dominant culture, reinforces own traditions. Example: Amish in U.S. explicitly reject "English" culture. (e) Revitalization: response to acculturation stress, seeks to restore/reinvent traditional culture. Example: Ghost Dance among Native Americans.</li>
+                  <li><strong>Examples (2 marks):</strong> Choose 2–3: (a) European immigrants in U.S. — gradual acculturation toward American culture, though varying by generation and immigrant group. (b) Colonial India — Indian elites underwent partial acculturation toward British culture (English language, some customs) while maintaining Indian identity. British also adopted some Indian practices. (c) Japanese modernization — selective acculturation to Western technology and institutions while maintaining Japanese cultural identity. (d) African diaspora and Caribbean religions — syncretism mixing African spiritual traditions with Christian beliefs and Caribbean local elements. (e) Indigenous peoples and colonization — varying responses from resistance to assimilation to syncretism.</li>
+                  <li><strong>Key Insight (1–2 marks):</strong> Power dynamics matter. Acculturation is not neutral exchange but shaped by dominance relationships. Dominant group's culture pressures subordinate group. Understanding acculturation requires attention to agency, resistance, and how people navigate culture change.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>acculturation definition</span><span>Redfield Linton Herskovits</span><span>continuous contact</span><span>first-hand</span><span>enculturation</span><span>assimilation</span><span>incorporation</span><span>syncretism</span><span>resistance</span><span>revitalization</span><span>Caribbean Santería</span><span>Ghost Dance</span><span>power dynamics</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> Definition + distinction + five outcomes + 2–3 examples = 9–10/20. Most students score 6–7 by defining acculturation but forgetting outcomes or examples. The examples lift an answer from average to good.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Materialist vs Idealist Approaches (2012, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2012">2012</span>
+                <span>"Discuss the materialist and idealist approaches to the study of culture."</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants clear exposition of both approaches, key figures for each, examples, strengths and weaknesses, balanced conclusion. Students who favor one approach without genuinely engaging the other lose 3–4 marks. Must include Harris for materialism and Geertz for idealism.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (1–2 marks):</strong> Two major approaches differ in how they explain culture: materialist = material conditions determine ideas; idealist = ideas/meanings are primary. Both claim to explain why societies differ, why practices persist, how to analyze culture.</li>
+                  <li><strong>Materialist Approach (5–6 marks):</strong> (a) Core argument: Material conditions (ecology, technology, economy, energy) determine culture. Similar material conditions → similar cultural adaptations. (b) Key figure: Marvin Harris and cultural materialism. (c) Logic: What people eat, how they work, what technology they have constrain what they believe, value, practice. (d) Example: Sacred cow in India — emic explanation is religious, but etic/materialist explanation is economic rationality (cattle provide labor, milk, dung, protection investment). Religion develops to protect material resource. (e) Strength: Explains cross-cultural patterns, accounts for how environment shapes culture, provides causal mechanisms. (f) Weakness: Reductionist, ignores meaning and agency, deterministic, not all variation correlates with material base.</li>
+                  <li><strong>Idealist Approach (5–6 marks):</strong> (a) Core argument: Culture is fundamentally about meanings, ideas, values, interpretations. Understanding culture = interpreting symbols and meanings people create. (b) Key figure: Clifford Geertz (interpretive/symbolic anthropology). Geertz's definition: culture is the meanings shared by a group. (c) Logic: To understand practice, understand the meaning people find in it. Same behavior means different things in different cultural contexts. (d) Example: Cockfighting in Bali — materially, it's just birds fighting, maybe gambling. But Geertz shows it's a profound statement about Balinese concepts of status, honor, masculinity. Understanding requires interpreting the symbolic meanings. (e) Strength: Captures how meaning-making is fundamental to human culture, shows that similar material conditions can produce different cultures (cultural meanings vary), validates studying subjective experience. (f) Weakness: Can seem impressionistic or unfalsifiable (interpretations hard to verify), ignores material constraints, may overemphasize agency and underestimate structural constraints.</li>
+                  <li><strong>Strengths & Weaknesses Comparison (3–4 marks):</strong> Materialism: strong on explanation and cross-cultural pattern, weak on meaning and agency. Idealism: strong on meaning and cultural variation, weak on causal explanation and material constraints. Neither alone is sufficient. Contemporary anthropology integrates both — material conditions set constraints; within those constraints, people create meanings and make choices.</li>
+                  <li><strong>Synthesis (2–3 marks):</strong> Best approach recognizes that culture is both material and meaningful. Economic system and technology constrain what's possible (material). But within those constraints, people interpret, create, resist through meanings (ideal). Sacred cow example: material base (economic value of cattle) but cannot exist without meaning-making (religious sacralization). Neither materialism nor idealism alone captures this complexity. Modern anthropology aims for integration.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>materialism</span><span>idealism</span><span>Harris</span><span>Geertz</span><span>sacred cow</span><span>ecology</span><span>meaning</span><span>interpretation</span><span>cultural materialism</span><span>symbolic anthropology</span><span>etic vs emic</span><span>integration</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> Equal treatment of both approaches + two distinct examples + genuine synthesis (not favoring one side) = 18–20/20. Most students score 12–14 by favoring one approach or presenting approaches without concrete examples.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Cultural Lag & Examples (2010, 10 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2010">2010</span>
+                <span>"Write a note on cultural lag with examples."</span>
+                <span class="pyq-marks">10 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Short note wants: definition of cultural lag, explain why material faster than non-material, 3–4 good examples, mention Ogburn, conclude on implications. Students who define but give no examples or only one example lose 3 marks.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Definition (1–2 marks):</strong> William Ogburn (1922): Cultural lag refers to the time gap between material culture change and non-material culture adaptation. Technology changes rapidly; values, beliefs, laws, institutions change more slowly. This creates mismatch, stress, social problems.</li>
+                  <li><strong>Why Material Leads (1–2 marks):</strong> Technology changes through invention, diffusion, competition — rapid. Values and laws change through education, social movements, generations — slower. Non-material culture is more resistant to change because it's tied to identity, tradition, institutional resistance. Also, material culture is more visible and easier to adopt (you can use a phone without changing your values).</li>
+                  <li><strong>Example 1 — Contraceptive Technology (2 marks):</strong> Contraceptive technology (pills, condoms, IUDs) available since mid-20th century. But many religious and cultural traditions resist — values about sexuality, family, women's roles lag behind technology. Result: conflicts over reproductive rights, women's autonomy, family structure. Material technology exists; cultural/ethical frameworks lag.</li>
+                  <li><strong>Example 2 — Surveillance & Privacy (2 marks):</strong> Surveillance technology (cameras, digital tracking, data collection) advances rapidly. But legal and ethical frameworks lag — privacy protections are weak in many countries. Technological possibility (companies can track everything) outpaces cultural values (right to privacy). Creating stress around data protection, government monitoring, corporate control.</li>
+                  <li><strong>Example 3 — Nuclear Weapons (2 marks):</strong> Nuclear technology invented 1945. But international legal frameworks (treaties, norms against use) develop slowly. Nations possess weapons but lack sufficient diplomatic/ethical mechanisms for conflict resolution. Material capability (destroy civilization) outpaces cultural wisdom (how to prevent this). Creates perpetual crisis risk.</li>
+                  <li><strong>Example 4 — Artificial Intelligence (Optional, 1–2 marks):</strong> AI technology developing rapidly. But ethical guidelines, legal regulations, social norms about AI development lag far behind. Questions: who owns AI? What is responsible use? How do we prevent harm? Technology races ahead of cultural reflection.</li>
+                  <li><strong>Implications (1–2 marks):</strong> Cultural lag creates social problems because technology enables new things but culture hasn't adapted. This is not permanent — eventually values/laws catch up (or rejected technology disappears). But during lag period, there's stress, conflict, exploitation. Understanding lag helps anticipate social conflicts from new technologies.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>cultural lag</span><span>Ogburn</span><span>material culture</span><span>non-material culture</span><span>technology</span><span>values</span><span>contraception</span><span>surveillance</span><span>nuclear</span><span>artificial intelligence</span><span>mismatch</span><span>social stress</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> Definition + explanation of mechanism + 3–4 distinct examples = 9–10/10. Most students score 6–7 by defining but giving only 1–2 examples or weak examples.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p1c">QUIZ</span><h2>Practice Questions — Nature of Culture & Civilization</h2></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- ENRICHMENT: PDF Ch2 additions for Culture/Civilization -->
+
+    <!-- Enculturation, Subculture, Ideal/Real/Construct -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🔄 Enculturation, Subculture &amp; Ideal/Real/Culture Construct (Linton)</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Enculturation</strong> is the process by which an individual learns and internalises their own culture — norms, values, language, customs. It is lifelong but most intensive in childhood. Similar to socialisation (turning a biological human into a social human).</div>
+        <div class="v-cards">
+          <div class="v-card c1">
+            <div class="v-card-head">Carrier in Enculturation</div>
+            <div class="v-card-body">Parents, grandparents, relatives, peers, caretakers who transmit culture. In tribes, carriers include not just elders but also immediate seniors like elder siblings. <strong>Youth dormitories</strong> among tribes play an important enculturation role — they are dedicated spaces for transmitting adult roles, skills, and cultural norms to youth.</div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">Receiver in Enculturation</div>
+            <div class="v-card-body">Usually a child or any culturally inexperienced member of the group. As society changes, adults also become receivers (re-enculturation) when adapting to new norms, technologies, or cultural shifts.</div>
+          </div>
+          <div class="v-card c3">
+            <div class="v-card-head">Enculturation vs Acculturation</div>
+            <div class="v-card-body"><strong>Enculturation</strong> = learning <em>one's own</em> culture (essential for survival in the group). <strong>Acculturation</strong> = amalgamation/change from contact with a <em>different</em> culture (not essential for survival). Enculturation is always the first cultural learning; acculturation is a second or third-order process.</div>
+          </div>
+        </div>
+        <div class="v-def"><strong>Subculture:</strong> The culture of a homogeneous unit within a heterogeneous whole. Each major culture is a compound of subcultures distinguished by language, clothing, gesture, etiquette, norms, and values. Subcultures arise from ethnic, occupational, or regional heterogeneity. Despite micro-level differences, subcultural units retain enough similarity to belong to the parent culture (National Culture → Subculture → Occupation/Family → Self).</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Concept</div><div>Theorist</div><div>Definition</div><div>Example</div></div>
+          <div class="v-table-row"><div><strong>Ideal Culture</strong></div><div>Ralph Linton (Culture-Personality School)</div><div>The standard of society — reflects philosophical traditions, ethics, epics. What people SAY they do.</div><div>Indian elders describe incest taboo as strictly prohibited.</div></div>
+          <div class="v-table-row"><div><strong>Real Culture</strong></div><div>Ralph Linton</div><div>Cultural processes the society actually follows in reality. What people ACTUALLY do.</div><div>Trobriand youth privately admit breaking incest taboo — Malinowski's fieldwork.</div></div>
+          <div class="v-table-row"><div><strong>Culture Construct</strong></div><div>Ralph Linton</div><div>The scholar's representation of a culture — extracted from both ideal and real culture. What the ANTHROPOLOGIST presents.</div><div>Malinowski's Argonauts of the Western Pacific (1922) is a culture construct — his synthesis of Trobriand culture.</div></div>
+          <div class="v-table-row"><div><strong>Culture Trait</strong></div><div>Hoebel</div><div>Smallest irreducible unit of learnt behaviour or material product thereof.</div><div>Wearing a sari; coconut-shell bowl; specific greeting gesture.</div></div>
+          <div class="v-table-row"><div><strong>Culture Complex</strong></div><div>Hoebel</div><div>Larger cluster of cultural traits organised around a nuclear point of reference.</div><div>The marriage complex = traits of dowry, ceremony, kinship rules, gift exchange.</div></div>
+          <div class="v-table-row"><div><strong>Culture Pattern</strong></div><div>Ruth Benedict (Patterns of Culture, 1934)</div><div>When many traits and complexes become integrated into a functional whole — the configuration of culture.</div><div>Indian cultural pattern = spiritualism + joint family + caste system as integrated whole.</div></div>
+        </div>
+        <div class="v-highlight"><strong>Malinowski's Case Study (Trobriand, 1922):</strong> When Malinowski enquired elders about incest taboo (ideal culture), they strictly condemned it. Later, Trobriand youth admitted to privately breaking the taboo, calling it "romantic and spicy" (real culture). What Malinowski published in Argonauts was his culture construct — the scholar's synthesis of both. This is the classic illustration of all three concepts in a single ethnographic study.</div>
+      </div>
+    </div>
+
+    <!-- Acculturation Stages & Contra-Acculturation -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🌀 Acculturation: Stages, Outcomes &amp; Contra-Acculturation</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Acculturation</strong> (Redfield, Linton &amp; Herskovits, 1936): "The process of cultural change and adaptation that occurs when individuals or groups from different cultures come into direct continuous contact." It involves a two-way exchange where both cultures influence each other — individual, group, or societal levels.</div>
+        <div class="v-flow">
+          <div class="v-step"><div class="v-step-num">1</div><div class="v-step-body"><strong>Contact</strong> — Initial interaction between different cultures. Not necessarily conflictual; can begin peacefully through trade, migration, colonial encounter.</div></div>
+          <div class="v-step"><div class="v-step-num">2</div><div class="v-step-body"><strong>Conflict</strong> — Possible friction and resistance to new cultural elements. The receiving culture may resist adopting practices that conflict with existing values.</div></div>
+          <div class="v-step"><div class="v-step-num">3</div><div class="v-step-body"><strong>Crisis</strong> — Period of adjustment and possible identity struggle. Groups caught between two cultures may feel disoriented (cultural shock, marginalization).</div></div>
+          <div class="v-step"><div class="v-step-num">4</div><div class="v-step-body"><strong>Adaptation</strong> — Gradual acceptance and integration of new cultural elements. The group begins to incorporate practices, values, or technologies from the contact culture.</div></div>
+          <div class="v-step"><div class="v-step-num">5</div><div class="v-step-body"><strong>Assimilation or Integration</strong> — Long-term incorporation: either blending fully into the dominant culture (assimilation) or maintaining distinct identity while coexisting (integration).</div></div>
+        </div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Outcome</div><div>Definition</div><div>Indian Example</div></div>
+          <div class="v-table-row"><div><strong>Assimilation</strong></div><div>Full adoption of dominant culture; original culture lost</div><div>Tribes completely adopting mainstream Hindu practices, losing tribal language and customs</div></div>
+          <div class="v-table-row"><div><strong>Integration</strong></div><div>Blending — maintaining own identity while participating in dominant culture</div><div>Santals adopting agriculture, education, but maintaining Sohrai festival and traditional music</div></div>
+          <div class="v-table-row"><div><strong>Separation</strong></div><div>Rejection of dominant culture; preserving original</div><div>Jarawa tribe of Andaman resisting external contact; Sentinel Islanders</div></div>
+          <div class="v-table-row"><div><strong>Marginalization</strong></div><div>Loss of both original and dominant cultures; social isolation</div><div>Urban displaced tribals who lose tribal identity but fail to integrate into mainstream</div></div>
+          <div class="v-table-row"><div><strong>Contra-Acculturation</strong></div><div>Active revolt/hatred against the acculturating culture when conflict is unresolved</div><div>Birsa Movement — Mundas revolted against Christian missionaries and Hindu outsiders; also Maori resistance to British colonialism in New Zealand</div></div>
+        </div>
+        <div class="v-highlight"><strong>Conditions for peaceful acculturation:</strong> (1) close and continuous contact; (2) similarity in culture patterns; (3) similarity in objectives. Where these are absent, contra-acculturation is likely. Contemporary significance: both terms increasingly describe one-way influence of modern societies on simple/native populations — with implications for applied anthropology and tribal welfare policy.</div>
+      </div>
+    </div>
+
+    <!-- Culture Pattern - Ruth Benedict -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🎨 Culture Pattern &amp; Configuration: Ruth Benedict's Contribution</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Culture Pattern (Ruth Benedict, Patterns of Culture, 1934):</strong> A culture pattern is formed when many cultural traits and complexes become integrated into a functional whole. Integration is due to the arrangements of cultural content in a particular style or design — called the <em>pattern</em>. Separate culture patterns together present a grand design — the <em>configuration</em> of culture.</div>
+        <div class="v-cards">
+          <div class="v-card c1">
+            <div class="v-card-head">Example: Indian Culture Pattern</div>
+            <div class="v-card-body">Indian cultural pattern consists of spiritualism, joint family system, and caste system — each is a culture complex with many traits. Together they form the integrated cultural whole of India's pattern.</div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">Example: American Music Patterns</div>
+            <div class="v-card-body">Culture Pattern = American Music. Culture Complex = Reggae (traits: dreadlocks, Bob Marley, Rasta lifestyle, bass) + Rap (traits: baggy pants, Jay-Z, chains, track) + Country (traits: cowboy hats, Blake Shelton, slow piano). Traits → Complexes → Pattern.</div>
+          </div>
+          <div class="v-card c3">
+            <div class="v-card-head">Benedict's Conclusion</div>
+            <div class="v-card-body">Cultural patterns determine human behaviour. A culture pattern of any group must always be contrasted with other groups' patterns. Any study of cultural development must factor in the culture patterns of the group being studied.</div>
+          </div>
+        </div>
+        <div class="v-highlight"><strong>Hierarchy:</strong> Culture Trait (smallest unit, e.g., a sari) → Culture Complex (cluster around a theme, e.g., marriage complex) → Culture Pattern (integrated functional whole, e.g., Indian culture). Benedict studied this through the lens of "configuration" — the overarching design that gives coherence to a culture's components.</div>
+      </div>
+    </div>
+
+    <!-- Is Culture Unique to Humans? -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🧠 Is Culture Unique to Human Beings? The Debate</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Arguments: Culture IS Unique to Humans</div>
+            <div class="v-compare-item"><strong>Leslie White (1949):</strong> The ability to symbolise is not merely learning a few symbols — it is the capacity to freely and arbitrarily bestow meanings upon things and comprehend those meanings. Animals express themselves in sign language (more instinctive than learned) and lack this symbolic interpretive capacity.</div>
+            <div class="v-compare-item"><strong>Michael Tomasello:</strong> Humans are the only beings capable of pooling cognitive resources both contemporaneously and historically — creating cumulative cultural modifications across generations. No other species has this cumulative cultural evolution.</div>
+            <div class="v-compare-item"><strong>Herskovits:</strong> Culture is the "man-made part of the environment." Animals have societies based on instinct, not learned behaviour. They lack the capability to change their environment purposefully.</div>
+            <div class="v-compare-item"><strong>Lab conditions caveat:</strong> All studies on apes showing cultural traits are conducted under lab conditions. If results cannot hold in natural surroundings over long periods, the case for non-human culture remains weak.</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Arguments: Culture NOT Exclusively Human</div>
+            <div class="v-compare-item"><strong>McGrew (1998):</strong> Non-human primates engage in social activities showing all basic characteristics of human culture — learned, transmitted, symbolic.</div>
+            <div class="v-compare-item"><strong>Jane Goodall (1986):</strong> Gestural Communication in Chimpanzees — chimps use learned gestures for "groom me," "let's mate," "come here." These are culturally transmitted, not instinctive for each community.</div>
+            <div class="v-compare-item"><strong>Kawai (1965):</strong> Japanese monkey potato washing — a female macaque spontaneously began washing potatoes in saltwater; the behaviour spread through the troop by social learning — a cultural tradition.</div>
+            <div class="v-compare-item"><strong>Ayumu (Kyoto University):</strong> Chimpanzee demonstrated extraordinary working memory for numerical sequences, surpassing human adults — indicating cognitive capacity beyond instinct.</div>
+          </div>
+        </div>
+        <div class="v-highlight"><strong>Conclusion (consensus view):</strong> PRESENTLY, culture in its full sense remains unique to human beings. Apes show proto-cultural behaviours (tool use, social learning, gestural communication) but lack the symbolic interpretive capacity and cumulative cultural evolution that define human culture. The gap is one of degree and kind — apes have the raw ingredients but not the full recipe. This is both a philosophical and empirical distinction, and the debate continues to evolve with new primate research.</div>
+      </div>
+    </div>
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-1-8-prehistoric-archaeology.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Prehistoric Archaeology</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-2-2-nature-society.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Nature of Society</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"E.B. Tylor's 1871 definition of culture emphasizes all of the following EXCEPT:",opts:["Complex whole of knowledge, belief, art, morals, law, custom","Habits acquired by man as a member of society","Inherent biological capacities and instincts","Capabilities that vary across different human societies"],a:2,exp:"Tylor explicitly stated culture consists of 'capabilities and habits ACQUIRED' — not innate. Culture is learned. His definition excludes biological instincts (which are inherited, not learned). The other options all reflect his definition."},
+  {q:"The distinction between Varna and Jati in South Asian caste systems is most analogous to the distinction between:",opts:["Ideal type and actual practice","History and prehistory","Religion and science","Economics and politics"],a:0,exp:"Varna is the ideological Vedic classification (ideal 4-fold system); Jati is the sociological reality of thousands of endogamous birth-groups with local hierarchies. This mirrors the ideal-type/actual-practice distinction. Both Varna and Jati exist; they operate at different levels."},
+  {q:"Kroeber and Kluckhohn's 1952 survey identified 164 definitions of culture and grouped them into categories including all EXCEPT:",opts:["Descriptive definitions","Functionalist definitions","Psychological definitions","Structural definitions"],a:1,exp:"Kroeber & Kluckhohn's six types were: descriptive, historical, normative, psychological, structural, and genetic. 'Functionalist' is not one of their official categories, though functionalism became important later. Functionalism addresses why practices exist (function), not how culture itself is defined."},
+  {q:"Leslie White's definition of culture as 'symbolic behavior' primarily emphasizes that:",opts:["Culture requires the ability to attach arbitrary meanings to symbols","Culture must serve a biological survival function","Culture can only exist in written form","Culture is determined by material economic conditions"],a:0,exp:"White argued that the capacity for symbolic thought — attaching arbitrary meanings to signs — is uniquely human and the foundation of culture. A red light's meaning as 'stop' is arbitrary and must be learned. This symbolic capability is what allows culture to exist."},
+  {q:"In his sacred cow explanation, Marvin Harris represents which theoretical approach to culture?",opts:["Historical particularism","Structural anthropology","Cultural materialism","Interpretive anthropology"],a:2,exp:"Harris's etic, materialist explanation of the sacred cow shows how material/economic conditions (cattle's value as labor, milk, dung, hides) determine cultural ideology (religious sacralization of cows). This exemplifies cultural materialism — material base determines superstructure. Not emic (insider) interpretation but external material analysis."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

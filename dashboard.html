@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neanderthals — UPSC Anthropology</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf8f3;
+  --white: #fff;
+  --border: #e2ddd4;
+  --text: #1e1c18;
+  --text2: #4a4640;
+  --text3: #8a8478;
+  --fh: 'Lora', Georgia, serif;
+  --fb: 'Plus Jakarta Sans', system-ui, sans-serif;
+  /* P1 green */
+  --g: #2d6a4f; --gbg: #f0fdf4; --gborder: #86efac; --gpill: #d8f3dc;
+  /* P2 orange */
+  --o: #c2410c; --obg: #fff7ed; --oborder: #fdba74; --opill: #fed7aa;
+  --r: 10px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--fb); background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; min-height: 100vh; }
+
+/* ── RAINBOW BAR ── */
+.rainbow { height: 4px; background: linear-gradient(90deg,#2d6a4f,#059669,#0284c7,#7c3aed,#db2777,#dc2626,#d97706,#2d6a4f); }
+
+/* ── HEADER ── */
+.hdr {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 22px 28px 18px;
+}
+.hdr-inner { max-width: 1000px; margin: 0 auto; }
+.logo-row { display: flex; align-items: baseline; gap: 12px; margin-bottom: 4px; }
+.logo { font-family: var(--fh); font-size: 34px; font-weight: 600; color: var(--text); }
+.logo em { color: var(--g); font-style: italic; }
+.tagline { font-size: 13px; color: var(--text3); margin-bottom: 16px; }
+
+/* search */
+.sbox {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--bg); border: 1.5px solid var(--border); border-radius: var(--r);
+  padding: 10px 16px; max-width: 600px; transition: border-color .2s;
+}
+.sbox:focus-within { border-color: var(--o); box-shadow: 0 0 0 3px rgba(194,65,12,.08); }
+.sicon { font-size: 15px; color: var(--text3); }
+.sinput { flex:1; border:none; background:none; font-size:14px; color:var(--text); outline:none; font-family:var(--fb); }
+.sinput::placeholder { color: var(--text3); }
+.sclear { font-size:11px; color:var(--text3); cursor:pointer; padding:2px 7px; border-radius:4px; display:none; background:var(--border); }
+.sclear.on { display:block; }
+
+/* paper tabs */
+.tabs { display: flex; gap: 6px; margin-top: 16px; }
+.tab {
+  padding: 7px 20px; border-radius: 20px; border: 1.5px solid var(--border);
+  font-size: 13px; font-weight: 600; cursor: pointer; transition: all .15s;
+  background: var(--bg); color: var(--text2); font-family: var(--fb);
+}
+.tab.active-p2 { background: var(--obg); border-color: var(--oborder); color: var(--o); }
+.tab.active-p1 { background: var(--gbg); border-color: var(--gborder); color: var(--g); }
+.tab:not(.active-p1):not(.active-p2):hover { background: var(--white); }
+
+/* ── BODY ── */
+.body { max-width: 1000px; margin: 0 auto; padding: 24px 28px 60px; }
+
+/* search results */
+.srw { display: none; margin-bottom: 20px; }
+.srw.on { display: block; }
+.sr-lbl { font-size: 11px; font-weight: 700; color: var(--text3); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; }
+.sr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+.sr-card {
+  display: flex; align-items: flex-start; gap: 10px; padding: 10px 14px;
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--r);
+  text-decoration: none; transition: all .15s;
+}
+.sr-card:hover { border-color: var(--o); transform: translateY(-1px); box-shadow: 0 3px 10px rgba(0,0,0,.06); }
+.sr-card.locked { opacity: .45; pointer-events: none; }
+.sr-pt { font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 20px; flex-shrink: 0; margin-top: 2px; }
+.sr-num { font-size: 12px; font-weight: 700; color: var(--text2); }
+.sr-name { font-size: 12px; color: var(--text2); line-height: 1.4; margin-top: 1px; }
+
+/* paper panels */
+.panel { display: none; }
+.panel.active { display: block; }
+
+/* ── UNIT GROUP ── */
+.group { margin-bottom: 20px; }
+.group-hdr {
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 10px;
+}
+.group-pill {
+  font-size: 10px; font-weight: 800; letter-spacing: .8px; text-transform: uppercase;
+  padding: 3px 10px; border-radius: 20px; flex-shrink: 0;
+}
+.group-title { font-size: 13px; font-weight: 600; color: var(--text2); }
+
+/* ── UNIT CARDS ── */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+}
+.unit-card {
+  display: block; text-decoration: none;
+  background: var(--white); border: 1.5px solid var(--border);
+  border-radius: var(--r); padding: 13px 15px;
+  transition: all .15s; position: relative; overflow: hidden;
+}
+.unit-card::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 3px; border-radius: 3px 0 0 3px;
+}
+.unit-card:hover { transform: translateY(-2px); box-shadow: 0 5px 18px rgba(0,0,0,.08); }
+.unit-card.locked { opacity: .45; pointer-events: none; cursor: default; }
+
+/* P2 card colors */
+.p2-card::before { background: var(--o); }
+.p2-card:hover { border-color: var(--oborder); background: #fffaf7; }
+.p2-card .card-num { color: var(--o); }
+
+/* P1 card colors */
+.p1-card::before { background: var(--g); }
+.p1-card:hover { border-color: var(--gborder); background: #f8fdf9; }
+.p1-card .card-num { color: var(--g); }
+
+.card-num { font-size: 18px; font-weight: 700; line-height: 1; margin-bottom: 5px; }
+.card-name { font-size: 12px; color: var(--text2); line-height: 1.4; margin-bottom: 8px; min-height: 34px; }
+.card-badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 10px; font-weight: 700; padding: 2px 8px;
+  border-radius: 20px; text-transform: uppercase; letter-spacing: .4px;
+}
+.badge-ready { background: #fef3e2; color: #9a3412; }
+.p1-card .badge-ready { background: #d1fae5; color: #065f46; }
+.badge-soon { background: #f3f4f6; color: #6b7280; }
+.badge-hot { background: #fef9c3; color: #854d0e; }
+
+/* ── P1 COMPACT LIST ── */
+.p1-list { display: flex; flex-direction: column; gap: 2px; }
+.p1-row {
+  display: flex; align-items: center; gap: 12px; padding: 10px 14px;
+  background: var(--white); border: 1px solid var(--border); border-radius: 8px;
+  text-decoration: none; transition: all .12s;
+}
+.p1-row:hover { border-color: var(--gborder); background: var(--gbg); }
+.p1-row.locked { opacity: .5; pointer-events: none; }
+.p1-num { font-size: 12px; font-weight: 700; color: var(--g); min-width: 32px; }
+.p1-name { font-size: 13px; color: var(--text); flex: 1; }
+.p1-badge { font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 20px; flex-shrink: 0; }
+
+/* ── STAT ROW ── */
+.stat-row {
+  display: flex; gap: 12px; margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.stat {
+  flex: 1; min-width: 120px;
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 12px 16px;
+  display: flex; flex-direction: column; gap: 2px;
+}
+.stat-num { font-size: 22px; font-weight: 700; line-height: 1; }
+.stat-lbl { font-size: 11px; color: var(--text3); }
+.stat.p2 .stat-num { color: var(--o); }
+.stat.p1 .stat-num { color: var(--g); }
+.stat.total .stat-num { color: var(--text); }
+
+/* ── FOOTER ── */
+.footer {
+  max-width: 1000px; margin: 0 auto; padding: 16px 28px 32px;
+  border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between;
+  font-size: 12px; color: var(--text3); flex-wrap: wrap; gap: 8px;
+}
+
+@keyframes fadeUp { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+.panel.active { animation: fadeUp .25s ease both; }
+</style>
+</head>
+<body>
+
+<div class="rainbow"></div>
+
+<div class="hdr">
+  <div class="hdr-inner">
+    <div class="logo-row">
+      <div class="logo"><em>Neanderthals</em></div>
+    </div>
+    <div class="tagline">UPSC Anthropology · Visual Study System · Every unit, every PYQ</div>
+
+    <div class="sbox">
+      <span class="sicon">⌕</span>
+      <input class="sinput" id="search" type="text" placeholder="Search — kinship, Ghurye, tribal policy, mosaic evolution…"
+             oninput="doSearch(this.value)" autocomplete="off"/>
+      <span class="sclear" id="sclear" onclick="clearSearch()">✕ clear</span>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active-p2" onclick="switchTab('p2')" id="tab-p2">📙 Paper 2 — Indian Anthropology</button>
+      <button class="tab" onclick="switchTab('p1')" id="tab-p1">📗 Paper 1 — Core Anthropology</button>
+    </div>
+  </div>
+</div>
+
+<div class="body">
+
+  <!-- SEARCH RESULTS -->
+  <div class="srw" id="srw">
+    <div class="sr-lbl" id="srlbl">Results</div>
+    <div class="sr-grid" id="srlist"></div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       PAPER 2 PANEL  (default / active)
+  ═══════════════════════════════════════════════ -->
+  <div class="panel active" id="panel-p2">
+
+    <!-- Unit 1 -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#fed7aa;color:#7c2d12">Unit 1</span>
+        <span class="group-title">Indian Civilization &amp; Archaeology</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p2-card" href="p2-1-1-indian-civilization.html">
+          <div class="card-num">1.1</div>
+          <div class="card-name">Evolution of Indian Culture &amp; Civilization</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-1-2-palaeo-anthropology-india.html">
+          <div class="card-num">1.2</div>
+          <div class="card-name">Palaeo-Anthropological Evidence from India</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-1-3-ethno-archaeology-india.html">
+          <div class="card-num">1.3</div>
+          <div class="card-name">Ethno-Archaeology in India</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Unit 2 -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#fed7aa;color:#7c2d12">Unit 2</span>
+        <span class="group-title">Demographic Profile of India</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p2-card" href="p2-2-demographic-profile-india.html">
+          <div class="card-num">2</div>
+          <div class="card-name">Demographic Profile of India</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Unit 3 -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#fed7aa;color:#7c2d12">Unit 3</span>
+        <span class="group-title">Indian Social System &amp; Religion</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p2-card" href="p2-3-1-traditional-indian-social-system.html">
+          <div class="card-num">3.1</div>
+          <div class="card-name">Traditional Indian Social System</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-3-2-caste-system-india.html">
+          <div class="card-num">3.2</div>
+          <div class="card-name">Caste System in India</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-3-3-sacred-complex.html">
+          <div class="card-num">3.3</div>
+          <div class="card-name">Sacred Complex &amp; Nature-Man-Spirit</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-3-4-world-religions-indian-society.html">
+          <div class="card-num">3.4</div>
+          <div class="card-name">Impact of World Religions on Indian Society</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Unit 4 -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#fed7aa;color:#7c2d12">Unit 4</span>
+        <span class="group-title">Development of Anthropology in India</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p2-card" href="p2-4-anthropology-in-india.html">
+          <div class="card-num">4</div>
+          <div class="card-name">Development of Anthropology in India</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Unit 5 -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#fed7aa;color:#7c2d12">Unit 5</span>
+        <span class="group-title">Village, Minorities &amp; Social Change</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p2-card" href="p2-5-1-indian-village.html">
+          <div class="card-num">5.1</div>
+          <div class="card-name">Indian Village as a Social System</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-5-2-linguistic-religious-minorities.html">
+          <div class="card-num">5.2</div>
+          <div class="card-name">Linguistic &amp; Religious Minorities</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-5-3-sanskritisation-westernisation.html">
+          <div class="card-num">5.3</div>
+          <div class="card-name">Sanskritisation, Westernisation &amp; Modernisation</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Unit 6 -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#fed7aa;color:#7c2d12">Unit 6</span>
+        <span class="group-title">Tribal Situation in India</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p2-card" href="p2-6-1-tribal-situation-india.html">
+          <div class="card-num">6.1</div>
+          <div class="card-name">Tribal Situation in India</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-6-2-problems-tribal-communities.html">
+          <div class="card-num">6.2</div>
+          <div class="card-name">Problems of Tribal Communities</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-6-3-development-tribal-displacement.html">
+          <div class="card-num">6.3</div>
+          <div class="card-name">Development Projects &amp; Tribal Displacement</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Unit 7 -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#fed7aa;color:#7c2d12">Unit 7</span>
+        <span class="group-title">SC / ST / OBC — Rights &amp; Change</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p2-card" href="p2-7-1-sc-st-obc-constitutional-safeguards.html">
+          <div class="card-num">7.1</div>
+          <div class="card-name">SC/ST/OBC — Constitutional Safeguards</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-7-2-social-change-tribal.html">
+          <div class="card-num">7.2</div>
+          <div class="card-name">Social Change in Contemporary Tribal Societies</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-7-3-ethnicity-conflicts-movements.html">
+          <div class="card-num">7.3</div>
+          <div class="card-name">Ethnicity, Conflicts &amp; Political Movements</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Unit 8 -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#fed7aa;color:#7c2d12">Unit 8</span>
+        <span class="group-title">Religion &amp; Tribe–Nation-State</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p2-card" href="p2-8-1-religions-tribal-societies.html">
+          <div class="card-num">8.1</div>
+          <div class="card-name">Impact of World Religions on Tribal Societies</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-8-2-tribe-nation-state.html">
+          <div class="card-num">8.2</div>
+          <div class="card-name">Tribe and Nation State</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Unit 9 -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#fed7aa;color:#7c2d12">Unit 9</span>
+        <span class="group-title">Tribal Development &amp; Applied Anthropology</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p2-card" href="p2-9-1-tribal-policies-ptg.html">
+          <div class="card-num">9.1</div>
+          <div class="card-name">Tribal Policies, Plans &amp; PTGs</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-9-2-anthropology-tribal-rural-development.html">
+          <div class="card-num">9.2</div>
+          <div class="card-name">Role of Anthropology in Tribal &amp; Rural Development</div>
+        </a>
+        <a class="unit-card p2-card" href="p2-9-3-regionalism-communalism-movements.html">
+          <div class="card-num">9.3</div>
+          <div class="card-name">Regionalism, Communalism &amp; Political Movements</div>
+        </a>
+      </div>
+    </div>
+
+  </div><!-- /panel-p2 -->
+
+  <!-- ═══════════════════════════════════════════════
+       PAPER 1 PANEL
+  ═══════════════════════════════════════════════ -->
+  <div class="panel" id="panel-p1">
+
+    <!-- Group A -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#d1fae5;color:#065f46">Units 1–2</span>
+        <span class="group-title">Evolution, Society &amp; Kinship</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p1-card" href="p1-1-1-meaning-scope-anthropology.html">
+          <div class="card-num">1.1</div>
+          <div class="card-name">Meaning, Scope &amp; Development of Anthropology</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-1-2-relationships-other-disciplines.html">
+          <div class="card-num">1.2</div>
+          <div class="card-name">Relationships with Other Disciplines</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-1-3-main-branches-anthropology.html">
+          <div class="card-num">1.3</div>
+          <div class="card-name">Main Branches of Anthropology</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-1-4.html">
+          <div class="card-num">1.4</div>
+          <div class="card-name">Human Evolution &amp; Emergence of Man</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-1-5-characteristics-primates.html">
+          <div class="card-num">1.5</div>
+          <div class="card-name">Characteristics of Primates</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-1-6-phylogenetic-status-hominids.html">
+          <div class="card-num">1.6</div>
+          <div class="card-name">Phylogenetic Status of Hominids</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-1-7-biological-basis-life.html">
+          <div class="card-num">1.7</div>
+          <div class="card-name">Biological Basis of Life</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-1-8-prehistoric-archaeology.html">
+          <div class="card-num">1.8</div>
+          <div class="card-name">Principles of Prehistoric Archaeology</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-2-1-nature-culture-civilization.html">
+          <div class="card-num">2.1</div>
+          <div class="card-name">Nature of Culture &amp; Civilization</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-2-2-nature-society.html">
+          <div class="card-num">2.2</div>
+          <div class="card-name">Nature of Society</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-2-3-marriage.html">
+          <div class="card-num">2.3</div>
+          <div class="card-name">Marriage</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-2-4-family.html">
+          <div class="card-num">2.4</div>
+          <div class="card-name">Family</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-2-5-kinship.html">
+          <div class="card-num">2.5</div>
+          <div class="card-name">Kinship</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Group B -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#d1fae5;color:#065f46">Units 3–7</span>
+        <span class="group-title">Economy, Politics, Religion &amp; Theory</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p1-card" href="p1-3-economic-organisation.html">
+          <div class="card-num">3</div>
+          <div class="card-name">Economic Organisation</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-4-political-organisation.html">
+          <div class="card-num">4</div>
+          <div class="card-name">Political Organisation &amp; Social Control</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-5-religion.html">
+          <div class="card-num">5</div>
+          <div class="card-name">Religion</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-6-anthropological-theories.html">
+          <div class="card-num">6</div>
+          <div class="card-name">Anthropological Theories</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-7-culture-language-communication.html">
+          <div class="card-num">7</div>
+          <div class="card-name">Culture, Language &amp; Communication</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-ch8-research-methods.html">
+          <div class="card-num">8</div>
+          <div class="card-name">Research Methods in Anthropology</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Group C -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#d1fae5;color:#065f46">Unit 9</span>
+        <span class="group-title">Genetics, Race &amp; Biological Anthropology</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p1-card" href="p1-9-1-hub.html">
+          <div class="card-num">9.1</div>
+          <div class="card-name">Human Genetics — Methods &amp; Applications</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-9-2-mendelian-genetics.html">
+          <div class="card-num">9.2</div>
+          <div class="card-name">Mendelian Genetics in Man</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-9-3-partA-polymorphism.html">
+          <div class="card-num">9.3</div>
+          <div class="card-name">Genetic Polymorphism &amp; Hardy-Weinberg</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-9-4-partA-numerical-sex.html">
+          <div class="card-num">9.4</div>
+          <div class="card-name">Chromosomal Aberrations in Man</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-9-5-race-racism.html">
+          <div class="card-num">9.5</div>
+          <div class="card-name">Race, Racism &amp; Biological Variation</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-9-6-genetic-markers.html">
+          <div class="card-num">9.6</div>
+          <div class="card-name">Blood Groups, HLA &amp; Population Variation</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-9-7-partA-concepts-altitude.html">
+          <div class="card-num">9.7</div>
+          <div class="card-name">Ecological Anthropology &amp; Bio-cultural Adaptation</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-9-8-epidemiological-anthropology.html">
+          <div class="card-num">9.8</div>
+          <div class="card-name">Epidemiological Anthropology</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Group D -->
+    <div class="group">
+      <div class="group-hdr">
+        <span class="group-pill" style="background:#d1fae5;color:#065f46">Units 10–12</span>
+        <span class="group-title">Growth, Demography &amp; Applications</span>
+      </div>
+      <div class="card-grid">
+        <a class="unit-card p1-card" href="p1-10-human-growth-development.html">
+          <div class="card-num">10</div>
+          <div class="card-name">Human Growth &amp; Development</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-11-demography-reproductive-biology.html">
+          <div class="card-num">11</div>
+          <div class="card-name">Demography &amp; Reproductive Biology</div>
+        </a>
+        <a class="unit-card p1-card" href="p1-12-applications-anthropology.html">
+          <div class="card-num">12</div>
+          <div class="card-name">Applications of Anthropology</div>
+        </a>
+      </div>
+    </div>
+
+  </div><!-- /panel-p1 -->
+
+</div><!-- /body -->
+
+<div class="footer">
+  <span>Neanderthals · UPSC Anthropology Study System</span>
+  <span style="color:var(--g);font-weight:600">Paper 1 complete · 28/28 units ready · Paper 2: 23/23 units ready</span>
+</div>
+
+<script>
+/* ── TAB SWITCHING ── */
+function switchTab(paper) {
+  ['p1','p2'].forEach(p => {
+    document.getElementById('panel-'+p).classList.toggle('active', p === paper);
+    const tab = document.getElementById('tab-'+p);
+    tab.className = 'tab' + (p === paper ? ' active-'+p : '');
+  });
+  clearSearch();
+}
+
+/* ── SEARCH ── */
+const DATA = [
+  {n:'1.1',name:'Evolution of Indian Culture & Civilization',p:'P2',r:true,url:'p2-1-1-indian-civilization.html',t:'indus harappan palaeolithic neolithic india prehistoric tribal bhimbetka mehrgarh mohenjodaro dholavira'},
+  {n:'1.2',name:'Palaeo-Anthropological Evidence from India',p:'P2',r:true,url:'p2-1-2-palaeo-anthropology-india.html',t:'ramapithecus sivapithecus narmada man india siwaliks fossil hominid'},
+  {n:'1.3',name:'Ethno-Archaeology in India',p:'P2',r:true,url:'p2-1-3-ethno-archaeology-india.html',t:'ethno archaeology survivals parallels hunting foraging birhor chenchu muria'},
+  {n:'2',name:'Demographic Profile of India',p:'P2',r:true,url:'p2-2-demographic-profile-india.html',t:'india population ethnic linguistic distribution proto australoid mongoloid negrito mediterranean nordic'},
+  {n:'3.1',name:'Traditional Indian Social System',p:'P2',r:true,url:'p2-3-1-traditional-indian-social-system.html',t:'varnashram purushartha karma rina rebirth dharma artha kama moksha ashramas dumont'},
+  {n:'3.2',name:'Caste System in India',p:'P2',r:true,url:'p2-3-2-caste-system-india.html',t:'varna caste jajmani dominant caste mobility tribe continuum origin risley ghurye srinivas sanskritization'},
+  {n:'3.3',name:'Sacred Complex & Nature-Man-Spirit',p:'P2',r:true,url:'p2-3-3-sacred-complex.html',t:'sacred complex nature man spirit tribal marriott singer redfield great tradition little tradition sarna'},
+  {n:'3.4',name:'Impact of World Religions on Indian Society',p:'P2',r:true,url:'p2-3-4-world-religions-indian-society.html',t:'buddhism jainism islam christianity india impact ambedkar bhakti sufi dalit'},
+  {n:'4',name:'Development of Anthropology in India',p:'P2',r:true,url:'p2-4-anthropology-in-india.html',t:'scholar administrators indian anthropologists tribal caste srinivas elwin majumdar risley rivers iyer'},
+  {n:'5.1',name:'Indian Village as a Social System',p:'P2',r:true,url:'p2-5-1-indian-village.html',t:'indian village agrarian globalization settlement rampura shamirpet sripuram jajmani caste ward'},
+  {n:'5.2',name:'Linguistic & Religious Minorities',p:'P2',r:true,url:'p2-5-2-linguistic-religious-minorities.html',t:'minority linguistic religious political economic constitution article 29 30 347 350'},
+  {n:'5.3',name:'Sanskritisation, Westernisation, Modernisation',p:'P2',r:true,url:'p2-5-3-sanskritisation-westernisation.html',t:'sanskritization westernization modernization great tradition little panchayati raj media srinivas yogendra singh'},
+  {n:'6.1',name:'Tribal Situation in India',p:'P2',r:true,url:'p2-6-1-tribal-situation-india.html',t:'tribe tribal distribution india scheduled linguistic socioeconomic gond bhil santhal munda oraon naga mizo'},
+  {n:'6.2',name:'Problems of Tribal Communities',p:'P2',r:true,url:'p2-6-2-problems-tribal-communities.html',t:'land alienation tribal poverty displacement forest rehabilitation indebtedness bonded labor PESA FRA malnutrition'},
+  {n:'6.3',name:'Development Projects & Tribal Displacement',p:'P2',r:true,url:'p2-6-3-development-tribal-displacement.html',t:'displacement rehabilitation forest policy industrialization urbanization narmada sardar sarovar LARR PESA naxal'},
+  {n:'7.1',name:'SC/ST/OBC — Constitutional Safeguards',p:'P2',r:true,url:'p2-7-1-sc-st-obc-constitutional-safeguards.html',t:'scheduled caste scheduled tribe constitutional safeguards reservation exploitation mandal article 17 untouchability atrocities'},
+  {n:'7.2',name:'Social Change in Contemporary Tribal Societies',p:'P2',r:true,url:'p2-7-2-social-change-tribal.html',t:'democratic institutions welfare development tribal contemporary TSP ITDP MGNREGA eklavya panchayat'},
+  {n:'7.3',name:'Ethnicity, Ethnic Conflicts & Political Movements',p:'P2',r:true,url:'p2-7-3-ethnicity-conflicts-movements.html',t:'ethnicity ethnic conflict regionalism pseudo tribalism political barth primordialism naga bodo ulfa jharkhand'},
+  {n:'8.1',name:'Impact of World Religions on Tribal Societies',p:'P2',r:true,url:'p2-8-1-religions-tribal-societies.html',t:'hinduism buddhism christianity islam tribal society elwin ghurye panchsheel tana bhagat birsa munda sarna'},
+  {n:'8.2',name:'Tribe and Nation State',p:'P2',r:true,url:'p2-8-2-tribe-nation-state.html',t:'tribe nation state comparative international UNDRIP 5th 6th schedule autonomous district council fourth world'},
+  {n:'9.1',name:'Tribal Policies, Plans & PTGs',p:'P2',r:true,url:'p2-9-1-tribal-policies-ptg.html',t:'PTG PVTG primitive tribal groups tribal policy plan NGO tribal sub plan ITDP jarawa sentinelese toda birhor chenchu'},
+  {n:'9.2',name:'Role of Anthropology in Tribal & Rural Development',p:'P2',r:true,url:'p2-9-2-anthropology-tribal-rural-development.html',t:'applied anthropology tribal rural development action anthropology PRA sol tax robert chambers escobar'},
+  {n:'9.3',name:'Regionalism, Communalism & Political Movements',p:'P2',r:true,url:'p2-9-3-regionalism-communalism-movements.html',t:'regionalism communalism ethnic political movements anthropology naxalism telangana mizoram gorkhaland sons of soil'},
+  {n:'P1 1.4',name:'Human Evolution & Emergence of Man',p:'P1',r:true,url:'p1-1-4.html',t:'darwin lamarck bipedalism lucy hominid australopithecus homo erectus neanderthal evolution natural selection synthetic theory mosaic convergence'},
+  {n:'P1 8',name:'Research Methods in Anthropology',p:'P1',r:true,url:'p1-ch8-research-methods.html',t:'fieldwork interview observation questionnaire genealogy participatory methods'},
+  {n:'P1 9.1',name:'Human Genetics — Methods & Applications',p:'P1',r:true,url:'p1-9-1-hub.html',t:'pedigree twin study cytogenetic karyotype dna recombinant'},
+  {n:'P1 9.2',name:'Mendelian Genetics in Man',p:'P1',r:true,url:'p1-9-2-mendelian-genetics.html',t:'mendel single factor polygenic lethal inheritance'},
+  {n:'P1 1.1',name:'Meaning, Scope & Development of Anthropology',p:'P1',r:true,url:'p1-1-1-meaning-scope-anthropology.html',t:'anthropology meaning scope development definition sub-disciplines cultural physical social archaeological biological'},
+  {n:'P1 1.2',name:'Relationships with Other Disciplines',p:'P1',r:true,url:'p1-1-2-relationships-other-disciplines.html',t:'anthropology sociology psychology history biology economics linguistics relationships interdisciplinary'},
+  {n:'P1 1.3',name:'Main Branches of Anthropology',p:'P1',r:true,url:'p1-1-3-main-branches-anthropology.html',t:'physical social cultural archaeological linguistic applied branches anthropology'},
+  {n:'P1 1.5',name:'Characteristics of Primates',p:'P1',r:true,url:'p1-1-5-characteristics-primates.html',t:'primates characteristics prosimians monkeys apes hominoids hominids primate classification anatomy behavior'},
+  {n:'P1 1.6',name:'Phylogenetic Status of Hominids',p:'P1',r:true,url:'p1-1-6-phylogenetic-status-hominids.html',t:'hominid phylogeny australopithecus homo habilis homo erectus neanderthal sapiens evolution fossil'},
+  {n:'P1 1.7',name:'Biological Basis of Life',p:'P1',r:true,url:'p1-1-7-biological-basis-life.html',t:'cell DNA RNA protein synthesis mitosis meiosis chromosomes genetics molecular biology'},
+  {n:'P1 1.8',name:'Principles of Prehistoric Archaeology',p:'P1',r:true,url:'p1-1-8-prehistoric-archaeology.html',t:'prehistoric archaeology palaeolithic neolithic mesolithic dating stratigraphy tool industry india'},
+  {n:'P1 2.1',name:'Nature of Culture & Civilization',p:'P1',r:true,url:'p1-2-1-nature-culture-civilization.html',t:'culture civilization nature definition components diffusion tylor kroeber benedict'},
+  {n:'P1 2.2',name:'Nature of Society',p:'P1',r:true,url:'p1-2-2-nature-society.html',t:'society social structure groups stratification change control'},
+  {n:'P1 2.3',name:'Marriage',p:'P1',r:true,url:'p1-2-3-marriage.html',t:'marriage monogamy polygamy polyandry levirate sororate rules forms theories'},
+  {n:'P1 2.4',name:'Family',p:'P1',r:true,url:'p1-2-4-family.html',t:'family nuclear joint extended functions types origin theories'},
+  {n:'P1 2.5',name:'Kinship',p:'P1',r:true,url:'p1-2-5-kinship.html',t:'kinship descent terminology alliance crow omaha iroquois iravati karve india'},
+  {n:'P1 3',name:'Economic Organisation',p:'P1',r:true,url:'p1-3-economic-organisation.html',t:'economic organisation kula ring mauss gift polanyi reciprocity redistribution market peasant'},
+  {n:'P1 4',name:'Political Organisation & Social Control',p:'P1',r:true,url:'p1-4-political-organisation.html',t:'political organisation band tribe chiefdom state segmentary lineage nuer law social control'},
+  {n:'P1 5',name:'Religion',p:'P1',r:true,url:'p1-5-religion.html',t:'religion animism totemism magic shamanism rites of passage durkheim tylor malinowski evans-pritchard'},
+  {n:'P1 6',name:'Anthropological Theories',p:'P1',r:true,url:'p1-6-anthropological-theories.html',t:'evolutionism diffusionism functionalism structuralism interpretive postmodern feminist boas malinowski levi-strauss geertz'},
+  {n:'P1 7',name:'Culture, Language & Communication',p:'P1',r:true,url:'p1-7-culture-language-communication.html',t:'language culture sapir whorf ethnography communication kinesics proxemics non-verbal hymes'},
+  {n:'P1 9.3',name:'Genetic Polymorphism & Hardy-Weinberg',p:'P1',r:true,url:'p1-9-3-partA-polymorphism.html',t:'polymorphism hardy weinberg equilibrium allele frequency selection drift'},
+  {n:'P1 9.4',name:'Chromosomal Aberrations in Man',p:'P1',r:true,url:'p1-9-4-partA-numerical-sex.html',t:'chromosomal aberrations down syndrome turner klinefelter numerical structural autosomal'},
+  {n:'P1 9.5',name:'Race, Racism & Biological Variation',p:'P1',r:true,url:'p1-9-5-race-racism.html',t:'race racism biological variation classification history social construct UNESCO'},
+  {n:'P1 9.6',name:'Blood Groups, HLA & Genetic Markers',p:'P1',r:true,url:'p1-9-6-genetic-markers.html',t:'blood groups ABO Rh HLA genetic markers population variation forensics'},
+  {n:'P1 9.7',name:'Ecological Anthropology & Bio-cultural Adaptation',p:'P1',r:true,url:'p1-9-7-partA-concepts-altitude.html',t:'ecological adaptation altitude heat cold physiology bio-cultural acclimatization'},
+  {n:'P1 9.8',name:'Epidemiological Anthropology',p:'P1',r:true,url:'p1-9-8-epidemiological-anthropology.html',t:'epidemiology medical anthropology disease ecology folk medicine health culture kleinman'},
+  {n:'P1 10',name:'Human Growth & Development',p:'P1',r:true,url:'p1-10-human-growth-development.html',t:'human growth development auxology tanner stages puberty secular trend nutrition malnutrition'},
+  {n:'P1 11',name:'Demography & Reproductive Biology',p:'P1',r:true,url:'p1-11-demography-reproductive-biology.html',t:'demography reproductive biology fertility mortality migration demographic transition india tribal'},
+  {n:'P1 12',name:'Applications of Anthropology',p:'P1',r:true,url:'p1-12-applications-anthropology.html',t:'applied anthropology tribal development forensic medical national building action anthropology'},
+];
+
+function doSearch(v) {
+  const srw = document.getElementById('srw');
+  const list = document.getElementById('srlist');
+  const clear = document.getElementById('sclear');
+  const panels = document.querySelectorAll('.panel');
+  clear.classList.toggle('on', v.length > 0);
+  if (!v.trim()) {
+    srw.classList.remove('on');
+    panels.forEach(p => p.style.display = '');
+    return;
+  }
+  panels.forEach(p => p.style.display = 'none');
+  srw.classList.add('on');
+  const q = v.toLowerCase();
+  const hits = DATA.filter(d =>
+    d.name.toLowerCase().includes(q) ||
+    d.n.toLowerCase().includes(q) ||
+    (d.t || '').toLowerCase().includes(q)
+  );
+  document.getElementById('srlbl').textContent =
+    hits.length ? `${hits.length} result${hits.length > 1 ? 's' : ''} for "${v}"` : `No results for "${v}"`;
+  if (!hits.length) {
+    list.innerHTML = `<p style="font-size:13px;color:var(--text3);padding:8px 0">Try: "kinship", "ghurye", "tribal", "mosaic", "caste"</p>`;
+    return;
+  }
+  list.innerHTML = hits.map(d => `
+    <a href="${d.url}" class="sr-card ${!d.r ? 'locked' : ''}">
+      <span class="sr-pt" style="background:${d.p==='P1'?'#d8f3dc':'#fed7aa'};color:${d.p==='P1'?'#14532d':'#7c2d12'}">${d.p}</span>
+      <div>
+        <div class="sr-num">${d.n}</div>
+        <div class="sr-name">${d.name}</div>
+      </div>
+    </a>`).join('');
+}
+
+function clearSearch() {
+  document.getElementById('search').value = '';
+  doSearch('');
+}
+
+/* ── SCROLL-BACK: highlight last visited chapter ── */
+document.addEventListener('DOMContentLoaded', () => {
+  const last = sessionStorage.getItem('lastPage');
+  if (!last) return;
+  const card = document.querySelector(`a.unit-card[href="${last}"]`);
+  if (!card) return;
+
+  // Switch to the right tab first
+  if (last.startsWith('p2-')) switchTab('p2');
+  else switchTab('p1');
+
+  // Scroll card into view
+  card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+  // Pulse highlight animation
+  card.style.transition = 'box-shadow 0.3s, transform 0.3s';
+  card.style.boxShadow = '0 0 0 3px var(--accent), 0 4px 20px rgba(0,0,0,.15)';
+  card.style.transform = 'scale(1.03)';
+  setTimeout(() => {
+    card.style.boxShadow = '';
+    card.style.transform = '';
+  }, 1800);
+
+  // Clear so refreshing dashboard doesn't re-trigger
+  sessionStorage.removeItem('lastPage');
+});
+</script>
+
+</body>
+</html>

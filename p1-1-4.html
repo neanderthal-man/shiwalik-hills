@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Human Evolution &amp; Emergence of Man · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body>
+
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<div class="app-shell">
+
+<!-- ══════════ SIDEBAR ══════════ -->
+<nav class="sidebar" id="sidebar">
+  <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Human Evolution & Emergence of Man</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+
+  <div class="sidebar-nav">
+    <div class="nav-section-label">Topic 1.4</div>
+    <div class="tree-item">
+      <div class="tree-row active"><a href="#overview">Human Evolution &amp; Emergence of Man</a></div>
+    </div>
+
+    <div class="nav-section-label" style="margin-top:6px">Pillars</div>
+
+    <div class="tree-item">
+      <div class="tree-row" id="tr-p1"><a href="#p1">① Bio vs Cultural</a><span class="tree-toggle" onclick="toggleTree('p1-ch')">▶</span></div>
+      <div class="tree-children" id="p1-ch">
+        <a class="tree-child" href="#p1-concept"><span class="tree-child-dot"></span>Core concept</a>
+        <a class="tree-child" href="#p1-bio"><span class="tree-child-dot"></span>Biological factors</a>
+        <a class="tree-child" href="#p1-cul"><span class="tree-child-dot"></span>Cultural factors</a>
+        <a class="tree-child" href="#p1-loop"><span class="tree-child-dot"></span>Feedback loop</a>
+        <a class="tree-child" href="#p1-scholars"><span class="tree-child-dot"></span>Key scholars</a>
+        <a class="tree-child" href="#p1-pyq"><span class="tree-child-dot" style="background:var(--gold)"></span>PYQs (2023, 2018, 1997)</a>
+      </div>
+    </div>
+
+    <div class="tree-item">
+      <div class="tree-row" id="tr-p2"><a href="#p2">② Theories</a><span class="tree-toggle" onclick="toggleTree('p2-ch')">▶</span></div>
+      <div class="tree-children" id="p2-ch">
+        <a class="tree-child" href="#p2-pre"><span class="tree-child-dot"></span>Pre-Darwinian</a>
+        <a class="tree-child" href="#p2-darwin"><span class="tree-child-dot"></span>Darwinian</a>
+        <a class="tree-child" href="#p2-post"><span class="tree-child-dot"></span>Post-Darwinian</a>
+        <a class="tree-child" href="#p2-table"><span class="tree-child-dot"></span>Compare all</a>
+        <a class="tree-child" href="#p2-pyq"><span class="tree-child-dot" style="background:var(--gold)"></span>PYQs (2015, 1986, 1991–94)</a>
+      </div>
+    </div>
+
+    <div class="tree-item">
+      <div class="tree-row" id="tr-p3"><a href="#p3">③ Synthetic Theory</a><span class="tree-toggle" onclick="toggleTree('p3-ch')">▶</span></div>
+      <div class="tree-children" id="p3-ch">
+        <a class="tree-child" href="#p3-what"><span class="tree-child-dot"></span>What is it?</a>
+        <a class="tree-child" href="#p3-contrib"><span class="tree-child-dot"></span>Contributors</a>
+        <a class="tree-child" href="#p3-micro"><span class="tree-child-dot"></span>Micro &amp; Macro evolution</a>
+        <a class="tree-child" href="#p3-pyq"><span class="tree-child-dot" style="background:var(--gold)"></span>PYQs (2021, 2020, 1993–94)</a>
+      </div>
+    </div>
+
+    <div class="tree-item">
+      <div class="tree-row" id="tr-p4"><a href="#p4">④ Key Concepts</a><span class="tree-toggle" onclick="toggleTree('p4-ch')">▶</span></div>
+      <div class="tree-children" id="p4-ch">
+        <a class="tree-child" href="#p4-dollo"><span class="tree-child-dot"></span>Dollo's Rule</a>
+        <a class="tree-child" href="#p4-cope"><span class="tree-child-dot"></span>Cope's Rule</a>
+        <a class="tree-child" href="#p4-gause"><span class="tree-child-dot"></span>Gause's Rule</a>
+        <a class="tree-child" href="#p4-para"><span class="tree-child-dot"></span>Parallelism</a>
+        <a class="tree-child" href="#p4-conv"><span class="tree-child-dot"></span>Convergence</a>
+        <a class="tree-child" href="#p4-rad"><span class="tree-child-dot"></span>Adaptive Radiation</a>
+        <a class="tree-child" href="#p4-mosaic"><span class="tree-child-dot"></span>Mosaic Evolution</a>
+      </div>
+    </div>
+
+    <div class="tree-item">
+      <div class="tree-row" id="tr-p5"><a href="#p5">⑤ Hominid Timeline</a><span class="tree-toggle" onclick="toggleTree('p5-ch')">▶</span></div>
+      <div class="tree-children" id="p5-ch">
+        <a class="tree-child" href="#p5-sahe"><span class="tree-child-dot"></span>Sahelanthropus</a>
+        <a class="tree-child" href="#p5-aus"><span class="tree-child-dot"></span>Australopithecus</a>
+        <a class="tree-child" href="#p5-hab"><span class="tree-child-dot"></span>Homo habilis</a>
+        <a class="tree-child" href="#p5-ere"><span class="tree-child-dot"></span>Homo erectus</a>
+        <a class="tree-child" href="#p5-nea"><span class="tree-child-dot"></span>Neanderthal</a>
+        <a class="tree-child" href="#p5-sap"><span class="tree-child-dot"></span>Homo sapiens</a>
+        <a class="tree-child" href="#p5-pyq"><span class="tree-child-dot" style="background:var(--gold)"></span>PYQs (1992, 1997, 1986)</a>
+      </div>
+    </div>
+
+    <div class="tree-item">
+      <div class="tree-row"><a href="#quiz">✓ Quiz</a></div>
+    </div>
+
+    <div class="nav-section-label" style="margin-top:6px">PYQ frequency</div>
+    <div class="pyq-freq"><span class="pyq-freq-dot"></span><span class="pyq-freq-label">Pillar 1 asked</span><span class="pyq-freq-years">2023, 2018, 1997</span></div>
+    <div class="pyq-freq"><span class="pyq-freq-dot"></span><span class="pyq-freq-label">Pillar 2 asked</span><span class="pyq-freq-years">2015, 1991–94, 1986</span></div>
+    <div class="pyq-freq"><span class="pyq-freq-dot"></span><span class="pyq-freq-label">Pillar 3 asked</span><span class="pyq-freq-years">2021, 2020, 1993–94</span></div>
+    <div class="pyq-freq"><span class="pyq-freq-dot"></span><span class="pyq-freq-label">Pillar 5 asked</span><span class="pyq-freq-years">1992, 1997, 1986</span></div>
+
+    <div class="nav-section-label" style="margin-top:6px">Navigation</div>
+    <div class="tree-item"><div class="tree-row"><a href="dashboard.html">← All chapters</a></div></div>
+  </div>
+
+  <div class="sidebar-footer">Paper 1 · Topic 1.4 · With PYQs 1986–2023</div>
+</nav>
+
+<!-- ══════════ MAIN ══════════ -->
+<main class="main-content">
+
+  <div class="chapter-accent-bar"></div>
+  <div class="breadcrumb u1">
+    <a href="dashboard.html">Neanderthals</a><span>/</span>
+    <span>Paper 1</span><span>/</span><span>Topic 1.4</span>
+  </div>
+
+  <!-- CHAPTER HEADER -->
+  <section id="overview" style="scroll-margin-top:20px">
+    <span class="chapter-tag u1">Paper 1 · Topic 1.4</span>
+    <h1 class="chapter-title u2">Human Evolution &amp;<br><em>Emergence of Man</em></h1>
+    <p class="chapter-intro u3">7 million years of biology and culture shaping each other. This page covers all 5 pillars — concepts, scholars, key examples — with every PYQ from 1986 to 2023 mapped directly to the relevant section.</p>
+    <div class="tag-row u3">
+      <span class="chip chip-green">5 Pillars</span>
+      <span class="chip chip-gold">14 PYQs mapped</span>
+      <span class="chip chip-coral">15–20 mark questions</span>
+      <span class="chip chip-blue">1986–2023</span>
+    </div>
+    <div class="callout green u3">
+      <span class="callout-label">How PYQs are integrated</span>
+      Every section has a gold <strong>PYQ panel</strong> at the bottom. Click it to see which years asked that topic, the exact question, what the examiner wants, and a step-by-step answer structure drawn from the model answers in your PDF.
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════════════════
+       PILLAR 1 — BIO vs CULTURAL
+  ═══════════════════════════════ -->
+  <section id="p1" style="scroll-margin-top:20px">
+    <div class="pillar-divider">
+      <div class="pillar-badge" class="p1c">1</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Biological &amp; Cultural Factors <span class="section-pyq-tag">📋 2023 · 2018 · 1997</span></h2>
+        <p class="pillar-sub">The most foundational — and most frequently asked — concept in physical anthropology</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+  </section>
+
+  <section id="p1-concept" style="scroll-margin-top:20px">
+    <p class="prose">In every other animal, evolution is purely biological. In humans alone, <strong>culture began shaping biology itself</strong>. This bidirectional relationship — called <em>gene-culture co-evolution</em> — is the defining feature of human evolution and the answer the examiner wants in every 15–20 mark question on hominization.</p>
+
+    <div class="table-wrap">
+      <table class="compare">
+        <tr><th>Aspect</th><th class="th-bio">Biological factors</th><th class="th-cul">Cultural factors</th></tr>
+        <tr><td>What it is</td><td>Changes in body/brain/genes via DNA</td><td>Learned behaviours — tools, language, fire</td></tr>
+        <tr><td>Speed</td><td>Millions of years</td><td>Decades to centuries</td></tr>
+        <tr><td>Transmitted via</td><td>DNA → offspring only</td><td>Teaching → anyone</td></tr>
+        <tr><td>Classic example</td><td>Bipedalism, encephalisation, opposable thumb</td><td>Fire, Oldowan tools, language, agriculture</td></tr>
+        <tr><td>Key thinker</td><td>Darwin, Wallace</td><td>Tylor, Leslie White, Dobzhansky</td></tr>
+      </table>
+    </div>
+
+    <div class="callout gold">
+      <span class="callout-label">Examiner's favourite phrase — use it</span>
+      "Hominization is a <strong>mosaic process</strong> marked by intertwined biological and cultural changes, culminating in Homo sapiens — the culture-bearing primate." This line, derived from your model answer (2023 PYQ), works as an intro or conclusion for any question on this pillar.
+    </div>
+  </section>
+
+  <section id="p1-bio" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Biological factors (with examiner-expected examples)</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Bipedalism — earliest hallmark of hominization</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          ~4 mya in Australopithecus. <strong>Laetoli footprints (3.6 mya)</strong> — heel-strike and toe-off gait, direct evidence of bipedalism before big brain.<br><br>
+          <strong>Skeletal adaptations:</strong> forward placement of foramen magnum, S-shaped vertebral column, broadened pelvis, arched foot.<br><br>
+          <strong>Advantages:</strong> energy-efficient locomotion, thermoregulation (upright body = less sun exposure), hands freed for carrying and tool use.<br><br>
+          <strong>Revolutionary finding:</strong> Bipedalism preceded encephalisation — walking upright came before intelligence.
+          <div class="acc-eg" style="background:var(--coral-bg);color:#7b1a14;border:1px solid var(--coral-bdr)">Examiner expects: Laetoli footprints as evidence. "Forward placement of foramen magnum" as skeletal proof. "Bipedalism → hands free → tool-making" as the causal chain.</div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Encephalisation (brain expansion) — from 400cc to 1400cc</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          ~400cc (Australopithecus) → 600–800cc (H. habilis) → 1000–1200cc (H. erectus) → 1400cc (H. sapiens).<br><br>
+          Larger frontal lobes = planning, language, symbolic behaviour. <strong>FOXP2 gene mutations</strong> linked to language development.<br><br>
+          Encephalisation Quotient (EQ) = brain size relative to body size. Humans have the highest EQ of any animal.
+          <div class="acc-eg" style="background:var(--coral-bg);color:#7b1a14;border:1px solid var(--coral-bdr)">Examiner expects: the 4-stage brain size progression with hominid names. FOXP2 gene mention scores extra marks in recent papers.</div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Opposable thumb &amp; precision grip — technology foundation</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          Fine thumb-finger opposition enabled Oldowan and Acheulean tool industries. <strong>Oakley's "Man the Tool-Maker" thesis</strong> emphasises this.<br><br>
+          Logic chain: Opposable thumb → precision grip → tool industries → more protein → bigger brain → more complex culture.
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Speech apparatus — descended larynx, Broca's &amp; Wernicke's areas</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          Evolution of supralaryngeal vocal tract and brain lateralization (~1.8 mya). Enabled complex communication, cultural transmission, social organisation.<br><br>
+          <strong>FOXP2 gene</strong> — mutations linked to linguistic capacity. Tomasello's "ratchet effect" — language enables each generation to build on accumulated knowledge.
+          <div class="acc-eg" style="background:var(--coral-bg);color:#7b1a14;border:1px solid var(--coral-bdr)">Use: Broca's area (speech production) + Wernicke's area (speech comprehension) + FOXP2 gene = complete speech apparatus answer.</div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Extended childhood (neoteny) — enculturation foundation</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          Prolonged dependency enables deep learning of language, myths, rituals. <strong>Margaret Mead:</strong> humans became "education-requiring" animals.<br><br>
+          <strong>Dunbar's hypothesis:</strong> neocortex size correlates with social group complexity — enabling kinship, religion, and morality as cultural universals.<br><br>
+          <strong>Louis Bolk:</strong> neoteny theory — retention of juvenile traits into adulthood enables prolonged learning.
+          <div class="acc-eg" style="background:var(--coral-bg);color:#7b1a14;border:1px solid var(--coral-bdr)">Cite Mead (enculturation), Dunbar (social brain), Bolk (neoteny) — three scholars for extended childhood questions.</div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Reduction in dentition — cooking &amp; gene-culture link</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          Australopithecus had large molars for fibrous diet. Later Homo species show smaller dentition and parabolic dental arcade — linked to cooking and softer diets.<br><br>
+          <strong>Gene-culture coevolution examples:</strong><br>
+          • AMY1 gene (starch digestion) increased in agricultural populations<br>
+          • Lactase persistence spread in cattle-herding societies
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p1-cul" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Cultural factors</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Tool making — Oldowan (2.5 mya) → Acheulean (1.6 mya) → blade tools</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          Oldowan tools (H. habilis, 2.5 mya, Olduvai Gorge, Leakeys). Acheulean handaxes (H. erectus, 1.6 mya) — bifacial symmetry shows planning and cognitive advance.<br><br>
+          Tools are cultural — taught and accumulated across generations without genetic change. Feedback: tools → more meat → more protein → bigger brain → better tools.
+          <div class="acc-eg" style="background:var(--accent3);color:#1b4332;border:1px solid #74c69d">Examiner expects: the Oldowan→Acheulean progression with exact dates and hominid names. "Bifacial symmetry in Acheulean" as evidence of cognitive advance.</div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Fire — H. erectus at Zhoukoudian (~1.5 mya)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          Evidence of fire: Zhoukoudian (China, ~1.5 mya, H. erectus). <strong>Wrangham's cooking hypothesis:</strong> cooking → easier digestion → shorter gut → energy redirected to brain growth.<br><br>
+          Also: extended active hours, warmth for cold climate expansion, social bonding around hearths, predator deterrence.
+          <div class="acc-eg" style="background:var(--accent3);color:#1b4332;border:1px solid #74c69d">Use: Zhoukoudian (site) + Wrangham (scholar) + gut-brain tradeoff (mechanism). This three-part answer scores full marks.</div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Symbolism — Bhimbetka &amp; Lascaux cave art</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          Cave art at <strong>Bhimbetka (India)</strong> and <strong>Lascaux (France)</strong> — Upper Paleolithic symbolic behaviour. Portable art, ritual objects, Aurignacian flutes signal abstract thinking.<br><br>
+          Neanderthal burials at La Chapelle-aux-Saints — earliest evidence of symbolic thought and possibly religious belief.<br><br>
+          <strong>Tomasello's ratchet effect:</strong> each generation builds on accumulated cultural knowledge — unique to humans.
+          <div class="acc-eg" style="background:var(--accent3);color:#1b4332;border:1px solid #74c69d">UPSC India angle: Always cite Bhimbetka alongside Lascaux — shows Indian archaeological awareness, which examiners reward.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p1-loop" style="scroll-margin-top:20px">
+    <h3 class="sub-title">The bio-cultural feedback loop</h3>
+    <p class="prose">This is the examiner's favourite concept. The 2023 (20M) and 2018 (20M) questions both test whether you understand this loop — not just list factors separately. Show causation, not enumeration.</p>
+
+    <div class="timeline">
+      <div class="tl-item hi"><div class="tl-year">~3 mya · Biology</div><div class="tl-title">Climate → bipedalism</div><div class="tl-desc">African forest → savanna. Upright walking selected. Hands freed.</div></div>
+      <div class="tl-item hi"><div class="tl-year">~2.5 mya · Culture</div><div class="tl-title">Hands free → Oldowan tools</div><div class="tl-desc">H. habilis. More meat. More protein for brain growth.</div></div>
+      <div class="tl-item hi"><div class="tl-year">~2 mya · Biology</div><div class="tl-title">Protein → brain expands</div><div class="tl-desc">530cc (H. habilis) → 900cc (H. erectus). Intelligence strongly selected.</div></div>
+      <div class="tl-item hi"><div class="tl-year">~1.5 mya · Culture</div><div class="tl-title">Fire at Zhoukoudian</div><div class="tl-desc">Cooked food. Language emerges. Knowledge transmits across generations.</div></div>
+      <div class="tl-item hi"><div class="tl-year">~800 kya · Biology</div><div class="tl-title">Culture reshapes biology</div><div class="tl-desc">Gut shrinks. Larynx descends. <strong>Biology responding to cultural pressure</strong> — the key insight.</div></div>
+      <div class="tl-item hi"><div class="tl-year">~70 kya · Culture</div><div class="tl-title">Cognitive revolution</div><div class="tl-desc">Bhimbetka, Lascaux art. H. sapiens spreads globally. Symbolic thought distinguishes us from all other hominins.</div></div>
+    </div>
+
+    <blockquote class="scholar-quote">
+      <div class="qt">"Man is the only organism that is conscious of his own evolution and capable of influencing it."</div>
+      <div class="qa">— Theodosius Dobzhansky, Mankind Evolving (1962) — use as intro or conclusion in any evolution answer</div>
+    </blockquote>
+
+    <div class="callout gold">
+      <span class="callout-label">Gene-culture co-evolution — examiner's expected term</span>
+      Wilson &amp; Lumsden. Best examples: <strong>Lactase persistence</strong> (cattle-herding → adult milk digestion gene spreads) · <strong>AMY1 gene</strong> (agriculture → more starch → amylase copies increase) · <strong>FOXP2</strong> (language use → language gene). Culture literally rewrote DNA.
+    </div>
+  </section>
+
+  <section id="p1-scholars" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Key scholars</h3>
+    <div class="scholar-row"><div class="scholar-av" style="background:var(--purple-bg);color:var(--purple)">Db</div><div><div class="scholar-name">Theodosius Dobzhansky ⭐</div><div class="scholar-tag">Mankind Evolving (1962) · Bio-Cultural</div><div class="scholar-text">Gene-culture interaction. "Man is the only organism conscious of its own evolution." Most cited scholar in this topic.</div><div class="scholar-use">Use: to open or close ANY answer on human evolution.</div></div></div>
+    <div class="scholar-row"><div class="scholar-av" style="background:var(--gold-bg);color:var(--gold)">RW</div><div><div class="scholar-name">Richard Wrangham</div><div class="scholar-tag">Catching Fire (2009) · Culture→Biology</div><div class="scholar-text">Cooking hypothesis — fire → shorter gut → brain expansion. Strongest case for culture reshaping biology.</div><div class="scholar-use">Use: fire, cooking, gut-brain tradeoff questions.</div></div></div>
+    <div class="scholar-row"><div class="scholar-av" style="background:var(--accent3);color:var(--accent)">MT</div><div><div class="scholar-name">Michael Tomasello</div><div class="scholar-tag">Cultural Origins of Human Cognition · Ratchet effect</div><div class="scholar-text">"Ratchet effect" — each human generation builds on cumulative cultural knowledge. Explains why human culture accelerates while animal behaviour stays static.</div><div class="scholar-use">Use: language, cumulative culture, symbolic thought questions.</div></div></div>
+    <div class="scholar-row"><div class="scholar-av" style="background:var(--blue-bg);color:var(--blue)">RD</div><div><div class="scholar-name">Robin Dunbar</div><div class="scholar-tag">Social brain hypothesis</div><div class="scholar-text">Neocortex size correlates with social group complexity. Enabled kinship, religion, and morality as cultural universals.</div><div class="scholar-use">Use: social evolution, cooperation, extended childhood questions.</div></div></div>
+    <div class="scholar-row"><div class="scholar-av" style="background:var(--coral-bg);color:var(--coral)">MM</div><div><div class="scholar-name">Margaret Mead</div><div class="scholar-tag">Coming of Age in Samoa · Enculturation</div><div class="scholar-text">Long dependency makes humans "education-requiring" animals. Extended childhood = enculturation period.</div><div class="scholar-use">Use: extended childhood, neoteny, cultural learning questions.</div></div></div>
+  </section>
+
+  <!-- PYQ SECTION — PILLAR 1 -->
+  <section id="p1-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section open">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">Previous Year Questions — Pillar 1</span>
+        <span class="pyq-header-count">3 questions · 2023, 2018, 1997</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+
+        <!-- 2023 -->
+        <div class="pyq-card open">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2023">2023</span>
+            <span class="pyq-marks">20 marks</span>
+            <div class="pyq-q-text">What is hominization process? Discuss the major trends in human evolution with the help of suitable examples and illustrations.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              Define hominization → cover 7 biological + cultural trends → give specific fossil/site examples → conclude with mosaic evolution + culture-bearing primate thesis. The phrase "examples and illustrations" means you must name specific fossils, sites, and genes — not just abstract principles.
+            </div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Define hominization (3–4 lines)</div><div class="pyq-step-body">Evolutionary process by which pre-hominids acquired anatomical, physiological, and cultural traits making them distinctly human. Encompasses both biological transformations (bipedalism, encephalisation) and cultural milestones (tool-making, language, symbolism).</div><div class="pyq-step-eg">"Hominization is the transition from prehominid to hominid status involving mosaic evolution of erect posture, dexterous hand, brain enlargement, and symbolic behaviour."</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Locomotion &amp; posture</div><div class="pyq-step-body">Bipedalism as earliest hallmark. Laetoli footprints (3.6 mya) — heel-strike gait. Skeletal adaptations: forward foramen magnum, S-shaped spine, broadened pelvis. Advantages: energy efficiency, thermoregulation, hands freed.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Manipulative ability &amp; tool use</div><div class="pyq-step-body">Precision grip. Oldowan tools (2.5 mya, H. habilis). Acheulean handaxes (1.6 mya, H. erectus) — bifacial symmetry shows cognitive advance.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Brain expansion (encephalisation)</div><div class="pyq-step-body">400cc → 600cc → 1000cc → 1400cc. FOXP2 gene. Larger frontal lobes → planning, language, symbolism.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">5</div><div><div class="pyq-step-title">Speech, fire, symbolism</div><div class="pyq-step-body">Broca's + Wernicke's areas (~1.8 mya). Fire at Zhoukoudian (H. erectus). Cave art: Lascaux + Bhimbetka (Upper Paleolithic). Neanderthal burials (symbolic thought). Aurignacian flutes.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">6</div><div><div class="pyq-step-title">Conclusion — mosaic thesis</div><div class="pyq-step-body">Hominization is a mosaic process: biological and cultural changes intertwined, not sequential. Each stage unlocked the next in a feedback loop culminating in H. sapiens — the culture-bearing primate (Dobzhansky).</div><div class="pyq-step-eg">"These evolutionary trends highlight how humans became not only biologically distinct but also culturally unique — the only species capable of abstract thought, symbolic worlds, and cumulative culture."</div></div></div>
+            </div>
+            <div class="pyq-keywords">
+              <span class="pyq-kw">Hominization</span><span class="pyq-kw">Laetoli footprints</span><span class="pyq-kw">Mosaic evolution</span><span class="pyq-kw">FOXP2</span><span class="pyq-kw">Bhimbetka</span><span class="pyq-kw">Zhoukoudian</span><span class="pyq-kw">Gene-culture coevolution</span><span class="pyq-kw">Dobzhansky</span>
+            </div>
+            <span class="score-tip">✓ 18–20/20 if: Laetoli + Bhimbetka + FOXP2 + Dobzhansky + mosaic conclusion all present</span>
+          </div>
+        </div>
+
+        <!-- 2018 -->
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2018">2018</span>
+            <span class="pyq-marks">20 marks</span>
+            <div class="pyq-q-text">Explain the biological changes that made human beings capable of making cultures.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              This is biology → culture direction specifically. List biological changes, then show HOW EACH ONE enables a specific cultural capacity. The model answer uses a two-column logic: biological change → cultural capability it unlocked. Do NOT just describe biology — show the causal connection to culture.
+            </div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Introduction (2 lines)</div><div class="pyq-step-body">Culture is uniquely human, yet enabled by biological changes acquired through hominization. From bipedalism to encephalisation, these changes provided the anatomical and neurological substrate for symbolic thought.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">7 biological changes + their cultural enabling</div><div class="pyq-step-body">
+                <strong>① Bipedalism →</strong> Hands free for carrying, tool-making, cooperative provisioning.<br>
+                <strong>② Opposable thumb →</strong> Tool industries (Oldowan, Acheulean). Oakley: "Man the Tool-Maker."<br>
+                <strong>③ Brain expansion →</strong> Frontal lobe growth → language, art, ritual. Bhimbetka + Lascaux.<br>
+                <strong>④ Speech apparatus →</strong> FOXP2 gene → teaching, norms, cultural accumulation (Tomasello's ratchet effect).<br>
+                <strong>⑤ Reduced dentition →</strong> Cooking → food sharing as cultural institution.<br>
+                <strong>⑥ Extended childhood →</strong> Margaret Mead: deep learning of language, myths, rituals. Humans = "education-requiring" animals.<br>
+                <strong>⑦ Social brain →</strong> Dunbar's hypothesis: neocortex size → kinship, religion, morality as cultural universals.
+              </div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Conclusion</div><div class="pyq-step-body">Biological changes in locomotion, hands, brain, vocal apparatus, dentition, and life-history traits collectively made humans "culture-bearing primates." These adaptations enabled not just survival but the construction of symbolic worlds — demonstrating that culture is the evolutionary extension of biology.</div></div></div>
+            </div>
+            <div class="pyq-keywords">
+              <span class="pyq-kw">Oakley</span><span class="pyq-kw">Tomasello ratchet effect</span><span class="pyq-kw">Dunbar's hypothesis</span><span class="pyq-kw">Margaret Mead</span><span class="pyq-kw">FOXP2</span><span class="pyq-kw">Culture-bearing primate</span>
+            </div>
+            <span class="score-tip">✓ Key: show biology → culture causation for each factor. Enumeration without causation = 12/20. Causation = 18/20.</span>
+          </div>
+        </div>
+
+        <!-- 1997 -->
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge yold">1997</span>
+            <span class="pyq-marks">20 marks</span>
+            <div class="pyq-q-text">Biological evolution of early man.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              Chronological stages with fossil evidence + major biological trends. Classic format: go from Miocene apes → Australopithecines → H. habilis → H. erectus → Archaic H. sapiens → Neanderthals → AMH. Then list trends separately.
+            </div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Chronological stages (with fossil evidence)</div><div class="pyq-step-body">
+                Miocene Apes (20–5 mya): Proconsul, Dryopithecus, Ramapithecus (Siwalik Hills, India)<br>
+                Australopithecines (4–2 mya): Lucy (A. afarensis), Taung Child (A. africanus), 400–500cc<br>
+                H. habilis (2.4–1.6 mya): Olduvai (Leakeys), 600–700cc, Oldowan tools<br>
+                H. erectus (1.8 mya–400 kya): Java Man, Peking Man, Narmada Man (India), 900–1100cc<br>
+                Archaic H. sapiens (400–150 kya): Heidelberg Man, Rhodesian Man<br>
+                Neanderthals (200–40 kya): La Chapelle, Shanidar (Iraq), ~1500cc<br>
+                AMH (200 kya–present): Omo Kibish (Ethiopia), Cro-Magnon (France)
+              </div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">6 major biological trends</div><div class="pyq-step-body">Bipedalism · Encephalisation · Dentition reduction · Manual dexterity · Speech apparatus (FOXP2) · Extended childhood</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Conclusion — mosaic, not linear</div><div class="pyq-step-body">Not linear but mosaic — each stage added traits that together produced H. sapiens, the culture-making primate.</div><div class="pyq-step-eg">Narmada Man (India) mention scores bonus marks in Indian UPSC context.</div></div></div>
+            </div>
+            <div class="pyq-keywords">
+              <span class="pyq-kw">Ramapithecus</span><span class="pyq-kw">Narmada Man</span><span class="pyq-kw">Omo Kibish</span><span class="pyq-kw">Shanidar</span><span class="pyq-kw">Heidelberg Man</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /pyq-body -->
+    </div><!-- /pyq-section -->
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════════════════
+       PILLAR 2 — THEORIES
+  ═══════════════════════════════ -->
+  <section id="p2" style="scroll-margin-top:20px">
+    <div class="pillar-divider">
+      <div class="pillar-badge" class="p2c">2</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Theories of Organic Evolution <span class="section-pyq-tag">📋 2015 · 1991–94 · 1986</span></h2>
+        <p class="pillar-sub">Pre-Darwinian → Darwinian → Post-Darwinian · Frequently asked from 1986 onwards</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+    <div class="callout blue">
+      <span class="callout-label">Story arc</span>
+      Pre-Darwinian: <em>"Do species change?"</em> · Darwin: <em>"Yes — via natural selection."</em> · Post-Darwinian: <em>"Here's the genetic mechanism."</em> · Modern Synthesis: <em>"Unified framework."</em>
+    </div>
+  </section>
+
+  <section id="p2-pre" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Pre-Darwinian — Lamarck (1809)</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--text3)"></span><span class="acc-name">Lamarck — Use &amp; Disuse Theory, Philosophie Zoologique (1809)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <strong>4 core principles:</strong><br>
+          1. Use &amp; Disuse — organs strengthen with use, degenerate with disuse<br>
+          2. Inheritance of acquired characters — traits acquired in lifetime passed to offspring<br>
+          3. Innate tendency toward complexity (orthogenesis)<br>
+          4. Environmental influence shapes organs<br><br>
+          <strong>Classic examples:</strong> Giraffe neck stretched → offspring born with longer neck. Cave animals → eyes lost through disuse.<br><br>
+          <strong>Criticism:</strong> Weismann's germplasm theory (tail-cutting mice, 22 generations — no tailless offspring). Modern genetics shows somatic changes aren't inherited.<br><br>
+          <strong>Modern revival:</strong> Epigenetics — environmental factors alter gene expression without changing DNA. Maternal nutrition → epigenetic marks inherited for limited generations. "Lamarckian echoes."
+          <div class="acc-eg" style="background:var(--bg2);color:var(--text2);border:1px solid var(--border)">Examiner note: When "critically evaluate" is asked — always acknowledge Lamarck's CONTRIBUTION (first systematic evolution theory, challenged species fixity) BEFORE criticising. Never just criticise.</div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--text3)"></span><span class="acc-name">Other pre-Darwinian ideas (context)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <strong>Special Creation/Creationism</strong> — species fixed as created forms (religious worldview Darwin reacted against)<br>
+          <strong>Catastrophism (Cuvier)</strong> — periodic catastrophes replacing fauna/flora<br>
+          <strong>Malthus (1798)</strong> — populations grow faster than food supply → struggle for existence → directly inspired Darwin's natural selection<br>
+          <strong>Buffon (1707–1788)</strong> — first to suggest species degenerate/change; humans and apes may share ancestry
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p2-darwin" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Darwinian theory — On the Origin of Species (1859)</h3>
+    <div class="img-row">
+      <div class="img-tile">
+        <img class="fossil-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Darwin_Tree_1837.png/200px-Darwin_Tree_1837.png" alt="Darwin tree" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+        <div class="img-placeholder" style="display:none">🌳<span>Tree of Life 1837</span></div>
+        <div class="img-cap"><strong>Darwin's Tree of Life (1837)</strong><span>First evolutionary branching sketch, private notebook.</span></div>
+      </div>
+      <div class="img-tile">
+        <img class="fossil-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Darwin%27s_finches_by_Gould.jpg/280px-Darwin%27s_finches_by_Gould.jpg" alt="Darwin finches" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+        <div class="img-placeholder" style="display:none">🐦<span>Darwin's finches</span></div>
+        <div class="img-cap"><strong>Darwin's Finches</strong><span>Adaptive radiation — different beaks, same ancestor. Galápagos.</span></div>
+      </div>
+      <div class="img-tile">
+        <img class="fossil-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Charles_Darwin_aged_51.jpg/200px-Charles_Darwin_aged_51.jpg" alt="Darwin" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+        <div class="img-placeholder" style="display:none">👤<span>Charles Darwin</span></div>
+        <div class="img-cap"><strong>Charles Darwin (1809–1882)</strong><span>Origin of Species (1859) · Descent of Man (1871)</span></div>
+      </div>
+    </div>
+
+    <div class="callout blue">
+      <span class="callout-label">Darwin's 5 postulates — memorise in order</span>
+      <strong>1.</strong> Variation exists in populations · <strong>2.</strong> Struggle for existence (limited resources, from Malthus) · <strong>3.</strong> Natural selection preserves favourable traits · <strong>4.</strong> Gradual accumulation → new species · <strong>5.</strong> Inheritance passes traits to offspring
+    </div>
+
+    <div class="callout coral">
+      <span class="callout-label">Darwin's 5 limitations (for "critically examine" questions)</span>
+      <strong>1.</strong> Mechanism of inheritance unknown (pre-Mendel, proposed wrong "pangenesis") · <strong>2.</strong> Overemphasis on gradualism (Eldredge &amp; Gould's punctuated equilibrium contradicts) · <strong>3.</strong> Incomplete fossil record ("missing links") · <strong>4.</strong> Neglect of non-selection forces (drift, gene flow, mutation) · <strong>5.</strong> Couldn't explain human cultural evolution
+    </div>
+  </section>
+
+  <section id="p2-post" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Post-Darwinian theories</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Mendel (1866, rediscovered 1900) — discrete inheritance units</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Traits inherited as discrete genes, not blended. Resolved Darwin's "blending inheritance" problem. Provided the mechanism of heredity absent in Darwin's theory.</div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Weismann — Germ Plasm Theory (1889) — killed Lamarckism</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Only germ cells transmit heredity; somatic changes not inherited. 22 generations of tail-cut mice — offspring always normal-tailed. Definitively disproved Lamarckian inheritance.</div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Hugo de Vries — Mutation Theory (1901)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Sudden mutations cause new species (saltation). <strong>Right:</strong> mutations ARE the source of new genetic variation. <strong>Wrong:</strong> large mutations usually lethal; gradual selection more important. Legacy: introduced mutation into evolutionary biology.</div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Population Genetics — Fisher, Haldane, Wright (1920s–30s)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Evolution as change in gene frequency within populations. Explained roles of mutation, selection, drift, migration quantitatively. Made evolution a predictive science.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p2-table" style="scroll-margin-top:20px">
+    <h3 class="sub-title">All theories compared — exam-ready table</h3>
+    <div class="table-wrap">
+      <table class="compare">
+        <tr><th>Theory</th><th>Thinker / Year</th><th>Core mechanism</th><th>Key limitation</th><th>Legacy</th></tr>
+        <tr><td>Use &amp; Disuse</td><td>Lamarck, 1809</td><td>Acquired traits inherited</td><td>Germ plasm disproves it; epigenetics partially revives it</td><td>First evolution theory</td></tr>
+        <tr><td>Natural Selection</td><td>Darwin, 1859</td><td>Variation + selection + inheritance</td><td>No genetic mechanism; gradualism challenged</td><td>Foundation of all biology</td></tr>
+        <tr><td>Germplasm</td><td>Weismann, 1889</td><td>Germ/soma separation</td><td>—</td><td>Killed Lamarckism</td></tr>
+        <tr><td>Mutation Theory</td><td>De Vries, 1901</td><td>Saltational mutations</td><td>Large mutations usually lethal</td><td>Identified mutation as variation source</td></tr>
+        <tr><td>Neo-Darwinism / Modern Synthesis</td><td>Dobzhansky, Mayr, Simpson, 1930s–40s</td><td>Darwin + Mendel + population genetics</td><td>Underplayed development, epigenetics</td><td>Current accepted framework</td></tr>
+        <tr><td>Punctuated Equilibrium</td><td>Eldredge &amp; Gould, 1972</td><td>Stasis + rapid bursts</td><td>Debate with gradualism ongoing</td><td>Explains hominin fossil record gaps</td></tr>
+        <tr><td>Extended Evolutionary Synthesis (EES)</td><td>Current</td><td>+ Epigenetics, niche construction, cultural evolution</td><td>Still debated</td><td>Integrates culture into evolution</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- PYQ SECTION — PILLAR 2 -->
+  <section id="p2-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">Previous Year Questions — Pillar 2</span>
+        <span class="pyq-header-count">6 questions · 1986–2015</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2015">2015</span><span class="pyq-marks">15 marks</span>
+            <div class="pyq-q-text">Critically examine Darwin's theory of evolution in understanding evolution.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              "Critically examine" = present strengths AND limitations. 4 strengths + 5 limitations + post-Darwinian refinements. End with: Darwin as "starting point rather than full explanation."
+            </div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Darwin's theory — 5 postulates</div><div class="pyq-step-body">Variation · Struggle for existence (Malthus) · Natural selection · Gradualism · Inheritance. Evidence: comparative anatomy, Galápagos finches, fossil record, artificial selection.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Strengths (4)</div><div class="pyq-step-body">Paradigm shift from creationism · Universal application · Explains adaptation (bipedalism, sickle-cell, skin colour) · Foundation for biological anthropology.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Limitations (5)</div><div class="pyq-step-body">No inheritance mechanism · Overemphasis on gradualism (punctuated equilibrium) · Missing fossil links · Neglects drift/gene flow · Couldn't explain symbolic culture.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Post-Darwinian refinements</div><div class="pyq-step-body">Modern Synthesis (Dobzhansky, Mayr) · Molecular biology (Watson &amp; Crick, 1953) · Punctuated equilibrium (Eldredge &amp; Gould, 1972) · Gene-culture coevolution (biocultural evolution).</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">5</div><div><div class="pyq-step-title">Conclusion</div><div class="pyq-step-body">Darwin's insights remain vital but incomplete — a starting point rather than a full explanation of evolution.</div><div class="pyq-step-eg">"Darwin explained selection but lacked heredity; his theory necessitated refinements through Modern Synthesis, molecular genetics, and biocultural perspectives."</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">Punctuated equilibrium</span><span class="pyq-kw">Eldredge &amp; Gould</span><span class="pyq-kw">Watson &amp; Crick</span><span class="pyq-kw">Biocultural evolution</span><span class="pyq-kw">Lactase persistence</span></div>
+          </div>
+        </div>
+
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge yold">1986</span><span class="pyq-marks">15 marks</span>
+            <div class="pyq-q-text">Lamarckism &amp; Darwinism.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              Compare-contrast format. Present both fully, then a comparative table, then modern evaluation. Key point: epigenetics partially revives Lamarckian echoes — this shows contemporary awareness.
+            </div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Lamarckism — 4 principles + examples + critique</div><div class="pyq-step-body">Use &amp; disuse · Acquired traits inherited · Orthogenesis · Environmental influence. Giraffe neck example. Weismann's experiment disproved it. But epigenetics revives limited Lamarckian echoes.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Darwinism — 5 postulates + evidence + critique</div><div class="pyq-step-body">Variation · Struggle · Selection · Gradualism · Inheritance. Galápagos finches. Limitation: no genetic mechanism.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Comparative table (4 rows)</div><div class="pyq-step-body">Mechanism · Source of change · Tempo · Inheritance — Lamarckism vs Darwinism side by side.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Modern evaluation</div><div class="pyq-step-body">Neo-Darwinism dominant. Epigenetics = Lamarckian echoes. Lactase persistence = gene-culture coevolution.</div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge yold">1991</span><span class="pyq-marks">15 marks</span>
+            <div class="pyq-q-text">Describe the theories of organic evolution.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              All theories in historical sequence: Pre-Darwinian (creationism, catastrophism, Lamarck) → Darwin → Mendel/Mutation theory → Modern Synthesis → Post-Synthesis (neutral theory, evo-devo, EES). Comprehensive coverage with anthropological examples for each.
+            </div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Pre-Darwinian context</div><div class="pyq-step-body">Creationism → Catastrophism (Cuvier) → Lamarck (1809) — setting the stage Darwin reacted against.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Darwin (1859) — mechanism + evidence + limits</div><div class="pyq-step-body">5 postulates. Evidence: finches, anatomy, fossils. Limitation: no heredity mechanism.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Mendel, Weismann, De Vries — filling the gap</div><div class="pyq-step-body">Discrete inheritance · Germ plasm barrier · Mutation as variation source.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Modern Synthesis (1930s–40s)</div><div class="pyq-step-body">Dobzhansky, Fisher, Haldane, Wright, Mayr, Simpson. Evolution = allele frequency change. Forces: mutation, selection, drift, gene flow.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">5</div><div><div class="pyq-step-title">Post-Synthesis developments</div><div class="pyq-step-body">Neutral theory (Kimura, 1968) · Punctuated equilibrium (Gould, 1972) · Evo-Devo · EES (epigenetics, niche construction, gene-culture coevolution).</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">Motoo Kimura</span><span class="pyq-kw">Neutral theory</span><span class="pyq-kw">Evo-Devo</span><span class="pyq-kw">Niche construction</span><span class="pyq-kw">EES</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════════════════
+       PILLAR 3 — SYNTHETIC THEORY
+  ═══════════════════════════════ -->
+  <section id="p3" style="scroll-margin-top:20px">
+    <div class="pillar-divider">
+      <div class="pillar-badge" class="p3c">3</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Synthetic Theory of Evolution <span class="section-pyq-tag">📋 2021 · 2020 · 1993–94</span></h2>
+        <p class="pillar-sub">The Modern Synthesis — all of biology unified under one framework</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+  </section>
+
+  <section id="p3-what" style="scroll-margin-top:20px">
+    <div class="callout gold">
+      <span class="callout-label">One-line definition (use verbatim)</span>
+      "The Synthetic Theory defines evolution as <strong>change in allele frequencies in populations across generations</strong>, driven by mutation, recombination, natural selection, genetic drift, and gene flow." — Dobzhansky (1937)
+    </div>
+    <p class="prose">Key additions over Darwin: <strong>(1)</strong> Mutation = source of new variation. <strong>(2)</strong> Selection acts on <em>gene frequencies in populations</em>, not individuals. <strong>(3)</strong> Genetic drift, gene flow, reproductive isolation are additional mechanisms. <strong>(4)</strong> Micro → macro evolution link: gradual gene-frequency changes accumulate into speciation.</p>
+  </section>
+
+  <section id="p3-contrib" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Key architects — memorise all 6</h3>
+    <div class="scholar-row"><div class="scholar-av" style="background:var(--purple-bg);color:var(--purple)">Db</div><div><div class="scholar-name">Theodosius Dobzhansky</div><div class="scholar-tag">Genetics and the Origin of Species (1937) · Genetics + evolution unified</div><div class="scholar-text">United genetics and evolutionary biology. Natural selection acts on gene frequencies. "Nothing in biology makes sense except in the light of evolution."</div></div></div>
+    <div class="scholar-row"><div class="scholar-av" style="background:var(--blue-bg);color:var(--blue)">JH</div><div><div class="scholar-name">Julian Huxley</div><div class="scholar-tag">Evolution: The Modern Synthesis (1942) · Named the synthesis</div><div class="scholar-text">Coined the term "Modern Synthesis." Synthesised natural history, genetics, palaeontology, and systematics into one framework.</div></div></div>
+    <div class="scholar-row"><div class="scholar-av" style="background:var(--blue-bg);color:var(--blue)">Em</div><div><div class="scholar-name">Ernst Mayr</div><div class="scholar-tag">Systematics and the Origin of Species (1942)</div><div class="scholar-text">Biological Species Concept. Speciation through reproductive isolation. Allopatric speciation mechanism.</div></div></div>
+    <div class="scholar-row"><div class="scholar-av" style="background:var(--gold-bg);color:var(--gold)">GS</div><div><div class="scholar-name">G.G. Simpson</div><div class="scholar-tag">Tempo and Mode in Evolution (1944)</div><div class="scholar-text">Applied Modern Synthesis to fossil record. Palaeontology consistent with gradual natural selection.</div></div></div>
+    <div class="scholar-row"><div class="scholar-av" style="background:var(--coral-bg);color:var(--coral)">RF</div><div><div class="scholar-name">R.A. Fisher, J.B.S. Haldane, Sewall Wright</div><div class="scholar-tag">Population genetics — mathematical framework</div><div class="scholar-text">Quantitative models of how selection, drift, and gene flow change allele frequencies. Made evolution mathematically predictable.</div></div></div>
+  </section>
+
+  <section id="p3-micro" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Micro &amp; Macro evolution</h3>
+    <div class="table-wrap">
+      <table class="compare">
+        <tr><th>Aspect</th><th>Microevolution</th><th>Macroevolution</th></tr>
+        <tr><td>Scale</td><td>Within populations, within species</td><td>Species level and above</td></tr>
+        <tr><td>Mechanism</td><td>Mutation, selection, drift, gene flow, recombination</td><td>Accumulated microevolution + reproductive isolation</td></tr>
+        <tr><td>Outcome</td><td>Population variation, polymorphism, adaptation</td><td>Speciation, new genera, new body plans</td></tr>
+        <tr><td>Example</td><td>Sickle-cell polymorphism, lactase persistence, skin colour clines</td><td>Australopithecines → Homo; Galápagos finch species radiation</td></tr>
+        <tr><td>Pattern</td><td>Measurable gene frequency changes</td><td>Gradualism (Darwin) OR punctuated equilibrium (Gould)</td></tr>
+      </table>
+    </div>
+    <div class="callout green">
+      <span class="callout-label">5 forces of evolution — memorise for any Synthetic Theory question</span>
+      <strong>Mutation</strong> (source of new alleles) · <strong>Recombination</strong> (reshuffles existing alleles) · <strong>Natural selection</strong> (differential amplification) · <strong>Genetic drift</strong> (random change, small populations — founder effect, bottleneck) · <strong>Gene flow</strong> (migration, reduces differentiation)
+    </div>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Genetic drift — examiner loves these examples</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <strong>Founder effect:</strong> High prevalence of Ellis-van Creveld syndrome among Amish (small founding population).<br>
+          <strong>Bottleneck effect:</strong> Reduced genetic diversity in Andamanese tribes (population near extinction → recovered from few individuals).<br><br>
+          Non-adaptive — may fix disadvantageous alleles in small populations. Important for isolated tribal populations in India.
+          <div class="acc-eg" style="background:var(--accent3);color:#1b4332;border:1px solid #74c69d">Andamanese tribes as example of genetic drift = bonus marks in Indian UPSC context.</div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Anthropological applications of Synthetic Theory</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <strong>Sickle-cell polymorphism</strong> — HbS allele arose by mutation; heterozygote advantage in malaria environments = balancing selection. Classic balanced polymorphism.<br><br>
+          <strong>Lactase persistence</strong> — dairying culture → selective pressure → lactase gene spread = gene-culture coevolution.<br><br>
+          <strong>AMY1 gene</strong> — amylase copies increased in agricultural populations eating high-starch diets.<br><br>
+          <strong>High-altitude adaptations</strong> — EPAS1 gene in Tibetans; different adaptation in Andeans (haemoglobin route vs O2 saturation route).
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PYQ SECTION — PILLAR 3 -->
+  <section id="p3-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">Previous Year Questions — Pillar 3</span>
+        <span class="pyq-header-count">4 questions · 2021, 2020, 1993, 1994</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2021">2021</span><span class="pyq-marks">15 marks</span>
+            <div class="pyq-q-text">Explain the genetic mechanisms of micro and macro evolution.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              Separate treatment of micro and macro with specific genetic mechanisms for each. Don't just list mechanisms — show how each operates and give an anthropological example. End with the micro → macro continuity argument.
+            </div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Microevolution — 5 mechanisms with examples</div><div class="pyq-step-body">Mutation (HbS → sickle-cell) · Recombination (HLA diversity) · Natural selection (Tibetan EPAS1 gene) · Genetic drift (Amish founder effect; Andamanese bottleneck) · Gene flow (Neanderthal DNA ~2% in non-Africans)</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Macroevolution — mechanisms + patterns</div><div class="pyq-step-body">Speciation types: Allopatric (H. floresiensis from island isolation) · Sympatric (cichlid fish, African lakes) · Parapatric (ring species). Divergence of Homo/Pan lineages ~6–7 mya (molecular clock). Punctuated equilibrium vs gradualism.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Conclusion — continuity argument</div><div class="pyq-step-body">Microevolutionary mechanisms accumulate under isolation to drive macroevolution. Evolution is a continuum of genetic processes across scales.</div><div class="pyq-step-eg">"Microevolution explains human diversity; macroevolution explains the milestones from Australopithecines to modern humans."</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">EPAS1</span><span class="pyq-kw">H. floresiensis</span><span class="pyq-kw">Molecular clock</span><span class="pyq-kw">Neanderthal DNA</span><span class="pyq-kw">Andamanese</span></div>
+          </div>
+        </div>
+
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2020">2020</span><span class="pyq-marks">15 marks</span>
+            <div class="pyq-q-text">Elucidate how Darwin and post-Darwin theories resulted in the development of Synthetic Theory of evolution.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              Show evolution as a progression: Darwin's gaps → post-Darwinian discoveries fill each gap → synthesis emerges. It's a building-blocks answer, not a chronology list.
+            </div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Darwin's contributions + gaps</div><div class="pyq-step-body">5 postulates. Contribution: naturalistic mechanism. Gap: no heredity mechanism, couldn't explain variation origin.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Post-Darwin discoveries — how each filled a gap</div><div class="pyq-step-body">Mendel (1900) → filled heredity gap · Weismann (1889) → rejected Lamarckism · De Vries (1901) → explained variation origin via mutation · Fisher/Haldane/Wright (1920s) → quantified selection mathematically</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">The synthesis emerges</div><div class="pyq-step-body">Dobzhansky (1937), Huxley (1942), Mayr, Simpson. Evolution = allele frequency change. Unit = population. Forces = mutation, selection, drift, gene flow, recombination.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Critical appreciation + conclusion</div><div class="pyq-step-body">Limitation: underplayed developmental biology → Evo-Devo filled this. Extended Evolutionary Synthesis (EES) now includes epigenetics, niche construction. "Darwin explained selection but lacked heredity; Synthetic Theory completed the picture."</div></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge yold">1994</span><span class="pyq-marks">15 marks</span>
+            <div class="pyq-q-text">How Darwinism differs from the Synthetic Theory of organic evolution?</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              Direct comparison table with 6 rows. Then strengths of each. Then anthropological relevance. This is a standard 15-marker — introduce, compare, conclude.
+            </div>
+            <div class="table-wrap" style="margin:10px 0">
+              <table class="compare">
+                <tr><th>Aspect</th><th class="th-bio">Darwinism</th><th class="th-cul">Synthetic Theory</th></tr>
+                <tr><td>Heredity</td><td>Unknown (pre-Mendel)</td><td>Mendelian genetics explains heredity</td></tr>
+                <tr><td>Variation source</td><td>Random, undefined</td><td>Mutation + recombination</td></tr>
+                <tr><td>Unit of evolution</td><td>Individual</td><td>Population</td></tr>
+                <tr><td>Forces</td><td>Natural selection only</td><td>Selection + mutation + drift + gene flow</td></tr>
+                <tr><td>Tempo</td><td>Strict gradualism</td><td>Gradual but allows drift-driven punctuations</td></tr>
+                <tr><td>Scope</td><td>Adaptive traits only</td><td>Adaptation + speciation + polymorphism</td></tr>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════════════════
+       PILLAR 4 — KEY CONCEPTS
+  ═══════════════════════════════ -->
+  <section id="p4" style="scroll-margin-top:20px">
+    <div class="pillar-divider">
+      <div class="pillar-badge" class="p4c">4</div>
+      <div style="flex:1"><h2 class="pillar-title">Key Evolutionary Concepts</h2><p class="pillar-sub">Dollo · Cope · Gause · Parallelism · Convergence · Adaptive Radiation · Mosaic — direct definition marks</p></div>
+      <div class="pillar-line"></div>
+    </div>
+    <div class="callout coral">
+      <span class="callout-label">Memory hook — D C G P C A M</span>
+      <strong>D</strong>ollo (can't go back) · <strong>C</strong>ope (tends bigger) · <strong>G</strong>ause (can't share niche) · <strong>P</strong>arallelism (related→similar) · <strong>C</strong>onvergence (unrelated→similar) · <strong>A</strong>daptive radiation (one→many) · <strong>M</strong>osaic (different speeds, one body)
+    </div>
+  </section>
+
+  <section id="p4-dollo" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item" style="border-left:3px solid var(--coral)">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Dollo's Rule — Law of Irreversibility (Louis Dollo, 1893)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Evolution is irreversible — a lost structure cannot re-evolve identically. Whales returned to ocean but retained lungs; evolved flukes not gills.
+          <div class="acc-eg" style="background:var(--coral-bg);color:#7b1a14;border:1px solid var(--coral-bdr)">"Evolution is irreversible — illustrated by whales retaining mammalian lungs despite returning to aquatic life (Dollo, 1893)."</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="p4-cope" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item" style="border-left:3px solid var(--gold)">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--gold)"></span><span class="acc-name">Cope's Rule — Body size increases over time (E.D. Cope, 1887)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Within a lineage, body size tends to increase. Eohippus (dog-sized) → modern horse. Australopithecus → taller Homo. <strong>Caveat:</strong> island dwarfism violates it — tendency, not universal law.
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="p4-gause" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item" style="border-left:3px solid var(--accent)">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Gause's Rule — Competitive Exclusion (G.F. Gause, 1934)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Two species cannot share the same niche indefinitely — one eliminates the other or they diverge. Darwin's finches — co-occurring species diverge in beak size. H. sapiens replaced Neanderthals (~40 kya) — competitive exclusion.
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="p4-para" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item" style="border-left:3px solid var(--blue)">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Parallelism — related species independently evolve similar traits</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Related lineages (sharing recent common ancestor) independently evolve similar traits. Sabre-tooth cats: Smilodon (N. America) + Thylacosmilus (S. America) — both cat-like ancestors, both large canines.
+          <div class="acc-eg" style="background:var(--blue-bg);color:#1a3a5c;border:1px solid var(--blue-bdr)">Quick test: Related species → Parallelism | Unrelated species → Convergence</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="p4-conv" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item" style="border-left:3px solid var(--purple)">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--purple)"></span><span class="acc-name">Convergence — unrelated species evolve similar forms</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Distantly unrelated species independently evolve similar structures for same environmental problem. Dolphins (mammal) + sharks (fish) — both streamlined. Wings evolved independently in bats, birds, insects. Eye evolved 40+ times independently.
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="p4-rad" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item" style="border-left:3px solid var(--accent2)">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent2)"></span><span class="acc-name">Adaptive Radiation — one ancestor → many species filling different niches</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Darwin's finches: one ancestor → 14 species (Galápagos). Placental mammals after dinosaur extinction (66 mya) → whales, bats, horses, humans. Cichlid fish: 500+ species from one ancestor in African Rift lakes. Primate adaptive radiation → prosimians, monkeys, apes, humans.
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="p4-mosaic" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item" style="border-left:3px solid var(--gold)">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--gold)"></span><span class="acc-name">Mosaic Evolution — different traits evolve at different rates in one organism</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <strong>Textbook example — Australopithecus:</strong><br>
+          • Bipedal posture → advanced, human-like<br>
+          • Brain (~450cc) → primitive, ape-like<br>
+          • Large canines → primitive<br>
+          Three traits at three different evolutionary stages in one organism.<br><br>
+          Other examples: Platypus (mammalian body + egg-laying + duck bill). Archaeopteryx (bird feathers + reptilian teeth).
+          <div class="acc-eg" style="background:var(--gold-bg);color:#7b4000;border:1px solid var(--gold-bdr)">Australopithecus IS mosaic evolution. The three-trait contrast is the exam-ready description. The term "mosaic evolution" also appears in 2023 PYQ model answer — use it in hominization answers too.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════════════════
+       PILLAR 5 — HOMINID TIMELINE
+  ═══════════════════════════════ -->
+  <section id="p5" style="scroll-margin-top:20px">
+    <div class="pillar-divider">
+      <div class="pillar-badge" class="p5c">5</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Hominid Timeline <span class="section-pyq-tag">📋 1992 · 1997 · 1986</span></h2>
+        <p class="pillar-sub">7 million years · 6 major species · Causal chain, not a list</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+    <div class="callout green">
+      <span class="callout-label">The causal chain to remember</span>
+      <strong>Bipedalism first → Tools second → Brain third → Language fourth.</strong> Each stage enabled the next. This is the logic the examiner wants — not a list of names and dates.
+    </div>
+  </section>
+
+  <section id="p5-sahe" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item"><div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--text3)"></span><span class="acc-name">Sahelanthropus tchadensis · ~7 mya · Chad</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">Found by Michel Brunet (2001). Oldest hominid. ~320–380cc. Small canines. Possibly bipedal (foramen magnum). The split from chimpanzees.</div></div>
+    </div>
+  </section>
+
+  <section id="p5-aus" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item"><div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Australopithecus · 4–1.5 mya · South &amp; East Africa</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        380–530cc. Fully bipedal. Laetoli footprints (3.6 mya, Tanzania) — direct evidence.<br><br>
+        <strong>Lucy</strong> = A. afarensis = Donald Johanson = Ethiopia (1974)<br>
+        <strong>Taung Child</strong> = A. africanus = Raymond Dart = South Africa (1924)<br><br>
+        <strong>The revolutionary finding:</strong> Fully bipedal with ape-like brain → bipedalism before encephalisation.
+        <div class="acc-eg" style="background:var(--accent3);color:#1b4332;border:1px solid #74c69d">UPSC: A. afarensis ≠ A. africanus. Different species, different countries. Different discoverers. Know both.</div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="p5-hab" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item"><div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--gold)"></span><span class="acc-name">Homo habilis · 2.4–1.6 mya · Olduvai Gorge (Leakeys)</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        "Handy Man." 600–700cc. First genus Homo. Oldowan tools (2.5 mya). Dexterous hands. Birth of culture.<br><br>
+        <strong>Tool → culture feedback:</strong> Tools → more meat → protein → brain expansion → better tools.
+        <div class="acc-eg" style="background:var(--gold-bg);color:#7b4000;border:1px solid var(--gold-bdr)">First tool-maker = H. habilis. Oldowan tools = H. habilis. Olduvai Gorge = Leakey family. Three fixed associations.</div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="p5-ere" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item"><div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Homo erectus · 1.8 mya–400 kya · Africa, Asia, Europe</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        900–1100cc. First out-of-Africa. Acheulean tools (bifacial symmetry). Fire at Zhoukoudian (~1.5 mya).<br><br>
+        <strong>UPSC species — fixed associations:</strong><br>
+        • Java Man = H.e. javanicus = Eugène Dubois = Indonesia (1891)<br>
+        • Peking Man = H.e. pekinensis = Davidson Black = Zhoukoudian, China (1923)<br>
+        • <strong>Narmada Man = India</strong> (mention for Indian UPSC context — bonus marks)
+        <div class="acc-eg" style="background:var(--coral-bg);color:#7b1a14;border:1px solid var(--coral-bdr)">Java Man + Peking Man + Narmada Man = H. erectus. Narmada Man makes this answer Indian-context relevant.</div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="p5-nea" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item"><div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Homo neanderthalensis · 200–40 kya · Europe &amp; West Asia</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        ~1500cc (larger than modern humans). Mousterian tools. Burials (La Chapelle-aux-Saints) — symbolic thought.<br><br>
+        <strong>UPSC types directly in syllabus:</strong><br>
+        • Classical: La Chapelle-aux-Saints (France) — robust<br>
+        • Progressive: Mt. Carmel (Israel) — gracile, transitional<br>
+        • Shanidar (Iraq) — burial with flowers, care for injured<br><br>
+        ~2% Neanderthal DNA in non-African modern humans — interbreeding confirmed.
+        <div class="acc-eg" style="background:var(--blue-bg);color:#1a3a5c;border:1px solid var(--blue-bdr)">Shanidar (Iraq) mention = care for injured = social behaviour evidence. Often missed by students.</div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="p5-sap" style="scroll-margin-top:20px">
+    <div class="acc-list">
+      <div class="acc-item"><div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Homo sapiens · 300 kya–present · Global</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        ~1350cc. Cognitive revolution ~70 kya. Omo Kibish (Ethiopia, ~200 kya) = oldest AMH fossil.<br><br>
+        <strong>UPSC fossil types directly in syllabus:</strong><br>
+        • Cro-Magnon (France, ~35 kya) — anatomically modern, Lascaux cave art<br>
+        • Grimaldi (Monaco) — African features<br>
+        • Chancelade (France) — Inuit-like features<br><br>
+        <strong>Bhimbetka cave paintings (India)</strong> — Upper Paleolithic symbolic behaviour in India. Always mention alongside Lascaux.
+        <div class="acc-eg" style="background:var(--accent3);color:#1b4332;border:1px solid #74c69d">Three H. sapiens types in syllabus: Cro-Magnon (most important) · Grimaldi · Chancelade. Plus: Omo Kibish (oldest fossil) + Bhimbetka (India angle).</div>
+      </div></div>
+    </div>
+
+    <div class="callout blue" style="margin-top:16px">
+      <span class="callout-label">Brain size progression — memorise exact numbers</span>
+      Australopithecus ~400cc → H. habilis 600–700cc → H. erectus 900–1100cc → Neanderthal ~1500cc → H. sapiens ~1350–1400cc<br>
+      <strong>Note:</strong> H. sapiens brain is smaller than Neanderthal. Organisation and language areas matter more than raw size.
+    </div>
+  </section>
+
+  <!-- PYQ SECTION — PILLAR 5 -->
+  <section id="p5-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">Previous Year Questions — Pillar 5</span>
+        <span class="pyq-header-count">3 questions · 1986, 1992, 1997</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge yold">1992</span><span class="pyq-marks">15 marks</span>
+            <div class="pyq-q-text">What is organic evolution? Give evidences for human evolution.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              Define organic evolution (1 para) → then 5 types of evidence: fossil, comparative anatomy, embryological, genetic/molecular, cultural/archaeological. Give 2–3 examples per type. Conclude with multi-disciplinary convergence.
+            </div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Define organic evolution</div><div class="pyq-step-body">Gradual and continuous change in organisms over generations, leading to new species from pre-existing forms. Explained through Darwinism, Synthetic Theory, and biocultural models.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">5 types of evidence</div><div class="pyq-step-body">
+                <strong>(a) Fossil:</strong> Lucy + Taung Child (Australopithecines) · H. habilis (Olduvai) · Java Man + Peking Man + Narmada Man (H. erectus) · La Chapelle + Shanidar (Neanderthals) · Cro-Magnon + Omo Kibish (AMH)<br>
+                <strong>(b) Comparative anatomy:</strong> Homologous structures (human hand, whale flipper, bat wing) · Vestigial organs (appendix, tailbone)<br>
+                <strong>(c) Embryological:</strong> Human embryos show gill slits and tails early — common vertebrate ancestry (Haeckel's biogenetic law — modified)<br>
+                <strong>(d) Genetic/molecular:</strong> 98.8% DNA similarity with chimpanzees · Molecular clock: divergence from chimps ~5–7 mya · mtDNA supports African origin<br>
+                <strong>(e) Cultural/archaeological:</strong> Oldowan → Acheulean → Mousterian → Upper Paleolithic tool cultures · Cave paintings (Bhimbetka + Lascaux) · FOXP2 gene
+              </div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Conclusion</div><div class="pyq-step-body">Multi-disciplinary evidences converge to affirm human evolution as a mosaic process combining biology and culture.</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">98.8% DNA similarity</span><span class="pyq-kw">Haeckel</span><span class="pyq-kw">Vestigial organs</span><span class="pyq-kw">Bhimbetka</span><span class="pyq-kw">Narmada Man</span><span class="pyq-kw">mtDNA</span></div>
+          </div>
+        </div>
+
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge yold">1988</span><span class="pyq-marks">15 marks</span>
+            <div class="pyq-q-text">Give a critical account of the processes of organic evolution and explain how they contribute to speciation.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern">
+              <span class="examiner-pattern-label">What the examiner wants</span>
+              Cover all 6 evolutionary processes individually (mutation, recombination, selection, drift, gene flow, reproductive isolation) — with anthropological examples for each. Then show HOW they combine to produce speciation.
+            </div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">6 processes with anthropological examples</div><div class="pyq-step-body">
+                Mutation → HbS allele, sickle-cell, malaria resistance<br>
+                Recombination → HLA diversity, immune adaptability<br>
+                Natural selection → skin pigmentation clines, Tibetan EPAS1<br>
+                Genetic drift → Amish (Ellis-van Creveld), Andamanese (bottleneck)<br>
+                Gene flow → Neanderthal DNA in non-Africans, Indo-Aryan/Dravidian admixture<br>
+                Reproductive isolation → prezygotic + postzygotic; Neanderthal/H. sapiens limited interbreeding
+              </div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">How they lead to speciation</div><div class="pyq-step-body">Allopatric (Galápagos finches, H. floresiensis) · Sympatric (cichlid fish) · Parapatric (ring species — Ensatina salamanders). Mutation + drift + selection diverge isolated populations → reproductive isolation crystallises → new species.</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">Ensatina</span><span class="pyq-kw">H. floresiensis</span><span class="pyq-kw">HLA</span><span class="pyq-kw">Ellis-van Creveld</span><span class="pyq-kw">Allopatric speciation</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════════════════
+       QUIZ
+  ═══════════════════════════════ -->
+  <section id="quiz" style="scroll-margin-top:20px">
+    <div class="pillar-divider">
+      <div class="pillar-badge" class="p1c">✓</div>
+      <div style="flex:1"><h2 class="pillar-title">Quiz</h2><p class="pillar-sub">10 questions · PYQ-style framing</p></div>
+      <div class="pillar-line"></div>
+    </div>
+    <div class="quiz-wrap">
+      <div id="qa">
+        <div class="progress"><div class="progress-fill" id="qp" style="width:0%"></div></div>
+        <div style="font-size:12px;color:var(--text3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+        <div class="quiz-q" id="qt"></div>
+        <div class="quiz-opts" id="qo"></div>
+        <div class="quiz-fb" id="qf"></div>
+        <button class="quiz-next" id="qn" onclick="nxt()">Next →</button>
+      </div>
+      <div id="qr" style="display:none">
+        <div class="quiz-score">
+          <div class="score-big" id="qfin"></div>
+          <div class="score-lbl" id="qpct"></div>
+          <div class="score-msg" id="qmsg"></div>
+        </div>
+        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px">
+          <button class="quiz-next show" onclick="rst()">Retake</button>
+          <a href="dashboard.html" class="btn">All chapters →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+    
+    <!-- PDF ENRICHMENT: Pre-Darwinian Theories Comparison Table -->
+    <div class="acc-item" id="p2_predarwin">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Pre-Darwinian Theories of Organic Evolution — Comparative Analysis</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Theory</th><th>Proponent / Period</th><th>Core Idea</th><th>Status / Criticism</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Spontaneous Generation (Abiogenesis)</strong></td><td>Ancient belief</td><td>Life arose from non-living matter (e.g., frogs from mud)</td><td>Disproved by Redi, Spallanzani, and Pasteur through controlled experiments</td></tr>
+              <tr><td><strong>Eternity of Present Condition</strong></td><td>Pre-scientific</td><td>Universe and organisms remain unaltered and unchanging</td><td>Contradicted by fossil record and geological evidence</td></tr>
+              <tr><td><strong>Special Creation (Creationism)</strong></td><td>Religious/theological</td><td>All organisms created by divine power in six days; unchanged since creation</td><td>Rejected by modern science; inconsistent with fossil evidence of extinction and change</td></tr>
+              <tr><td><strong>Catastrophism</strong></td><td>Cuvier (18th–19th c.)</td><td>Earth subjected to periodic catastrophes destroying and recreating life forms</td><td>Partially accepted (mass extinctions real) but replaced by uniformitarianism and evolution</td></tr>
+              <tr>
+                <td><strong>Lamarckism</strong></td>
+                <td>Jean Baptiste de Lamarck, 1809</td>
+                <td>
+                  Four principles:<br>
+                  1. <em>Internal urge:</em> organisms tend to increase in size<br>
+                  2. <em>Direct environment response:</em> organs form in response to new desires<br>
+                  3. <em>Use and Disuse:</em> used organs develop, unused atrophy<br>
+                  4. <em>Inheritance of acquired characters:</em> changes acquired in life are inherited
+                </td>
+                <td>
+                  Refuted: changes in somatic cells do NOT affect heredity (only germline mutations do). Weismann's germ plasm theory (1889) killed Lamarckism. However, epigenetic discoveries have created a modern neo-Lamarckian revival.
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Neo-Lamarckism</strong></td>
+                <td>Group of evolutionary biologists</td>
+                <td>Modified Lamarckism — acquired traits can be inherited by subsequent generations. Supported by experiments: McDougall (rats learning), Kammerer (Proteus anguinus), Griffith-Detleofson (rotating table rats)</td>
+                <td>Lacks mechanistic explanation; insufficient empirical evidence; contradicts Mendelian genetics. Not widely accepted in mainstream science.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="v-highlight">
+          <strong>UPSC Tip:</strong> Lamarck's use-and-disuse theory is frequently tested. Key refutation: germline vs somatic cell distinction. However, the examiner may ask about modern epigenetics as a neo-Lamarckian vindication — mention DNA methylation and histone modification as examples.
+        </div>
+      </div>
+    </div>
+
+    <!-- PDF ENRICHMENT: Darwinism vs Neo-Darwinism Comparison + Case Studies -->
+    <div class="acc-item" id="p2_darwin_compare">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Darwinism vs Neo-Darwinism (Modern Synthesis) — Comparison + Case Studies</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">DARWINISM</div>
+            <div class="v-compare-body">
+              <p><strong>Based on:</strong> HMS Beagle voyage (1831–1833); Galápagos observations</p>
+              <p><strong>5 Principles:</strong></p>
+              <ul>
+                <li><em>Prodigality of overproduction:</em> more offspring born than can survive</li>
+                <li><em>Variation and heredity:</em> natural variation + inheritance</li>
+                <li><em>Struggle for existence:</em> intraspecific + interspecific + environmental</li>
+                <li><em>Survival of the fittest:</em> favourable traits → better survival</li>
+                <li><em>Modification of species:</em> gradual change over geological time</li>
+              </ul>
+              <p><strong>Driving Force:</strong> Accumulation of phenotypic variations</p>
+              <p><strong>Limitation:</strong> No mechanistic explanation for variation; cannot explain non-adaptive organs; no role for isolation</p>
+            </div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">NEO-DARWINISM (Modern Synthesis)</div>
+            <div class="v-compare-body">
+              <p><strong>Based on:</strong> Darwin + Mendelian genetics + population genetics (Fisher, Haldane, Wright)</p>
+              <p><strong>Key additions:</strong></p>
+              <ul>
+                <li>Variation due to <em>mutation</em>, genetic recombination, natural selection, reproductive isolation</li>
+                <li>Characteristics inherited as <em>discrete genes</em> — allele variation</li>
+                <li>New species formed by <em>gradual accumulation of small genetic changes</em></li>
+                <li><em>Genetic drift</em> recognised as equally important as natural selection</li>
+                <li>Isolation is a <em>major component</em> of evolution (allopatric speciation)</li>
+              </ul>
+              <p><strong>Driving Force:</strong> Accumulation of genetic variations + natural selection</p>
+            </div>
+          </div>
+        </div>
+        <div class="v-section">Value Addition: Case Studies in Darwinism & Neo-Darwinism</div>
+        <div class="v-cards v-cards-2">
+          <div class="v-card c1">
+            <div class="v-card-head">🦜 Galápagos Finches — Classic Darwinism</div>
+            <div class="v-card-body">
+              Darwin observed significant beak variation correlated with food sources in Galápagos finches. Finches with large beaks cracked seeds; slender beaks ate insects. A single mainland species diversified into 13+ species via <em>adaptive radiation</em> — each adapted to a different ecological niche. This exemplifies natural selection driven by environmental pressures.<br>
+              <strong>Key Concept:</strong> Adaptive radiation from common ancestor → multiple species with distinct morphologies.
+            </div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">🦋 Peppered Moth — Neo-Darwinism (Industrial Melanism)</div>
+            <div class="v-card-body">
+              <strong>Pre-Industrial:</strong> Light-coloured <em>typica</em> morph dominated — camouflaged against lichen-covered trees.<br>
+              <strong>Industrial era:</strong> Soot darkened trees; dark <em>carbonaria</em> morph became common — better camouflage against predators.<br>
+              <strong>Genetic basis:</strong> Single dominant gene mutation → dark coloration. Allele frequency shifted as environment changed.<br>
+              <strong>Post-industrial:</strong> With pollution control, environment recovered → light morph increased again.<br>
+              <strong>Key Concept:</strong> Shows genetic variation + natural selection operating in real time, and the <em>reversibility</em> of evolutionary pressure.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PDF ENRICHMENT: Evolutionary Biology Concepts — Dollo, Cope, Gause, Parallelism, Adaptive Radiation -->
+    <div class="acc-item" id="p3_evol_concepts">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Evolutionary Biology Concepts: Dollo, Cope, Gause's Rules + Parallelism, Convergence, Adaptive Radiation</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Concept</th><th>Proponent</th><th>Definition</th><th>Example</th><th>Exception/Limitation</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>Dollo's Rule</strong> (Law of Irreversibility)</td>
+                <td>Louis Dollo, 1893</td>
+                <td>Once an organism undergoes certain evolutionary stages, it cannot return to previously expressed ancestral forms. Evolution is a one-way street.</td>
+                <td>In primate evolution, once a tooth type (e.g., canine) is lost from a lineage, it does not reappear. Flying reptiles became extinct; wings evolved separately in birds and mammals.</td>
+                <td>Not a law of nature — it is a <em>descriptive generalisation</em>. Similar adaptive patterns can arise independently in different lineages (convergence).</td>
+              </tr>
+              <tr>
+                <td><strong>Cope's Rule</strong></td>
+                <td>Edward Drinker Cope, 1887</td>
+                <td>Organisms tend to <em>increase in body size</em> during the course of evolution within a lineage.</td>
+                <td>Evolution of horse (Eohippus → Equus); gigantism in herbivores (camel, elephant); crocodiles, tortoises, dinosaurs.</td>
+                <td>Flying bats (size limitation); insectivorous mammals (physical constraints); planktonic foraminifera (newer species are smaller). Not universally applicable.</td>
+              </tr>
+              <tr>
+                <td><strong>Gause's Rule</strong> (Competitive Exclusion Principle)</td>
+                <td>G.F. Gause, 1934</td>
+                <td>Two species competing for the <em>same limited resources</em> in the same niche cannot coexist at constant population values — one will outcompete the other or one must shift niche.</td>
+                <td>Paramecium aurelia and P. caudatum — when grown together, P. caudatum declines to extinction; when grown separately, both thrive. Applied to human hunter-gatherer groups competing for the same territory.</td>
+                <td>Niche partitioning allows coexistence — species modify their resource use to reduce overlap. Stable coexistence IS possible if niches diverge.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">PARALLELISM</div>
+            <div class="v-compare-body">
+              <p><strong>Definition:</strong> Development of similar adaptive features in animals that are <em>related</em> (share a common ancestor with the relevant feature). Results from shared genetic potential.</p>
+              <p><strong>Example:</strong> Brachiation (arm-over-arm locomotion) evolved in both Old World and New World monkeys — they share a common primate ancestor. Old and New World monkeys had a common origin in Africa; after reaching South America, NW monkeys evolved along similar lines due to common origin + similar ecological niches.</p>
+            </div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">CONVERGENCE</div>
+            <div class="v-compare-body">
+              <p><strong>Definition:</strong> Similar adaptive structures or relationships emerge in <em>unrelated species</em> (no recent common ancestor) — driven by similar ecological pressures.</p>
+              <p><strong>Example:</strong> Tasmanian wolf (marsupial, Australia) and gray wolf (placental mammal, Americas) — look identical but are unrelated. The gray wolf is actually more closely related to the sperm whale than to the Tasmanian wolf!</p>
+              <p><strong>Homologous vs Analogous:</strong> Bat wing and monkey forelimb = <em>homologous</em> (same ancestry, different function); bat wing and butterfly wing = <em>analogous</em> (same function, different ancestry)</p>
+            </div>
+          </div>
+        </div>
+        <div class="v-section">Adaptive Radiation</div>
+        <div class="v-def">
+          <div class="v-def-term">Adaptive Radiation (Simpson, 1953)</div>
+          <div class="v-def-body">The rapid increase in diversity of an evolving group as descendants exploit numerous new environments/niches after an environmental change or evolutionary innovation. From one ancestral species → multiple species, each adapted to a different niche.</div>
+        </div>
+        <div class="v-points">
+          <div class="v-point"><div class="v-point-icon">🦜</div><div class="v-point-text"><strong>Galápagos Finches:</strong> Single mainland species → 13+ species on islands, each with beak adapted to different food source (seeds, insects, cacti).</div></div>
+          <div class="v-point"><div class="v-point-icon">🦊</div><div class="v-point-text"><strong>Primates on Madagascar:</strong> Isolated from monkeys and apes, prosimians radiated into insect-eating, seed-eating, leaf-eating, and omnivorous genera.</div></div>
+          <div class="v-point"><div class="v-point-icon">🐘</div><div class="v-point-text"><strong>Mammals after Dinosaur extinction:</strong> Mesozoic climatic change → dinosaurs extinct → mammals diversified into rodents, carnivores, ungulates, primates, whales, bats.</div></div>
+        </div>
+        <div class="v-section">Microevolution, Macroevolution & Mosaic Evolution</div>
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Type</th><th>Scale/Time</th><th>Mechanism</th><th>Example</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Microevolution</strong></td><td>Small-scale; within a population; short periods</td><td>Allele frequency changes via genetic drift, natural selection, mutation, gene flow</td><td>Peppered moth colour change; antibiotic resistance in bacteria</td></tr>
+              <tr><td><strong>Macroevolution</strong></td><td>Large-scale; above species level; long periods</td><td>Speciation, extinction, adaptive radiation driven by major environmental shifts</td><td>Evolution of whales from land mammals; emergence of Homo sapiens from Australopithecines</td></tr>
+              <tr><td><strong>Mosaic Evolution</strong></td><td>Uneven evolutionary rate across body parts</td><td>Some features evolve rapidly while others remain stable</td><td>In Darwin's finches: beak morphology changed rapidly while body size remained stable. In hominids: bipedalism evolved before brain expansion.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="v-highlight">
+          <strong>UPSC Application of Mosaic Evolution:</strong> Hominid evolution is the classic example — bipedalism arose ~4.2 mya, but significant brain expansion came much later (~2 mya with Homo habilis). Different systems evolved at different rates — this is mosaic evolution in the human lineage.
+        </div>
+      </div>
+    </div>
+
+    <!-- PDF ENRICHMENT: Gene-Culture Coevolution -->
+    <div class="acc-item" id="p1_gene_culture">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Gene-Culture Coevolution — How Culture Shapes Biology</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def">
+          <div class="v-def-term">Gene-Culture Coevolution</div>
+          <div class="v-def-body">The process by which cultural practices create novel selection pressures that drive genetic evolution. Culture and biology do not evolve independently — each shapes the other in a feedback loop.</div>
+        </div>
+        <div class="v-cards v-cards-3">
+          <div class="v-card c1">
+            <div class="v-card-head">Dairy Farming → Lactase Persistence</div>
+            <div class="v-card-body">Cultural spread of dairy farming in Europe and Africa created selection pressure for lactase persistence — the ability to digest lactose in adulthood. Populations with long dairy farming histories (Northern Europeans) have high frequencies of the lactase gene allele; populations without dairy farming (most East Asians) have low frequencies.</div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">Agriculture → AMY1 Gene Amplification</div>
+            <div class="v-card-body">Rise of starchy-food agriculture favoured individuals with more copies of the AMY1 gene (salivary amylase — breaks down starch). Agricultural populations have significantly more AMY1 gene copies than hunter-gatherer populations — a direct cultural influence on gene copy number.</div>
+          </div>
+          <div class="v-card c3">
+            <div class="v-card-head">Cooking → Jaw Size Reduction</div>
+            <div class="v-card-body">Advent of cooking (by Homo erectus ~1.5 mya) softened food, reducing mechanical demands on jaws and teeth. This led to selection for <em>reduced jaw size and tooth size</em> in the human lineage — a cultural practice that changed human anatomy over generations.</div>
+          </div>
+        </div>
+        <div class="v-highlight">
+          <strong>UPSC Significance:</strong> Gene-culture coevolution is the strongest evidence for the <em>synergistic relationship between biological and cultural factors in human evolution</em> — the classic 20M UPSC question (2018, 2024). Key examples: lactase persistence (dairy), AMY1 (agriculture), jaw reduction (cooking), FOXP2 gene (language development).
+        </div>
+      </div>
+    </div>
+
+<div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-1-3-main-branches-anthropology.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous Chapter</span>
+        <span class="chapter-nav-title">Main Branches of Anthropology</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-1-5-characteristics-primates.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next Chapter</span>
+        <span class="chapter-nav-title">Characteristics of Primates</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleTree(id){document.getElementById(id).classList.toggle('open');}
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function acc(head){head.parentElement.classList.toggle('open');}
+function togglePyq(header){header.parentElement.classList.toggle('open');}
+function togglePyqCard(header){header.parentElement.classList.toggle('open');}
+
+// Scroll spy
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');
+  let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id;});
+  document.querySelectorAll('.tree-child,.tree-row a').forEach(l=>{
+    const h=l.getAttribute('href');
+    if(h)l.classList.toggle('active',h==='#'+cur);
+  });
+},{passive:true});
+
+// Quiz
+const QS=[
+  {q:"In the 2023 UPSC question on hominization, which term describes evolution being neither linear nor sequential?",o:["Saltation","Mosaic evolution","Punctuated equilibrium","Orthogenesis"],a:1,e:"Mosaic evolution — different traits evolve at different rates in one organism. Australopithecus had bipedalism (advanced) + small brain (primitive) + large canines (primitive) simultaneously. 'Mosaic process' is the examiner's expected conclusion phrase."},
+  {q:"Which fossil site + scholar association is MOST commonly tested in UPSC for Australopithecus afarensis?",o:["Taung Child — Raymond Dart — South Africa","Lucy — Donald Johanson — Ethiopia","Olduvai Gorge — Louis Leakey — Tanzania","Laetoli footprints — Mary Leakey — Kenya"],a:1,e:"Lucy = A. afarensis = Donald Johanson = Ethiopia (1974). Taung Child = A. africanus = Dart = South Africa. Both important but Lucy is tested most frequently."},
+  {q:"The 2018 UPSC question asked about biological changes enabling culture. Tomasello's 'ratchet effect' explains which biological → cultural link?",o:["Bipedalism → tool carrying","Speech apparatus → cumulative cultural transmission","Opposable thumb → tool manufacture","Extended childhood → enculturation"],a:1,e:"Tomasello's ratchet effect: speech/language enables each generation to build on accumulated cultural knowledge. Unlike other animals that relearn from scratch, humans build cumulatively — this 'ratchet' drives cultural acceleration."},
+  {q:"Wrangham's cooking hypothesis (2009) argues fire drove brain expansion by:",o:["Providing warmth for cold climate","Cooked food → shorter gut → energy redirected to brain","Creating social bonding around hearths","Deterring predators at night"],a:1,e:"Cooking makes food easier to digest → shorter gut needed → energy saved redirected to brain expansion. This is the mechanism: culture (fire) → biological change (gut size + brain). Always cite Wrangham (Catching Fire, 2009)."},
+  {q:"The 2015 UPSC question asked to 'critically examine Darwin.' Which limitation does Eldredge & Gould's punctuated equilibrium directly address?",o:["Missing genetic mechanism","Overemphasis on gradualism","Neglect of gene flow","Incomplete fossil record"],a:1,e:"Punctuated equilibrium (1972) argues fossil record shows long periods of stasis interrupted by rapid bursts — contradicting Darwin's strict gradualism. This is one of Darwin's 5 limitations examiners expect in a 'critically examine' answer."},
+  {q:"For the 2020 UPSC question on how Darwin + post-Darwin theories led to the Synthetic Theory, which scholar/work is most important to cite?",o:["Julian Huxley — Evolution: The Modern Synthesis (1942)","Theodosius Dobzhansky — Genetics and the Origin of Species (1937)","Ernst Mayr — Systematics and the Origin of Species (1942)","R.A. Fisher — population genetics models"],a:1,e:"Dobzhansky (1937) is the primary architect — his work first united genetics with evolutionary biology. However, the full answer should mention all four. Huxley named it; Mayr explained speciation; Fisher/Haldane/Wright provided the mathematics."},
+  {q:"Narmada Man (India) is classified as which hominid — important for Indian UPSC context?",o:["Australopithecus","Homo habilis","Homo erectus","Archaic Homo sapiens"],a:2,e:"Narmada Man = Homo erectus. Found in Narmada basin, India. Always mention alongside Java Man and Peking Man in H. erectus answers. Examiners reward India-specific examples — this is a bonus mark opportunity."},
+  {q:"Which example from your PYQ model answers best illustrates gene-culture co-evolution for Synthetic Theory questions?",o:["Sickle-cell and malaria","Lactase persistence and cattle-herding","Ellis-van Creveld among Amish","Tibetan EPAS1 gene"],a:1,e:"Lactase persistence = cultural practice (cattle herding) created selective pressure → lactase gene spread in those populations. Culture rewrote DNA. This is the standard gene-culture co-evolution example across all PYQ model answers for Pillars 1, 2, and 3."},
+  {q:"Shanidar (Iraq) Neanderthal fossils provide evidence for which behaviour — often missed by students?",o:["First use of fire","Care for injured individuals and symbolic burial","First Acheulean tool use","Earliest bipedalism"],a:1,e:"Shanidar Neanderthals — buried with flowers (symbolic thought) AND showed evidence of care for injured (healed injuries in individuals who couldn't have survived without help). This shows social behaviour beyond what was expected of Neanderthals. Mention alongside La Chapelle and Mt. Carmel."},
+  {q:"The 2021 UPSC question on micro/macro evolution would reward which India-specific example for genetic drift?",o:["Galápagos finch species diversity","Lactase persistence in Europe","Reduced genetic diversity in Andamanese tribes (bottleneck effect)","Sickle-cell in West African populations"],a:2,e:"Andamanese tribes = classic Indian example of bottleneck effect — their population was reduced drastically, causing low genetic diversity. Examiners reward India-specific examples. Always pair with the Amish founder effect (Ellis-van Creveld syndrome) for the complete drift answer."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw();}
+function draw(){
+  if(qi>=QS.length){done();return;}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='quiz-opt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b);});
+  document.getElementById('qf').className='quiz-fb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='quiz-next';
+}
+function ans(i,btn){
+  document.querySelectorAll('.quiz-opt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='quiz-fb show ok';fb.textContent='✓ '+q.e;sc++;}
+  else{btn.classList.add('wrong');document.querySelectorAll('.quiz-opt')[q.a].classList.add('correct');fb.className='quiz-fb show no';fb.textContent='✗ '+q.e;}
+  document.getElementById('qn').className='quiz-next show';
+}
+function nxt(){qi++;draw();}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% · '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Go back and review the PYQ sections carefully.','Revisit weak pillars — check the examiner notes.','Good — you understand the patterns.','Strong! You know what examiners want.','Excellent — ready to write top-scoring answers.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init();}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

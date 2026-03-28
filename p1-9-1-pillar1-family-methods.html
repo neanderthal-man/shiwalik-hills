@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.1 Pillar 1 — Family Study Methods · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;--pmid:#7c3aed;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+
+/* rainbow top bar */
+.rbar{height:4px;background:linear-gradient(90deg,#6d28d9,#1d4ed8,#0f766e,#15803d,#b45309,#be123c,#6d28d9);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+
+/* layout */
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin;scrollbar-color:var(--bdr2) transparent}
+.sb::-webkit-scrollbar{width:4px}
+.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--p)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--pbg);border-left-color:var(--p)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--p)}
+.tt{padding:8px 10px 8px 2px;font-size:10px;color:var(--tx3);cursor:pointer;transition:transform .2s;user-select:none}
+.tt.open{transform:rotate(90deg)}
+.tc{display:none;border-left:1px dashed var(--bdr2);margin-left:22px}
+.tc.open{display:block}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px;font-size:12px;color:var(--tx3);text-decoration:none;transition:all .12s}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--p);font-weight:500}
+.tcd{width:4px;height:4px;border-radius:50%;background:var(--bdr2);flex-shrink:0}
+.tch.active .tcd{background:var(--p)}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+
+/* header */
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--p),var(--b),var(--t),var(--g));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--p);text-decoration:none}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--p);background:var(--pbg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--pbdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(24px,4vw,36px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{color:var(--p);font-style:italic}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:640px;margin-bottom:24px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--pbdr),var(--bbdr),transparent) 1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.cp{background:var(--pbg);color:var(--p);border:1px solid var(--pbdr)}
+.cb{background:var(--bbg);color:var(--b);border:1px solid var(--bbdr)}
+.cg{background:var(--gbg);color:var(--g);border:1px solid var(--gbdr)}
+.co{background:var(--obg);color:var(--o);border:1px solid var(--obdr)}
+.cr{background:var(--rbg);color:var(--r);border:1px solid var(--rbdr)}
+.ct{background:var(--tbg);color:var(--t);border:1px solid var(--tbdr)}
+
+/* divider */
+.div{height:2px;background:linear-gradient(90deg,var(--pbg),var(--bbg),var(--gbg),transparent);border-radius:1px;margin:40px 0}
+
+/* section headers */
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+
+/* prose */
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+p.pr strong{color:var(--tx)}
+
+/* callouts */
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+
+blockquote.sq{border-left:3px solid var(--p);margin:20px 0;padding:12px 20px;background:var(--white);border-radius:0 var(--rr) var(--rr) 0}
+blockquote.sq .qt{font-family:var(--fh);font-style:italic;font-size:16px;line-height:1.6;margin-bottom:5px}
+blockquote.sq .qa{font-size:12px;color:var(--tx3)}
+
+/* table */
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+
+/* accordion */
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.aci:hover{border-color:var(--bdr2)}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acs{font-size:12px;color:var(--tx3)}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+
+/* pyq */
+.pyq{margin:28px 0 0;border:1.5px solid var(--obdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--obg);border-bottom:1px solid var(--obdr);cursor:pointer;user-select:none}
+.pyq-hdr-t{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-c{font-size:11px;color:var(--tx3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-a{font-size:10px;color:var(--tx3);transition:transform .2s}
+.pyq.open .pyq-hdr-a{transform:rotate(180deg)}
+.pyq-body{display:none}
+.pyq.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--bdr)}
+.pyq-card:last-child{border-bottom:none}
+.pyq-ch{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-ch:hover{background:var(--bg)}
+.yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.y24{background:#1e3a5f;color:#bfdbfe}.y22{background:#14532d;color:#dcfce7}.y17{background:#134e4a;color:#ccfbf1}.y16{background:#78350f;color:#fef3c7}.yold{background:#374151;color:#f3f4f6}
+.marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--rbg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;line-height:1.5;flex:1}
+.pyq-cv{font-size:10px;color:var(--tx3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-cv{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--bdr);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.en{margin:10px 0 12px;padding:10px 13px;background:var(--pbg);border:1px solid var(--pbdr);border-radius:8px;font-size:13px;color:#3b0764;line-height:1.6}
+.en-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--p);margin-bottom:4px;display:block}
+.pstep{display:flex;gap:10px;margin-bottom:12px}
+.psn{width:22px;height:22px;border-radius:50%;background:var(--o);color:#3d1a00;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.pst{font-size:13px;font-weight:600;margin-bottom:2px}
+.psd{font-size:13px;color:var(--tx2);line-height:1.65}
+.pse{margin-top:6px;padding:7px 11px;background:var(--gbg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;border:1px solid var(--gbdr)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--bbg);color:var(--b);border:1px solid var(--bbdr);font-weight:500}
+.stip{display:inline-flex;align-items:center;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+.sec-pt{display:inline-flex;align-items:center;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase;letter-spacing:.5px}
+
+/* interactive elements */
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:16px}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.vbtn{padding:7px 14px;border-radius:8px;border:1px solid var(--bdr);background:var(--bg);font-size:12px;font-weight:600;cursor:pointer;transition:all .15s;font-family:var(--fb);color:var(--tx2)}
+.vbtn:hover{border-color:var(--p);color:var(--p);background:var(--pbg)}
+.vbtn.active{background:var(--p);color:#fff;border-color:var(--p)}
+.info-box{background:var(--pbg);border:1px solid var(--pbdr);border-radius:var(--rr);padding:10px 14px;font-size:13px;color:#3b0764;line-height:1.6;margin-top:12px;display:none}
+.info-box.show{display:block}
+
+/* concordance bars */
+.conc-trait{margin:14px 0}
+.conc-lbl{font-size:13px;font-weight:600;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center}
+.conc-lbl span{font-size:11px;color:var(--tx3);font-weight:400}
+.bar-pair{display:flex;flex-direction:column;gap:4px}
+.bar-row{display:flex;align-items:center;gap:8px}
+.bar-type{font-size:11px;font-weight:600;width:26px;flex-shrink:0}
+.bar-track{flex:1;height:18px;background:var(--bg);border-radius:9px;overflow:hidden;border:1px solid var(--bdr)}
+.bar-fill{height:100%;border-radius:9px;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;font-size:11px;font-weight:600;color:#fff;transition:width .7s ease}
+.bar-val{font-size:11px;color:var(--tx3);width:32px;text-align:right;flex-shrink:0}
+
+/* quiz */
+.qwrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin:22px 0}
+.qq{font-size:15px;font-weight:600;line-height:1.5;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{padding:10px 15px;border-radius:var(--rr);border:1px solid var(--bdr);background:var(--bg);font-size:14px;cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb);color:var(--tx)}
+.qopt:hover{border-color:var(--pmid);background:var(--pbg);color:var(--p)}
+.qopt.correct{background:#dcfce7;border-color:var(--gbdr);color:var(--g);font-weight:500}
+.qopt.wrong{background:var(--rbg);border-color:var(--rbdr);color:var(--r)}
+.qfb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--rr);font-size:14px;line-height:1.65}
+.qfb.show{display:block}
+.qfb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--gbdr)}
+.qfb.no{background:var(--rbg);color:#881337;border:1px solid var(--rbdr)}
+.qnxt{display:none;margin-top:11px;padding:9px 20px;background:var(--p);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.qnxt.show{display:inline-block}
+.qnxt:hover{background:var(--pmid)}
+.prog{height:3px;background:var(--bdr);border-radius:2px;margin:10px 0 16px;overflow:hidden}
+.prog-f{height:100%;background:var(--p);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--rr);font-size:13px;font-weight:600;text-decoration:none;background:var(--p);color:#fff;transition:background .15s;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn:hover{background:var(--pmid)}
+a.btn.ghost{background:transparent;border:1px solid var(--bdr2);color:var(--tx2)}
+a.btn.ghost:hover{border-color:var(--p);color:var(--p);background:var(--pbg)}
+
+/* symbol legend */
+.sym-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:16px 0}
+.sym-item{display:flex;align-items:center;gap:12px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);padding:10px 13px}
+.sym-item svg{flex-shrink:0}
+.sym-name{font-size:13px;font-weight:600;color:var(--tx)}
+.sym-desc{font-size:12px;color:var(--tx3)}
+
+/* pedigree pattern area */
+.ped-pattern{margin-top:12px}
+.ped-info-panel{background:var(--pbg);border:1px solid var(--pbdr);border-radius:var(--rr);padding:12px 14px;margin-top:12px;display:none}
+.ped-info-panel.show{display:block}
+.ped-info-panel h4{font-size:13px;font-weight:600;color:var(--p);margin-bottom:6px}
+.ped-info-panel ul{padding-left:16px;font-size:13px;color:#3b0764;line-height:1.8}
+.ped-info-panel .rule{background:#fff;border:1px solid var(--pbdr);border-radius:6px;padding:6px 10px;margin-top:8px;font-size:12px;color:var(--p);font-style:italic}
+
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}
+  .sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+  .sym-grid{grid-template-columns:1fr 1fr}
+}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.u1{animation:up .4s ease both}.u2{animation:up .4s .07s ease both}.u3{animation:up .4s .14s ease both}
+</style>
+</head>
+<body>
+
+<div class="rbar"></div>
+<button class="ham" onclick="toggleSb()">☰</button>
+<div class="ovl" id="ovl" onclick="toggleSb()"></div>
+
+<div class="shell">
+
+<!-- SIDEBAR -->
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Family & Pedigree Methods</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Paper 1 · 9.1 · Pillar 1</div>
+    <div class="tr active"><a href="#top">Family study methods</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Contents</div>
+
+    <div class="tr"><a href="#why">Why family methods?</a></div>
+
+    <div class="tr"><a href="#pedigree">Pedigree analysis</a><span class="tt" onclick="toggleTree('tc1')">▶</span></div>
+    <div class="tc" id="tc1">
+      <a class="tch" href="#ped-symbols"><span class="tcd"></span>Standard symbols</a>
+      <a class="tch" href="#ped-patterns"><span class="tcd"></span>Inheritance patterns</a>
+      <a class="tch" href="#ped-rules"><span class="tcd"></span>Reading rules</a>
+      <a class="tch" href="#ped-classic"><span class="tcd"></span>Queen Victoria pedigree</a>
+    </div>
+
+    <div class="tr"><a href="#twin">Twin study method</a><span class="tt" onclick="toggleTree('tc2')">▶</span></div>
+    <div class="tc" id="tc2">
+      <a class="tch" href="#twin-types"><span class="tcd"></span>MZ vs DZ explained</a>
+      <a class="tch" href="#twin-concordance"><span class="tcd"></span>Concordance rates</a>
+      <a class="tch" href="#twin-heritability"><span class="tcd"></span>Heritability formula</a>
+      <a class="tch" href="#twin-limits"><span class="tcd"></span>Limitations</a>
+    </div>
+
+    <div class="tr"><a href="#foster">Foster child method</a></div>
+    <div class="tr"><a href="#cotwin">Co-twin control</a></div>
+    <div class="tr"><a href="#compare">All 4 methods compared</a></div>
+    <div class="tr"><a href="#pyqs">All PYQs</a></div>
+    <div class="tr"><a href="#quiz">Quiz</a></div>
+
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="dashboard.html">← Dashboard</a></div>
+    <div class="tr"><a href="p1-9-1-pillar2-cytogenetic.html">Pillar 2 → Cytogenetics</a></div>
+  </div>
+  <div class="sb-foot">P1 · 9.1 · Pillar 1 of 5<br>PYQs: 2024, 2022, 2017</div>
+</nav>
+
+<!-- MAIN -->
+<main class="main" id="top">
+
+<div class="cbar u1"></div>
+<div class="bc u1">
+  <a href="dashboard.html">Neanderthals</a><span>/</span>
+  <span>Paper 1</span><span>/</span>
+  <span>9.1</span><span>/</span>
+  <span>Pillar 1</span>
+</div>
+
+<section id="overview" style="scroll-margin-top:20px">
+  <span class="ctag u1">Paper 1 · Topic 9.1 · Pillar 1 of 5</span>
+  <h1 class="cht u2">Family Study<br><em>Methods</em></h1>
+  <p class="ch-intro u3">The first and oldest approach to human genetics. When you can't breed animals in a lab, you study nature's own experiments — families, twins, and adopted children — to separate what genes do from what the environment does.</p>
+  <div class="tags u3">
+    <span class="chip cp">4 methods</span>
+    <span class="chip co">PYQs: 2024 · 2022 · 2017</span>
+    <span class="chip cb">10–20 mark questions</span>
+    <span class="chip cg">Diagrams = bonus marks</span>
+    <span class="chip ct">Nature vs nurture</span>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- WHY FAMILY METHODS -->
+<section id="why" style="scroll-margin-top:20px">
+  <h3 class="sub">Why family methods? The fundamental problem of human genetics</h3>
+  <p class="pr">In every genetics textbook, Mendel crosses peas over 7 generations. Morgan breeds Drosophila thousands of times. But in humans — we cannot do this. Controlled breeding experiments are ethically impossible. So geneticists turned to families, which are nature's own "uncontrolled breeding experiments."</p>
+
+  <div class="call pv">
+    <span class="call-lbl">The central logic — common to all 4 methods</span>
+    If a trait runs in families → suspect a genetic component.<br>
+    If MZ twins (identical genes) are more similar than DZ twins → the difference is genetic.<br>
+    If adopted children resemble their biological parents more than adoptive parents → genes dominate.<br>
+    Each method isolates the genetic signal from the environmental noise in a different clever way.
+  </div>
+
+  <!-- OVERVIEW DIAGRAM: 4 methods -->
+  <div class="viz-wrap">
+    <div class="viz-title">The 4 family study methods — what each isolates</div>
+    <div class="viz-sub">Each method is a different strategy for the same problem: separating genes from environment</div>
+    <svg width="100%" viewBox="0 0 680 310" style="display:block">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </marker>
+      </defs>
+      <!-- Top: shared problem -->
+      <rect x="210" y="10" width="260" height="44" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="340" y="28" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#3C3489">Problem: separate genes from environment</text>
+      <text x="340" y="44" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">4 strategies, each using a different natural situation</text>
+
+      <!-- Branches down -->
+      <line x1="260" y1="54" x2="100" y2="110" stroke="#c4b5fd" stroke-width="1" marker-end="url(#arr)"/>
+      <line x1="310" y1="54" x2="240" y2="110" stroke="#c4b5fd" stroke-width="1" marker-end="url(#arr)"/>
+      <line x1="370" y1="54" x2="440" y2="110" stroke="#c4b5fd" stroke-width="1" marker-end="url(#arr)"/>
+      <line x1="420" y1="54" x2="580" y2="110" stroke="#c4b5fd" stroke-width="1" marker-end="url(#arr)"/>
+
+      <!-- Method 1: Pedigree -->
+      <rect x="30" y="110" width="140" height="64" rx="8" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="100" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#0C447C">Pedigree analysis</text>
+      <text x="100" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#185FA5">Maps pattern across</text>
+      <text x="100" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#185FA5">3+ generations</text>
+
+      <!-- Method 2: Twin -->
+      <rect x="180" y="110" width="140" height="64" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="250" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#3C3489">Twin study</text>
+      <text x="250" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">MZ vs DZ</text>
+      <text x="250" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">concordance rates</text>
+
+      <!-- Method 3: Foster child -->
+      <rect x="360" y="110" width="140" height="64" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="430" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#27500A">Foster child</text>
+      <text x="430" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3B6D11">Bio parents vs</text>
+      <text x="430" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3B6D11">adoptive parents</text>
+
+      <!-- Method 4: Co-twin -->
+      <rect x="510" y="110" width="150" height="64" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="0.5"/>
+      <text x="585" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#633806">Co-twin control</text>
+      <text x="585" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#854F0B">One twin treated,</text>
+      <text x="585" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#854F0B">other is control</text>
+
+      <!-- What they reveal row -->
+      <rect x="30" y="200" width="140" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="100" y="220" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#444441">Inheritance mode,</text>
+      <text x="100" y="234" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#444441">carrier status, risk</text>
+      <line x1="100" y1="174" x2="100" y2="200" stroke="#93c3f0" stroke-width="0.8" stroke-dasharray="3 2"/>
+
+      <rect x="180" y="200" width="140" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="250" y="220" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#444441">Heritability (H²)</text>
+      <text x="250" y="234" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#444441">of any trait</text>
+      <line x1="250" y1="174" x2="250" y2="200" stroke="#c4b5fd" stroke-width="0.8" stroke-dasharray="3 2"/>
+
+      <rect x="360" y="200" width="140" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="430" y="220" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#444441">Gene vs home</text>
+      <text x="430" y="234" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#444441">environment effect</text>
+      <line x1="430" y1="174" x2="430" y2="200" stroke="#86efac" stroke-width="0.8" stroke-dasharray="3 2"/>
+
+      <rect x="510" y="200" width="150" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="585" y="220" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#444441">Effect of specific</text>
+      <text x="585" y="234" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#444441">intervention</text>
+      <line x1="585" y1="174" x2="585" y2="200" stroke="#fcd34d" stroke-width="0.8" stroke-dasharray="3 2"/>
+
+      <text x="340" y="278" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478" font-style="italic">Together these 4 methods cover the entire nature-vs-nurture question for any human trait</text>
+    </svg>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- PEDIGREE ANALYSIS -->
+<section id="pedigree" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,#dbeafe,#bfdbfe);color:#0C447C">A</div>
+    <div style="flex:1">
+      <h2 class="stitle">Pedigree Analysis <span class="sec-pt">📋 2024 · 2022 · 2017</span></h2>
+      <p class="ssub">The most fundamental and most frequently asked method — learn to draw and interpret</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">A pedigree is a diagram of a family's genetic history across multiple generations, using standardised symbols. It reveals how a genetic trait is inherited — the mode of inheritance, who are carriers, and what is the probability of the trait recurring in future offspring.</p>
+
+  <div class="call bv">
+    <span class="call-lbl">Why pedigree analysis exists</span>
+    Galton (1865) first proposed systematic study of family resemblances. But modern pedigree notation was standardised by Lionel Penrose in the 1930s. The method remains central today — it is the first step in <strong>any genetic counselling session</strong>, before any molecular test is ordered.
+  </div>
+</section>
+
+<!-- SYMBOLS SECTION -->
+<section id="ped-symbols" style="scroll-margin-top:20px">
+  <h3 class="sub">Standard pedigree symbols — draw these in your answer</h3>
+  <p class="pr">Examiners explicitly reward diagrams in biological anthropology. A correctly drawn 3-generation pedigree can earn 2–3 bonus marks. Memorise these symbols.</p>
+
+  <!-- SYMBOL LEGEND SVG -->
+  <div class="viz-wrap">
+    <div class="viz-title">Complete pedigree symbol reference</div>
+    <svg width="100%" viewBox="0 0 680 360" style="display:block">
+      <!-- Row 1: basic sex symbols -->
+      <text x="30" y="26" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#8a8478">INDIVIDUAL SYMBOLS</text>
+
+      <!-- Unaffected male -->
+      <rect x="30" y="36" width="28" height="28" rx="3" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+      <text x="44" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Unaffected male</text>
+
+      <!-- Affected male -->
+      <rect x="90" y="36" width="28" height="28" rx="3" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+      <text x="104" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Affected male</text>
+
+      <!-- Unaffected female -->
+      <circle cx="164" cy="50" r="14" fill="none" stroke="#be185d" stroke-width="1.5"/>
+      <text x="164" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Unaffected female</text>
+
+      <!-- Affected female -->
+      <circle cx="230" cy="50" r="14" fill="#be185d" stroke="#9d174d" stroke-width="1.5"/>
+      <text x="230" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Affected female</text>
+
+      <!-- Carrier female -->
+      <circle cx="296" cy="50" r="14" fill="none" stroke="#be185d" stroke-width="1.5"/>
+      <circle cx="296" cy="50" r="7" fill="#be185d"/>
+      <text x="296" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Carrier female</text>
+
+      <!-- Carrier male -->
+      <rect x="348" y="36" width="28" height="28" rx="3" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+      <rect x="355" y="43" width="14" height="14" rx="2" fill="#6d28d9"/>
+      <text x="362" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Carrier male</text>
+
+      <!-- Deceased male -->
+      <rect x="410" y="36" width="28" height="28" rx="3" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+      <line x1="408" y1="34" x2="440" y2="66" stroke="#6d28d9" stroke-width="1.5"/>
+      <text x="424" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Deceased male</text>
+
+      <!-- Proband (arrow) -->
+      <rect x="472" y="36" width="28" height="28" rx="3" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+      <line x1="460" y1="78" x2="472" y2="60" stroke="#374151" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="490" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Proband (arrow)</text>
+
+      <!-- Unknown sex -->
+      <rect x="560" y="36" width="28" height="28" rx="14" fill="none" stroke="#888780" stroke-width="1.5"/>
+      <text x="574" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Unknown sex</text>
+
+      <!-- Row 2: Relationship lines -->
+      <text x="30" y="110" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#8a8478">RELATIONSHIP LINES</text>
+
+      <!-- Marriage -->
+      <rect x="30" y="120" width="22" height="22" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1"/>
+      <line x1="52" y1="131" x2="84" y2="131" stroke="#374151" stroke-width="1.5"/>
+      <circle cx="97" cy="131" r="11" fill="none" stroke="#be185d" stroke-width="1.5"/>
+      <text x="64" y="160" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Marriage (single line)</text>
+
+      <!-- Consanguineous -->
+      <rect x="170" y="120" width="22" height="22" rx="2" fill="none" stroke="#6d28d9" stroke-width="1"/>
+      <line x1="192" y1="129" x2="220" y2="129" stroke="#374151" stroke-width="1.5"/>
+      <line x1="192" y1="133" x2="220" y2="133" stroke="#374151" stroke-width="1.5"/>
+      <circle cx="233" cy="131" r="11" fill="none" stroke="#be185d" stroke-width="1.5"/>
+      <text x="202" y="160" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Consanguineous (double)</text>
+
+      <!-- Descent line -->
+      <line x1="330" y1="120" x2="330" y2="148" stroke="#374151" stroke-width="1.5"/>
+      <line x1="310" y1="148" x2="370" y2="148" stroke="#374151" stroke-width="1.5"/>
+      <text x="340" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Descent / sibship line</text>
+
+      <!-- Twins: MZ -->
+      <line x1="460" y1="120" x2="460" y2="140" stroke="#374151" stroke-width="1.5"/>
+      <line x1="440" y1="140" x2="480" y2="140" stroke="#374151" stroke-width="1.5"/>
+      <line x1="450" y1="140" x2="450" y2="148" stroke="#374151" stroke-width="1.5"/>
+      <line x1="470" y1="140" x2="470" y2="148" stroke="#374151" stroke-width="1.5"/>
+      <line x1="450" y1="143" x2="470" y2="143" stroke="#374151" stroke-width="1.5"/>
+      <rect x="438" y="148" width="14" height="14" rx="2" fill="none" stroke="#6d28d9" stroke-width="1"/>
+      <rect x="458" y="148" width="14" height="14" rx="2" fill="none" stroke="#6d28d9" stroke-width="1"/>
+      <text x="457" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">MZ twins (joined line)</text>
+
+      <!-- Twins: DZ -->
+      <line x1="580" y1="120" x2="580" y2="140" stroke="#374151" stroke-width="1.5"/>
+      <line x1="560" y1="140" x2="600" y2="140" stroke="#374151" stroke-width="1.5"/>
+      <line x1="567" y1="140" x2="567" y2="148" stroke="#374151" stroke-width="1.5"/>
+      <line x1="593" y1="140" x2="593" y2="148" stroke="#374151" stroke-width="1.5"/>
+      <rect x="555" y="148" width="14" height="14" rx="2" fill="none" stroke="#6d28d9" stroke-width="1"/>
+      <rect x="581" y="148" width="14" height="14" rx="2" fill="none" stroke="#6d28d9" stroke-width="1"/>
+      <text x="580" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">DZ twins (separate)</text>
+
+      <!-- Row 3: Generation numbering -->
+      <text x="30" y="206" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#8a8478">GENERATION NUMBERING</text>
+      <!-- Mini pedigree showing I, II, III labelling -->
+      <text x="30" y="240" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">I</text>
+      <rect x="55" y="226" width="20" height="20" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+      <line x1="75" y1="236" x2="97" y2="236" stroke="#374151" stroke-width="1.5"/>
+      <circle cx="108" cy="236" r="10" fill="#be185d" stroke="#9d174d" stroke-width="1.5"/>
+
+      <line x1="82" y1="246" x2="82" y2="268" stroke="#374151" stroke-width="1"/>
+      <line x1="66" y1="268" x2="120" y2="268" stroke="#374151" stroke-width="1"/>
+      <line x1="66" y1="268" x2="66" y2="280" stroke="#374151" stroke-width="1"/>
+      <line x1="92" y1="268" x2="92" y2="280" stroke="#374151" stroke-width="1"/>
+      <line x1="120" y1="268" x2="120" y2="280" stroke="#374151" stroke-width="1"/>
+
+      <text x="30" y="294" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">II</text>
+      <rect x="55" y="280" width="20" height="20" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+      <circle cx="92" cy="290" r="10" fill="#be185d" stroke="#9d174d" stroke-width="1.5"/>
+      <rect x="109" y="280" width="20" height="20" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+
+      <!-- Individual numbering labels -->
+      <text x="65" y="318" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">II-1</text>
+      <text x="92" y="318" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">II-2</text>
+      <text x="119" y="318" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">II-3</text>
+
+      <text x="340" y="230" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">Generations: Roman numerals (I, II, III...)</text>
+      <text x="340" y="250" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">Individuals: Arabic numerals (1, 2, 3...)</text>
+      <text x="340" y="270" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">Reference any person as generation-number: II-3</text>
+      <text x="340" y="300" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#6d28d9">Proband / Propositus: the affected person who</text>
+      <text x="340" y="316" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#6d28d9">first brings the condition to medical attention</text>
+      <text x="340" y="338" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">Marked with an arrow in the pedigree</text>
+    </svg>
+  </div>
+</section>
+
+<!-- INHERITANCE PATTERNS — INTERACTIVE -->
+<section id="ped-patterns" style="scroll-margin-top:20px">
+  <h3 class="sub">Interactive: Inheritance patterns in pedigrees</h3>
+  <p class="pr">Click each pattern to see a representative pedigree diagram and the key features that distinguish it. This is exactly what the examiner tests — given a pedigree, identify the inheritance mode.</p>
+
+  <div class="viz-wrap">
+    <div class="btn-row">
+      <button class="vbtn active" onclick="showPattern('ad',this)">Autosomal dominant</button>
+      <button class="vbtn" onclick="showPattern('ar',this)">Autosomal recessive</button>
+      <button class="vbtn" onclick="showPattern('xr',this)">X-linked recessive</button>
+      <button class="vbtn" onclick="showPattern('xd',this)">X-linked dominant</button>
+      <button class="vbtn" onclick="showPattern('mt',this)">Mitochondrial</button>
+    </div>
+
+    <!-- Pedigree SVGs: one per pattern, shown/hidden by JS -->
+    <div id="pat-ad">
+      <svg width="100%" viewBox="0 0 680 180" style="display:block">
+        <!-- Generation I -->
+        <text x="30" y="55" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">I</text>
+        <rect x="55" y="40" width="26" height="26" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+        <line x1="81" y1="53" x2="109" y2="53" stroke="#374151" stroke-width="1.5"/>
+        <circle cx="122" cy="53" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+        <!-- descent line -->
+        <line x1="95" y1="66" x2="95" y2="88" stroke="#374151" stroke-width="1.5"/>
+        <line x1="55" y1="88" x2="245" y2="88" stroke="#374151" stroke-width="1.5"/>
+        <!-- 4 children -->
+        <line x1="55" y1="88" x2="55" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="115" y1="88" x2="115" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="175" y1="88" x2="175" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="245" y1="88" x2="245" y2="100" stroke="#374151" stroke-width="1"/>
+        <!-- Gen II -->
+        <text x="30" y="122" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">II</text>
+        <rect x="42" y="100" width="26" height="26" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+        <circle cx="115" cy="113" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+        <rect x="162" y="100" width="26" height="26" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+        <circle cx="245" cy="113" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+        <!-- Gen II marriages & children (II-1 married) -->
+        <line x1="68" y1="113" x2="90" y2="113" stroke="#374151" stroke-width="1.5"/>
+        <circle cx="103" cy="113" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+        <line x1="80" y1="126" x2="80" y2="148" stroke="#374151" stroke-width="1.5"/>
+        <!-- Gen III -->
+        <text x="30" y="168" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">III</text>
+        <rect x="68" y="148" width="24" height="22" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+        <!-- Feature callouts -->
+        <line x1="350" y1="50" x2="430" y2="50" stroke="#c4b5fd" stroke-width="0.5" stroke-dasharray="3 2"/>
+        <text x="435" y="54" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Affected in every generation</text>
+        <line x1="350" y1="80" x2="430" y2="80" stroke="#c4b5fd" stroke-width="0.5" stroke-dasharray="3 2"/>
+        <text x="435" y="84" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Both sexes equally affected</text>
+        <line x1="350" y1="110" x2="430" y2="110" stroke="#c4b5fd" stroke-width="0.5" stroke-dasharray="3 2"/>
+        <text x="435" y="114" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Unaffected parent → unaffected child</text>
+        <text x="435" y="140" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Examples: Huntington's, Marfan</text>
+        <text x="435" y="158" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">syndrome, Achondroplasia</text>
+      </svg>
+    </div>
+
+    <div id="pat-ar" style="display:none">
+      <svg width="100%" viewBox="0 0 680 190" style="display:block">
+        <text x="30" y="55" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">I</text>
+        <!-- Carrier parents gen I -->
+        <rect x="55" y="40" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+        <rect x="62" y="47" width="12" height="12" rx="1" fill="#6d28d9"/>
+        <line x1="81" y1="53" x2="109" y2="53" stroke="#374151" stroke-width="1.5"/>
+        <circle cx="122" cy="53" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+        <circle cx="122" cy="53" r="6" fill="#be185d"/>
+        <line x1="95" y1="66" x2="95" y2="88" stroke="#374151" stroke-width="1.5"/>
+        <line x1="45" y1="88" x2="215" y2="88" stroke="#374151" stroke-width="1.5"/>
+        <line x1="45" y1="88" x2="45" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="95" y1="88" x2="95" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="145" y1="88" x2="145" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="215" y1="88" x2="215" y2="100" stroke="#374151" stroke-width="1"/>
+        <text x="30" y="122" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">II</text>
+        <!-- Normal, carrier, AFFECTED, carrier -->
+        <rect x="32" y="100" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+        <rect x="82" y="100" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+        <rect x="89" y="107" width="12" height="12" rx="1" fill="#6d28d9"/>
+        <rect x="132" y="100" width="26" height="26" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+        <circle cx="215" cy="113" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+        <circle cx="215" cy="113" r="6" fill="#be185d"/>
+        <!-- Callouts -->
+        <text x="435" y="52" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Trait SKIPS generations</text>
+        <text x="435" y="70" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Both parents unaffected but both carriers</text>
+        <text x="435" y="88" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">25% chance affected child (Aa × Aa)</text>
+        <text x="435" y="110" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Consanguinity increases risk</text>
+        <text x="435" y="138" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Examples: Sickle-cell anaemia, PKU,</text>
+        <text x="435" y="156" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Cystic fibrosis, Tay-Sachs</text>
+        <text x="435" y="174" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Thalassemia (important in India)</text>
+      </svg>
+    </div>
+
+    <div id="pat-xr" style="display:none">
+      <svg width="100%" viewBox="0 0 680 190" style="display:block">
+        <text x="30" y="55" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">I</text>
+        <rect x="55" y="40" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+        <line x1="81" y1="53" x2="109" y2="53" stroke="#374151" stroke-width="1.5"/>
+        <circle cx="122" cy="53" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+        <circle cx="122" cy="53" r="6" fill="#be185d"/>
+        <text x="92" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">X^H X^h</text>
+        <line x1="95" y1="66" x2="95" y2="88" stroke="#374151" stroke-width="1.5"/>
+        <line x1="45" y1="88" x2="215" y2="88" stroke="#374151" stroke-width="1.5"/>
+        <line x1="45" y1="88" x2="45" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="115" y1="88" x2="115" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="165" y1="88" x2="165" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="215" y1="88" x2="215" y2="100" stroke="#374151" stroke-width="1"/>
+        <text x="30" y="122" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">II</text>
+        <!-- affected male, normal female carrier, normal male, normal female -->
+        <rect x="32" y="100" width="26" height="26" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+        <text x="45" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#6d28d9">X^h Y</text>
+        <circle cx="115" cy="113" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+        <circle cx="115" cy="113" r="6" fill="#be185d"/>
+        <text x="115" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">carrier</text>
+        <rect x="152" y="100" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+        <circle cx="215" cy="113" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+        <!-- Callouts -->
+        <text x="420" y="50" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Predominantly males affected</text>
+        <text x="420" y="68" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Females carry (X^H X^h), not affected</text>
+        <text x="420" y="86" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">No father-to-son transmission</text>
+        <text x="420" y="104" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">"Criss-cross" inheritance pattern</text>
+        <text x="420" y="130" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Examples: Haemophilia A &amp; B,</text>
+        <text x="420" y="148" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Colour blindness, Duchenne MD</text>
+        <text x="420" y="170" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Queen Victoria's haemophilia B ← exam example</text>
+      </svg>
+    </div>
+
+    <div id="pat-xd" style="display:none">
+      <svg width="100%" viewBox="0 0 680 170" style="display:block">
+        <text x="30" y="55" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">I</text>
+        <rect x="55" y="40" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+        <line x1="81" y1="53" x2="109" y2="53" stroke="#374151" stroke-width="1.5"/>
+        <circle cx="122" cy="53" r="13" fill="#be185d" stroke="#9d174d" stroke-width="1.5"/>
+        <line x1="95" y1="66" x2="95" y2="88" stroke="#374151" stroke-width="1.5"/>
+        <line x1="45" y1="88" x2="215" y2="88" stroke="#374151" stroke-width="1.5"/>
+        <line x1="45" y1="88" x2="45" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="115" y1="88" x2="115" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="165" y1="88" x2="165" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="215" y1="88" x2="215" y2="100" stroke="#374151" stroke-width="1"/>
+        <text x="30" y="122" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">II</text>
+        <rect x="32" y="100" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+        <circle cx="115" cy="113" r="13" fill="#be185d" stroke="#9d174d" stroke-width="1.5"/>
+        <rect x="152" y="100" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+        <circle cx="215" cy="113" r="13" fill="#be185d" stroke="#9d174d" stroke-width="1.5"/>
+        <text x="420" y="50" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Affected in every generation</text>
+        <text x="420" y="68" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Females more commonly affected (2× X exposure)</text>
+        <text x="420" y="86" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Affected father → ALL daughters affected</text>
+        <text x="420" y="104" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">No affected son from affected father</text>
+        <text x="420" y="130" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Examples: Vitamin D-resistant rickets,</text>
+        <text x="420" y="148" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Incontinentia pigmenti (lethal in males)</text>
+      </svg>
+    </div>
+
+    <div id="pat-mt" style="display:none">
+      <svg width="100%" viewBox="0 0 680 170" style="display:block">
+        <text x="30" y="55" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">I</text>
+        <rect x="55" y="40" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+        <line x1="81" y1="53" x2="109" y2="53" stroke="#374151" stroke-width="1.5"/>
+        <circle cx="122" cy="53" r="13" fill="#be185d" stroke="#9d174d" stroke-width="1.5"/>
+        <line x1="95" y1="66" x2="95" y2="88" stroke="#374151" stroke-width="1.5"/>
+        <line x1="45" y1="88" x2="215" y2="88" stroke="#374151" stroke-width="1.5"/>
+        <line x1="45" y1="88" x2="45" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="115" y1="88" x2="115" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="165" y1="88" x2="165" y2="100" stroke="#374151" stroke-width="1"/>
+        <line x1="215" y1="88" x2="215" y2="100" stroke="#374151" stroke-width="1"/>
+        <text x="30" y="122" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">II</text>
+        <!-- All children of affected mother are affected -->
+        <rect x="32" y="100" width="26" height="26" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+        <circle cx="115" cy="113" r="13" fill="#be185d" stroke="#9d174d" stroke-width="1.5"/>
+        <rect x="152" y="100" width="26" height="26" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+        <circle cx="215" cy="113" r="13" fill="#be185d" stroke="#9d174d" stroke-width="1.5"/>
+        <text x="420" y="50" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">ALL children of affected mother are affected</text>
+        <text x="420" y="68" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Affected fathers: NO transmission to children</text>
+        <text x="420" y="86" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Strict maternal inheritance (egg has cytoplasm)</text>
+        <text x="420" y="104" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Severity varies (heteroplasmy)</text>
+        <text x="420" y="130" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Examples: MELAS, Leber's optic neuropathy,</text>
+        <text x="420" y="148" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9" font-weight="500">Leigh syndrome, Kearns-Sayre syndrome</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- READING RULES -->
+<section id="ped-rules" style="scroll-margin-top:20px">
+  <h3 class="sub">5 rules for reading any pedigree — exam-ready</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Rule 1 — Trait appears in every generation?</span><span class="acv">▼</span></div>
+      <div class="acb"><strong>→ Probably dominant</strong> (dominant alleles are expressed even in heterozygotes, so rarely skip generations).<br>But watch out: if both parents are affected, it could still be recessive if both are homozygous (rare). Dominant conditions are usually heterozygous (Aa), so affected × unaffected gives 50% affected offspring.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Rule 2 — Trait skips a generation?</span><span class="acv">▼</span></div>
+      <div class="acb"><strong>→ Probably recessive</strong>. Carriers (Aa) do not show the trait. The trait reappears when two carriers marry. Classic pattern: I-affected → II-all normal (carriers) → III-some affected. This skipping is the signature of autosomal recessive.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Rule 3 — Predominantly or only males affected?</span><span class="acv">▼</span></div>
+      <div class="acb"><strong>→ Probably X-linked recessive</strong>. Males have only one X (hemizygous) — if that X carries the recessive allele, they are affected. Females have two X chromosomes — one normal X usually compensates. Look for: unaffected carrier mothers, no father-to-son transmission (father gives Y not X to sons).</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Rule 4 — Two unaffected parents have affected child?</span><span class="acv">▼</span></div>
+      <div class="acb"><strong>→ Both parents are carriers</strong> → Autosomal recessive. The probability is 1 in 4 (25%) that any child will be affected (aa), 1 in 2 (50%) carrier (Aa), and 1 in 4 normal (AA). This is the Mendelian 1:2:1 ratio for genotype, 3:1 for phenotype.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Rule 5 — All children of an affected mother are affected?</span><span class="acv">▼</span></div>
+      <div class="acb"><strong>→ Mitochondrial inheritance</strong>. The egg contributes all cytoplasm (including mitochondria) to the embryo. Sperm contribute almost no cytoplasm. If the mother has a mitochondrial mutation, ALL her children receive it (though severity varies due to heteroplasmy — the mix of normal and mutant mitochondria).</div>
+    </div>
+  </div>
+</section>
+
+<!-- QUEEN VICTORIA PEDIGREE -->
+<section id="ped-classic" style="scroll-margin-top:20px">
+  <h3 class="sub">The most famous pedigree in history — Queen Victoria &amp; haemophilia B</h3>
+
+  <div class="call bv">
+    <span class="call-lbl">Why this is the exam's favourite example</span>
+    Queen Victoria (1819–1901) was a carrier of haemophilia B (X-linked recessive). Her mutation was likely de novo (new, not inherited). Through her nine children who married into European royal families, she spread haemophilia to three royal houses. This single pedigree demonstrates X-linked recessive inheritance perfectly across 4 generations.
+  </div>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Simplified Queen Victoria haemophilia pedigree</div>
+    <div class="viz-sub">Grey/hatched circle = carrier female. Filled square = affected male with haemophilia.</div>
+    <svg width="100%" viewBox="0 0 680 320" style="display:block">
+      <!-- Gen I -->
+      <text x="30" y="55" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">I</text>
+      <rect x="140" y="38" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+      <text x="153" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Albert</text>
+      <line x1="166" y1="51" x2="194" y2="51" stroke="#374151" stroke-width="1.5"/>
+      <circle cx="208" cy="51" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+      <circle cx="208" cy="51" r="6" fill="#be185d"/>
+      <text x="208" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">Victoria</text>
+      <text x="208" y="89" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">(carrier)</text>
+
+      <!-- Descent line Gen I to II -->
+      <line x1="186" y1="64" x2="186" y2="108" stroke="#374151" stroke-width="1.5"/>
+      <line x1="86" y1="108" x2="520" y2="108" stroke="#374151" stroke-width="1.5"/>
+
+      <!-- Gen II children: 5 shown -->
+      <line x1="86" y1="108" x2="86" y2="120" stroke="#374151" stroke-width="1"/>
+      <line x1="186" y1="108" x2="186" y2="120" stroke="#374151" stroke-width="1"/>
+      <line x1="286" y1="108" x2="286" y2="120" stroke="#374151" stroke-width="1"/>
+      <line x1="390" y1="108" x2="390" y2="120" stroke="#374151" stroke-width="1"/>
+      <line x1="520" y1="108" x2="520" y2="120" stroke="#374151" stroke-width="1"/>
+
+      <text x="30" y="145" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">II</text>
+      <!-- Leopold (affected) -->
+      <rect x="73" y="120" width="26" height="26" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+      <text x="86" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4c1d95">Leopold</text>
+      <text x="86" y="174" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#4c1d95">haemophilia</text>
+      <!-- Edward (unaffected male) -->
+      <rect x="173" y="120" width="26" height="26" rx="2" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+      <text x="186" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Edward VII</text>
+      <!-- Alice (carrier daughter) -->
+      <circle cx="286" cy="133" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+      <circle cx="286" cy="133" r="6" fill="#be185d"/>
+      <text x="286" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">Alice</text>
+      <text x="286" y="174" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">(carrier)</text>
+      <!-- Beatrice (carrier daughter) -->
+      <circle cx="390" cy="133" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+      <circle cx="390" cy="133" r="6" fill="#be185d"/>
+      <text x="390" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">Beatrice</text>
+      <text x="390" y="174" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">(carrier)</text>
+      <!-- Victoria (carrier) -->
+      <circle cx="520" cy="133" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+      <circle cx="520" cy="133" r="6" fill="#be185d"/>
+      <text x="520" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">Victoria</text>
+
+      <!-- Gen II Alice → Gen III Alexei -->
+      <line x1="286" y1="146" x2="286" y2="200" stroke="#374151" stroke-width="1.5"/>
+      <text x="30" y="225" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">III</text>
+      <rect x="272" y="200" width="26" height="26" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+      <text x="285" y="242" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4c1d95">Frederick</text>
+      <text x="285" y="254" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#4c1d95">(haemophilia)</text>
+
+      <!-- Gen II Beatrice → Alexei line (IV) -->
+      <line x1="390" y1="146" x2="390" y2="200" stroke="#374151" stroke-width="1.5"/>
+      <circle cx="390" cy="213" r="13" fill="none" stroke="#be185d" stroke-width="1.5"/>
+      <circle cx="390" cy="213" r="6" fill="#be185d"/>
+      <text x="390" y="242" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">Ena</text>
+      <text x="390" y="254" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">(carrier)</text>
+
+      <!-- Gen IV: Ena → Alexei -->
+      <line x1="390" y1="226" x2="390" y2="270" stroke="#374151" stroke-width="1.5"/>
+      <text x="30" y="295" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#534AB7">IV</text>
+      <rect x="375" y="270" width="26" height="26" rx="2" fill="#6d28d9" stroke="#4c1d95" stroke-width="1.5"/>
+      <text x="388" y="310" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4c1d95">Alexei</text>
+      <text x="388" y="322" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#4c1d95">Tsarevich (Romanov)</text>
+
+      <!-- Right side annotation -->
+      <rect x="570" y="30" width="100" height="70" rx="6" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="620" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#3C3489">X-linked</text>
+      <text x="620" y="67" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#3C3489">recessive</text>
+      <text x="620" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">Haemophilia B</text>
+
+      <rect x="570" y="115" width="100" height="80" rx="6" fill="#fce7f3" stroke="#f9a8d4" stroke-width="0.5"/>
+      <text x="620" y="135" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#831843">3 royal houses</text>
+      <text x="620" y="151" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">Britain (Leopold)</text>
+      <text x="620" y="165" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">Russia (Alexei)</text>
+      <text x="620" y="179" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">Spain (via Ena)</text>
+    </svg>
+    <div style="font-size:12px;color:var(--tx3);text-align:center;margin-top:8px">Key: Filled circle-centre = carrier female | Filled square = affected male | All affected males received X<sup>h</sup> from carrier mother — no father-to-son transmission</div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- TWIN STUDY -->
+<section id="twin" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,#ede9fe,#ddd6fe);color:#3C3489">B</div>
+    <div style="flex:1">
+      <h2 class="stitle">Twin Study Method <span class="sec-pt">📋 2017</span></h2>
+      <p class="ssub">Nature's most elegant experiment in human genetics — identical genes, different environments</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">Twins are a natural experiment that geneticists could not have designed better themselves. Because MZ twins share 100% of their DNA and DZ twins share only ~50%, comparing them reveals exactly how much of any trait is genetically determined.</p>
+
+  <blockquote class="sq">
+    <div class="qt">"If we want to know how much of any human characteristic is due to heredity and how much to environment, twins provide the nearest thing to a controlled experiment that nature affords."</div>
+    <div class="qa">— Francis Galton, who first proposed the twin method (1875)</div>
+  </blockquote>
+</section>
+
+<section id="twin-types" style="scroll-margin-top:20px">
+  <h3 class="sub">MZ vs DZ twins — the core distinction</h3>
+
+  <!-- INTERACTIVE TWIN ORIGIN DIAGRAM -->
+  <div class="viz-wrap">
+    <div class="viz-title">How twins arise — the biological difference</div>
+    <svg width="100%" viewBox="0 0 680 240" style="display:block">
+      <!-- MZ panel -->
+      <rect x="20" y="10" width="300" height="220" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="170" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#3C3489">Monozygotic (MZ) — identical</text>
+
+      <!-- Single egg + sperm -->
+      <ellipse cx="90" cy="80" rx="28" ry="22" fill="#7F77DD" stroke="#534AB7" stroke-width="1"/>
+      <text x="90" y="75" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#fff">1 egg</text>
+      <text x="90" y="87" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#fff">1 sperm</text>
+      <text x="90" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">fertilised egg divides</text>
+
+      <!-- Arrow split -->
+      <line x1="118" y1="80" x2="148" y2="65" stroke="#534AB7" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="118" y1="80" x2="148" y2="98" stroke="#534AB7" stroke-width="1.5" marker-end="url(#arr)"/>
+
+      <!-- Two identical embryos -->
+      <ellipse cx="175" cy="62" rx="20" ry="16" fill="#7F77DD" stroke="#534AB7" stroke-width="1"/>
+      <text x="175" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#fff">Twin A</text>
+      <ellipse cx="175" cy="100" rx="20" ry="16" fill="#7F77DD" stroke="#534AB7" stroke-width="1"/>
+      <text x="175" y="104" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#fff">Twin B</text>
+
+      <!-- Key facts -->
+      <text x="210" y="58" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#3C3489">100% same DNA</text>
+      <text x="210" y="74" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">Same sex always</text>
+      <text x="210" y="88" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">Same blood group</text>
+      <text x="210" y="102" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">Often 1 placenta</text>
+
+      <rect x="38" y="140" width="244" height="74" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="160" y="160" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#3C3489">Key logic:</text>
+      <text x="160" y="176" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">Any MZ difference = environment</text>
+      <text x="160" y="192" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">(genes are identical, so can't be genes)</text>
+      <text x="160" y="208" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Frequency: 3–4 per 1000 births</text>
+
+      <!-- DZ panel -->
+      <rect x="360" y="10" width="300" height="220" rx="10" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="510" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#0C447C">Dizygotic (DZ) — fraternal</text>
+
+      <!-- Two eggs + two sperms -->
+      <ellipse cx="400" cy="72" rx="24" ry="18" fill="#378ADD" stroke="#185FA5" stroke-width="1"/>
+      <text x="400" y="68" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#fff">egg 1 + sperm 1</text>
+      <text x="400" y="80" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#fff">→ embryo A</text>
+      <ellipse cx="400" cy="108" rx="24" ry="18" fill="#378ADD" stroke="#185FA5" stroke-width="1"/>
+      <text x="400" y="104" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#fff">egg 2 + sperm 2</text>
+      <text x="400" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#fff">→ embryo B</text>
+
+      <text x="445" y="58" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#0C447C">~50% same DNA</text>
+      <text x="445" y="74" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#185FA5">Like ordinary siblings</text>
+      <text x="445" y="88" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#185FA5">Can be different sex</text>
+      <text x="445" y="102" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#185FA5">2 separate placentas</text>
+
+      <rect x="378" y="140" width="264" height="74" rx="6" fill="#eff6ff" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="510" y="160" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#0C447C">Key logic:</text>
+      <text x="510" y="176" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#185FA5">MZ-DZ difference = genetic effect</text>
+      <text x="510" y="192" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#185FA5">(environment same, genes different)</text>
+      <text x="510" y="208" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Frequency: 10–15 per 1000 births</text>
+    </svg>
+  </div>
+</section>
+
+<section id="twin-concordance" style="scroll-margin-top:20px">
+  <h3 class="sub">Concordance rates — the key measurement</h3>
+  <p class="pr">Concordance = the percentage of twin pairs where BOTH twins show the same trait. If MZ concordance is much higher than DZ concordance, the trait has a strong genetic component.</p>
+
+  <div class="call ov">
+    <span class="call-lbl">Definition</span>
+    <strong>Concordance rate</strong> = (number of pairs where BOTH twins are affected ÷ total twin pairs studied) × 100<br>
+    If one MZ twin has schizophrenia and the concordance is 48% → 48 out of 100 co-twins also have it. The other 52% discordance = environmental factors at play.
+  </div>
+
+  <!-- INTERACTIVE CONCORDANCE BARS -->
+  <div class="viz-wrap">
+    <div class="viz-title">Concordance rates: MZ vs DZ for key traits</div>
+    <div class="viz-sub">Purple = MZ (100% same DNA) · Blue = DZ (~50% same DNA) · Gap between bars = genetic component</div>
+
+    <div class="conc-trait">
+      <div class="conc-lbl">Blood group (ABO) <span>100% vs 64% → almost fully genetic</span></div>
+      <div class="bar-pair">
+        <div class="bar-row"><div class="bar-type" style="color:var(--p)">MZ</div><div class="bar-track"><div class="bar-fill" style="width:100%;background:#7F77DD">100%</div></div><div class="bar-val">100%</div></div>
+        <div class="bar-row"><div class="bar-type" style="color:var(--b)">DZ</div><div class="bar-track"><div class="bar-fill" style="width:64%;background:#378ADD">64%</div></div><div class="bar-val">64%</div></div>
+      </div>
+    </div>
+
+    <div class="conc-trait">
+      <div class="conc-lbl">Fingerprint pattern <span>95% vs 47% → strongly genetic</span></div>
+      <div class="bar-pair">
+        <div class="bar-row"><div class="bar-type" style="color:var(--p)">MZ</div><div class="bar-track"><div class="bar-fill" style="width:95%;background:#7F77DD">95%</div></div><div class="bar-val">95%</div></div>
+        <div class="bar-row"><div class="bar-type" style="color:var(--b)">DZ</div><div class="bar-track"><div class="bar-fill" style="width:47%;background:#378ADD">47%</div></div><div class="bar-val">47%</div></div>
+      </div>
+    </div>
+
+    <div class="conc-trait">
+      <div class="conc-lbl">Skin colour <span>97% vs 25% → very strongly genetic</span></div>
+      <div class="bar-pair">
+        <div class="bar-row"><div class="bar-type" style="color:var(--p)">MZ</div><div class="bar-track"><div class="bar-fill" style="width:97%;background:#7F77DD">97%</div></div><div class="bar-val">97%</div></div>
+        <div class="bar-row"><div class="bar-type" style="color:var(--b)">DZ</div><div class="bar-track"><div class="bar-fill" style="width:25%;background:#378ADD">25%</div></div><div class="bar-val">25%</div></div>
+      </div>
+    </div>
+
+    <div class="conc-trait">
+      <div class="conc-lbl">Schizophrenia <span>48% vs 17% → significant genetic component, but environment matters</span></div>
+      <div class="bar-pair">
+        <div class="bar-row"><div class="bar-type" style="color:var(--p)">MZ</div><div class="bar-track"><div class="bar-fill" style="width:48%;background:#7F77DD">48%</div></div><div class="bar-val">48%</div></div>
+        <div class="bar-row"><div class="bar-type" style="color:var(--b)">DZ</div><div class="bar-track"><div class="bar-fill" style="width:17%;background:#378ADD">17%</div></div><div class="bar-val">17%</div></div>
+      </div>
+    </div>
+
+    <div class="conc-trait">
+      <div class="conc-lbl">Type 1 Diabetes <span>50% vs 8% → strong genetic, strong environment</span></div>
+      <div class="bar-pair">
+        <div class="bar-row"><div class="bar-type" style="color:var(--p)">MZ</div><div class="bar-track"><div class="bar-fill" style="width:50%;background:#7F77DD">50%</div></div><div class="bar-val">50%</div></div>
+        <div class="bar-row"><div class="bar-type" style="color:var(--b)">DZ</div><div class="bar-track"><div class="bar-fill" style="width:8%;background:#378ADD">8%</div></div><div class="bar-val">8%</div></div>
+      </div>
+    </div>
+
+    <div class="conc-trait">
+      <div class="conc-lbl">Intelligence (IQ score) <span>85% vs 55% → mostly genetic, some environment</span></div>
+      <div class="bar-pair">
+        <div class="bar-row"><div class="bar-type" style="color:var(--p)">MZ</div><div class="bar-track"><div class="bar-fill" style="width:85%;background:#7F77DD">85%</div></div><div class="bar-val">85%</div></div>
+        <div class="bar-row"><div class="bar-type" style="color:var(--b)">DZ</div><div class="bar-track"><div class="bar-fill" style="width:55%;background:#378ADD">55%</div></div><div class="bar-val">55%</div></div>
+      </div>
+    </div>
+
+    <div class="conc-trait">
+      <div class="conc-lbl">Tuberculosis (TB) <span>65% vs 28% → genes predispose, environment triggers</span></div>
+      <div class="bar-pair">
+        <div class="bar-row"><div class="bar-type" style="color:var(--p)">MZ</div><div class="bar-track"><div class="bar-fill" style="width:65%;background:#7F77DD">65%</div></div><div class="bar-val">65%</div></div>
+        <div class="bar-row"><div class="bar-type" style="color:var(--b)">DZ</div><div class="bar-track"><div class="bar-fill" style="width:28%;background:#378ADD">28%</div></div><div class="bar-val">28%</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="twin-heritability" style="scroll-margin-top:20px">
+  <h3 class="sub">Heritability formula — H² (Holzinger's formula)</h3>
+
+  <div class="call gv">
+    <span class="call-lbl">The formula — use this in any exam answer on twin studies</span>
+    <strong>H² = (C<sub>MZ</sub> − C<sub>DZ</sub>) ÷ (100 − C<sub>DZ</sub>)</strong><br><br>
+    Where C<sub>MZ</sub> = MZ concordance rate, C<sub>DZ</sub> = DZ concordance rate<br>
+    H² ranges from 0 (entirely environmental) to 1 (entirely genetic)<br><br>
+    <strong>Example — Skin colour:</strong> H² = (97 − 25) ÷ (100 − 25) = 72 ÷ 75 = <strong>0.96</strong> → 96% of variance is genetic<br>
+    <strong>Example — Schizophrenia:</strong> H² = (48 − 17) ÷ (100 − 17) = 31 ÷ 83 = <strong>0.37</strong> → 37% genetic variance
+  </div>
+
+  <div class="call rv">
+    <span class="call-lbl">Important caution — heritability is population-specific</span>
+    H² is NOT a fixed property of a trait — it depends on the population and environment studied. A trait could have H²=0.9 in one environment (where environmental variation is low) and H²=0.3 in another (where environmental variation is high). This is why heritability estimates from Western twin studies cannot be directly applied to Indian or other population contexts.
+  </div>
+</section>
+
+<section id="twin-limits" style="scroll-margin-top:20px">
+  <h3 class="sub">Limitations of the twin method</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">Equal environments assumption (EEA) — the most criticised limitation</span><span class="acv">▼</span></div>
+      <div class="acb">The twin method assumes MZ and DZ twins are treated equally by the environment. But MZ twins (identical in appearance) are often treated more similarly — dressed alike, placed in same class, treated as a unit. This means MZ twins have a MORE similar environment too, not just more similar genes. This inflates apparent heritability estimates. Loehlin & Nichols (1976): despite environmental similarity, MZ twins were still more similar in personality — supporting genetic contribution despite the EEA violation.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">Shared prenatal environment</span><span class="acv">▼</span></div>
+      <div class="acb">Twins share the same womb, same maternal nutrition, same prenatal hormones, same infections. This shared prenatal environment may make twins more similar for reasons that are neither genetic nor the typical postnatal environment. Particularly important for conditions sensitive to prenatal conditions (e.g., schizophrenia, autism).</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">Small and non-representative samples</span><span class="acv">▼</span></div>
+      <div class="acb">Twins are rare (~1% of births), and discordant MZ pairs (where twins differ on a trait) are rarer still. Twin studies often have small samples, reducing statistical power. Also, volunteers for twin studies may not represent all twins — healthy, educated, co-operative twins are over-represented.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">Chorionicity matters</span><span class="acv">▼</span></div>
+      <div class="acb">About 1/3 of MZ twins have separate chorions (dichorionic) while 2/3 share one chorion (monochorionic). Monochorionic twins share even more — same placental blood supply, more similar hormonal environment. This makes them more similar environmentally, further inflating heritability when they're lumped with dichorionic MZ twins.</div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- FOSTER CHILD -->
+<section id="foster" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,#dcfce7,#bbf7d0);color:#27500A">C</div>
+    <div style="flex:1">
+      <h2 class="stitle">Foster Child (Adoption) Method</h2>
+      <p class="ssub">Separating biological inheritance from home environment using nature's "accidental experiment"</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">Adopted children share genes with their biological parents but share environment with their adoptive parents. By comparing how much the adopted child resembles each, we can tease apart genetic from environmental influence.</p>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Logic of the adoption study design</div>
+    <svg width="100%" viewBox="0 0 680 200" style="display:block">
+      <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Biological parents box -->
+      <rect x="20" y="30" width="170" height="60" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="105" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#27500A">Biological parents</text>
+      <text x="105" y="72" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3B6D11">Share GENES with child</text>
+      <text x="105" y="86" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#3B6D11">No shared environment</text>
+
+      <!-- Adoptive parents box -->
+      <rect x="20" y="120" width="170" height="60" rx="8" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="105" y="144" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#0C447C">Adoptive parents</text>
+      <text x="105" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#185FA5">Share ENVIRONMENT with child</text>
+      <text x="105" y="176" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#185FA5">No shared genes</text>
+
+      <!-- Arrows to child -->
+      <line x1="190" y1="60" x2="280" y2="90" stroke="#86efac" stroke-width="1.5" marker-end="url(#arr2)"/>
+      <line x1="190" y1="150" x2="280" y2="110" stroke="#93c3f0" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+      <!-- Child box -->
+      <rect x="280" y="70" width="130" height="60" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="345" y="94" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#3C3489">Adopted child</text>
+      <text x="345" y="112" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#534AB7">Trait measured here</text>
+
+      <!-- Result boxes -->
+      <line x1="410" y1="90" x2="450" y2="72" stroke="#c4b5fd" stroke-width="1.5" marker-end="url(#arr2)"/>
+      <line x1="410" y1="110" x2="450" y2="128" stroke="#c4b5fd" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+      <rect x="450" y="42" width="210" height="50" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="0.5"/>
+      <text x="555" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#27500A">Child resembles BIO parents more</text>
+      <text x="555" y="80" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3B6D11">→ Trait is primarily GENETIC</text>
+
+      <rect x="450" y="108" width="210" height="50" rx="6" fill="#eff6ff" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="555" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#0C447C">Child resembles ADOPTIVE parents more</text>
+      <text x="555" y="146" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#185FA5">→ Trait is primarily ENVIRONMENTAL</text>
+    </svg>
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--g)"></span><span class="acn">Classic adoption studies — what they revealed</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Intelligence (Skodak &amp; Skeels, 1949):</strong> Adopted children's IQ correlated more strongly with biological mothers' IQ (r=0.44) than with adoptive mothers' (r=0.00). Genes matter more for IQ than home environment.<br><br>
+        <strong>Schizophrenia (Kety et al., Danish Adoption Studies, 1968–78):</strong> Biological relatives of schizophrenic adoptees had much higher schizophrenia rates than adoptive relatives. The genetic component is real even when children are raised without contact with biological relatives.<br><br>
+        <strong>Personality (Minnesota Study of Twins Reared Apart — MISTRA):</strong> MZ twins separated at birth and raised in different families showed remarkable similarity in personality, interests, even specific mannerisms — confirming strong genetic effects on personality.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">Limitations of the foster child method</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Selective placement:</strong> Adoption agencies historically placed children with adoptive families similar to their biological families (socially, economically). This reduces the contrast between biological and adoptive environments, making genetic and environmental effects harder to separate.<br><br>
+        <strong>Prenatal environment:</strong> The child shared the biological mother's womb — any prenatal effects (nutrition, stress, infection, alcohol) confound the "genetic" comparison.<br><br>
+        <strong>Range restriction:</strong> Adoptive families are screened — they tend to be stable, educated, and middle-class. This restricts the range of environments studied and underestimates how much environment can matter in extreme conditions.<br><br>
+        <strong>Small samples:</strong> Adopted children with specific genetic backgrounds are rare.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- CO-TWIN CONTROL -->
+<section id="cotwin" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--obg),#fde68a);color:#633806">D</div>
+    <div style="flex:1">
+      <h2 class="stitle">Co-Twin Control Method</h2>
+      <p class="ssub">Holds genes constant — tests the effect of a specific intervention or environment</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">The co-twin control method uses MZ twins as perfectly matched pairs. Because they share 100% of their DNA, any difference that emerges between them after one twin receives a treatment or different experience must be due to that experience — not genes.</p>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Co-twin control design</div>
+    <svg width="100%" viewBox="0 0 680 170" style="display:block">
+      <!-- MZ pair source -->
+      <rect x="240" y="10" width="200" height="44" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="340" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#3C3489">MZ twin pair</text>
+      <text x="340" y="46" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#534AB7">100% same genes, same early environment</text>
+
+      <!-- Split -->
+      <line x1="290" y1="54" x2="200" y2="94" stroke="#c4b5fd" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="390" y1="54" x2="480" y2="94" stroke="#c4b5fd" stroke-width="1.5" marker-end="url(#arr)"/>
+
+      <!-- Twin A: intervention -->
+      <rect x="100" y="94" width="180" height="50" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="0.5"/>
+      <text x="190" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#633806">Twin A — Intervention</text>
+      <text x="190" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#854F0B">receives treatment / drug / diet / training</text>
+
+      <!-- Twin B: control -->
+      <rect x="400" y="94" width="180" height="50" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="490" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#444441">Twin B — Control</text>
+      <text x="490" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#5F5E5A">no treatment / placebo / normal conditions</text>
+
+      <!-- Result -->
+      <text x="340" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#534AB7" font-weight="500">Any difference between A and B = effect of the intervention (genes are held constant)</text>
+    </svg>
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--o)"></span><span class="acn">Applications of the co-twin control method</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Drug response studies:</strong> Give one twin a drug, the other a placebo. Any difference in response is attributable to the drug, not genetic differences. This is the closest approach to a perfectly controlled experiment in humans.<br><br>
+        <strong>Exercise physiology:</strong> Does aerobic training improve VO2 max independently of genetic predisposition? Train one twin, study the other as control. Bouchard et al. (1990): even after controlling for genetics, exercise improved fitness — but the improvement varied between pairs, showing genetic influence on trainability.<br><br>
+        <strong>Nutrition studies:</strong> Does dietary intervention change bone density, body mass, or lipid profiles beyond genetic predisposition?<br><br>
+        <strong>Psychological interventions:</strong> Does a particular therapy for anxiety/depression work independently of genetic vulnerability?<br><br>
+        <strong>Kallmann's schizophrenia studies:</strong> Discordant MZ pairs (one schizophrenic, one not) — what environmental factors differ? Cannabis use, urban environment, and perinatal complications identified as triggers.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">Limitations</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Very small samples:</strong> MZ pairs discordant for a specific trait of interest are rare. Studies rarely exceed 50–100 pairs, reducing statistical power.<br><br>
+        <strong>Demand characteristics:</strong> Both twins know they are in a study. This awareness itself may influence behaviour differently.<br><br>
+        <strong>Carry-over effects:</strong> The intervention in Twin A may affect Twin B through their shared environment (e.g., they live together, eat together, exercise together).<br><br>
+        <strong>Epigenetic divergence:</strong> Even identical twins diverge in DNA methylation over time — by middle age, epigenetic differences between MZ twins can be substantial, complicating the "identical genes" assumption.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ALL 4 COMPARED -->
+<section id="compare" style="scroll-margin-top:20px">
+  <h3 class="sub">All 4 methods compared — exam-ready reference</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr>
+        <th>Method</th>
+        <th>What it studies</th>
+        <th>Key comparison</th>
+        <th>What it reveals</th>
+        <th>Classic example / study</th>
+        <th>Key limitation</th>
+      </tr>
+      <tr>
+        <td><strong>Pedigree analysis</strong></td>
+        <td>Family tree across 3+ generations</td>
+        <td>Affected vs unaffected relatives</td>
+        <td>Mode of inheritance, carrier status, recurrence risk</td>
+        <td>Queen Victoria — X-linked recessive haemophilia B</td>
+        <td>Incomplete penetrance, memory errors in family history</td>
+      </tr>
+      <tr>
+        <td><strong>Twin study</strong></td>
+        <td>MZ (identical) vs DZ (fraternal) pairs</td>
+        <td>MZ concordance vs DZ concordance</td>
+        <td>Heritability (H²) of any trait</td>
+        <td>Galton (1875); Kallmann (schizophrenia); MISTRA study</td>
+        <td>Equal environments assumption; prenatal shared environment</td>
+      </tr>
+      <tr>
+        <td><strong>Foster child (adoption)</strong></td>
+        <td>Adopted children + 2 sets of parents</td>
+        <td>Bio parents vs adoptive parents resemblance</td>
+        <td>Gene vs home-environment contribution</td>
+        <td>Kety Danish adoption study (schizophrenia); Skodak &amp; Skeels (IQ)</td>
+        <td>Selective placement; prenatal environment confound; range restriction</td>
+      </tr>
+      <tr>
+        <td><strong>Co-twin control</strong></td>
+        <td>One MZ twin treated, other is control</td>
+        <td>Treated twin vs untreated co-twin</td>
+        <td>Effect of specific intervention (genes held constant)</td>
+        <td>Bouchard exercise studies; Kallmann schizophrenia discordant pairs</td>
+        <td>Very small samples; demand characteristics; epigenetic divergence</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="call tv">
+    <span class="call-lbl">Combined power — why use all 4</span>
+    Each method answers a slightly different question. Used together, they give a complete picture:
+    pedigree tells you the inheritance pattern → twin study tells you how heritable → foster child study confirms genes vs environment → co-twin control tests specific interventions. No single method is sufficient alone.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ALL PYQs -->
+<section id="pyqs" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">Q</div>
+    <div style="flex:1">
+      <h2 class="stitle">All PYQs — Pillar 1</h2>
+      <p class="ssub">2024 · 2022 · 2017 · older questions — all mapped with answer frameworks</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="pyq open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span style="font-size:14px">📋</span>
+      <span class="pyq-hdr-t">PYQs — Family study methods</span>
+      <span class="pyq-hdr-c">5 questions · 2017–2024</span>
+      <span class="pyq-hdr-a">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <!-- 2024 -->
+      <div class="pyq-card open">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y24">2024</span><span class="marks">10M</span>
+          <div class="pyq-q">Pedigree analysis in genetic counselling.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Define pedigree → construction (symbols + generations) → what it reveals (inheritance mode, carrier status, recurrence risk) → specific role in genetic counselling (pre-marital, pre-natal, neonatal) → classic example (Queen Victoria). Draw symbols = +3 marks.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Define pedigree + proband</div><div class="psd">A visual chart of a family's genetic history across 3+ generations using standardised symbols. Males = squares, females = circles, affected = filled. Generations in Roman numerals; individuals by Arabic numerals. Proband/propositus = the affected person who initiates the study (marked with an arrow).</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">What pedigree reveals</div><div class="psd">(a) Mode of inheritance — autosomal dominant/recessive, X-linked, mitochondrial. (b) Carrier status — who carries the gene without showing it. (c) Recurrence risk — probability of trait in future offspring. (d) Gene frequency in the family lineage.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Role in genetic counselling (3 stages)</div><div class="psd"><strong>Pre-marital:</strong> couples with family history of genetic disease understand their risk before having children. <strong>Pre-natal:</strong> pedigree guides decision to proceed with amniocentesis or CVS (Chorionic Villus Sampling). <strong>Neonatal:</strong> identifies at-risk newborns for early testing and intervention.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Classic example + diagram</div><div class="psd">Queen Victoria's X-linked recessive haemophilia B across 4 generations — demonstrates carrier females, only males affected, no father-to-son transmission. Draw a 3-generation X-linked recessive pedigree showing these features.</div><div class="pse">Tip: A labelled pedigree diagram (even 3 generations) in your answer earns explicit examiner marks. Practice drawing it in under 2 minutes.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Limitations</div><div class="psd">Incomplete penetrance (carrier may not show trait); variable expressivity (same gene → different severity); de novo mutations (new mutations without family history); non-paternity; memory errors in reported family history.</div></div></div>
+          <div class="kws"><span class="kw">Proband</span><span class="kw">Carrier</span><span class="kw">Recurrence risk</span><span class="kw">Queen Victoria</span><span class="kw">X-linked recessive</span><span class="kw">Incomplete penetrance</span><span class="kw">CVS</span></div>
+          <span class="stip">✓ Draw pedigree symbols + 3-generation diagram = guaranteed +3 marks</span>
+        </div>
+      </div>
+
+      <!-- 2022 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y22">2022</span><span class="marks">10M</span>
+          <div class="pyq-q">Pedigree analysis in genetic counselling.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">Note</span>Exact same question as 2024 — this topic has now repeated <strong>twice</strong>. Master this answer completely. The 2022 version may put more weight on the counselling process; cover both construction and counselling in depth.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">What is genetic counselling?</div><div class="psd">A medical communication process helping individuals/families understand genetic aspects of disease. It is <strong>non-directive</strong> — the counsellor provides information and risks but does NOT make decisions for the family. The family retains autonomy.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">How pedigree is used at each counselling stage</div><div class="psd">Step 1 (Information): collect 3-generation family history, construct pedigree. Step 2 (Risk assessment): pedigree reveals inheritance pattern → calculate recurrence risk (e.g., 25% for autosomal recessive with both parents as carriers). Step 3 (Testing): pedigree guides decision for molecular/biochemical tests. Step 4 (Communication): pedigree is shown to family visually — easier to understand than statistics alone. Step 5 (Decision support): family makes informed choices about prenatal testing, adoption, or reproductive options.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Indian context — relevant disorders</div><div class="psd">Thalassemia (β-thalassaemia) — autosomal recessive, high prevalence in Gujarat, Maharashtra, Bengal. Sickle-cell anaemia — autosomal recessive, high in tribal populations of Odisha, Madhya Pradesh, Chhattisgarh. G6PD deficiency — X-linked recessive. Pedigree analysis guides counselling for these population-specific conditions.</div><div class="pse">India angle: Always mention Indian population-specific disorders (thalassaemia, sickle-cell) — examiners reward this contextualisation.</div></div></div>
+          <div class="kws"><span class="kw">Non-directive counselling</span><span class="kw">Thalassaemia</span><span class="kw">Sickle-cell</span><span class="kw">Recurrence risk</span><span class="kw">Autosomal recessive</span></div>
+        </div>
+      </div>
+
+      <!-- 2017 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y17">2017</span><span class="marks">20M</span>
+          <div class="pyq-q">Briefly describe the various methods used in the genetic study of man.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>20M = cover ALL method families (pedigree, twin, foster child, co-twin, cytogenetic, biochemical, molecular). Each needs: definition + what it reveals + one anthropological example. This is the "master answer" for 9.1 — family methods are part 1 of this answer.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Introduction — the unique challenge</div><div class="psd">Humans cannot be subjected to controlled breeding experiments. Geneticists use indirect methods — studying natural variation in families, twins, and adopted children — to infer genetic principles. These methods range from classical family studies to modern DNA sequencing.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Pedigree analysis</div><div class="psd">Family tree across 3+ generations. Standardised symbols. Reveals inheritance mode, carrier status, recurrence risk. Example: Queen Victoria's haemophilia B pedigree demonstrating X-linked recessive inheritance.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Twin study method</div><div class="psd">MZ (100% DNA similarity) vs DZ (~50%). Concordance rates compared. H² formula = (C_MZ − C_DZ) ÷ (100 − C_DZ). Example: Skin colour — MZ 97%, DZ 25% → H²=0.96 → 96% genetic. Schizophrenia — MZ 48%, DZ 17% → genetic AND environmental.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Foster child method</div><div class="psd">Adopted children compared to biological parents (genes shared) vs adoptive parents (environment shared). Skodak & Skeels (1949): IQ correlates more with biological mother. Kety et al. (1968): schizophrenia runs in biological not adoptive families.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Co-twin control method</div><div class="psd">One MZ twin receives intervention, the other acts as control. Any difference = intervention effect (genes held constant). Used for drug testing, exercise studies, dietary interventions.</div></div></div>
+          <div class="pstep"><div class="psn">6</div><div><div class="pst">Continue with cytogenetic, biochemical, molecular methods...</div><div class="psd">For the complete 20M answer, continue with: karyotyping (chromosomal method) → blood groups and enzyme studies (biochemical/immunological) → PCR, DNA sequencing, DNA profiling (molecular methods). See Pillars 2, 3, 4 for these.</div></div></div>
+          <div class="kws"><span class="kw">Concordance</span><span class="kw">H² formula</span><span class="kw">Kety study</span><span class="kw">Skodak & Skeels</span><span class="kw">MZ vs DZ</span><span class="kw">Co-twin control</span></div>
+          <span class="stip">✓ Full 20M: all 6+ methods + H² formula + specific study names for each method</span>
+        </div>
+      </div>
+
+      <!-- Older questions -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr yold">Earlier</span><span class="marks">10–15M</span>
+          <div class="pyq-q">Twin study method in human genetics. / Methods of studying inheritance in man.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">Pattern for short-note twin study questions</span>For a 10M twin study answer: definition → MZ vs DZ distinction (with biology of how each arises) → concordance concept → H² formula with example → limitations (EEA criticism). Always include the H² formula — it is the most frequently missed element in student answers.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Define + MZ vs DZ biology</div><div class="psd">MZ: one fertilised egg divides → identical genomes (100% similarity). DZ: two separate eggs fertilised → like ordinary siblings (~50% similarity). Same sex in MZ always; MZ share one chorion usually. DZ can be different sexes.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Concordance + H² formula</div><div class="psd">Concordance = % of pairs where both are affected. H² = (C_MZ − C_DZ) ÷ (100 − C_DZ). Worked example: fingerprint patterns — MZ 95%, DZ 47% → H² = (95-47)/(100-47) = 48/53 = 0.91 → 91% genetic.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Key findings + limitations</div><div class="psd">Blood groups, fingerprints, skin colour: highly genetic. Schizophrenia, diabetes, TB: genetic + environmental. Limitation: Equal Environments Assumption (EEA) is violated — MZ twins are treated more similarly, inflating apparent heritability.</div></div></div>
+          <div class="kws"><span class="kw">Holzinger's H²</span><span class="kw">Equal environments assumption</span><span class="kw">Discordant pairs</span><span class="kw">Chorionicity</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- QUIZ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--gbg);color:var(--g)">✓</div>
+    <div style="flex:1"><h2 class="stitle">Quiz — 10 questions · Pillar 1</h2></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="qwrap">
+    <div id="qa">
+      <div class="prog"><div class="prog-f" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--tx3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="qq" id="qt"></div>
+      <div class="qopts" id="qo"></div>
+      <div class="qfb" id="qf"></div>
+      <button class="qnxt" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div style="text-align:center;padding:24px">
+        <div class="qsbig" id="qfin"></div>
+        <div style="font-size:15px;color:var(--tx2);margin-top:6px" id="qpct"></div>
+        <div style="font-size:13px;color:var(--tx3);margin-top:4px" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="qnxt show" onclick="rst()">Retake quiz</button>
+        <a href="dashboard.html" class="btn ghost">All chapters →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+function toggleSb(){document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')}
+function toggleTree(id){const c=document.getElementById(id);c.classList.toggle('open');c.previousElementSibling.classList.toggle('open')}
+function acc(h){h.parentElement.classList.toggle('open')}
+function togglePyq(h){h.parentElement.classList.toggle('open')}
+function togglePyqCard(h){h.parentElement.classList.toggle('open')}
+
+function showPattern(id, btn){
+  ['ad','ar','xr','xd','mt'].forEach(p=>{const el=document.getElementById('pat-'+p);if(el)el.style.display=p===id?'block':'none'});
+  document.querySelectorAll('.vbtn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch,.tr a').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+
+const QS=[
+  {q:"Pedigree analysis has appeared in UPSC in both 2022 and 2024. The individual who first brings a genetic trait to medical attention is called:",o:["Carrier","Propositus/proband","Heterozygote","Index case"],a:1,e:"Proband (or propositus) = the affected individual who initiates the study. Marked with an arrow in the pedigree diagram. Their relatives are then traced to construct the full family pedigree."},
+  {q:"In X-linked recessive inheritance, which of the following is the key pedigree feature that distinguishes it?",o:["Trait skips generations","Predominantly males affected; no father-to-son transmission","Both parents always affected","Trait appears in every generation"],a:1,e:"X-linked recessive: males are hemizygous (one X) so one copy of the recessive allele causes disease. Females need both X chromosomes affected. No father-to-son transmission because fathers give Y (not X) to sons. Queen Victoria's haemophilia B is the textbook example."},
+  {q:"Queen Victoria was a carrier of haemophilia B. She passed it to which royal houses? (UPSC loves this example)",o:["Only Britain","Britain and Russia only","Britain, Russia, and Spain","Britain, France, and Germany"],a:2,e:"Through her children: Leopold (affected, Britain), Alice (carrier → Frederick, Germany), Beatrice (carrier → Ena → Alexei, Russia and Spain). Three royal houses were affected. This demonstrates X-linked recessive inheritance — Victoria's X^h Y sons were affected, her X^H X^h daughters were carriers."},
+  {q:"Holzinger's heritability formula is H² = (C_MZ − C_DZ) ÷ (100 − C_DZ). If MZ concordance = 80% and DZ concordance = 40%, what is H²?",o:["0.50","0.67","0.33","0.80"],a:1,e:"H² = (80 − 40) ÷ (100 − 40) = 40 ÷ 60 = 0.67. So 67% of trait variance is genetic. Note: concordance rates for skin colour (MZ 97%, DZ 25%) give H² = 0.96 — very high genetic component. Schizophrenia (MZ 48%, DZ 17%) gives H² = 0.37."},
+  {q:"In twin studies, MZ concordance for schizophrenia is ~48% and DZ is ~17%. What does the 52% MZ discordance tell us?",o:["The disease is not genetic at all","Environmental factors (epigenetics, stress, cannabis, urban environment) also contribute","The MZ twins were misclassified","The twin method is invalid for mental disorders"],a:1,e:"If MZ concordance were 100%, the disease would be entirely genetic. At 48%, the remaining 52% discordance means environment matters significantly. Identified triggers in discordant MZ pairs include: cannabis use, obstetric complications, urban upbringing, and childhood trauma."},
+  {q:"The Equal Environments Assumption (EEA) is the most criticised limitation of the twin method. What does it claim, and why is it problematic?",o:["MZ and DZ twins are born at the same rate","MZ and DZ twins experience equally similar environments — but MZ twins are actually treated MORE similarly, inflating heritability estimates","Both twins receive identical education","Environment has no effect on traits"],a:1,e:"The EEA assumes environmental similarity is equal for MZ and DZ pairs. But MZ twins (identical in appearance) are dressed alike, placed together, treated as a unit — making their environments MORE similar than DZ twins. This means MZ similarity is inflated beyond just genes, overstating heritability."},
+  {q:"The Kety Danish Adoption Study (1968) studied schizophrenia in adopted children. Its key finding was:",o:["Adoptive family environment determined schizophrenia risk","Biological relatives of schizophrenic adoptees had much higher rates than adoptive relatives — confirming genetic component","Adoption itself causes schizophrenia","DZ twins show higher concordance than MZ twins"],a:1,e:"Kety et al. found that biological relatives of adopted schizophrenics had significantly higher schizophrenia rates than adoptive relatives — even though the adoptees were raised without contact with biological families. This strongly confirms a genetic component while showing environment also matters."},
+  {q:"What is the main advantage of the co-twin control method over ordinary experimental studies?",o:["Larger sample sizes","Perfectly matched genetic controls — any difference between treated and untreated MZ twin must be environmental","Cheaper to conduct","Easier to find participants"],a:1,e:"Because MZ twins share 100% of their DNA, the co-twin serves as the perfect genetic control. Any difference that emerges after one twin receives a treatment must be due to that treatment — not genetic differences. This is the closest equivalent to a truly controlled experiment in human research."},
+  {q:"In a pedigree, two unaffected parents have one affected child. This strongly suggests:",o:["Autosomal dominant inheritance","X-linked dominant inheritance","Autosomal recessive inheritance — both parents are carriers (Aa × Aa → 25% affected)","Mitochondrial inheritance"],a:2,e:"If both parents are unaffected but carry the recessive allele (Aa × Aa), there is a 25% chance of an affected child (aa). This is the autosomal recessive pattern — the trait 'skips' the parental generation because carriers don't show the trait. Example: sickle-cell anaemia, PKU, thalassaemia."},
+  {q:"For genetic counselling of thalassaemia carriers in India (especially Gujarat and Maharashtra), what does pedigree analysis primarily help establish?",o:["The exact DNA sequence of the mutation","Recurrence risk (probability the condition will appear in future children) and carrier status in the family","The blood group of the patient","Whether the patient needs surgery"],a:1,e:"In genetic counselling for thalassaemia, pedigree analysis identifies: (1) which family members are carriers (Aa) vs affected (aa) vs normal (AA), (2) recurrence risk — 25% for each child if both parents are carriers, (3) which relatives need testing. This guides pre-marital and pre-natal counselling decisions. India context: thalassaemia is the most common autosomal recessive disorder in India."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw()}
+function draw(){
+  if(qi>=QS.length){done();return}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='qopt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b)});
+  document.getElementById('qf').className='qfb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='qnxt';
+}
+function ans(i,btn){
+  document.querySelectorAll('.qopt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='qfb show ok';fb.textContent='✓ '+q.e;sc++}
+  else{btn.classList.add('wrong');document.querySelectorAll('.qopt')[q.a].classList.add('correct');fb.className='qfb show no';fb.textContent='✗ '+q.e}
+  document.getElementById('qn').className='qnxt show';
+}
+function nxt(){qi++;draw()}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% — '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review pedigree and twin fundamentals.','Revisit concordance and H² formula.','Good grasp of core concepts.','Strong — nearly exam-ready.','Excellent — ready to write full answers.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init()}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

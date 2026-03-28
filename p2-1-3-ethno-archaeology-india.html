@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethno-Archaeology in India · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<div class="app-shell">
+
+<nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Ethno-Archaeology in India</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Ethno-Archaeology: Concept & Theory</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Hunting-Foraging Communities</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Pastoral & Craft Communities</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Ethno-archaeology Method</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Living Traditions</span><div class="freq-bar"><div class="freq-fill" style="width:60%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 1.3</div>
+  </nav>
+
+<main class="main-content">
+
+  <div class="chapter-accent-bar"></div>
+  <div class="breadcrumb u1">
+    <a href="dashboard.html">Neanderthals</a><span>/</span>
+    <span>Paper 2</span><span>/</span><span>Topic 1.3</span>
+  </div>
+
+  <section id="overview" style="scroll-margin-top:20px">
+    <span class="chapter-tag u1">Paper 2 · Topic 1.3</span>
+    <h1 class="chapter-title u2">Ethno-Archaeology<br><em>in India</em></h1>
+    <p class="chapter-intro u3">Using living tribal societies to interpret prehistoric cultures. Hunting-gathering, pastoral, craft communities as living analogues for archaeological sites.</p>
+    <div class="tag-row u3">
+      <span class="chip chip-green">3 Pillars</span>
+      <span class="chip chip-gold">5 PYQs</span>
+      <span class="chip chip-coral">10–15 marks</span>
+      <span class="chip chip-blue">2019–2022</span>
+    </div>
+    <div class="callout gold u3">
+      <span class="callout-label">Key insight</span>
+      Ethno-archaeology = using ethnography to interpret archaeology, OR using archaeological methods on living societies. <strong>Birhor (Mesolithic hunting parallels), Chenchu (gathering), Agaria (metallurgy)</strong> = three concrete community examples for exam answers.
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="p1" style="scroll-margin-top:20px">
+    <div class="pillar-divider" id="p1">
+      <div class="pillar-badge p1c">1</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Ethno-Archaeology: Concept & Theory <span class="section-pyq-tag">📋 2021, 2019</span></h2>
+        <p class="pillar-sub">Definition, Middle Range Theory, living analogues for interpreting archaeology</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+  </section>
+
+  <section id="p1-def" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Definition & theoretical framework</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Ethno-archaeology definition & scope</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Ethno-archaeology</div>
+            <div class="v-def-body">Study of living societies through an archaeological lens — using material culture of living groups to interpret archaeological remains. It bridges the gap between the dynamic present and the static past.</div>
+          </div>
+          <div class="v-cards v-cards-2">
+            <div class="v-card c1">
+              <div class="v-card-head">Direction 1 — Ethnography → Archaeology</div>
+              <div class="v-card-body">Using ethnographic observations of living communities to understand and interpret archaeological evidence. <em>Example:</em> Observing how modern tribal potters work → inferring how Neolithic pottery was made from sherds.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">Direction 2 — Archaeology → Living Communities</div>
+              <div class="v-card-body">Using archaeological methods (spatial analysis, material culture study) to examine contemporary societies, especially those without written records. Gives archaeology a living laboratory.</div>
+            </div>
+          </div>
+          <div class="v-section">Core Principles</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">🔗</div><div class="v-point-text"><strong>Uniformitarian Principle:</strong> Same cultural processes that operated in the past operate in the present — making ethnographic analogy valid for archaeological interpretation.</div></div>
+            <div class="v-point"><div class="v-point-icon">🗣️</div><div class="v-point-text"><strong>Bridging Arguments (Binford):</strong> Ethnographic observations provide logical bridges connecting living behaviour to dead archaeological patterns — site formation, tool use, settlement organisation, subsistence strategies.</div></div>
+            <div class="v-point"><div class="v-point-icon">👁️</div><div class="v-point-text"><strong>Direct Observation Advantage:</strong> Living communities allow direct observation of pottery-making, tool manufacture, hunting strategies, refuse disposal — impossible to infer from archaeology alone.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Middle Range Theory (L.R. Binford)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Middle Range Theory (L.R. Binford)</div>
+            <div class="v-def-body"><strong>Problem:</strong> There is a large gap between <em>living human behaviour</em> and the <em>dead archaeological record</em>. Middle range theory bridges this gap — it provides empirical models connecting modern observable behaviour to ancient archaeological patterns.</div>
+          </div>
+          <div class="v-flow">
+            <div class="v-step">The Problem<span class="v-step-sub">Archaeological record is static; human behaviour is dynamic — how to connect them?</span></div>
+            <div class="v-step">Ethnographic Fieldwork<span class="v-step-sub">Binford studied Nunamiut Eskimo hunter-gatherers — bone assemblages, refuse patterns, seasonal camp organisation</span></div>
+            <div class="v-step">Experimental Archaeology<span class="v-step-sub">Replicating stone tool manufacture, butchering with stone tools, fire effects on bone → tool use-wear, cut-mark signatures</span></div>
+            <div class="v-step">Middle Range Models<span class="v-step-sub">Empirical reference standards linking living behaviour → identifiable archaeological signatures</span></div>
+            <div class="v-step">Archaeological Interpretation<span class="v-step-sub">Apply models to Paleolithic/Mesolithic sites — infer past behaviour from excavated patterns</span></div>
+          </div>
+          <div class="v-highlight">
+            <strong>Survivals Concept (E.B. Tylor):</strong> Cultural practices surviving from earlier epochs — tribal hunting technologies, pottery-making, settlement patterns are <em>survivals</em> from prehistoric eras. Their ethnographic identification strengthens interpretive power for ancient sites.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Key scholars & methodological approach</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-section">Key Scholars</div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Scholar</th><th>Community Studied</th><th>Archaeological Contribution</th></tr></thead>
+              <tbody>
+                <tr><td><strong>L.R. Binford</strong></td><td>Nunamiut Eskimos (Alaska)</td><td>Pioneered middle range theory; experimental archaeology on bone modification, site formation</td></tr>
+                <tr><td><strong>Robert Gould</strong></td><td>Yiwara Aborigines (Australia)</td><td>Stone tool interpretation; site formation processes in arid environments</td></tr>
+                <tr><td><strong>Bhola Nath</strong> (India)</td><td>Gond community (MP)</td><td>Living stone tool traditions → Mesolithic tool interpretation in India</td></tr>
+                <tr><td><strong>Richard Gould & Patty Jo Watson</strong></td><td>Multiple communities</td><td>Formalised experimental and comparative ethno-archaeological methodology</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="v-section">Formal Methodology</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">1</div><div class="v-point-text"><strong>Participant observation</strong> in living communities — document daily activities, material culture use, settlement patterns, subsistence routines.</div></div>
+            <div class="v-point"><div class="v-point-icon">2</div><div class="v-point-text"><strong>Archaeological survey</strong> in same/similar environments — compare ethnographic patterns with excavated archaeological evidence.</div></div>
+            <div class="v-point"><div class="v-point-icon">3</div><div class="v-point-text"><strong>Site formation analysis</strong> — understand how living sites become archaeological sites: refuse disposal patterns, reoccupation, site destruction processes.</div></div>
+          </div>
+          <div class="v-highlight">
+            <strong>Limitations:</strong> Not all archaeological patterns have living analogues (extinct species, lost technologies). Cultural variation exists among similar ecological niches. Ethical constraints apply when studying living communities.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p1-theory" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Analogical reasoning & interpretive power</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--green)"></span><span class="acc-name">Analogies — ecological vs cultural</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Analogy Type</th><th>Basis</th><th>Example</th><th>Strength / Limitation</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Ecological Analogy</strong></td><td>Similar environment → similar resource use &amp; settlement patterns</td><td>Modern tropical forest hunter-gatherers → interpret Pleistocene tropical forest sites</td><td>Weaker — environments change over time; cultural variation independent of ecology</td></tr>
+                <tr><td><strong>Cultural Analogy</strong></td><td>Similar cultural features (kinship, religion, subsistence type)</td><td>Matrilineal tribes → interpret burial patterns suggesting matrilineal inheritance</td><td>More specific but requires careful matching of cultural traits</td></tr>
+                <tr><td><strong>Direct Historical Approach</strong></td><td>Historically documented groups in the <em>same territory</em> as the archaeological sites</td><td>Pueblo Indians → interpret ancestral Puebloan (Anasazi) sites</td><td><em>Strongest form</em> — direct historical continuity; widely accepted</td></tr>
+                <tr><td><strong>Comparative Approach</strong></td><td>Multiple living groups across environments/cultures</td><td>Identifying universal patterns vs. culturally specific variations across groups</td><td>Tests whether patterns are universal or contingent — robust but time-intensive</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="v-highlight">
+            <strong>UPSC Point:</strong> The <em>direct historical approach</em> is the gold standard of ethno-archaeological analogy because it relies on actual cultural continuity, not just environmental similarity. For Indian archaeology, this means using tribal communities with documented historical connection to the archaeological site area.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p1-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">PYQs — Pillar 1</span>
+        <span class="pyq-header-count">1 question</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2021">2021</span><span class="pyq-marks">15M</span>
+            <div class="pyq-q-text">What is ethno-archaeology? Discuss its significance for understanding prehistoric cultures in India.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern"><span class="examiner-pattern-label">Examiner expects</span>Definition → Middle Range Theory (Binford) → India examples (Bhola Nath/Gond, Birhor, Chenchu) → significance for interpreting Palaeolithic/Mesolithic.</div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Definition</div><div class="pyq-step-body">Ethno-archaeology = using living societies' material culture to interpret archaeology, OR using archaeological methods on living societies. Bridging gap between living behavior and dead archaeological record.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Middle Range Theory</div><div class="pyq-step-body">Binford: ethnographic analogy provides models connecting behavior to archaeological patterns. Nunamiut Eskimos study. Experimental archaeology. Survivals concept (Tylor).</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">India examples</div><div class="pyq-step-body">Bhola Nath: Gond stone tool traditions → Mesolithic interpretation. Birhor hunting techniques parallel Mesolithic hunting. Chenchu gathering economy → Mesolithic subsistence.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Significance</div><div class="pyq-step-body">Allows interpretation of settlement patterns, subsistence strategies, social organization from archaeological remains. Direct observations on living peoples strengthen inferences about past peoples in same region/similar environments.</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">ethno-archaeology</span><span class="pyq-kw">Middle Range Theory</span><span class="pyq-kw">Binford</span><span class="pyq-kw">bridging arguments</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="p2" style="scroll-margin-top:20px">
+    <div class="pillar-divider" id="p2">
+      <div class="pillar-badge p2c">2</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Hunting-Foraging Communities <span class="section-pyq-tag">📋 2022, 2020</span></h2>
+        <p class="pillar-sub">Birhor, Chenchu, Andamanese — Mesolithic parallels and behavioral continuity</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+  </section>
+
+  <section id="p2-birhor" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Hunting-gathering communities & subsistence patterns</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Birhor, Chenchu, Andamanese, Kadar</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-cards v-cards-2">
+            <div class="v-card c1">
+              <div class="v-card-head">Birhor (Jharkhand/Odisha)</div>
+              <div class="v-card-body">Semi-nomadic hunters and collectors. Use reed arrows, fibre ropes; dig tubers, collect honey. Live in temporary camps (<em>tanda</em>). <strong>Archaeological parallel:</strong> Mesolithic hunting camp sites — temporary occupation, tool kits focused on hunting (projectile points, scrapers).</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">Chenchu (Andhra Pradesh)</div>
+              <div class="v-card-body">Forest hunters using bows and arrows identical in morphology to prehistoric types. Cooking techniques (earth ovens, stone boiling) parallel Mesolithic evidence. Small mobile bands, seasonal occupation. <strong>Archaeological parallel:</strong> Mesolithic stone tool assemblages and cooking pit features.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">Andamanese (Great Andaman)</div>
+              <div class="v-card-body">Maritime foragers — dugout canoes, harpoons, bark cloth. <strong>Archaeological parallel:</strong> Coastal Mesolithic sites (waterlogged preservation); fishing technologies comparable to Mesolithic fish-traps and harpoons.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-head">Kadar (Kerala)</div>
+              <div class="v-card-body">Forest dwellers using bamboo spears; tuber gathering. Bands of 25–50 members with status tied to hunting success. <strong>Archaeological parallel:</strong> Mesolithic band organisation; repeated seasonal site occupation and abandonment visible in site residue patterns.</div>
+            </div>
+          </div>
+          <div class="v-highlight">
+            <strong>Key Pattern for UPSC:</strong> All four communities share seasonal mobility — camps moved following game and plant availability. This exact pattern is visible in Mesolithic sites as repeated occupation layers, short-term residue deposits, and portable tool kits.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Ethno-archaeological applications</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-section">Applications of Birhor/Chenchu Ethnography to Mesolithic Archaeology</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">🏕️</div><div class="v-point-text"><strong>Site Organisation (Aschman):</strong> Birhor band movements and camp structure used to infer prehistoric site functions, occupation duration, and social composition from Mesolithic sites.</div></div>
+            <div class="v-point"><div class="v-point-icon">🔪</div><div class="v-point-text"><strong>Tool Use-Wear Studies:</strong> Observing how Birhor/Chenchu tools are used → distinctive wear patterns that can be matched to archaeological stone tool assemblages.</div></div>
+            <div class="v-point"><div class="v-point-icon">🦴</div><div class="v-point-text"><strong>Cut Marks on Bone:</strong> Ethnographic hunting creates specific butchering marks → provides key for interpreting bone assemblages at Mesolithic sites.</div></div>
+            <div class="v-point"><div class="v-point-icon">🗑️</div><div class="v-point-text"><strong>Refuse Disposal Patterns:</strong> Where Birhor/Chenchu discard food remains and broken tools → explains archaeological midden formation and artefact density distribution.</div></div>
+            <div class="v-point"><div class="v-point-icon">🗺️</div><div class="v-point-text"><strong>Settlement Pattern Analysis:</strong> Seasonal movements and camp locations relative to water/game → interpret prehistoric settlement patterns from Mesolithic survey data.</div></div>
+          </div>
+          <div class="v-highlight">
+            <strong>Critical Limitation:</strong> Birhor/Chenchu are NOT Mesolithic peoples. Modern communities have been influenced by contact with Hindu/Muslim populations and modern technologies. They represent the <em>ethnographic present</em>, not a frozen prehistoric condition. Analogy is strengthened by environmental similarity (same forests, same fauna/flora) rather than direct historical continuity.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p2-parallels" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Mesolithic parallels from ethno-archaeology</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--green)"></span><span class="acc-name">Settlement, subsistence, social organization</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Domain</th><th>Mesolithic Archaeological Evidence</th><th>Ethnographic Parallel</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Settlement</strong></td><td>Repeated occupation at same locations — seasonal base camps in resource-rich zones</td><td>Birhor, Chenchu seasonal camps re-occupied annually following game/plant cycles</td></tr>
+                <tr><td><strong>Subsistence</strong></td><td>Mixed hunting-gathering, diversified diet; fishing evidence at waterside sites</td><td>Hunting primary (status-giving); gathering by women; Andamanese show specialised fishing technology</td></tr>
+                <tr><td><strong>Fauna</strong></td><td>Medium-sized game (deer, antelope, boar) in faunal assemblages</td><td>Ethnographic communities hunt same species — suggests ecological knowledge transmitted over millennia</td></tr>
+                <tr><td><strong>Tool Kits</strong></td><td>Microliths hafted into composite tools; specialised fish-hooks, spear-throwers</td><td>Bow and arrow with identical hafting principles; same specialised tool types in ethnographic inventory</td></tr>
+                <tr><td><strong>Social Organisation</strong></td><td>Band-size sites (25–50); variable grave goods suggesting status differentiation</td><td>Ethnographic bands of 25–50 members; hunting success confers prestige</td></tr>
+                <tr><td><strong>Kinship</strong></td><td>Residential mobility patterns suggest clan-based landscape distribution</td><td>Totemic clans with exogamous marriage rules → clan-based movement across territory</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p2-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">PYQs — Pillar 2</span>
+        <span class="pyq-header-count">1 question</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2022">2022</span><span class="pyq-marks">15M</span>
+            <div class="pyq-q-text">Discuss the contribution of ethno-archaeology to understanding Mesolithic cultures with Indian examples.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern"><span class="examiner-pattern-label">Examiner expects</span>Define ethno-archaeology → Birhor (hunting), Chenchu (gathering) parallels → tool use, subsistence, settlement patterns → specific Mesolithic sites (Bagor, Sarai Nahar Rai) interpretations.</div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Ethno-archaeology definition & approach</div><div class="pyq-step-body">Using living societies' material culture to interpret archaeology. Observation of behavior, tool use, subsistence strategies, settlement patterns in Birhor/Chenchu communities.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Hunting parallels</div><div class="pyq-step-body">Birhor projectile points morphologically identical to Mesolithic microliths. Hunting strategies (group hunts, ambush) observable. Prey selection (deer, antelope) matches Mesolithic faunal assemblages. Butchering marks from ethnographic hunting interpretable in archaeological bone.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Gathering & subsistence diversification</div><div class="pyq-step-body">Chenchu gathering economy shows plant food importance. Tuber digging tools and cooking techniques observable. Ethnographic diet composition informs Mesolithic subsistence interpretation. Grinding stones in Mesolithic sites explained by ethnographic plant processing evidence.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Settlement & social interpretation</div><div class="pyq-step-body">Band size (25–50 members) matches ethnographic and inferred Mesolithic groups. Seasonal camp re-occupation pattern observable in Birhor → interprets Mesolithic site reoccupation. Refuse disposal patterns → interpret midden formation. Burial evidence (Sarai Nahar Rai graves, Mahadaha) showing status differentiation explained by ethno-archaeological observation of hunting prestige systems.</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">Birhor</span><span class="pyq-kw">Chenchu</span><span class="pyq-kw">Mesolithic</span><span class="pyq-kw">ethno-archaeology</span><span class="pyq-kw">tool use</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="p3" style="scroll-margin-top:20px">
+    <div class="pillar-divider" id="p3">
+      <div class="pillar-badge p3c">3</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Pastoral & Craft Communities <span class="section-pyq-tag">📋 2020, 2019</span></h2>
+        <p class="pillar-sub">Toda, Agaria metallurgy, pastoral archaeology, craft specialization</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+  </section>
+
+  <section id="p3-pastoral" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Pastoral communities & Neolithic parallels</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Toda (Nilgiris), Gaddi, Gujjar pastoralism</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-cards v-cards-3">
+            <div class="v-card c1">
+              <div class="v-card-head">Toda (Tamil Nadu Nilgiris)</div>
+              <div class="v-card-body">Semi-pastoral buffalo herders. Buffalo is sacred — central to economy and ritual. Seasonal transhumance to highland pastures. Permanent villages + seasonal camps. <strong>Arch. parallel:</strong> South Indian Neolithic <em>ash mounds</em> (Brahmagiri, Piklihal, Hallur) — seasonal cattle-pen accumulations of burnt dung, bone, and charcoal.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">Gaddi (Himachal Pradesh)</div>
+              <div class="v-card-body">Transhumant pastoralists migrating seasonally between valley and highland pastures. <strong>Arch. parallel:</strong> Temporary camp sites with short-term occupation, tool kits adapted to pastoral activities (cheese-making implements, wool-working tools).</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">Gujjar &amp; Bakarwal (J&amp;K)</div>
+              <div class="v-card-body">Pastoral nomads — lightweight, portable material culture. <strong>Arch. parallel:</strong> Sparse artefact density sites; specialised tool kits; rapid site abandonment signatures — characteristic of archaeological pastoral nomadism evidence.</div>
+            </div>
+          </div>
+          <div class="v-highlight">
+            <strong>Key Observation:</strong> Pastoral camps show a recurring spatial layout — animal pens, living areas, craft production zones. This ethnographically documented spatial organisation translates directly to Neolithic pastoral site plans.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Ash mounds & pastoral archaeology interpretation</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Ash Mounds (Deccan Neolithic)</div>
+            <div class="v-def-body">Accumulations of ash, bone, charcoal, and pottery found at Neolithic sites in Karnataka and AP (Brahmagiri, Piklihal, Hallur, Utnur). Dating: 2500–1500 BC. Previously interpreted as <em>ritual fire-sacrifice sites</em>.</div>
+          </div>
+          <div class="v-flow">
+            <div class="v-step">Toda Ethnographic Observation<span class="v-step-sub">Cattle/buffalo pens built with wooden poles and thatch; animals penned seasonally; dung accumulates and is burned as fuel</span></div>
+            <div class="v-step">Physical Process<span class="v-step-sub">Dung burns → ash + charcoal layers; dead animals → bone accumulation in pen; charred plant matter from bedding and fodder</span></div>
+            <div class="v-step">Archaeological Analogue<span class="v-step-sub">Toda pen deposit is physically indistinguishable from a Deccan Neolithic "ash mound" — same composition: ash, bone, charcoal, pottery</span></div>
+            <div class="v-step">New Interpretation<span class="v-step-sub">Ash mounds = seasonal cattle-pen accumulations of transhumant Neolithic pastoralists, NOT ritual fire sacrifice sites</span></div>
+          </div>
+          <div class="v-highlight">
+            <strong>Significance:</strong> This ethno-archaeological reinterpretation better explains ash mound <em>distribution</em> (along transhumance routes), <em>composition</em> (domestic waste not ritual offerings), and associated <em>faunal assemblages</em> (domestic cattle/sheep, not wild sacrificial animals).
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p3-craft" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Craft specialists & metallurgical knowledge</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--accent)"></span><span class="acc-name">Agaria iron-smelting & traditional metallurgy</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Agaria Tribe (MP / Jharkhand) — Traditional Iron Smelters</div>
+            <div class="v-def-body">K.S. Singh documented the Agaria smelting technique: blast furnace with bellows, charcoal fuel, ore smelted in clay crucibles. The <em>complete operational chain</em> — ore selection → fuel preparation → furnace construction → smelting → iron recovery — was ethnographically recorded.</div>
+          </div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">AGARIA ETHNOGRAPHY</div>
+              <div class="v-compare-body">
+                <ul>
+                  <li>Clay blast furnace with hand-operated bellows</li>
+                  <li>Charcoal fuel from specific tree species</li>
+                  <li>Clay crucibles for ore smelting</li>
+                  <li>Slag separated by tapping</li>
+                  <li>Iron worked while hot with stone hammers</li>
+                </ul>
+              </div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">IRON AGE ARCHAEOLOGY</div>
+              <div class="v-compare-body">
+                <ul>
+                  <li>Identical furnace design in excavated Iron Age sites</li>
+                  <li>Same charcoal residue types in furnace fills</li>
+                  <li>Matching slag composition and tapping holes</li>
+                  <li>Same iron ore types in site contexts</li>
+                  <li>→ <strong>Cultural continuity confirmed</strong></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="v-section">Other Craft Continuities (Tribal → Prehistoric)</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">🏺</div><div class="v-point-text"><strong>Pottery:</strong> Tribal hand-coil building with incised decoration parallels Neolithic pottery techniques and decorative motifs.</div></div>
+            <div class="v-point"><div class="v-point-icon">🪨</div><div class="v-point-text"><strong>Stone Tool Making:</strong> Gond flint knapping for agricultural implements continues Mesolithic reduction technology.</div></div>
+            <div class="v-point"><div class="v-point-icon">🧵</div><div class="v-point-text"><strong>Textile:</strong> Tribal weaving patterns and loom types reflect Neolithic cloth manufacture and fibre processing.</div></div>
+            <div class="v-point"><div class="v-point-icon">🦷</div><div class="v-point-text"><strong>Bone Carving:</strong> Tribal bone-working for tools and ornaments reflects pre-metal-age craft technology.</div></div>
+          </div>
+          <div class="v-highlight">
+            <strong>UPSC Significance:</strong> K.S. Singh's Agaria ethnography is the primary reference for Iron Age iron production reconstruction in India. It demonstrates that traditional metallurgical knowledge is a <em>survival</em> persisting across millennia — the strongest case for cultural continuity between prehistoric and contemporary tribal communities.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p3-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">PYQs — Pillar 3</span>
+        <span class="pyq-header-count">1 question</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2020">2020</span><span class="pyq-marks">15M</span>
+            <div class="pyq-q-text">How does ethno-archaeology help in understanding prehistoric India?</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern"><span class="examiner-pattern-label">Examiner expects</span>Ethno-archaeology examples covering hunting (Birhor), gathering (Chenchu), pastoral (Toda), metallurgy (Agaria). Show how each ethnographic community illuminates specific archaeological period/phenomena.</div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Hunting-foraging interpretation</div><div class="pyq-step-body">Birhor hunting techniques → Mesolithic projectile interpretation. Chenchu gathering + stone tools → Mesolithic subsistence reconstruction. Ethnographic diet composition → explains plant/animal ratios in archaeological faunal assemblages.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Pastoral archaeology</div><div class="pyq-step-body">Toda pastoral practices → ash mound interpretation. Seasonal transhumance patterns → explain archaeological settlement distribution. Livestock penning → explains ash, bone, charcoal layers in Neolithic deposits.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Craft & technology</div><div class="pyq-step-body">Agaria iron-smelting → Iron Age furnace interpretation. Traditional pottery-making → Neolithic ceramics reconstruction. Stone tool-making → Mesolithic/Paleolithic tool functions. Textile/bone-working → material culture technologies.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Broader significance</div><div class="pyq-step-body">Ethno-archaeology provides behavioral context for static archaeological record. Allows interpretation of site formation, tool function, social organization, subsistence strategies. Shows cultural continuity — tribal practices represent survivals of prehistoric techniques.</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">ethno-archaeology</span><span class="pyq-kw">Birhor</span><span class="pyq-kw">Toda</span><span class="pyq-kw">Agaria</span><span class="pyq-kw">behavioral context</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  
+  <!-- ENRICHMENT: Fishing + Peasant communities in ethno-archaeology -->
+  <section id="p3-fishing" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Fishing &amp; Peasant Communities — Ethno-Archaeological Parallels</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Fishing communities: Dhimari, Kharwar, coastal fisherfolk as analogues</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Fishing Communities as Archaeological Analogue</span>
+            <span class="v-def-body">Contemporary fishing communities provide ethno-archaeological parallels for interpreting prehistoric coastal and riverine settlements. Fish hooks, net sinkers, harpoons, fish weirs found archaeologically — interpreted using contemporary fishing practices of similar communities.</span>
+          </div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Community</th><th>Region</th><th>Archaeological Parallel</th><th>Material Culture Link</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><strong>Dhimari/Kharwar</strong></td>
+                  <td>Jharkhand, MP</td>
+                  <td>Riverine fisher-hunter communities; seasonal fishing supplementing hunting-gathering</td>
+                  <td>Bone fish hooks, net sinkers (weights), fish traps in archaeological sites interpreted using their contemporary analogues</td>
+                </tr>
+                <tr>
+                  <td><strong>Nicobari</strong></td>
+                  <td>Nicobar Islands</td>
+                  <td>Maritime fishing communities; dugout canoes, outrigger technology</td>
+                  <td>Shell middens, fish bones, harpoon points in Andamanese archaeological sites; Nicobarese boat technology parallels prehistoric watercraft</td>
+                </tr>
+                <tr>
+                  <td><strong>Mapilla, Hindu &amp; Latin Christian fisherfolk (Kerala)</strong></td>
+                  <td>Kerala coast</td>
+                  <td>P.R.G. Mathur's study: ecology, technology, economy of fishing communities — adaptation of modern technology while maintaining cultural continuity</td>
+                  <td>Changes in net technology, boat design over time — documents technological change trajectory analogous to prehistoric tool evolution</td>
+                </tr>
+                <tr>
+                  <td><strong>Toda (Nilgiris)</strong></td>
+                  <td>Nilgiri Hills, Tamil Nadu</td>
+                  <td>Pastoral community with associated ash mounds — ethno-archaeological parallel for Deccan Neolithic ash mounds (cattle-penning + burning)</td>
+                  <td>Toda buffalo ritual practices illuminate the symbolic significance of cattle in Neolithic Southern India; buffalo as prestige animal</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Peasant communities: arts and crafts traditions as archaeological analogues</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Peasant/Agricultural Communities</span>
+            <span class="v-def-body">Peasant communities (sedentary cultivators) provide ethno-archaeological parallels for interpreting Neolithic and Chalcolithic agricultural settlements. Traditional agricultural practices, storage technologies, irrigation methods, and craft specialisation illuminate prehistoric equivalents.</span>
+          </div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Domain</th><th>Contemporary Practice</th><th>Archaeological Interpretation</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Pottery making</strong></td><td>Traditional hand-made coiled pottery in villages of MP, Rajasthan; slow-wheel vs. kick-wheel transition documented</td><td>Interpreting pottery sequences from Neolithic (hand-made) to Chalcolithic (slow-wheel) to later periods; waster heaps, clay preparation areas</td></tr>
+                <tr><td><strong>Iron smelting arts</strong></td><td>Agaria tribe (MP) — traditional iron smelters worshipping Lohasur (iron deity). Known as "Children of Lohar." Verrier Elwin documented in <em>The Agaria</em> (1942)</td><td>Interpreting Iron Age smelting sites, bloom-iron production sites; ritual aspects of metalworking. Agaria practices illuminate why iron-smelting sites are found in isolated forest locations.</td></tr>
+                <tr><td><strong>Storage systems</strong></td><td>Traditional grain storage in earthen pots, underground pits, raised granaries in Indian villages</td><td>Underground pit storage at Chalcolithic/Neolithic sites (Inamgaon, Chirand); granary structures at Harappan sites interpreted using contemporary analogues</td></tr>
+                <tr><td><strong>Agricultural rituals</strong></td><td>Seed-planting rituals, first-furrow ceremonies, harvest festivals among contemporary tribal and peasant communities</td><td>Ritual deposits at field boundaries, foundation offerings, sickle caches at Neolithic/Chalcolithic sites suggest similar agricultural ritual complex</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="v-highlight">
+            <strong>Key Principle:</strong> Ethno-archaeology of peasant/craft communities documents the <em>operational chain</em> (chaîne opératoire) — entire production sequence from raw material procurement to finished product and discard. This operational chain approach (Leroi-Gourhan) allows archaeologists to interpret manufacturing sites, raw material procurement zones, and discard patterns in prehistoric contexts.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz" style="scroll-margin-top:20px">
+    <div style="text-align:center;margin-bottom:20px">
+      <h3 class="sub-title">Knowledge check — Quick quiz</h3>
+      <p class="prose" style="opacity:0.8">3 questions on ethno-archaeology in India</p>
+    </div>
+    <div id="quiz-inner"></div>
+  </section>
+
+  <div style="height:60px"></div>
+
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-1-2-palaeo-anthropology-india.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous Chapter</span>
+        <span class="chapter-nav-title">Palaeo-Anthropological Evidence</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-2-demographic-profile-india.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next Chapter</span>
+        <span class="chapter-nav-title">Demographic Profile of India</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+
+const QUIZ=[
+{q:"Lewis Binford's Middle Range Theory connects what two domains?",opts:["Ethnography and history","Living behavior and archaeological record","Fossil evidence and modern genetics","Stone tools and bone tools"],a:1,exp:"Middle Range Theory bridges living behavior to dead archaeological record through ethnographic analogy and experimental archaeology."},
+{q:"Which Indian tribe's practices are used to interpret Mesolithic hunting sites?",opts:["Toda","Agaria","Birhor","Munda"],a:2,exp:"Birhor (Jharkhand/Odisha) semi-nomadic hunters show tool kits and hunting strategies directly paralleling Mesolithic sites. Ethnographic observation of Birhor hunting provides behavioral context for Mesolithic interpretation."},
+{q:"Ash mounds in Neolithic Deccan are now interpreted through ethno-archaeology as what?",opts:["Ritual fire sacrifice sites","Pottery-making kilns","Livestock pen accumulations (Toda ethnographic model)","Cremation monuments"],a:2,exp:"Toda pastoral ethnography shows how livestock penning creates ash mounds through accumulated dung, charcoal, animal bones — reinterprets Neolithic ash mounds as pastoral seasonal camps, not ritual sites."}
+];
+
+let qi=0,score=0;
+function showQ(i){if(i>=QUIZ.length){document.getElementById('quiz-inner').innerHTML=`<div class="quiz-score"><div class="score-big">${score}/${QUIZ.length}</div><div class="score-lbl">Quiz complete</div><button class="quiz-next show" onclick="qi=0;score=0;showQ(0)">Restart</button></div>`;return;}
+const q=QUIZ[i];document.getElementById('quiz-inner').innerHTML=`<div class="progress"><div class="progress-fill" style="width:${(i/QUIZ.length)*100}%"></div></div><p class="quiz-q">Q${i+1}. ${q.q}</p><div class="quiz-opts">${q.opts.map((o,j)=>`<button class="quiz-opt" onclick="checkAns(this,${j},${q.a})">${o}</button>`).join('')}</div><div class="quiz-fb" id="qfb"></div><button class="quiz-next" id="qnxt" onclick="qi++;showQ(qi)">Next →</button>`;}
+function checkAns(btn,chosen,correct){document.querySelectorAll('.quiz-opt').forEach(b=>b.disabled=true);const fb=document.getElementById('qfb');const nxt=document.getElementById('qnxt');if(chosen===correct){btn.classList.add('correct');score++;fb.textContent='✓ '+QUIZ[qi].exp;fb.className='quiz-fb ok show';}else{btn.classList.add('wrong');document.querySelectorAll('.quiz-opt')[correct].classList.add('correct');fb.textContent='✗ '+QUIZ[qi].exp;fb.className='quiz-fb no show';}nxt.classList.add('show');}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+
+</body>
+</html>

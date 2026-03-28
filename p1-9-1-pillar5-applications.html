@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.1 Pillar 5 — Applications of Human Genetics · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;--bmid:#2563eb;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;
+  --pi:#be185d;--pibg:#fce7f3;--pibdr:#f9a8d4;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#1d4ed8,#0f766e,#15803d,#6d28d9,#be185d,#1d4ed8);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--b)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--bbg);border-left-color:var(--b)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--b)}
+.tt{padding:8px 10px 8px 2px;font-size:10px;color:var(--tx3);cursor:pointer;transition:transform .2s;user-select:none}
+.tt.open{transform:rotate(90deg)}
+.tc{display:none;border-left:1px dashed var(--bdr2);margin-left:22px}
+.tc.open{display:block}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px;font-size:12px;color:var(--tx3);text-decoration:none;transition:all .12s}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--b);font-weight:500}
+.tcd{width:4px;height:4px;border-radius:50%;background:var(--bdr2);flex-shrink:0}
+.tch.active .tcd{background:var(--b)}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--b),var(--t),var(--g),var(--p));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--b);text-decoration:none}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--b);background:var(--bbg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--bbdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(24px,4vw,36px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{color:var(--b);font-style:italic}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:640px;margin-bottom:24px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--bbdr),var(--tbdr),transparent) 1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.cb{background:var(--bbg);color:var(--b);border:1px solid var(--bbdr)}
+.cg{background:var(--gbg);color:var(--g);border:1px solid var(--gbdr)}
+.co{background:var(--obg);color:var(--o);border:1px solid var(--obdr)}
+.cr{background:var(--rbg);color:var(--r);border:1px solid var(--rbdr)}
+.cp{background:var(--pbg);color:var(--p);border:1px solid var(--pbdr)}
+.ct{background:var(--tbg);color:var(--t);border:1px solid var(--tbdr)}
+.cpi{background:var(--pibg);color:var(--pi);border:1px solid var(--pibdr)}
+.div{height:2px;background:linear-gradient(90deg,var(--bbg),var(--tbg),var(--gbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+p.pr strong{color:var(--tx)}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+.piv{background:var(--pibg);border-color:var(--pi);color:#831843}.piv .call-lbl{color:var(--pi)}
+blockquote.sq{border-left:3px solid var(--b);margin:20px 0;padding:12px 20px;background:var(--white);border-radius:0 var(--rr) var(--rr) 0}
+blockquote.sq .qt{font-family:var(--fh);font-style:italic;font-size:16px;line-height:1.6;margin-bottom:5px}
+blockquote.sq .qa{font-size:12px;color:var(--tx3)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.aci:hover{border-color:var(--bdr2)}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:14px}
+/* counselling flow */
+.flow-step{display:flex;gap:14px;align-items:flex-start;margin-bottom:14px}
+.flow-num{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;flex-shrink:0;color:#fff}
+.flow-body{flex:1;padding-top:4px}
+.flow-title{font-size:14px;font-weight:600;margin-bottom:3px}
+.flow-desc{font-size:13px;color:var(--tx2);line-height:1.7}
+.flow-note{margin-top:6px;padding:7px 11px;border-radius:6px;font-size:12px;line-height:1.5;font-style:italic}
+/* eugenics card */
+.eug-card{border:1px solid var(--bdr);border-radius:var(--rl);background:var(--white);overflow:hidden;margin-bottom:12px}
+.eug-head{padding:12px 16px 8px;border-bottom:1px solid var(--bdr);cursor:pointer;user-select:none;display:flex;align-items:center;gap:10px}
+.eug-badge{font-size:11px;font-weight:700;padding:2px 10px;border-radius:20px}
+.eug-name{font-size:14px;font-weight:600;flex:1}
+.eug-chev{font-size:10px;color:var(--tx3);transition:transform .2s}
+.eug-card.open .eug-chev{transform:rotate(180deg)}
+.eug-body{display:none;padding:12px 16px 14px;font-size:14px;color:var(--tx2);line-height:1.75}
+.eug-card.open .eug-body{display:block}
+/* india disorders grid */
+.india-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:16px 0}
+@media(max-width:600px){.india-grid{grid-template-columns:1fr}}
+.india-card{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);padding:12px 14px}
+.india-card-name{font-size:13px;font-weight:600;margin-bottom:4px}
+.india-card-stat{font-size:12px;color:var(--tx3);margin-bottom:4px}
+.india-card-note{font-size:12px;color:var(--tx2)}
+/* pyq */
+.pyq{margin:28px 0 0;border:1.5px solid var(--obdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--obg);border-bottom:1px solid var(--obdr);cursor:pointer;user-select:none}
+.pyq-hdr-t{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-c{font-size:11px;color:var(--tx3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-a{font-size:10px;color:var(--tx3);transition:transform .2s}
+.pyq.open .pyq-hdr-a{transform:rotate(180deg)}
+.pyq-body{display:none}.pyq.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--bdr)}.pyq-card:last-child{border-bottom:none}
+.pyq-ch{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-ch:hover{background:var(--bg)}
+.yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.y24{background:#1e3a5f;color:#bfdbfe}.y22{background:#14532d;color:#dcfce7}.y20{background:#3b0764;color:#ede9fe}.y18{background:#7f1d1d;color:#fee2e2}.y16{background:#1e3a8a;color:#dbeafe}.y15{background:#78350f;color:#fef3c7}.yold{background:#374151;color:#f3f4f6}
+.marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--rbg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;line-height:1.5;flex:1}
+.pyq-cv{font-size:10px;color:var(--tx3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-cv{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--bdr);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.en{margin:10px 0 12px;padding:10px 13px;background:var(--bbg);border:1px solid var(--bbdr);border-radius:8px;font-size:13px;color:#1e3a8a;line-height:1.6}
+.en-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--b);margin-bottom:4px;display:block}
+.pstep{display:flex;gap:10px;margin-bottom:12px}
+.psn{width:22px;height:22px;border-radius:50%;background:var(--b);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.pst{font-size:13px;font-weight:600;margin-bottom:2px}
+.psd{font-size:13px;color:var(--tx2);line-height:1.65}
+.pse{margin-top:6px;padding:7px 11px;background:var(--gbg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;border:1px solid var(--gbdr)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--bbg);color:var(--b);border:1px solid var(--bbdr);font-weight:500}
+.stip{display:inline-flex;align-items:center;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+.sec-pt{display:inline-flex;align-items:center;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase;letter-spacing:.5px}
+.qwrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin:22px 0}
+.qq{font-size:15px;font-weight:600;line-height:1.5;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{padding:10px 15px;border-radius:var(--rr);border:1px solid var(--bdr);background:var(--bg);font-size:14px;cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb);color:var(--tx)}
+.qopt:hover{border-color:var(--bmid);background:var(--bbg);color:var(--b)}
+.qopt.correct{background:#dcfce7;border-color:var(--gbdr);color:var(--g);font-weight:500}
+.qopt.wrong{background:var(--rbg);border-color:var(--rbdr);color:var(--r)}
+.qfb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--rr);font-size:14px;line-height:1.65}
+.qfb.show{display:block}
+.qfb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--gbdr)}
+.qfb.no{background:var(--rbg);color:#881337;border:1px solid var(--rbdr)}
+.qnxt{display:none;margin-top:11px;padding:9px 20px;background:var(--b);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.qnxt:hover{background:var(--bmid)}.qnxt.show{display:inline-block}
+.qsbig{font-family:var(--fh);font-size:52px;font-weight:600;color:var(--b)}
+.prog{height:3px;background:var(--bdr);border-radius:2px;margin:10px 0 16px;overflow:hidden}
+.prog-f{height:100%;background:var(--b);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--rr);font-size:13px;font-weight:600;text-decoration:none;background:var(--b);color:#fff;transition:background .15s;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn:hover{background:var(--bmid)}
+a.btn.ghost{background:transparent;border:1px solid var(--bdr2);color:var(--tx2)}
+a.btn.ghost:hover{border-color:var(--b);color:var(--b);background:var(--bbg)}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}.sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+  .india-grid{grid-template-columns:1fr 1fr}
+}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.u1{animation:up .4s ease both}.u2{animation:up .4s .07s ease both}.u3{animation:up .4s .14s ease both}
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="toggleSb()">☰</button>
+<div class="ovl" id="ovl" onclick="toggleSb()"></div>
+<div class="shell">
+
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Applications of Human Genetics</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Paper 1 · 9.1 · Pillar 5</div>
+    <div class="tr active"><a href="#top">Applications of Human Genetics</div></a>
+    <div class="sb-lbl" style="margin-top:6px">Contents</div>
+    <div class="tr"><a href="#counselling">A — Genetic counselling</a><span class="tt" onclick="toggleTree('tc1')">▶</span></div>
+    <div class="tc" id="tc1">
+      <a class="tch" href="#counsel-def"><span class="tcd"></span>Definition &amp; principles</a>
+      <a class="tch" href="#counsel-process"><span class="tcd"></span>The counselling process</a>
+      <a class="tch" href="#counsel-india"><span class="tcd"></span>India — disorders &amp; policy</a>
+    </div>
+    <div class="tr"><a href="#screening">B — Genetic screening</a><span class="tt" onclick="toggleTree('tc2')">▶</span></div>
+    <div class="tc" id="tc2">
+      <a class="tch" href="#screening-types"><span class="tcd"></span>Types of screening</a>
+      <a class="tch" href="#prenatal"><span class="tcd"></span>Prenatal diagnosis</a>
+      <a class="tch" href="#nipt"><span class="tcd"></span>NIPT — cell-free DNA</a>
+      <a class="tch" href="#newborn"><span class="tcd"></span>Newborn &amp; carrier screening</a>
+    </div>
+    <div class="tr"><a href="#forensic">C — Forensic genetics</a></div>
+    <div class="tr"><a href="#eugenics">D — Eugenics — history &amp; critique</a><span class="tt" onclick="toggleTree('tc3')">▶</span></div>
+    <div class="tc" id="tc3">
+      <a class="tch" href="#eug-history"><span class="tcd"></span>Galton to Nazi Germany</a>
+      <a class="tch" href="#eug-india"><span class="tcd"></span>Eugenics in India</a>
+      <a class="tch" href="#eug-new"><span class="tcd"></span>New eugenics — CRISPR ethics</a>
+    </div>
+    <div class="tr"><a href="#population-gen">E — Population genetics applications</a></div>
+    <div class="tr"><a href="#ethics">F — Bioethics &amp; social issues</a></div>
+    <div class="tr"><a href="#pyqs">All PYQs</a></div>
+    <div class="tr"><a href="#quiz">Quiz</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-1-pillar4-dna-molecular.html">← Pillar 4</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">P1 · 9.1 · Pillar 5 of 5<br>PYQs: 2016 · 2018 · 2020 · 2022 · 2024</div>
+</nav>
+
+<main class="main" id="top">
+<div class="cbar u1"></div>
+<div class="bc u1"><a href="dashboard.html">Neanderthals</a><span>/</span><span>Paper 1</span><span>/</span><span>9.1</span><span>/</span><span>Pillar 5</span></div>
+
+<section id="overview" style="scroll-margin-top:20px">
+  <span class="ctag u1">Paper 1 · Topic 9.1 · Pillar 5 of 5 — FINAL PILLAR</span>
+  <h1 class="cht u2">Applications of<br><em>Human Genetics</em></h1>
+  <p class="ch-intro u3">All the methods in Pillars 1–4 exist to answer one question: how does this knowledge help humanity? Pillar 5 is where genetics meets medicine, law, policy, ethics, and society. It is the most humanistic — and the most anthropologically rich — pillar of Topic 9.1.</p>
+  <div class="tags u3">
+    <span class="chip cb">Genetic counselling</span>
+    <span class="chip cg">Screening programmes</span>
+    <span class="chip cr">Eugenics — history &amp; critique</span>
+    <span class="chip co">PYQs: 2016 · 2018 · 2020 · 2022 · 2024</span>
+    <span class="chip cp">CRISPR ethics</span>
+    <span class="chip ct">India policy context</span>
+  </div>
+  <div class="call bv" style="margin-top:20px">
+    <span class="call-lbl">Why Pillar 5 is the examiner's favourite for 15–20M questions</span>
+    UPSC anthropology examiners consistently reward answers that connect genetic knowledge to social, ethical, and policy dimensions. A student who can discuss prenatal diagnosis AND the sex-ratio implications in India, or explain CRISPR AND He Jiankui's ethical violation, scores significantly higher than one who just describes the techniques. Pillar 5 is where you demonstrate that you think anthropologically, not just scientifically.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══════════════════
+     A: GENETIC COUNSELLING
+════════════════════ -->
+<section id="counselling" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--bbg),#bfdbfe);color:#0C447C">A</div>
+    <div style="flex:1">
+      <h2 class="stitle">Genetic Counselling <span class="sec-pt">📋 2024 · 2022 · 2016</span></h2>
+      <p class="ssub">Helping families understand and navigate inherited disease — the human face of genetics</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<section id="counsel-def" style="scroll-margin-top:20px">
+  <h3 class="sub">Definition and core principles</h3>
+
+  <blockquote class="sq">
+    <div class="qt">"Genetic counselling is a communication process which deals with the human problems associated with the occurrence, or the risk of occurrence, of a genetic disorder in a family."</div>
+    <div class="qa">— American Society of Human Genetics (ASHG), 1975 — the standard definition used in UPSC answers</div>
+  </blockquote>
+
+  <div class="call bv">
+    <span class="call-lbl">The 5 core principles of genetic counselling — all must appear in 15M answers</span>
+    <strong>1. Non-directiveness:</strong> The counsellor provides information and presents options — does NOT tell the family what decision to make. Autonomy of the family is paramount. (Contrast with eugenics — which is directive.)<br>
+    <strong>2. Informed consent:</strong> All testing and disclosure is voluntary and informed. No coercion.<br>
+    <strong>3. Confidentiality:</strong> Genetic information is sensitive — protects against discrimination (insurance, employment). Tension: what if one family member's risk affects another's?<br>
+    <strong>4. Non-maleficence:</strong> Do no harm — benefits of information must outweigh psychological distress of knowing.<br>
+    <strong>5. Justice:</strong> Access to counselling should not be limited to the wealthy. Equitable distribution of genetic services.
+  </div>
+</section>
+
+<section id="counsel-process" style="scroll-margin-top:20px">
+  <h3 class="sub">The genetic counselling process — step by step</h3>
+
+  <div class="viz-wrap">
+    <div class="viz-title">The genetic counselling workflow</div>
+    <div class="viz-sub">From first presentation to long-term follow-up — a non-directive, family-centred process</div>
+    <svg width="100%" viewBox="0 0 680 340" style="display:block">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </marker>
+      </defs>
+
+      <!-- Step boxes left column -->
+      <rect x="20" y="10" width="280" height="50" rx="8" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="160" y="31" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#0C447C">1. Referral &amp; initial consultation</text>
+      <text x="160" y="47" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#185FA5">Patient/family comes after diagnosis in child or family member</text>
+
+      <line x1="160" y1="60" x2="160" y2="80" stroke="#93c3f0" stroke-width="1.5" marker-end="url(#arr)"/>
+
+      <rect x="20" y="80" width="280" height="50" rx="8" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="160" y="101" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#0C447C">2. Pedigree construction</text>
+      <text x="160" y="117" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#185FA5">3-generation family history; affected members; marriages</text>
+
+      <line x1="160" y1="130" x2="160" y2="150" stroke="#93c3f0" stroke-width="1.5" marker-end="url(#arr)"/>
+
+      <rect x="20" y="150" width="280" height="50" rx="8" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="160" y="171" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#0C447C">3. Diagnosis confirmation</text>
+      <text x="160" y="187" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#185FA5">Karyotype, enzyme assay, molecular testing (PCR, sequencing)</text>
+
+      <line x1="160" y1="200" x2="160" y2="220" stroke="#93c3f0" stroke-width="1.5" marker-end="url(#arr)"/>
+
+      <rect x="20" y="220" width="280" height="50" rx="8" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="160" y="241" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#0C447C">4. Risk assessment &amp; communication</text>
+      <text x="160" y="257" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#185FA5">Recurrence risk calculated; explained in plain language</text>
+
+      <line x1="160" y1="270" x2="160" y2="290" stroke="#93c3f0" stroke-width="1.5" marker-end="url(#arr)"/>
+
+      <rect x="20" y="290" width="280" height="50" rx="8" fill="#bbf7d0" stroke="#86efac" stroke-width="0.5"/>
+      <text x="160" y="311" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#14532d">5. Decision support &amp; follow-up</text>
+      <text x="160" y="327" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Non-directive options discussed; long-term support offered</text>
+
+      <!-- Right side: Key info at each stage -->
+      <rect x="380" y="10" width="290" height="50" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="525" y="28" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#334155">Types of counselling sessions:</text>
+      <text x="525" y="44" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Pre-marital · Prenatal · Neonatal · Post-diagnosis</text>
+
+      <rect x="380" y="80" width="290" height="50" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="525" y="100" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#334155">Pedigree reveals:</text>
+      <text x="525" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Mode of inheritance · Carrier status · Consanguinity</text>
+
+      <rect x="380" y="150" width="290" height="50" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="525" y="170" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#334155">Tests used:</text>
+      <text x="525" y="186" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">CVS · Amniocentesis · NIPT · Blood enzyme assay</text>
+
+      <rect x="380" y="220" width="290" height="50" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="525" y="240" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#334155">Recurrence risks (examples):</text>
+      <text x="525" y="256" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">AR (both carriers): 25% | AD: 50% | X-linked: 50% males</text>
+
+      <rect x="380" y="290" width="290" height="50" rx="6" fill="#bbf7d0" stroke="#86efac" stroke-width="0.5"/>
+      <text x="525" y="310" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#14532d">Options discussed (non-directively):</text>
+      <text x="525" y="326" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Adoption · PGT · Termination · Continue pregnancy · Accept risk</text>
+    </svg>
+  </div>
+
+  <div class="call rv">
+    <span class="call-lbl">The central tension in genetic counselling — non-directiveness vs guidance</span>
+    Strict non-directiveness is an ideal, not always a reality. A counsellor who says "there is a 75% chance your child will have thalassaemia" cannot be fully neutral — the framing itself influences the decision. Research shows counsellors implicitly influence decisions through emphasis, tone, and what information they choose to present first. Some ethicists argue counsellors have a duty to share their professional opinion — the debate between neutrality and beneficence is ongoing.
+  </div>
+</section>
+
+<section id="counsel-india" style="scroll-margin-top:20px">
+  <h3 class="sub">Genetic counselling in India — disorders and programmes</h3>
+  <p class="pr">India carries one of the world's heaviest burdens of genetic disease. Three disorders drive most of the counselling need: thalassaemia, sickle-cell anaemia, and G6PD deficiency — all autosomal recessive, all with high carrier frequencies in specific populations.</p>
+
+  <div class="india-grid">
+    <div class="india-card" style="border-left:3px solid var(--r)">
+      <div class="india-card-name" style="color:var(--r)">Beta-thalassaemia</div>
+      <div class="india-card-stat">~42 million carriers in India</div>
+      <div class="india-card-note">~10,000–15,000 affected births/year. Highest in Gujarat, Maharashtra, Punjab, Bengal, UP. Carrier rate 3–17% depending on community (Sindhi, Bhanushali, Lohana highest at 10–16%). Maharashtra and Kerala have population-level premarital carrier screening. Treatment: regular transfusion + chelation; cure = bone marrow transplant.</div>
+    </div>
+    <div class="india-card" style="border-left:3px solid var(--o)">
+      <div class="india-card-name" style="color:var(--o)">Sickle-cell anaemia</div>
+      <div class="india-card-stat">~1 in 86 births in tribal areas</div>
+      <div class="india-card-note">Concentrated in tribal populations of Odisha, Chhattisgarh, Madhya Pradesh, Jharkhand, Maharashtra, Gujarat. National Sickle Cell Anaemia Elimination Mission (2023) targets zero new affected births by 2047. Carrier screening at marriage registration in many tribal districts. UPSC contemporary policy link.</div>
+    </div>
+    <div class="india-card" style="border-left:3px solid var(--b)">
+      <div class="india-card-name" style="color:var(--b)">G6PD deficiency</div>
+      <div class="india-card-stat">~7.5% of males in India</div>
+      <div class="india-card-note">X-linked recessive. Causes haemolytic anaemia triggered by malaria drugs (primaquine), fava beans, certain antibiotics. High frequency reflects historical selection by malaria. Screening is critical before anti-malarial treatment. Important in the context of India's malaria elimination programme.</div>
+    </div>
+    <div class="india-card" style="border-left:3px solid var(--g)">
+      <div class="india-card-name" style="color:var(--g)">Down syndrome</div>
+      <div class="india-card-stat">~32,000 births/year in India</div>
+      <div class="india-card-note">Trisomy 21. Maternal age is the dominant risk factor. India's growing trend of delayed marriage and childbearing increases incidence. NIPT (Non-Invasive Prenatal Testing) now available in urban centres but unaffordable for most. RBSK (Rashtriya Bal Swasthya Karyakram) covers early identification.</div>
+    </div>
+    <div class="india-card" style="border-left:3px solid var(--p)">
+      <div class="india-card-name" style="color:var(--p)">Congenital hypothyroidism</div>
+      <div class="india-card-stat">1 in 1,700 births in India</div>
+      <div class="india-card-note">The most common treatable inborn disorder. Absent or undersized thyroid gland. If untreated: severe intellectual disability (cretinism). Treatment: thyroxine supplementation from birth — completely prevents disability. RBSK and state newborn screening programmes target this as the top priority.</div>
+    </div>
+    <div class="india-card" style="border-left:3px solid var(--t)">
+      <div class="india-card-name" style="color:var(--t)">Spinal Muscular Atrophy (SMA)</div>
+      <div class="india-card-stat">1 in 6,000–10,000 births</div>
+      <div class="india-card-note">Autosomal recessive. Carrier rate ~1 in 40–50. Gene: SMN1. Progressive motor neuron degeneration. Previously uniformly fatal in type I. Now treatable: Zolgensma (gene therapy, ₹18 crore/dose) or Spinraza (antisense oligonucleotide). India's first government-supported SMA treatment programme underway. Carrier screening can prevent new cases.</div>
+    </div>
+  </div>
+
+  <div class="call tv">
+    <span class="call-lbl">National Sickle Cell Anaemia Elimination Mission (2023) — UPSC policy hook</span>
+    Launched by PM Modi at Shahdol, Madhya Pradesh (July 2023). Target: <strong>eliminate sickle-cell anaemia from India by 2047</strong> (centenary of Independence). Strategy: universal carrier screening of 7 crore tribal population aged 0–40 years; mandatory pre-marital counselling; free treatment; a national registry. Uses point-of-care testing kits deployable in Ayushman Bharat health and wellness centres. Connects genetics, tribal welfare, and public health policy — a perfect UPSC integration.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══════════════════
+     B: GENETIC SCREENING
+════════════════════ -->
+<section id="screening" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--gbg),#bbf7d0);color:#27500A">B</div>
+    <div style="flex:1">
+      <h2 class="stitle">Genetic Screening <span class="sec-pt">📋 2016 · 2020</span></h2>
+      <p class="ssub">Population-level testing to identify those at risk — before symptoms appear</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">Genetic screening differs from genetic counselling: counselling is reactive (a family seeks help after a diagnosis); screening is proactive (entire populations tested to find those at risk). It operates at three stages: before birth (prenatal), at birth (neonatal), or before marriage (pre-marital/carrier).</p>
+</section>
+
+<section id="screening-types" style="scroll-margin-top:20px">
+  <h3 class="sub">Types of genetic screening</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Type</th><th>When</th><th>What it detects</th><th>Tools used</th><th>India context</th></tr>
+      <tr><td><strong>Pre-marital / carrier screening</strong></td><td>Before marriage or conception</td><td>Carrier status — both partners carry same recessive allele (25% risk of affected child)</td><td>Blood test (Hb electrophoresis for thalassaemia, sickle-cell), PCR mutation analysis</td><td>Mandatory in Maharashtra, Kerala for thalassaemia; sickle-cell elimination mission; some communities self-organise screening</td></tr>
+      <tr><td><strong>Prenatal screening</strong></td><td>During pregnancy</td><td>Chromosomal anomalies, neural tube defects, structural abnormalities, single-gene disorders</td><td>Maternal serum screening (AFP, triple test), NT ultrasound, NIPT, amniocentesis, CVS</td><td>PCPNDT Act restricts sex disclosure; India has highest Down syndrome burden in world due to late marriage trends</td></tr>
+      <tr><td><strong>Neonatal (newborn) screening</strong></td><td>24–48 hrs after birth</td><td>Treatable metabolic disorders: PKU, congenital hypothyroidism, CAH, galactosaemia, G6PD</td><td>Dried blood spot (Guthrie card), tandem mass spectrometry, enzyme assay, TSH measurement</td><td>RBSK (Rashtriya Bal Swasthya Karyakram) — national programme; state-level programmes in Tamil Nadu, Maharashtra, Goa, Andhra Pradesh</td></tr>
+      <tr><td><strong>Cascade screening</strong></td><td>After index case identified</td><td>Relatives of a patient screened for same mutation — finds carriers in the family</td><td>Targeted mutation testing; PCR; sequence analysis</td><td>Used for thalassaemia, BRCA1/2 (breast cancer genes), familial hypercholesterolaemia</td></tr>
+      <tr><td><strong>Pre-implantation genetic testing (PGT)</strong></td><td>During IVF, before embryo transfer</td><td>Chromosomal abnormalities (PGT-A), specific gene mutations (PGT-M), structural rearrangements (PGT-SR)</td><td>Single-cell PCR; whole genome amplification; array CGH; NGS</td><td>Available in IVF centres in major Indian cities; costly (~₹1–2 lakh extra per cycle); raises ethical concerns about "designer babies"</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="prenatal" style="scroll-margin-top:20px">
+  <h3 class="sub">Prenatal diagnosis — methods and timing</h3>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Timeline of prenatal diagnosis options</div>
+    <svg width="100%" viewBox="0 0 680 210" style="display:block">
+      <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Gestational timeline -->
+      <line x1="40" y1="50" x2="640" y2="50" stroke="#e2ddd4" stroke-width="2"/>
+      <!-- Weeks markers -->
+      <line x1="40" y1="44" x2="40" y2="56" stroke="#4a4640" stroke-width="1.5"/><text x="40" y="70" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Wk 4</text>
+      <line x1="130" y1="44" x2="130" y2="56" stroke="#4a4640" stroke-width="1.5"/><text x="130" y="70" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Wk 10</text>
+      <line x1="220" y1="44" x2="220" y2="56" stroke="#4a4640" stroke-width="1.5"/><text x="220" y="70" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Wk 16</text>
+      <line x1="370" y1="44" x2="370" y2="56" stroke="#4a4640" stroke-width="1.5"/><text x="370" y="70" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Wk 24</text>
+      <line x1="520" y1="44" x2="520" y2="56" stroke="#4a4640" stroke-width="1.5"/><text x="520" y="70" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Wk 34</text>
+      <line x1="640" y1="44" x2="640" y2="56" stroke="#4a4640" stroke-width="1.5"/><text x="640" y="70" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Wk 40</text>
+
+      <!-- NIPT bar -->
+      <rect x="80" y="82" width="480" height="20" rx="4" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="320" y="96" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#1d4ed8">NIPT (cell-free fetal DNA in maternal blood) — from 10 weeks</text>
+
+      <!-- CVS bar -->
+      <rect x="115" y="108" width="130" height="20" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="180" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">CVS (10–13 wks)</text>
+
+      <!-- First trimester combined bar -->
+      <rect x="115" y="134" width="160" height="20" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="195" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">1st tri combined (11–14 wks)</text>
+
+      <!-- Amniocentesis bar -->
+      <rect x="205" y="108" width="180" height="20" rx="4" fill="#fce7f3" stroke="#f9a8d4" stroke-width="0.5"/>
+      <text x="295" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">Amniocentesis (15–20 wks)</text>
+
+      <!-- AFP/triple test bar -->
+      <rect x="205" y="134" width="180" height="20" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="0.5"/>
+      <text x="295" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">Triple test / AFP (15–20 wks)</text>
+
+      <!-- Anomaly scan -->
+      <rect x="295" y="108" width="160" height="20" rx="4" fill="#ccfbf1" stroke="#5eead4" stroke-width="0.5"/>
+      <text x="375" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0f766e">Anomaly scan (18–22 wks)</text>
+
+      <!-- Legend and key insight -->
+      <text x="340" y="176" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#4a4640">Earlier = more time for informed decision. Later = more information available.</text>
+      <text x="340" y="194" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478" font-style="italic">India context: PCPNDT Act (1994) prohibits prenatal sex determination and sex-selective abortion. All facilities must register and maintain records.</text>
+    </svg>
+  </div>
+</section>
+
+<section id="nipt" style="scroll-margin-top:20px">
+  <h3 class="sub">NIPT — Non-Invasive Prenatal Testing</h3>
+  <div class="call gv">
+    <span class="call-lbl">The revolution in prenatal screening — no needle in the womb</span>
+    NIPT analyses cell-free foetal DNA (cffDNA) circulating in the maternal bloodstream from ~10 weeks of pregnancy. The foetal DNA (from placental cells that die and shed DNA into maternal blood) constitutes ~10–15% of total cell-free DNA in the maternal circulation. High-throughput sequencing of the sample can detect trisomies (21, 18, 13), sex chromosome aneuploidy, and some microdeletions with sensitivity >99.9%.<br><br>
+    <strong>Advantages over amniocentesis/CVS:</strong> No procedural risk (no miscarriage risk ~0.5–1% from invasive procedures). Available from 10 weeks. Detects 5× more chromosomal disorders than traditional screening.<br><br>
+    <strong>Important limitation:</strong> NIPT is a <em>screening</em> test, not a <em>diagnostic</em> test. A positive NIPT still requires confirmation by CVS or amniocentesis before termination can be considered.<br><br>
+    <strong>India context:</strong> Available at ₹8,000–20,000 in urban centres. Not covered by government insurance. Access is inequitable. PCPNDT regulations apply — sex disclosure to parents is prohibited in India regardless of method.
+  </div>
+</section>
+
+<section id="newborn" style="scroll-margin-top:20px">
+  <h3 class="sub">Newborn screening — catching treatable disorders before damage occurs</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--g)"></span><span class="acn">RBSK — Rashtriya Bal Swasthya Karyakram (India's national programme)</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Launched:</strong> 2013, under the National Health Mission.<br>
+        <strong>Coverage:</strong> Screens children 0–18 years for 4Ds — Defects at birth, Diseases, Deficiencies, Developmental delays/disabilities.<br>
+        <strong>Conditions screened:</strong> Congenital hypothyroidism, congenital hearing loss, congenital cataracts, congenital heart disease, neural tube defects, Down syndrome, club foot, cleft lip/palate, developmental delays, anaemia, malnutrition.<br>
+        <strong>Mechanism:</strong> Mobile health teams (2 per block) screen every child in Anganwadis and government schools. Referral to District Early Intervention Centres (DEICs) for confirmatory diagnosis and management.<br>
+        <strong>Scale:</strong> 2 billion child health screenings have been conducted (cumulative). Over 21 lakh children provided treatment/management annually.<br>
+        <strong>Limitation:</strong> Not yet a biochemical/molecular screening programme for inborn errors of metabolism (unlike developed countries' expanded newborn screening panels). Congenital hypothyroidism screening exists in some states (Tamil Nadu, Goa, Maharashtra) but not universally.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--g)"></span><span class="acn">Wilson &amp; Jungner criteria — when is a screening programme justified?</span><span class="acv">▼</span></div>
+      <div class="acb">
+        WHO criteria (1968) for justifying a population screening programme. Every condition screened must meet these:<br><br>
+        1. The condition must be an important health problem<br>
+        2. Its natural history must be well understood<br>
+        3. There must be a recognisable early or latent stage<br>
+        4. There must be an effective treatment available<br>
+        5. There must be a suitable test that is acceptable to the population<br>
+        6. The test must be validated (sensitivity, specificity, PPV established)<br>
+        7. The benefit of early detection must outweigh the psychological and other harms of screening<br>
+        8. The cost must be economically balanced relative to the benefit<br><br>
+        <strong>Examiner loves this:</strong> These criteria explain WHY we screen for PKU (treatable by diet) but don't screen for Huntington's (no effective treatment, diagnosis causes severe psychological harm with no intervention possible).
+        <div style="margin-top:8px;padding:8px 12px;background:var(--gbg);border-radius:6px;font-size:12px;color:#14532d">Wilson &amp; Jungner criteria are a perfect 10M answer structure — list them with one example each, then apply to India's specific screening priorities.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══════════════════
+     C: FORENSIC
+════════════════════ -->
+<section id="forensic" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--obg),#fde68a);color:#633806">C</div>
+    <div style="flex:1">
+      <h2 class="stitle">Forensic Genetics — Applications</h2>
+      <p class="ssub">From crime scenes to missing persons — the legal applications of human genetics</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="call ov">
+    <span class="call-lbl">Summary of forensic genetics applications — connect to Pillar 4 for full treatment</span>
+    The methods (STR profiling, Sanger sequencing, PCR) are covered in Pillar 4. Here we focus on the <strong>application contexts</strong> and <strong>Indian policy</strong>:<br><br>
+    <strong>Criminal investigation:</strong> Identifying perpetrators from trace evidence (blood, semen, hair roots, touch DNA). Exonerating wrongly convicted persons (Innocence Project: 375+ exonerations in USA). India: 26/11 Mumbai attacks, Nirbhaya case, Aarushi Talwar case.<br><br>
+    <strong>Disaster victim identification (DVI):</strong> 2004 Indian Ocean Tsunami, 1999 Kargil War, Uttarakhand floods 2013. The most humanitarian application of forensic genetics.<br><br>
+    <strong>Missing persons and unidentified bodies:</strong> National Missing Persons database in India (using ICJS — Integrated Criminal Justice System). Indian Army DNA database for all personnel.<br><br>
+    <strong>Paternity and kinship:</strong> Courts increasingly use DNA evidence. SC ruling (2010, Bhabani Prasad Jena case): courts can order DNA testing in paternity disputes, but refusal to submit to testing can be used as adverse evidence.<br><br>
+    <strong>Immigration:</strong> DNA kinship verification for family reunification claims (used by UNHCR and EU member states).
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══════════════════
+     D: EUGENICS
+════════════════════ -->
+<section id="eugenics" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--rbg),#fecaca);color:#7f1d1d">D</div>
+    <div style="flex:1">
+      <h2 class="stitle">Eugenics — History, Critique &amp; New Forms <span class="sec-pt">📋 2018 · 2022</span></h2>
+      <p class="ssub">The dark history of genetics misused — and the new ethical dilemmas of genomic technology</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">Eugenics is the deliberate attempt to improve the genetic composition of a human population by encouraging reproduction of people with "desirable" traits (positive eugenics) and discouraging or preventing reproduction of those with "undesirable" traits (negative eugenics). The history of eugenics is a warning about what happens when genetics meets ideology.</p>
+</section>
+
+<section id="eug-history" style="scroll-margin-top:20px">
+  <h3 class="sub">From Galton to Nazi Germany — a history of ideas gone wrong</h3>
+
+  <div class="eug-card">
+    <div class="eug-head" onclick="togEug(this)">
+      <span class="eug-badge" style="background:#dbeafe;color:#1d4ed8">1883</span>
+      <span class="eug-name">Francis Galton — "eugenics" coined</span>
+      <span class="eug-chev">▼</span>
+    </div>
+    <div class="eug-body">
+      Galton (Darwin's half-cousin) coined the term "eugenics" (Greek: eu = good, genos = birth) in 1883 in his book <em>Inquiries into Human Faculty and its Development</em>. He proposed that intelligence and character were heritable (from his family study of "genius" men) and that society should encourage the "fit" to reproduce more (positive eugenics).<br><br>
+      <strong>Galton's flaws:</strong> He conflated social success with genetic fitness — entirely ignoring the role of privilege, education, and opportunity. He assumed traits he valued (Victorian upper-class intelligence) were objectively "superior" — a position soaked in class and racial bias. Despite being the father of modern statistics, his eugenic thinking was scientifically unsound — most human traits are polygenic, environmentally influenced, and continuous.
+    </div>
+  </div>
+
+  <div class="eug-card">
+    <div class="eug-head" onclick="togEug(this)">
+      <span class="eug-badge" style="background:#dbeafe;color:#1d4ed8">1907–1930s</span>
+      <span class="eug-name">American eugenics — forced sterilisation laws</span>
+      <span class="eug-chev">▼</span>
+    </div>
+    <div class="eug-body">
+      The USA was the first country to pass compulsory sterilisation laws. By 1928, 21 US states had such laws. Buck v. Bell (1927) — the US Supreme Court upheld forced sterilisation of the "feeble-minded" in a notorious 8-1 decision. Justice Oliver Wendell Holmes: "Three generations of imbeciles are enough." An estimated 60,000 Americans were forcibly sterilised — targeting the poor, disabled, immigrants, and racial minorities.<br><br>
+      <strong>Harry Laughlin's Model Eugenic Sterilization Law</strong> directly inspired the Nazi Racial Laws of 1933. The connection between American eugenics and Nazism was not accidental.
+    </div>
+  </div>
+
+  <div class="eug-card">
+    <div class="eug-head" onclick="togEug(this)">
+      <span class="eug-badge" style="background:#ffe4e6;color:#be123c">1933–1945</span>
+      <span class="eug-name">Nazi Germany — eugenics to genocide</span>
+      <span class="eug-chev">▼</span>
+    </div>
+    <div class="eug-body">
+      The Nazi regime enacted the <em>Law for the Prevention of Hereditarily Diseased Offspring</em> (1933) — mandating sterilisation of people with schizophrenia, epilepsy, intellectual disability, deafness, blindness, alcoholism, and "severe morphological deformity." 400,000 people were forcibly sterilised.<br><br>
+      This escalated into Aktion T4 (1939–1941) — systematic murder of 200,000+ disabled Germans. Then to the Holocaust — the industrialised murder of 6 million Jews, Roma, LGBTQ+ people, and others deemed "undesirable." The Nazis explicitly used eugenic scientific language to justify each step.<br><br>
+      <strong>The Nuremberg Code (1947):</strong> The doctors' trial at Nuremberg established the foundational principles of research ethics: voluntary informed consent, no undue harm, subjects can withdraw, experiments must be justified by scientific need. These principles directly respond to the Nazi abuses.
+    </div>
+  </div>
+
+  <div class="eug-card">
+    <div class="eug-head" onclick="togEug(this)">
+      <span class="eug-badge" style="background:#fef3c7;color:#b45309">1970s–1990s</span>
+      <span class="eug-name">Coercive sterilisation in India — the Emergency and after</span>
+      <span class="eug-chev">▼</span>
+    </div>
+    <div class="eug-body">
+      <strong>The Emergency (1975–1977):</strong> India's family planning programme under Sanjay Gandhi became coercive. Forced sterilisations, primarily of poor men (vasectomies), were carried out to meet government targets. Estimates range from 6–8 million sterilisations in 1976–77 alone — many forced. The programme severely damaged public trust in government health services and contributed to Indira Gandhi's electoral defeat in 1977.<br><br>
+      <strong>Post-Emergency sterilisation camps:</strong> Mass sterilisation camps (primarily tubectomies for women) continued for decades, often with inadequate informed consent, unhygienic conditions, and financial incentives that amounted to coercion for poor women. The 2014 Chhattisgarh sterilisation deaths (13 women died after a single day mass tubectomy camp) brought international condemnation.<br><br>
+      <strong>Anthropological perspective:</strong> Indian sterilisation practices disproportionately targeted scheduled castes, scheduled tribes, and minority communities — reflecting how population control policy intersects with caste and communal hierarchies.
+    </div>
+  </div>
+
+  <div class="call rv">
+    <span class="call-lbl">Why eugenics was scientifically wrong — not just morally wrong</span>
+    <strong>1. Polygenic traits:</strong> Most traits eugenicists targeted (intelligence, character, "fitness") are controlled by thousands of genes plus environment — not simple Mendelian inheritance. You cannot selectively breed for these traits without also eliminating most of the population's genetic diversity.<br>
+    <strong>2. Phenotype ≠ genotype:</strong> A person with a genetic disorder can be highly productive and valued; a "healthy" phenotype can mask carrier status. You cannot judge genetic worth from appearance or social performance.<br>
+    <strong>3. Genetic drift and load:</strong> Every human carries ~5–10 lethal recessive alleles. "Eliminating" such alleles is mathematically impossible without eliminating virtually all humans.<br>
+    <strong>4. Environmental confounding:</strong> The traits eugenicists equated with "fitness" — educational achievement, economic success — are overwhelmingly driven by social privilege, not genetics. Galton studied successful people who were simply born into wealthy, educated families.
+  </div>
+</section>
+
+<section id="eug-new" style="scroll-margin-top:20px">
+  <h3 class="sub">New eugenics — CRISPR, germline editing &amp; designer babies</h3>
+  <p class="pr">Modern genetic technology has reopened eugenic possibilities in a new guise. The ability to select embryos (PGT), edit germlines (CRISPR), and sequence entire foetal genomes prenatally creates choices that previous generations never had — and ethical dilemmas they never faced.</p>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">He Jiankui case (2018) — the red line that was crossed</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Chinese biophysicist He Jiankui announced in November 2018 that he had created the world's first gene-edited babies — twins Lulu and Nana — by editing the CCR5 gene in their embryos using CRISPR-Cas9 to confer resistance to HIV infection.<br><br>
+        <strong>Why this was a profound ethical violation:</strong><br>
+        (1) Germline editing — changes are heritable to all future descendants<br>
+        (2) No medical necessity — the HIV risk to the twins was manageable without editing<br>
+        (3) Informed consent was compromised — parents not fully briefed on experimental risks<br>
+        (4) Unknown off-target effects — CRISPR can cut unintended genomic sites<br>
+        (5) CCR5 deletion may increase susceptibility to West Nile virus and influenza<br>
+        (6) Conducted in secret, bypassing institutional ethics review<br><br>
+        <strong>Outcome:</strong> He Jiankui was sentenced to 3 years in prison and fined 3 million yuan by a Chinese court (2019). A third edited baby (gene-edited to same CCR5 deletion) was born in 2019. International scientific community called for a global moratorium on heritable human genome editing.<br><br>
+        <strong>WHO International Registry:</strong> WHO established a global registry for human genome editing studies (2021) to track and regulate such research internationally.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--p)"></span><span class="acn">The "designer baby" spectrum — where does therapy end and enhancement begin?</span><span class="acv">▼</span></div>
+      <div class="acb">
+        The crucial ethical distinction in reproductive genetics:<br><br>
+        <strong>Treatment end (widely accepted):</strong> PGT to avoid a known fatal genetic disease (Tay-Sachs, Huntington's). Selecting embryos without severe disorders. Treating a life-threatening monogenic disease in a living patient (somatic gene therapy).<br><br>
+        <strong>Grey zone:</strong> PGT for late-onset conditions like BRCA1/2 (breast cancer risk). "Saviour siblings" — selecting an embryo by HLA type to produce a sibling who can donate bone marrow to a sick sibling (India: Mistry family case in UK, 2002).<br><br>
+        <strong>Enhancement end (widely rejected):</strong> Selecting embryos for intelligence, height, athletic ability. Editing germline for non-medical traits. Creating embryos specifically to harvest cells without intention of birth.<br><br>
+        <strong>The disability rights perspective:</strong> All prenatal selection against genetic conditions implies that the lives of people with those conditions are less valuable — the "expressivist objection." People with Down syndrome, deafness, or dwarfism argue their lives are not the suffering that genetic elimination implies.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--g)"></span><span class="acn">Approved gene therapy — where genetics genuinely saves lives</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Not all genetic intervention is ethically problematic. <strong>Somatic gene therapy</strong> — treating a living patient's cells without heritable changes — is approved and transformative:<br><br>
+        <strong>Luxturna (Spark Therapeutics, 2017):</strong> AAV2 vector delivering RPE65 gene. Treats Leber congenital amaurosis (inherited blindness). First FDA-approved gene therapy for inherited disease. Cost: $850,000.<br><br>
+        <strong>Zolgensma (Novartis, 2019):</strong> AAV9 vector delivering SMN1 gene. Treats spinal muscular atrophy type 1 (uniformly fatal without treatment). One injection; transformative outcomes. Cost: $2.1 million — world's most expensive drug. India: government negotiated access; first doses administered ~2022.<br><br>
+        <strong>Casgevy (CRISPR Therapeutics / Vertex, 2023):</strong> First CRISPR-based therapy approved (UK, USA). Treats sickle-cell disease and beta-thalassaemia by reactivating foetal haemoglobin (HbF) in adult cells. Potentially curative. Somatic editing only (not heritable).<br><br>
+        <strong>India relevance:</strong> Casgevy for thalassaemia/sickle-cell could transform the burden of these diseases in India — but at ~$2.2 million per treatment, access will require dramatic price reduction or biosimilar development.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══════════════════
+     E: POPULATION GENETICS
+════════════════════ -->
+<section id="population-gen" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--tbg),#99f6e4);color:#085041">E</div>
+    <div style="flex:1">
+      <h2 class="stitle">Population Genetics Applications</h2>
+      <p class="ssub">Understanding human diversity, disease burden, and evolutionary history at the population level</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">Population genetics applies genetic methods to entire populations, asking: how is genetic variation distributed across human populations? Why do some populations have higher frequencies of certain diseases? How have evolutionary forces (selection, drift, migration) shaped the genetic landscape of humanity?</p>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">Hardy-Weinberg equilibrium — the null model of population genetics</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>The principle (Hardy 1908, Weinberg 1908):</strong> In an infinitely large, randomly mating population with no mutation, migration, selection, or genetic drift, allele and genotype frequencies remain constant generation after generation.<br><br>
+        <strong>For two alleles (p and q) at one locus:</strong><br>
+        • p + q = 1 (allele frequencies sum to 1)<br>
+        • p² + 2pq + q² = 1 (genotype frequencies: AA + Aa + aa)<br><br>
+        <strong>Application in anthropology:</strong><br>
+        (1) Calculate carrier frequency from disease frequency: if sickle-cell disease (ss) occurs at 1% → q² = 0.01 → q = 0.1 → carrier frequency (2pq) = 2 × 0.9 × 0.1 = 0.18 (18%). This is used for counselling: "18% of this population are carriers."<br>
+        (2) Test for evolutionary forces: if observed genotype frequencies deviate significantly from H-W expectations → some evolutionary force (selection, drift, non-random mating) is operating.<br>
+        (3) Compare populations: differences in allele frequencies between populations reflect their evolutionary histories.
+        <div style="margin-top:8px;padding:8px 12px;background:var(--tbg);border-radius:6px;font-size:12px;color:#134e4a">H-W formula calculation questions appear in UPSC — learn the algebra. Always connect to anthropological meaning: the calculation tells you how many carriers exist in a population, driving counselling need.</div>
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">Balanced polymorphism — why sickle-cell disease persists in malaria zones</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>The paradox:</strong> Sickle-cell disease is severe — without treatment, most die before reproductive age. Selection should eliminate the HbS allele. Yet it persists at high frequencies (10–40%) in malaria-endemic regions of Africa, India, and the Mediterranean.<br><br>
+        <strong>The explanation — heterozygote advantage (overdominance):</strong> Heterozygotes (HbAS — sickle-cell trait) are partially protected against falciparum malaria. The malarial parasite Plasmodium falciparum cannot complete its life cycle in HbAS cells (they sickle under the low-oxygen conditions inside infected cells, destroying the parasite). HbAS individuals have ~50% lower mortality from malaria.<br><br>
+        <strong>The balance:</strong> HbSS (disease) is disadvantaged; HbAA (normal) is susceptible to malaria; HbAS (carrier) has balanced advantage. This maintains the HbS allele at a stable equilibrium — classic balanced polymorphism.<br><br>
+        <strong>Why this matters for anthropology:</strong> It proves that "disease alleles" are not simply errors of nature — they can be maintained by natural selection when the heterozygote has a fitness advantage. The ABO-cholera connection is another example: group O is more susceptible to Vibrio cholerae toxin; group A is more susceptible to Helicobacter pylori. Allele frequencies reflect the pathogen environment of a population's evolutionary history.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">Founder effect, bottleneck &amp; genetic drift — small populations and disease</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Founder effect:</strong> When a small group of individuals establishes a new population, only their alleles are represented. Random chance determines which alleles the founders carried — not fitness. Result: high frequencies of alleles that were merely common in the founders, regardless of whether they are adaptive.<br><br>
+        <strong>Classic examples:</strong><br>
+        • <em>Tay-Sachs disease</em> in Ashkenazi Jews: 1 in 30 carrier rate (vs 1 in 300 in non-Jewish populations). The Ashkenazi Jewish population descended from a small founding group (~350 individuals in medieval Europe) that by chance carried a higher frequency of the HEXA mutation.<br>
+        • <em>Ellis-van Creveld syndrome</em> (extra fingers + short stature) in Old Order Amish: 1 in 5 carriers. Traced to a single couple who emigrated from Europe in 1744.<br>
+        • <em>Finnish disease heritage:</em> Finland has 36 rare genetic diseases at unusually high frequency because of the small founding population of Finland ~2000 years ago.<br><br>
+        <strong>India:</strong> Endogamous caste and community groups show founder effects. Some genetic diseases are highly concentrated in specific castes/communities: <em>Friedreich's ataxia</em> in Punjabi Arora community, <em>Spastic paraplegia</em> in certain Brahmin subgroups, etc. The genetic study of Indian castes reveals founder effects from endogamy over ~2,000 years.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══════════════════
+     F: BIOETHICS
+════════════════════ -->
+<section id="ethics" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--pibg),#f5b8d4);color:#831843">F</div>
+    <div style="flex:1">
+      <h2 class="stitle">Bioethics of Human Genetics <span class="sec-pt">📋 2018 · 2022</span></h2>
+      <p class="ssub">The ethical, legal, and social implications (ELSI) of genetic knowledge</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Ethical issue</th><th>The dilemma</th><th>Competing values</th><th>UPSC angle</th></tr>
+      <tr><td><strong>Genetic privacy &amp; discrimination</strong></td><td>Employers or insurers could use genetic data to discriminate against people with disease risk alleles</td><td>Individual privacy vs. institutional risk assessment</td><td>India: no GINA equivalent (Genetic Information Nondiscrimination Act); Puttaswamy judgment (Right to Privacy, 2017) provides partial protection; DNA Bill 2019</td></tr>
+      <tr><td><strong>Prenatal sex selection</strong></td><td>Prenatal diagnosis enabling sex-selective abortion — a major problem in India with cultural preference for male children</td><td>Reproductive autonomy vs. prevention of sex-ratio distortion</td><td>PCPNDT Act (1994, amended 2003): prohibits sex determination and communication of sex. Declining sex ratio at birth in India (914 girls per 1000 boys, 2011) — underlines enforcement failures</td></tr>
+      <tr><td><strong>Direct-to-consumer (DTC) genetic testing</strong></td><td>23andMe, AncestryDNA etc. provide ancestry and health risk information without physician involvement — risks: misinterpretation, anxiety, no counselling</td><td>Consumer freedom vs. protection from harm</td><td>US FDA regulates; India has no specific regulation. ABHA (Ayushman Bharat Health Account) digital health framework does not yet address genomic data governance</td></tr>
+      <tr><td><strong>Genetic determinism</strong></td><td>Public and media often interpret genetic findings as destiny — "the gene for X" framing ignores environment and complexity</td><td>Scientific accuracy vs. public understanding</td><td>Anthropological critique: XYY criminality myth (refuted), "warrior gene" MAOA controversies, race and IQ claims — all misuse genetic data</td></tr>
+      <tr><td><strong>Indigenous genomics</strong></td><td>Research on tribal populations for population genetics often happens without adequate community consent; findings can affect land rights, political recognition, or cultural identity</td><td>Scientific knowledge vs. community sovereignty</td><td>UNDRIP (2007) Article 31: indigenous peoples have rights to their genetic resources and traditional knowledge. CSIR guidelines for Indian tribal genomic research require community consultation</td></tr>
+      <tr><td><strong>Access and equity</strong></td><td>CRISPR therapies, NIPT, WGS are only available to the wealthy. Genetic medicine risks becoming a source of deeper inequality</td><td>Innovation vs. distributive justice</td><td>India: Zolgensma (SMA) at ₹18 crore/dose; thalassaemia cure (Casgevy) inaccessible; Genetic counselling sparse outside urban centres — rural India has minimal access</td></tr>
+    </table>
+  </div>
+
+  <div class="call pv">
+    <span class="call-lbl">The four bioethical principles (Beauchamp &amp; Childress) — apply to any genetics ethics question</span>
+    <strong>1. Autonomy:</strong> Respect the individual's right to make their own informed decisions about genetic testing and disclosure.<br>
+    <strong>2. Beneficence:</strong> Genetic services should provide genuine benefit — not just information that causes harm without therapeutic possibility.<br>
+    <strong>3. Non-maleficence:</strong> Do no harm — Huntington's testing of at-risk individuals who do not want to know (no treatment available) may cause more harm than good.<br>
+    <strong>4. Justice:</strong> Genetic services should be equitably distributed; the benefits of genomics should not be available only to the wealthy.<br><br>
+    These four principles map neatly onto the critique of eugenics (which violated all four) and the aspirations of modern genetic medicine (which tries to uphold all four).
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- PYQs -->
+<section id="pyqs" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">Q</div>
+    <div style="flex:1"><h2 class="stitle">All PYQs — Pillar 5</h2><p class="ssub">2016 · 2018 · 2020 · 2022 · 2024 — full answer frameworks</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="pyq open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span style="font-size:14px">📋</span>
+      <span class="pyq-hdr-t">PYQs — Applications of Human Genetics</span>
+      <span class="pyq-hdr-c">6 questions · 2016–2024</span>
+      <span class="pyq-hdr-a">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <div class="pyq-card open">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y24">2024</span><span class="marks">15M</span>
+          <div class="pyq-q">Discuss the applications of human genetics in healthcare with special reference to India.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Comprehensive applications survey with INDIA as the central frame throughout. Not just listing applications — contextualising each to the Indian health burden, existing programmes (RBSK, Sickle Cell Mission), policy frameworks (PCPNDT, DNA Bill), and gaps. Examiner rewards India-specific data over generic international examples.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Introduction — India's genetic health burden</div><div class="psd">India has the world's largest burden of thalassaemia (42 million carriers), the highest number of sickle-cell disease patients globally (~12–15 million), 32,000 Down syndrome births/year, and widespread G6PD deficiency (7.5% of males). Genetic medicine is not an optional luxury — it is a public health imperative.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Genetic counselling programmes</div><div class="psd">Pre-marital counselling for thalassaemia in Maharashtra, Gujarat, Kerala. National Sickle Cell Anaemia Elimination Mission (2023): universal carrier screening of 7 crore tribal people; target elimination by 2047. Pre-marital certification being piloted in tribal districts of Chhattisgarh, Odisha. Challenge: shortage of trained genetic counsellors; only ~300 certified genetic counsellors in India (one per 4 million people).</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Newborn screening — RBSK</div><div class="psd">Rashtriya Bal Swasthya Karyakram (2013): screens children 0–18 for 4Ds. Congenital hypothyroidism universally screened in Tamil Nadu, Goa, Maharashtra, Andhra Pradesh — ~1:1,700 births; treatment (thyroxine) fully prevents intellectual disability if started within 2 weeks. National expansion of expanded newborn screening (for 50+ disorders by tandem MS/MS) is planned under NHP 2017 but not yet implemented uniformly.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Prenatal diagnosis</div><div class="psd">PCPNDT Act (1994, amended 2003): prohibits sex determination and communication of sex — addresses India's sex-selective abortion problem (sex ratio at birth: ~914 girls per 1000 boys in 2011). NIPT available in urban centres for chromosomal aneuploidy — but costs ₹8,000–20,000, excluding majority of population. CVS and amniocentesis available in tertiary centres for high-risk pregnancies.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Molecular diagnostics and pharmacogenomics</div><div class="psd">PCR-based diagnosis: thalassaemia mutations (200+ Indian-specific mutations characterised), sickle-cell (ARMS-PCR), tuberculosis (GeneXpert for rifampicin resistance), HIV viral load. IndiGen Programme (CSIR, 2019) sequenced 1,029 Indian genomes — identified Indian-specific pharmacogenomic variants affecting response to warfarin, clopidogrel, codeine. Population-specific drug dosing guidelines being developed.</div></div></div>
+          <div class="pstep"><div class="psn">6</div><div><div class="pst">Forensics and identity</div><div class="psd">CDFD Hyderabad (est. 1995) — DNA profiling for courts, CBI. Indian Army DNA database for all personnel. DNA Technology (Use and Application) Regulation Bill 2019 — proposes National DNA Data Bank; controversial on privacy grounds (Puttaswamy judgment 2017). 26/11 Mumbai: DNA identified victims and attackers' remains.</div></div></div>
+          <div class="pstep"><div class="psn">7</div><div><div class="pst">Conclusion — equity challenge</div><div class="psd">India's genetic healthcare revolution faces a fundamental equity challenge: most advances (NIPT, WGS, gene therapy) are accessible only to the urban wealthy. Thalassaemia cure (Casgevy, CRISPR-based) costs $2.2 million — inaccessible. A just genetic healthcare system requires expanding affordable genetic counselling, newborn screening, and eventually gene therapy to rural and tribal populations.</div><div class="pse">"India carries the world's greatest burden of preventable genetic disease. The question is not whether genetics can help — it already can. The question is whether the benefits reach those who need them most."</div></div></div>
+          <div class="kws"><span class="kw">42 million thalassaemia carriers</span><span class="kw">RBSK</span><span class="kw">Sickle Cell Mission 2023</span><span class="kw">PCPNDT Act</span><span class="kw">CDFD</span><span class="kw">IndiGen</span><span class="kw">Casgevy</span><span class="kw">Puttaswamy</span></div>
+          <span class="stip">✓ India data + programmes + policy + equity challenge = full marks. Generic international examples penalised in this question.</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y22">2022</span><span class="marks">20M</span>
+          <div class="pyq-q">Critically examine the concept of eugenics and its implications for human genetic research.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>"Critically examine" = history + definition + scientific critique + moral critique + contemporary forms. The word "implications for human genetic research" means connect to modern issues (CRISPR, PGT, designer babies, disability rights). Don't just describe the history — critically analyse it and draw contemporary lessons.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Define eugenics</div><div class="psd">Eugenics (Galton, 1883): deliberate improvement of the genetic composition of a population through selective reproduction. Positive eugenics: encouraging reproduction of the "fit." Negative eugenics: preventing reproduction of the "unfit" through sterilisation, segregation, or elimination.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Historical trajectory — from science to atrocity</div><div class="psd">Galton (1883) → American forced sterilisation laws (Buck v. Bell, 1927, 60,000 sterilisations) → Nazi Germany (Law for Prevention of Hereditarily Diseased Offspring, 1933; Aktion T4; Holocaust) → India's Emergency mass sterilisations (1975-77, ~8 million). The Nuremberg Code (1947) established informed consent as a foundational ethical principle in response to Nazi experiments.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Scientific critiques of classical eugenics</div><div class="psd">(a) Genetic reductionism: complex traits (intelligence, character) are polygenic and environmentally determined — cannot be "bred out." (b) Genetic load: every human carries ~5–10 recessive lethal alleles — elimination is mathematically impossible. (c) Phenotype ≠ genotype: social success reflects privilege, not genetic fitness. (d) Genetic diversity: homogenisation of populations reduces adaptive capacity to new environments and pathogens.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Moral critiques</div><div class="psd">(a) Violates autonomy: forced sterilisation denies bodily self-determination. (b) Violates non-maleficence: caused massive suffering, death. (c) Violates justice: eugenics consistently targeted marginalised groups — the poor, disabled, racial minorities, immigrants. (d) Expressivist objection: selecting against genetic conditions implicitly devalues the lives of people currently living with those conditions.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Contemporary implications — the "new eugenics"</div><div class="psd">PGT (Pre-implantation Genetic Testing): selecting embryos without severe disorders — widely accepted. Germline editing (He Jiankui, 2018): crossing into heritable genetic modification — globally condemned. DTC testing: ancestry testing, risk information without counselling. Designer babies: future possibility of selecting for non-medical traits. The line between treatment and enhancement is the central bioethical challenge of 21st-century genetics.</div></div></div>
+          <div class="pstep"><div class="psn">6</div><div><div class="pst">Conclusion — lessons for contemporary research</div><div class="psd">Classical eugenics failed scientifically and morally. Contemporary genetics must be guided by: (1) non-directiveness and informed consent in counselling; (2) global moratorium on heritable germline editing; (3) equity — ensuring genetic benefits reach all; (4) disability rights inclusion in ethics frameworks. The Nuremberg Code, Belmont Report, UNESCO Universal Declaration on Human Genome and Human Rights (1997), and WHO Guidelines on Human Genome Editing provide the ethical architecture.</div><div class="pse">"The lesson of eugenics is not that genetics is dangerous — it is that science without ethics and politics without democracy can transform knowledge into oppression."</div></div></div>
+          <div class="kws"><span class="kw">Galton 1883</span><span class="kw">Buck v. Bell</span><span class="kw">Nuremberg Code</span><span class="kw">India Emergency sterilisation</span><span class="kw">He Jiankui</span><span class="kw">Expressivist objection</span><span class="kw">Non-directiveness</span><span class="kw">UNESCO 1997</span></div>
+          <span class="stip">✓ Scientific + moral critique + India Emergency + He Jiankui + Nuremberg Code + UNESCO = full 20M</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y20">2020</span><span class="marks">10M</span>
+          <div class="pyq-q">Genetic screening and counselling.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Define both terms → distinguish clearly → explain process for counselling → types of screening (prenatal, neonatal, carrier) → Wilson-Jungner criteria → India examples. 10M = crisp but complete. Many students confuse screening and counselling — the distinction is key.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Distinguish genetic screening from genetic counselling</div><div class="psd">Genetic counselling: individual/family-level, reactive (triggered by diagnosis or risk concern), professional communication process, non-directive. Genetic screening: population-level, proactive (entire cohorts tested), aims to identify at-risk individuals before symptoms, followed by counselling for those who screen positive.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Types of genetic screening</div><div class="psd">Neonatal: PKU (Guthrie test, 1963), congenital hypothyroidism, G6PD — treatable conditions detected at birth before damage. Prenatal: maternal serum screening (AFP, triple test), NT ultrasound, NIPT, amniocentesis, CVS. Carrier screening: pre-marital testing for thalassaemia, sickle-cell — identifies couples where both are carriers. Cascade screening: testing relatives after index case identified.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Wilson-Jungner criteria (WHO, 1968)</div><div class="psd">A screening programme is justified when: the condition is an important health problem; natural history is well understood; recognisable early stage exists; effective treatment available; suitable, acceptable test exists; benefit outweighs harm; cost is balanced. Example application: PKU meets all criteria (treatable, common, simple Guthrie test). Huntington's fails criterion 4 (no effective treatment) and criterion 7 (knowing your risk causes severe psychological harm without benefit).</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">India context</div><div class="psd">RBSK for newborn screening. PCPNDT Act restricts prenatal sex determination. National Sickle Cell Anaemia Elimination Mission (2023) — mass carrier screening. Maharashtra: mandatory premarital thalassaemia carrier certificate in some communities.</div></div></div>
+          <div class="kws"><span class="kw">Wilson-Jungner criteria</span><span class="kw">Guthrie test</span><span class="kw">NIPT</span><span class="kw">RBSK</span><span class="kw">Non-directiveness</span><span class="kw">PCPNDT</span><span class="kw">Cascade screening</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y18">2018</span><span class="marks">15M</span>
+          <div class="pyq-q">Examine the ethical and social implications of genetic research.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Broad survey of ethical + social implications: privacy/discrimination, prenatal sex selection, DTC testing, eugenics history, CRISPR designer babies, genetic determinism (race/IQ), indigenous genomics, equity. Apply the four bioethical principles framework (Beauchamp &amp; Childress) as the organising scaffold. Conclude with governance recommendations.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">The four bioethical principles as framework</div><div class="psd">Autonomy (individual choice), Beneficence (genuine benefit), Non-maleficence (do no harm), Justice (equitable access). All major genetic ethics issues can be mapped onto these four principles — use them as your organising structure.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Privacy and genetic discrimination</div><div class="psd">Genetic data is uniquely sensitive: reveals information about the individual AND their relatives. Risks: insurance discrimination (life, health, disability); employment discrimination; stigmatisation of communities. India: no GINA equivalent; Puttaswamy judgment (2017) on Right to Privacy provides constitutional protection; DNA Bill 2019 has inadequate safeguards against misuse.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Prenatal sex selection — India-specific</div><div class="psd">Prenatal diagnosis enables sex-selective abortion. India: 63 million "missing women" (Amartya Sen); sex ratio at birth 914:1000. PCPNDT Act (1994) prohibits sex determination but enforcement remains weak. New technologies (NIPT, PGT) make sex selection easier and harder to detect — a challenge to the PCPNDT framework.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Eugenics — old and new</div><div class="psd">Classical eugenics: history of atrocities (Nazi Germany, US forced sterilisations, India Emergency). Violated autonomy (forced), non-maleficence (caused death), justice (targeted marginalised groups). New eugenics: CRISPR germline editing (He Jiankui 2018 — condemned globally), PGT-enhancement (selecting for non-medical traits), DTC genetic testing without counselling.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Genetic determinism and race</div><div class="psd">Media and public often misinterpret genetic research: "gene for X" framing. XYY-criminality myth (refuted). Race and IQ claims (Murray & Herrnstein, <em>The Bell Curve</em> — scientifically discredited). MAOA "warrior gene" claims. Anthropological genetics must actively counter genetic determinist misuse of research findings.</div></div></div>
+          <div class="pstep"><div class="psn">6</div><div><div class="pst">Conclusion — governance framework</div><div class="psd">Required: (1) Robust data protection legislation (Personal Data Protection Act India — passed 2023); (2) UNESCO Universal Declaration on Human Genome and Human Rights (1997); (3) WHO Guidelines on Human Genome Editing (2021); (4) Community consent protocols for indigenous genomic research; (5) Equitable access — genetic benefits must not be confined to the wealthy.</div></div></div>
+          <div class="kws"><span class="kw">Puttaswamy</span><span class="kw">PCPNDT</span><span class="kw">He Jiankui</span><span class="kw">Four bioethical principles</span><span class="kw">Genetic determinism</span><span class="kw">UNESCO 1997</span><span class="kw">WHO 2021</span><span class="kw">Missing women</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y16">2016</span><span class="marks">10M</span>
+          <div class="pyq-q">Screening and counselling for genetic disorders.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">Note</span>Essentially the same as 2020 — UPSC has asked this twice. Combine elements of both frameworks: screening types + Wilson-Jungner + counselling process + non-directiveness + India examples. The 2016 version may benefit from more on the counselling process; the 2020 version more on distinguishing the two. Cover both.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Counselling — definition, principles, process</div><div class="psd">ASHG definition (1975). Core principle: non-directiveness. 5-step process: referral → pedigree → diagnosis → risk communication → decision support. Types: pre-marital, prenatal, neonatal, post-diagnosis. Key skill: translating recurrence risk probabilities (e.g., "1 in 4 chance") into meaningful terms families can use.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Screening — population level</div><div class="psd">Wilson-Jungner criteria. Types: neonatal (PKU, hypothyroidism), prenatal (triple test, NIPT, amniocentesis), carrier (thalassaemia, sickle-cell), cascade. India: RBSK, PCPNDT Act, National Sickle Cell Elimination Mission 2023.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Challenges specific to India</div><div class="psd">Shortage of genetic counsellors (~300 certified); low health literacy; social stigma of genetic disease (affects marriage prospects); cost of tests; weak implementation of PCPNDT. The tension between informed consent and social pressure in communities where genetic disease carries profound stigma (thalassaemia in Gujarat) requires culturally sensitive counselling approaches.</div></div></div>
+          <div class="kws"><span class="kw">Non-directiveness</span><span class="kw">ASHG 1975</span><span class="kw">Wilson-Jungner</span><span class="kw">RBSK</span><span class="kw">300 counsellors</span><span class="kw">Social stigma</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- QUIZ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--gbg);color:var(--g)">✓</div>
+    <div style="flex:1"><h2 class="stitle">Quiz — 10 questions · Pillar 5</h2></div>
+    <div class="sline"></div>
+  </div>
+  <div class="qwrap">
+    <div id="qa">
+      <div class="prog"><div class="prog-f" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--tx3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="qq" id="qt"></div>
+      <div class="qopts" id="qo"></div>
+      <div class="qfb" id="qf"></div>
+      <button class="qnxt" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div style="text-align:center;padding:24px">
+        <div class="qsbig" id="qfin"></div>
+        <div style="font-size:15px;color:var(--tx2);margin-top:6px" id="qpct"></div>
+        <div style="font-size:13px;color:var(--tx3);margin-top:4px" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="qnxt show" onclick="rst()">Retake</button>
+        <a href="p1-9-1-pillar4-dna-molecular.html" class="btn ghost">← Pillar 4</a>
+        <a href="dashboard.html" class="btn ghost">Dashboard</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ALL 5 PILLARS COMPLETE BANNER -->
+  <div style="margin-top:32px;background:linear-gradient(135deg,var(--bbg),var(--tbg));border:1px solid var(--bbdr);border-radius:var(--rl);padding:24px;text-align:center">
+    <div style="font-family:var(--fh);font-size:22px;font-weight:600;color:var(--b);margin-bottom:8px">All 5 Pillars of Topic 9.1 Complete</div>
+    <div style="font-size:14px;color:var(--tx2);margin-bottom:16px">Pillar 1 (Family methods) · Pillar 2 (Cytogenetics) · Pillar 3 (Biochemical &amp; Immunological) · Pillar 4 (DNA &amp; Molecular) · Pillar 5 (Applications)</div>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <a href="p1-9-1-pillar1-family-methods.html" class="btn ghost">Pillar 1</a>
+      <a href="p1-9-1-pillar2-cytogenetic.html" class="btn ghost">Pillar 2</a>
+      <a href="p1-9-1-pillar3-biochem-immuno.html" class="btn ghost">Pillar 3</a>
+      <a href="p1-9-1-pillar4-dna-molecular.html" class="btn ghost">Pillar 4</a>
+      <a href="dashboard.html" class="btn">Dashboard →</a>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+function toggleSb(){document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')}
+function toggleTree(id){const c=document.getElementById(id);c.classList.toggle('open');c.previousElementSibling.classList.toggle('open')}
+function acc(h){h.parentElement.classList.toggle('open')}
+function togglePyq(h){h.parentElement.classList.toggle('open')}
+function togglePyqCard(h){h.parentElement.classList.toggle('open')}
+function togEug(h){h.parentElement.classList.toggle('open');h.querySelector('.eug-chev').textContent=h.parentElement.classList.contains('open')?'▲':'▼'}
+
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch,.tr a').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+
+const QS=[
+  {q:"The ASHG (1975) definition of genetic counselling emphasises 'non-directiveness.' What does this mean in practice?",o:["The counsellor tells the family what reproductive decision to make","The counsellor provides information about risks and options but does NOT tell the family what to decide — respecting their autonomy","The counsellor avoids giving any medical information","The counsellor only sees patients with autosomal dominant conditions"],a:1,e:"Non-directiveness is the core ethical principle distinguishing genetic counselling from eugenics. The counsellor's role is to explain the inheritance pattern, recurrence risk, available tests, and reproductive options — but the final decision belongs entirely to the family. This is especially important in prenatal diagnosis, where the decision about whether to continue a pregnancy is profoundly personal and must not be influenced by the counsellor's values."},
+  {q:"India's National Sickle Cell Anaemia Elimination Mission (2023) sets a target. What is it?",o:["Screen all Indians for sickle-cell disease","Eliminate sickle-cell anaemia from India by 2047 (centenary of Independence) through universal carrier screening of 7 crore tribal people and pre-marital counselling","Provide free bone marrow transplants for all SCD patients","Introduce compulsory sterilisation for sickle-cell carriers"],a:1,e:"The National Sickle Cell Anaemia Elimination Mission was launched by PM Modi at Shahdol, MP in July 2023. It targets elimination by 2047 through: universal carrier screening of tribal populations aged 0–40 (7 crore target), mandatory pre-marital counselling for carrier-carrier couples, free treatment, and a national registry. It uses point-of-care testing kits at Ayushman Bharat health and wellness centres — connecting genetics to primary healthcare infrastructure."},
+  {q:"Wilson and Jungner (WHO, 1968) established criteria for justifying genetic screening programmes. Why is newborn screening for PKU justified but newborn screening for Huntington's disease is NOT?",o:["PKU is more common than Huntington's","PKU meets criterion 4 (effective treatment available — low-phenylalanine diet prevents disability). Huntington's fails criterion 4 (no effective treatment) and criterion 7 (knowing your risk causes severe psychological harm with no intervention possible)","PKU is genetic but Huntington's is not","Huntington's cannot be diagnosed in newborns"],a:1,e:"This is the examiner's favourite Wilson-Jungner application. PKU: treatable (diet from birth prevents all disability), simple test (Guthrie), conditions are met. Huntington's: late-onset (symptoms begin 30–50 years), no treatment that slows progression, knowing you carry the gene at birth causes decades of anticipatory grief with no benefit. Most HD risk individuals choose NOT to be tested. The harm of knowing outweighs the benefit — criteria 4 and 7 are not met."},
+  {q:"Francis Galton coined 'eugenics' in 1883 based on his studies of 'genius.' What was the core scientific flaw in his reasoning?",o:["He used the wrong statistical methods","He conflated social privilege with genetic fitness — successful Victorian men were successful due to class advantages (education, wealth, networks), not inherent genetic superiority. He also ignored polygenic and environmental determinants of complex traits","He correctly identified that intelligence is 100% genetic","He failed to include women in his studies"],a:1,e:"Galton studied men who were successful in Victorian England and concluded their success was heritable. The flaw: he studied a privileged class (men from wealthy, educated families who had access to Oxford and Cambridge) and attributed their success to genes rather than social inheritance. He also assumed traits like 'intelligence' and 'character' were simply Mendelian — they are highly polygenic and environmentally sensitive. This is the genetic determinist fallacy that eugenics was built on."},
+  {q:"He Jiankui (2018) created gene-edited babies by editing CCR5 in human embryos. Why was this globally condemned?",o:["Because CCR5 editing doesn't work","Because he used CRISPR incorrectly","Because it involved heritable germline editing with no medical necessity, without adequate informed consent, bypassing ethics review, with unknown off-target risks — crossing the globally agreed red line against heritable human genome editing","Because it was done in China, not in a Western country"],a:2,e:"The specific violations: (1) Germline editing — changes inherited by all future descendants. (2) No necessity — the HIV risk was manageable without editing. (3) Consent was compromised — parents not fully informed of experimental risks. (4) Bypassed ethics review. (5) Unknown off-target CRISPR effects. (6) CCR5 deletion may increase susceptibility to other infections. He Jiankui was sentenced to 3 years imprisonment. A global moratorium on heritable germline editing has since been called for by major scientific bodies."},
+  {q:"The PCPNDT Act (India, 1994, amended 2003) was enacted in response to what specific genetic-technology-related problem?",o:["Unregulated DNA testing by private companies","Misuse of prenatal diagnostic technologies (amniocentesis, ultrasound) for sex determination leading to sex-selective abortion and India's skewed sex ratio at birth","Unauthorised genetic databases","Illegal organ trading using blood group matching"],a:1,e:"PCPNDT (Pre-Conception and Pre-Natal Diagnostic Techniques) Act prohibits: (1) sex determination of foetus; (2) communication of the sex to any person; (3) sex-selective abortion. Enacted because ultrasound and amniocentesis were being widely used to identify and abort female foetuses, contributing to India's declining sex ratio at birth (914 girls per 1000 boys, 2011 census). Facilities must register, maintain records, and display prohibitory signs."},
+  {q:"The Hardy-Weinberg formula p² + 2pq + q² = 1 is used to calculate carrier frequency from disease frequency. If sickle-cell disease (ss genotype) occurs at 4% in a population (q² = 0.04), what is the carrier frequency?",o:["4%","8% (q = 0.2; carrier = 2pq = 2 × 0.8 × 0.2 = 0.32 = 32%)","32% (q = 0.2, carrier = 2pq = 2 × 0.8 × 0.2 = 0.32)","16%"],a:2,e:"q² = 0.04 → q = √0.04 = 0.2. p = 1 - q = 0.8. Carrier frequency = 2pq = 2 × 0.8 × 0.2 = 0.32 = 32%. So if 4% of a population has sickle-cell disease, 32% are carriers. This is the calculation used to plan counselling programmes: in a tribal community with 4% SCD prevalence, 1 in 3 people are carriers — justifying universal pre-marital carrier screening."},
+  {q:"Why does sickle-cell disease persist at high frequency (10–40%) in malaria-endemic populations — a phenomenon called 'balanced polymorphism'?",o:["Because sickle-cell disease is not harmful in tropical climates","Because HbAS (sickle-cell trait, heterozygote) carriers have ~50% lower mortality from falciparum malaria — the heterozygote advantage maintains the HbS allele despite the disadvantage to HbSS homozygotes","Because mutation rates are higher in tropical populations","Because malaria drugs prevent symptoms of sickle-cell disease"],a:1,e:"Classic balanced polymorphism: HbSS (disease, severe disadvantage) vs HbAA (normal, susceptible to malaria) vs HbAS (carrier, partial protection). The malarial parasite cannot complete its cycle in HbAS cells under low-oxygen conditions (cells sickle, destroying the parasite). The fitness advantage of HbAS counterbalances the fitness cost of HbSS, maintaining the allele at a stable equilibrium frequency. This explains why SCD is concentrated in populations from malaria-endemic regions of Africa, India, and the Mediterranean."},
+  {q:"The expressivist objection to prenatal genetic testing argues that selecting against genetic conditions sends a message. What message does it argue is sent?",o:["That genetic testing is too expensive","That the lives of people currently living with those conditions (Down syndrome, deafness, dwarfism) are less valuable and not worth living — a message that harms disability communities","That parents should not have children","That prenatal testing is unreliable"],a:1,e:"The expressivist objection (Adrienne Asch, others): when society makes it standard practice to screen for and terminate pregnancies with Down syndrome or deafness, it expresses a negative judgment about the worth of lives lived with these conditions. People with Down syndrome, deaf communities, and disability rights advocates have argued this constitutes a form of discrimination — the genetic medicine community is responsible for actively rebutting the idea that genetic conditions make lives not worth living."},
+  {q:"India has approximately 300 certified genetic counsellors for 1.4 billion people. What is the major implication of this shortage for implementing the National Sickle Cell Anaemia Elimination Mission?",o:["The Mission can still succeed because mass carrier testing does not require counsellors","The shortage means that positive carrier screening results may not be accompanied by adequate, non-directive counselling — leading to panic, stigmatisation, uninformed decisions, and potential coercive pressures on carrier couples not to marry or have children","There is no implication — genetic testing is self-explanatory","Only private hospitals need genetic counsellors"],a:1,e:"This is a critical anthropological-policy insight. Without trained counsellors: (1) Carrier status results may be communicated without context, causing panic. (2) Communities may stigmatise carriers — affecting marriageability, especially for women. (3) Medical staff without counselling training may be directive rather than non-directive. (4) Couples may face community/family coercion rather than making autonomous decisions. Scale: India has 1 genetic counsellor per ~4.7 million people; WHO recommends 1 per 100,000. Scaling the counselling workforce is as critical as scaling the testing."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw()}
+function draw(){
+  if(qi>=QS.length){done();return}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='qopt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b)});
+  document.getElementById('qf').className='qfb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='qnxt';
+}
+function ans(i,btn){
+  document.querySelectorAll('.qopt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='qfb show ok';fb.textContent='✓ '+q.e;sc++}
+  else{btn.classList.add('wrong');document.querySelectorAll('.qopt')[q.a].classList.add('correct');fb.className='qfb show no';fb.textContent='✗ '+q.e}
+  document.getElementById('qn').className='qnxt show';
+}
+function nxt(){qi++;draw()}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% — '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review counselling principles and eugenics history.','Revisit RBSK, PCPNDT, and bioethics frameworks.','Good grasp of applications and policy.','Strong — ready for any applications question.','Excellent — Topic 9.1 fully mastered across all 5 pillars.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init()}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

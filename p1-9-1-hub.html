@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topic 9.1 — Human Genetics · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  /* pillar accent colours */
+  --p1:#6d28d9;--p1bg:#ede9fe;--p1bdr:#c4b5fd;
+  --p2:#0f766e;--p2bg:#ccfbf1;--p2bdr:#5eead4;
+  --p3:#b45309;--p3bg:#fef3c7;--p3bdr:#fcd34d;
+  --p4:#be185d;--p4bg:#fce7f3;--p4bdr:#f9a8d4;
+  --p5:#1d4ed8;--p5bg:#dbeafe;--p5bdr:#93c3f0;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.7}
+
+/* rainbow bar */
+.rbar{height:4px;background:linear-gradient(90deg,#6d28d9,#0f766e,#b45309,#be185d,#1d4ed8,#6d28d9);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+
+/* layout */
+.shell{display:flex;min-height:100vh}
+
+/* sidebar */
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;background:linear-gradient(90deg,var(--p1),var(--p4));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr a{display:block;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none}
+.tr.p1{border-left-color:var(--p1)!important;background:var(--p1bg)}.tr.p1 a{color:var(--p1)}
+.tr.p2{border-left-color:var(--p2)!important;background:var(--p2bg)}.tr.p2 a{color:var(--p2)}
+.tr.p3{border-left-color:var(--p3)!important;background:var(--p3bg)}.tr.p3 a{color:var(--p3)}
+.tr.p4{border-left-color:var(--p4)!important;background:var(--p4bg)}.tr.p4 a{color:var(--p4)}
+.tr.p5{border-left-color:var(--p5)!important;background:var(--p5bg)}.tr.p5 a{color:var(--p5)}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+
+/* main */
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 880px)}
+
+/* header */
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--p1),var(--p2),var(--p3),var(--p4),var(--p5));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px}
+.bc a{color:var(--p1);text-decoration:none}
+.ch-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;background:var(--p1bg);color:var(--p1);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--p1bdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(24px,4vw,38px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{font-style:italic;background:linear-gradient(90deg,var(--p1),var(--p4));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:660px;margin-bottom:24px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--p1bdr),var(--p4bdr),transparent) 1}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:32px}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.c1{background:var(--p1bg);color:var(--p1);border:1px solid var(--p1bdr)}
+.c2{background:var(--p2bg);color:var(--p2);border:1px solid var(--p2bdr)}
+.c3{background:var(--p3bg);color:var(--p3);border:1px solid var(--p3bdr)}
+.c4{background:var(--p4bg);color:var(--p4);border:1px solid var(--p4bdr)}
+.c5{background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)}
+
+/* pillar cards */
+.pillars{display:flex;flex-direction:column;gap:20px;margin-bottom:48px}
+.p-card{border-radius:var(--rl);background:var(--white);border:1px solid var(--bdr);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.p-card:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(0,0,0,.07)}
+.p-head{display:flex;align-items:stretch;gap:0}
+.p-num{width:72px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;padding:16px 0}
+.p-num-text{font-family:var(--fh);font-size:28px;font-weight:600;line-height:1}
+.p-num-label{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1px;opacity:.7}
+.p-info{flex:1;padding:16px 20px;border-left:1px solid var(--bdr)}
+.p-title{font-family:var(--fh);font-size:18px;font-weight:600;margin-bottom:4px}
+.p-sub{font-size:13px;color:var(--tx3);margin-bottom:10px}
+.p-topics{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+.p-topic{font-size:11px;padding:2px 8px;border-radius:12px;font-weight:500}
+.p-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.p-pyq{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;background:#fef3c7;color:#78350f;border:1px solid #fcd34d}
+.p-action{display:flex;align-items:center;gap:0;flex-shrink:0}
+.p-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:0 28px;font-size:14px;font-weight:600;text-decoration:none;height:100%;min-height:100px;border-left:1px solid var(--bdr);transition:all .15s;white-space:nowrap}
+.p-btn:hover{filter:brightness(1.06)}
+.p-btn-arrow{font-size:16px}
+
+/* progress tracker */
+.progress-section{margin-bottom:40px}
+.progress-section h2{font-family:var(--fh);font-size:20px;font-weight:600;margin-bottom:16px}
+.progress-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.prog-item{border-radius:var(--rr);padding:12px;text-align:center;cursor:pointer;text-decoration:none;display:block;transition:all .15s;border:1px solid var(--bdr)}
+.prog-item:hover{transform:translateY(-2px)}
+.prog-circle{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:18px;font-weight:700;margin:0 auto 8px;border:2px solid}
+.prog-label{font-size:11px;font-weight:600;color:var(--tx)}
+.prog-sublabel{font-size:10px;color:var(--tx3);margin-top:2px}
+
+/* PYQ map */
+.pyq-section h2{font-family:var(--fh);font-size:20px;font-weight:600;margin-bottom:16px}
+.pyq-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:16px}
+@media(max-width:640px){.pyq-grid{grid-template-columns:1fr 1fr}}
+.pyq-item{border-radius:var(--rr);border:1px solid var(--bdr);background:var(--white);padding:11px 14px}
+.pyq-year{font-size:11px;font-weight:700;padding:2px 8px;border-radius:20px;display:inline-block;margin-bottom:6px}
+.pyq-marks{font-size:10px;color:var(--tx3);margin-left:4px}
+.pyq-q{font-size:12px;color:var(--tx2);line-height:1.55;margin-bottom:6px}
+.pyq-pillar{font-size:10px;font-weight:600;padding:1px 7px;border-radius:20px}
+
+/* syllabus map */
+.syllabus-section{margin-bottom:40px}
+.syllabus-section h2{font-family:var(--fh);font-size:20px;font-weight:600;margin-bottom:16px}
+.syl-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:600px){.syl-grid{grid-template-columns:1fr}}
+.syl-card{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);padding:14px 16px}
+.syl-head{font-size:13px;font-weight:600;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.syl-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.syl-items{list-style:none;display:flex;flex-direction:column;gap:4px}
+.syl-items li{font-size:12px;color:var(--tx2);padding:3px 0;border-bottom:1px solid var(--bdr);display:flex;align-items:center;gap:7px}
+.syl-items li:last-child{border-bottom:none}
+.syl-items li::before{content:'';width:4px;height:4px;border-radius:50%;flex-shrink:0}
+
+/* quick-reference summary */
+.summary-section h2{font-family:var(--fh);font-size:20px;font-weight:600;margin-bottom:16px}
+.summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:16px}
+@media(max-width:620px){.summary-grid{grid-template-columns:1fr 1fr}}
+.sum-card{border:1px solid var(--bdr);border-radius:var(--rr);padding:14px;background:var(--white)}
+.sum-num{font-family:var(--fh);font-size:32px;font-weight:600;line-height:1}
+.sum-label{font-size:12px;color:var(--tx3);margin-top:3px}
+
+/* div */
+.div{height:2px;border-radius:1px;margin:36px 0;background:linear-gradient(90deg,var(--p1bg),var(--p2bg),var(--p3bg),transparent)}
+
+/* ham */
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}
+  .sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+  .progress-grid{grid-template-columns:repeat(3,1fr)}
+  .p-btn{min-height:80px;padding:0 18px}
+  .p-num{width:56px}
+}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.u1{animation:up .4s ease both}.u2{animation:up .4s .07s ease both}.u3{animation:up .4s .14s ease both}
+
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="toggleSb()">☰</button>
+<div class="ovl" id="ovl" onclick="toggleSb()"></div>
+
+<div class="shell">
+
+<!-- SIDEBAR -->
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Human Genetics Methods</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Paper 1 · Topic 9.1</div>
+    <div class="tr" style="border-left:3px solid var(--p1);background:var(--p1bg)">
+      <a href="#pillars" style="color:var(--p1);font-weight:600">Human Genetics — Hub</a>
+    </div>
+
+    <div class="sb-lbl" style="margin-top:8px">5 Pillars</div>
+
+    <div class="tr p1">
+      <a href="p1-9-1-pillar1-family-methods.html">Pillar 1 — Family study methods</a>
+    </div>
+    <div class="tr p2">
+      <a href="p1-9-1-pillar2-cytogenetic.html">Pillar 2 — Cytogenetic methods</a>
+    </div>
+    <div class="tr p3">
+      <a href="p1-9-1-pillar3-biochem-immuno.html">Pillar 3 — Biochemical &amp; immunological</a>
+    </div>
+    <div class="tr p4">
+      <a href="p1-9-1-pillar4-dna-molecular.html">Pillar 4 — DNA &amp; molecular</a>
+    </div>
+    <div class="tr p5">
+      <a href="p1-9-1-pillar5-applications.html">Pillar 5 — Applications</a>
+    </div>
+
+    <div class="sb-lbl" style="margin-top:8px">On this page</div>
+    <div class="tr"><a href="#pillars">All 5 pillars</a></div>
+    <div class="tr"><a href="#progress">Progress tracker</a></div>
+    <div class="tr"><a href="#pyq-map">PYQ map</a></div>
+    <div class="tr"><a href="#syllabus">Syllabus map</a></div>
+    <div class="tr"><a href="#summary">Quick stats</a></div>
+
+    <div class="sb-lbl" style="margin-top:8px">Navigate</div>
+    <div class="tr"><a href="dashboard.html">← Back to dashboard</a></div>
+  </div>
+  <div class="sb-foot">Paper 1 · Topic 9.1<br>5 pillars · 22+ PYQs · 2013–2024</div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="main">
+
+<div class="cbar u1"></div>
+<div class="bc u1"><a href="dashboard.html">Neanderthals</a> <span>/</span> <span>Paper 1</span> <span>/</span> <span>Topic 9.1</span></div>
+
+<!-- HEADER -->
+<span class="ch-tag u1">Paper 1 · Topic 9.1</span>
+<h1 class="cht u2">Human Genetics —<br><em>Methods &amp; Applications</em></h1>
+<p class="ch-intro u3">The molecular foundation of biological anthropology. How do we study genetic principles in humans when controlled breeding is impossible? This topic covers every method — from Victorian-era pedigree charts to Nobel-Prize-winning ancient DNA sequencing — and all their applications in medicine, forensics, and society.</p>
+<div class="tags u3">
+  <span class="chip c1">5 pillars</span>
+  <span class="chip c2">22+ PYQs</span>
+  <span class="chip c3">2013–2024</span>
+  <span class="chip c4">High repeat frequency</span>
+  <span class="chip c5">Paper 1 Sec. 9</span>
+</div>
+
+<!-- QUICK STATS -->
+<div class="summary-section" id="summary">
+  <div class="summary-grid">
+    <div class="sum-card">
+      <div class="sum-num" style="color:var(--p1)">5</div>
+      <div class="sum-label">Pillar files — one per method family</div>
+    </div>
+    <div class="sum-card">
+      <div class="sum-num" style="color:var(--p3)">22+</div>
+      <div class="sum-label">UPSC PYQs mapped across all pillars</div>
+    </div>
+    <div class="sum-card">
+      <div class="sum-num" style="color:var(--p4)">50+</div>
+      <div class="sum-label">Quiz questions (10 per pillar)</div>
+    </div>
+    <div class="sum-card">
+      <div class="sum-num" style="color:var(--p2)">2022</div>
+      <div class="sum-label">Pääbo Nobel Prize — ancient DNA</div>
+    </div>
+    <div class="sum-card">
+      <div class="sum-num" style="color:var(--p5)">2023</div>
+      <div class="sum-label">National Sickle Cell Mission launched</div>
+    </div>
+    <div class="sum-card">
+      <div class="sum-num" style="color:var(--p3)">42M</div>
+      <div class="sum-label">Thalassaemia carriers in India</div>
+    </div>
+  </div>
+</div>
+
+<div class="div"></div>
+
+<!-- ALL 5 PILLAR CARDS -->
+<section id="pillars" style="scroll-margin-top:20px">
+  <h2 style="font-family:var(--fh);font-size:20px;font-weight:600;margin-bottom:20px">All 5 pillars — click to open</h2>
+
+  <div class="pillars">
+
+    <!-- PILLAR 1 -->
+    <div class="p-card">
+      <div class="p-head">
+        <div class="p-num" style="background:var(--p1bg);color:var(--p1)">
+          <div class="p-num-text">1</div>
+          <div class="p-num-label">Pillar</div>
+        </div>
+        <div class="p-info">
+          <div class="p-title" style="color:var(--p1)">Family Study Methods</div>
+          <div class="p-sub">Pedigree analysis · Twin study (MZ/DZ) · Foster child · Co-twin control</div>
+          <div class="p-topics">
+            <span class="p-topic" style="background:var(--p1bg);color:var(--p1);border:1px solid var(--p1bdr)">Pedigree symbols</span>
+            <span class="p-topic" style="background:var(--p1bg);color:var(--p1);border:1px solid var(--p1bdr)">5 inheritance patterns</span>
+            <span class="p-topic" style="background:var(--p1bg);color:var(--p1);border:1px solid var(--p1bdr)">Queen Victoria haemophilia</span>
+            <span class="p-topic" style="background:var(--p1bg);color:var(--p1);border:1px solid var(--p1bdr)">Holzinger's H² formula</span>
+            <span class="p-topic" style="background:var(--p1bg);color:var(--p1);border:1px solid var(--p1bdr)">Concordance rates</span>
+          </div>
+          <div class="p-meta">
+            <span class="p-pyq">PYQs: 2024 · 2022 · 2017</span>
+            <span style="font-size:11px;color:var(--tx3)">Most frequently asked · Nature vs nurture</span>
+          </div>
+        </div>
+        <div class="p-action">
+          <a href="p1-9-1-pillar1-family-methods.html" class="p-btn" style="background:var(--p1);color:#fff">
+            Open<span class="p-btn-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PILLAR 2 -->
+    <div class="p-card">
+      <div class="p-head">
+        <div class="p-num" style="background:var(--p2bg);color:var(--p2)">
+          <div class="p-num-text">2</div>
+          <div class="p-num-label">Pillar</div>
+        </div>
+        <div class="p-info">
+          <div class="p-title" style="color:var(--p2)">Cytogenetic Methods</div>
+          <div class="p-sub">Karyotype analysis · G/Q/R/C banding · FISH · Chromosomal disorders</div>
+          <div class="p-topics">
+            <span class="p-topic" style="background:var(--p2bg);color:var(--p2);border:1px solid var(--p2bdr)">6-step karyotyping</span>
+            <span class="p-topic" style="background:var(--p2bg);color:var(--p2);border:1px solid var(--p2bdr)">ISCN notation</span>
+            <span class="p-topic" style="background:var(--p2bg);color:var(--p2);border:1px solid var(--p2bdr)">Down · Turner · Klinefelter</span>
+            <span class="p-topic" style="background:var(--p2bg);color:var(--p2);border:1px solid var(--p2bdr)">Barr body rule</span>
+            <span class="p-topic" style="background:var(--p2bg);color:var(--p2);border:1px solid var(--p2bdr)">Non-disjunction mechanism</span>
+          </div>
+          <div class="p-meta">
+            <span class="p-pyq">PYQs: 2020 · 2017 · 2015</span>
+            <span style="font-size:11px;color:var(--tx3)">Draw karyotype = bonus marks · 8 disorder cards</span>
+          </div>
+        </div>
+        <div class="p-action">
+          <a href="p1-9-1-pillar2-cytogenetic.html" class="p-btn" style="background:var(--p2);color:#fff">
+            Open<span class="p-btn-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PILLAR 3 -->
+    <div class="p-card">
+      <div class="p-head">
+        <div class="p-num" style="background:var(--p3bg);color:var(--p3)">
+          <div class="p-num-text">3</div>
+          <div class="p-num-label">Pillar</div>
+        </div>
+        <div class="p-info">
+          <div class="p-title" style="color:var(--p3)">Biochemical &amp; Immunological Methods</div>
+          <div class="p-sub">Inborn errors of metabolism · Electrophoresis · Blood groups · HLA system</div>
+          <div class="p-topics">
+            <span class="p-topic" style="background:var(--p3bg);color:var(--p3);border:1px solid var(--p3bdr)">Garrod 1909</span>
+            <span class="p-topic" style="background:var(--p3bg);color:var(--p3);border:1px solid var(--p3bdr)">PKU metabolic block</span>
+            <span class="p-topic" style="background:var(--p3bg);color:var(--p3);border:1px solid var(--p3bdr)">Hb electrophoresis</span>
+            <span class="p-topic" style="background:var(--p3bg);color:var(--p3);border:1px solid var(--p3bdr)">ABO genetics</span>
+            <span class="p-topic" style="background:var(--p3bg);color:var(--p3);border:1px solid var(--p3bdr)">HLA + transplantation</span>
+          </div>
+          <div class="p-meta">
+            <span class="p-pyq">PYQs: 2020 · 2019 · 2016 · 2015</span>
+            <span style="font-size:11px;color:var(--tx3)">Immunogenetics 2015 (15M) · Interactive Hb gel</span>
+          </div>
+        </div>
+        <div class="p-action">
+          <a href="p1-9-1-pillar3-biochem-immuno.html" class="p-btn" style="background:var(--p3);color:#fff">
+            Open<span class="p-btn-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PILLAR 4 -->
+    <div class="p-card">
+      <div class="p-head">
+        <div class="p-num" style="background:var(--p4bg);color:var(--p4)">
+          <div class="p-num-text">4</div>
+          <div class="p-num-label">Pillar</div>
+        </div>
+        <div class="p-info">
+          <div class="p-title" style="color:var(--p4)">DNA Technology &amp; Molecular Methods</div>
+          <div class="p-sub">PCR · Sanger/NGS sequencing · Recombinant DNA · DNA fingerprinting · Ancient DNA</div>
+          <div class="p-topics">
+            <span class="p-topic" style="background:var(--p4bg);color:var(--p4);border:1px solid var(--p4bdr)">PCR 3-step cycle</span>
+            <span class="p-topic" style="background:var(--p4bg);color:var(--p4);border:1px solid var(--p4bdr)">STR profiling</span>
+            <span class="p-topic" style="background:var(--p4bg);color:var(--p4);border:1px solid var(--p4bdr)">Alec Jeffreys 1984</span>
+            <span class="p-topic" style="background:var(--p4bg);color:var(--p4);border:1px solid var(--p4bdr)">Pääbo Nobel 2022</span>
+            <span class="p-topic" style="background:var(--p4bg);color:var(--p4);border:1px solid var(--p4bdr)">Rakhigarhi ANI/ASI</span>
+          </div>
+          <div class="p-meta">
+            <span class="p-pyq">PYQs: 2023 · 2022 · 2020 · 2018</span>
+            <span style="font-size:11px;color:var(--tx3)">Most contemporary · Score differentiating</span>
+          </div>
+        </div>
+        <div class="p-action">
+          <a href="p1-9-1-pillar4-dna-molecular.html" class="p-btn" style="background:var(--p4);color:#fff">
+            Open<span class="p-btn-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PILLAR 5 -->
+    <div class="p-card">
+      <div class="p-head">
+        <div class="p-num" style="background:var(--p5bg);color:var(--p5)">
+          <div class="p-num-text">5</div>
+          <div class="p-num-label">Pillar</div>
+        </div>
+        <div class="p-info">
+          <div class="p-title" style="color:var(--p5)">Applications of Human Genetics</div>
+          <div class="p-sub">Genetic counselling · Screening · Forensics · Eugenics · Bioethics · Population genetics</div>
+          <div class="p-topics">
+            <span class="p-topic" style="background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)">Non-directiveness</span>
+            <span class="p-topic" style="background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)">RBSK + PCPNDT</span>
+            <span class="p-topic" style="background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)">Eugenics history</span>
+            <span class="p-topic" style="background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)">He Jiankui ethics</span>
+            <span class="p-topic" style="background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)">H-W equilibrium</span>
+          </div>
+          <div class="p-meta">
+            <span class="p-pyq">PYQs: 2024 · 2022 · 2020 · 2018 · 2016</span>
+            <span style="font-size:11px;color:var(--tx3)">Examiner favourite for 15–20M · India policy focus</span>
+          </div>
+        </div>
+        <div class="p-action">
+          <a href="p1-9-1-pillar5-applications.html" class="p-btn" style="background:var(--p5);color:#fff">
+            Open<span class="p-btn-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- HOW THE PILLARS CONNECT -->
+<section style="scroll-margin-top:20px;margin-bottom:40px">
+  <h2 style="font-family:var(--fh);font-size:20px;font-weight:600;margin-bottom:16px">How the 5 pillars connect</h2>
+  <svg width="100%" viewBox="0 0 680 130" style="display:block;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:4px">
+    <defs>
+      <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </marker>
+    </defs>
+    <!-- 5 boxes -->
+    <rect x="14" y="28" width="108" height="48" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+    <text x="68" y="47" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#4c1d95">Pillar 1</text>
+    <text x="68" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#6d28d9">Family methods</text>
+    <text x="68" y="75" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#6d28d9">identify patterns</text>
+
+    <line x1="122" y1="52" x2="142" y2="52" stroke="#c4b5fd" stroke-width="1.5" marker-end="url(#arr)"/>
+
+    <rect x="142" y="28" width="108" height="48" rx="8" fill="#ccfbf1" stroke="#5eead4" stroke-width="0.5"/>
+    <text x="196" y="47" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#085041">Pillar 2</text>
+    <text x="196" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0f766e">Cytogenetics</text>
+    <text x="196" y="75" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#0f766e">shows chromosomes</text>
+
+    <line x1="250" y1="52" x2="270" y2="52" stroke="#5eead4" stroke-width="1.5" marker-end="url(#arr)"/>
+
+    <rect x="270" y="28" width="108" height="48" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="0.5"/>
+    <text x="324" y="47" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#78350f">Pillar 3</text>
+    <text x="324" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#b45309">Biochemical</text>
+    <text x="324" y="75" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#b45309">detects proteins</text>
+
+    <line x1="378" y1="52" x2="398" y2="52" stroke="#fcd34d" stroke-width="1.5" marker-end="url(#arr)"/>
+
+    <rect x="398" y="28" width="108" height="48" rx="8" fill="#fce7f3" stroke="#f9a8d4" stroke-width="0.5"/>
+    <text x="452" y="47" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#831843">Pillar 4</text>
+    <text x="452" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">DNA methods</text>
+    <text x="452" y="75" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">reads the sequence</text>
+
+    <line x1="506" y1="52" x2="526" y2="52" stroke="#f9a8d4" stroke-width="1.5" marker-end="url(#arr)"/>
+
+    <rect x="526" y="28" width="140" height="48" rx="8" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+    <text x="596" y="47" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#0C447C">Pillar 5</text>
+    <text x="596" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1d4ed8">Applications</text>
+    <text x="596" y="75" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1d4ed8">applies to society</text>
+
+    <text x="340" y="112" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478" font-style="italic">Family → Chromosome → Protein → DNA → Society · Each level gives more precise genetic information</text>
+  </svg>
+</section>
+
+<div class="div"></div>
+
+<!-- PROGRESS TRACKER -->
+<section id="progress" style="scroll-margin-top:20px">
+  <div class="progress-section">
+    <h2>Your progress tracker</h2>
+    <div class="progress-grid">
+      <a href="p1-9-1-pillar1-family-methods.html" class="prog-item" style="background:var(--p1bg);border-color:var(--p1bdr)">
+        <div class="prog-circle" style="background:var(--p1);border-color:var(--p1);color:#fff">1</div>
+        <div class="prog-label" style="color:var(--p1)">Family methods</div>
+        <div class="prog-sublabel">Pedigree · Twin · Foster</div>
+      </a>
+      <a href="p1-9-1-pillar2-cytogenetic.html" class="prog-item" style="background:var(--p2bg);border-color:var(--p2bdr)">
+        <div class="prog-circle" style="background:var(--p2);border-color:var(--p2);color:#fff">2</div>
+        <div class="prog-label" style="color:var(--p2)">Cytogenetics</div>
+        <div class="prog-sublabel">Karyotype · FISH · Disorders</div>
+      </a>
+      <a href="p1-9-1-pillar3-biochem-immuno.html" class="prog-item" style="background:var(--p3bg);border-color:var(--p3bdr)">
+        <div class="prog-circle" style="background:var(--p3);border-color:var(--p3);color:#fff">3</div>
+        <div class="prog-label" style="color:var(--p3)">Biochemical</div>
+        <div class="prog-sublabel">Garrod · Electrophoresis · HLA</div>
+      </a>
+      <a href="p1-9-1-pillar4-dna-molecular.html" class="prog-item" style="background:var(--p4bg);border-color:var(--p4bdr)">
+        <div class="prog-circle" style="background:var(--p4);border-color:var(--p4);color:#fff">4</div>
+        <div class="prog-label" style="color:var(--p4)">DNA methods</div>
+        <div class="prog-sublabel">PCR · Sequencing · Fingerprinting</div>
+      </a>
+      <a href="p1-9-1-pillar5-applications.html" class="prog-item" style="background:var(--p5bg);border-color:var(--p5bdr)">
+        <div class="prog-circle" style="background:var(--p5);border-color:var(--p5);color:#fff">5</div>
+        <div class="prog-label" style="color:var(--p5)">Applications</div>
+        <div class="prog-sublabel">Counselling · Eugenics · Ethics</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- PYQ MAP -->
+<section id="pyq-map" style="scroll-margin-top:20px">
+  <div class="pyq-section">
+    <h2>All PYQs — Topic 9.1 (2013–2024)</h2>
+    <div class="pyq-grid">
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#1e3a5f;color:#bfdbfe">2024</span><span class="pyq-marks">10M</span></div>
+        <div class="pyq-q">Pedigree analysis in genetic counselling.</div>
+        <span class="pyq-pillar" style="background:var(--p1bg);color:var(--p1);border:1px solid var(--p1bdr)">Pillar 1 + 5</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#1e3a5f;color:#bfdbfe">2024</span><span class="pyq-marks">15M</span></div>
+        <div class="pyq-q">Applications of human genetics in healthcare — special reference to India.</div>
+        <span class="pyq-pillar" style="background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)">Pillar 5</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#14532d;color:#dcfce7">2023</span><span class="pyq-marks">20M</span></div>
+        <div class="pyq-q">Role of DNA technology and recombinant DNA in human genetics and its applications.</div>
+        <span class="pyq-pillar" style="background:var(--p4bg);color:var(--p4);border:1px solid var(--p4bdr)">Pillar 4</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#14532d;color:#dcfce7">2022</span><span class="pyq-marks">10M</span></div>
+        <div class="pyq-q">Pedigree analysis in genetic counselling.</div>
+        <span class="pyq-pillar" style="background:var(--p1bg);color:var(--p1);border:1px solid var(--p1bdr)">Pillar 1 + 5</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#14532d;color:#dcfce7">2022</span><span class="pyq-marks">15M</span></div>
+        <div class="pyq-q">Write a short note on DNA profiling and its applications in anthropology and forensics.</div>
+        <span class="pyq-pillar" style="background:var(--p4bg);color:var(--p4);border:1px solid var(--p4bdr)">Pillar 4</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#14532d;color:#dcfce7">2022</span><span class="pyq-marks">20M</span></div>
+        <div class="pyq-q">Critically examine the concept of eugenics and its implications for human genetic research.</div>
+        <span class="pyq-pillar" style="background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)">Pillar 5</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#3b0764;color:#ede9fe">2020</span><span class="pyq-marks">15M</span></div>
+        <div class="pyq-q">What is PCR? Discuss its applications in the study of genetic disorders.</div>
+        <span class="pyq-pillar" style="background:var(--p4bg);color:var(--p4);border:1px solid var(--p4bdr)">Pillar 4</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#3b0764;color:#ede9fe">2020</span><span class="pyq-marks">10M</span></div>
+        <div class="pyq-q">Write a short note on inborn errors of metabolism.</div>
+        <span class="pyq-pillar" style="background:var(--p3bg);color:var(--p3);border:1px solid var(--p3bdr)">Pillar 3</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#3b0764;color:#ede9fe">2020</span><span class="pyq-marks">10M</span></div>
+        <div class="pyq-q">Genetic screening and counselling.</div>
+        <span class="pyq-pillar" style="background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)">Pillar 5</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#3b0764;color:#ede9fe">2020</span><span class="pyq-marks">15M</span></div>
+        <div class="pyq-q">Discuss the chromosomal aberrations and their significance in understanding human variation.</div>
+        <span class="pyq-pillar" style="background:var(--p2bg);color:var(--p2);border:1px solid var(--p2bdr)">Pillar 2</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#134e4a;color:#ccfbf1">2019</span><span class="pyq-marks">10M</span></div>
+        <div class="pyq-q">ABO blood group system — forensic and anthropological significance.</div>
+        <span class="pyq-pillar" style="background:var(--p3bg);color:var(--p3);border:1px solid var(--p3bdr)">Pillar 3</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#7c2d12;color:#ffedd5">2019</span><span class="pyq-marks">15M</span></div>
+        <div class="pyq-q">Discuss phenomenology as a research method. [Ch.8 overlap — different chapter]</div>
+        <span class="pyq-pillar" style="background:#f1f5f9;color:#374151;border:1px solid #cbd5e1">Ch. 8</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#7f1d1d;color:#fee2e2">2018</span><span class="pyq-marks">15M</span></div>
+        <div class="pyq-q">Examine the ethical and social implications of genetic research.</div>
+        <span class="pyq-pillar" style="background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)">Pillar 5</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#7f1d1d;color:#fee2e2">2018</span><span class="pyq-marks">10M</span></div>
+        <div class="pyq-q">Advances in molecular anthropology and their significance.</div>
+        <span class="pyq-pillar" style="background:var(--p4bg);color:var(--p4);border:1px solid var(--p4bdr)">Pillar 4</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#1e3a8a;color:#dbeafe">2017</span><span class="pyq-marks">20M</span></div>
+        <div class="pyq-q">Briefly describe the various methods used in the genetic study of man.</div>
+        <span class="pyq-pillar" style="background:#f0fdf4;color:#14532d;border:1px solid #86efac">All pillars</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#1e3a8a;color:#dbeafe">2016</span><span class="pyq-marks">10M</span></div>
+        <div class="pyq-q">Role of electrophoresis in the study of genetic disorders.</div>
+        <span class="pyq-pillar" style="background:var(--p3bg);color:var(--p3);border:1px solid var(--p3bdr)">Pillar 3</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#1e3a8a;color:#dbeafe">2016</span><span class="pyq-marks">10M</span></div>
+        <div class="pyq-q">Screening and counselling for genetic disorders.</div>
+        <span class="pyq-pillar" style="background:var(--p5bg);color:var(--p5);border:1px solid var(--p5bdr)">Pillar 5</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#78350f;color:#fef3c7">2015</span><span class="pyq-marks">15M</span></div>
+        <div class="pyq-q">Write a short note on Immunogenetics.</div>
+        <span class="pyq-pillar" style="background:var(--p3bg);color:var(--p3);border:1px solid var(--p3bdr)">Pillar 3</span>
+      </div>
+
+      <div class="pyq-item">
+        <div><span class="pyq-year" style="background:#78350f;color:#fef3c7">2015</span><span class="pyq-marks">15M</span></div>
+        <div class="pyq-q">Discuss the chromosomal basis of sex determination and sex-linked disorders in humans.</div>
+        <span class="pyq-pillar" style="background:var(--p2bg);color:var(--p2);border:1px solid var(--p2bdr)">Pillar 2</span>
+      </div>
+
+    </div>
+
+    <!-- PYQ frequency insight -->
+    <div style="background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);padding:14px 16px;font-size:13px;color:var(--tx2)">
+      <strong style="color:var(--tx)">PYQ pattern insight:</strong> Topic 9.1 averages <strong>2–3 questions per year</strong>. The 2017 (20M "all methods") question is the master answer that covers all 5 pillars. Pedigree analysis has repeated in both 2022 and 2024 — master it. DNA profiling (Pillar 4) and eugenics/ethics (Pillar 5) are the current trend for 15–20M questions.
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- SYLLABUS MAP -->
+<section id="syllabus" style="scroll-margin-top:20px">
+  <div class="syllabus-section">
+    <h2>UPSC syllabus → pillar mapping</h2>
+    <div class="syl-grid">
+
+      <div class="syl-card">
+        <div class="syl-head">
+          <div class="syl-dot" style="background:var(--p1)"></div>
+          <span style="color:var(--p1)">Pillar 1 — Family study methods</span>
+        </div>
+        <ul class="syl-items">
+          <li style="--c:var(--p1)"><span style="width:4px;height:4px;border-radius:50%;background:var(--p1);flex-shrink:0;display:inline-block"></span>Family study (pedigree analysis)</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p1);flex-shrink:0;display:inline-block"></span>Twin study method</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p1);flex-shrink:0;display:inline-block"></span>Foster child method</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p1);flex-shrink:0;display:inline-block"></span>Co-twin control method</li>
+        </ul>
+      </div>
+
+      <div class="syl-card">
+        <div class="syl-head">
+          <div class="syl-dot" style="background:var(--p2)"></div>
+          <span style="color:var(--p2)">Pillar 2 — Cytogenetic methods</span>
+        </div>
+        <ul class="syl-items">
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p2);flex-shrink:0;display:inline-block"></span>Cytogenetic method</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p2);flex-shrink:0;display:inline-block"></span>Chromosomal and karyotype analysis</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p2);flex-shrink:0;display:inline-block"></span>Chromosomal disorders (9.4 overlap)</li>
+        </ul>
+      </div>
+
+      <div class="syl-card">
+        <div class="syl-head">
+          <div class="syl-dot" style="background:var(--p3)"></div>
+          <span style="color:var(--p3)">Pillar 3 — Biochemical &amp; immunological</span>
+        </div>
+        <ul class="syl-items">
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p3);flex-shrink:0;display:inline-block"></span>Biochemical methods</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p3);flex-shrink:0;display:inline-block"></span>Immunological methods</li>
+        </ul>
+      </div>
+
+      <div class="syl-card">
+        <div class="syl-head">
+          <div class="syl-dot" style="background:var(--p4)"></div>
+          <span style="color:var(--p4)">Pillar 4 — DNA &amp; molecular</span>
+        </div>
+        <ul class="syl-items">
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p4);flex-shrink:0;display:inline-block"></span>DNA technology</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p4);flex-shrink:0;display:inline-block"></span>Recombinant technologies</li>
+        </ul>
+      </div>
+
+      <div class="syl-card" style="grid-column:1/-1">
+        <div class="syl-head">
+          <div class="syl-dot" style="background:var(--p5)"></div>
+          <span style="color:var(--p5)">Pillar 5 — Applications (implicit in all sub-topics of 9.1)</span>
+        </div>
+        <ul class="syl-items" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 16px">
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p5);flex-shrink:0;display:inline-block"></span>Genetic counselling</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p5);flex-shrink:0;display:inline-block"></span>Prenatal &amp; neonatal screening</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p5);flex-shrink:0;display:inline-block"></span>Eugenics — history &amp; critique</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p5);flex-shrink:0;display:inline-block"></span>Population genetics (H-W)</span></li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p5);flex-shrink:0;display:inline-block"></span>Forensic DNA applications</li>
+          <li><span style="width:4px;height:4px;border-radius:50%;background:var(--p5);flex-shrink:0;display:inline-block"></span>Bioethics of genetics</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- EXAM STRATEGY -->
+<section style="margin-bottom:40px">
+  <h2 style="font-family:var(--fh);font-size:20px;font-weight:600;margin-bottom:16px">Exam strategy for Topic 9.1</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+    <div style="border:1px solid var(--gbdr);border-radius:var(--rr);background:#f0fdf4;padding:14px 16px">
+      <div style="font-size:13px;font-weight:600;color:var(--g);margin-bottom:8px">For 10M short notes</div>
+      <div style="font-size:13px;color:#14532d;line-height:1.7">Define the method → principle → what it reveals → one specific example → limitation. Draw a diagram if possible (pedigree symbols, karyotype notation, electrophoresis gel). Target 180–220 words.</div>
+    </div>
+    <div style="border:1px solid var(--p1bdr);border-radius:var(--rr);background:var(--p1bg);padding:14px 16px">
+      <div style="font-size:13px;font-weight:600;color:var(--p1);margin-bottom:8px">For 20M "all methods" questions</div>
+      <div style="font-size:13px;color:#3b0764;line-height:1.7">Use the 5-pillar structure as your answer scaffold. Each pillar = one paragraph. 50–60 words per pillar method. Named scholars + specific studies for each. Conclude with interconnections.</div>
+    </div>
+    <div style="border:1px solid var(--p4bdr);border-radius:var(--rr);background:var(--p4bg);padding:14px 16px">
+      <div style="font-size:13px;font-weight:600;color:var(--p4);margin-bottom:8px">Score differentiators</div>
+      <div style="font-size:13px;color:#831843;line-height:1.7">Pääbo Nobel 2022 · Rakhigarhi ancient DNA · CDFD Hyderabad · IndiGen programme · National Sickle Cell Mission 2023 · He Jiankui ethics · H-W formula with calculation · Casgevy CRISPR therapy 2023.</div>
+    </div>
+    <div style="border:1px solid var(--p5bdr);border-radius:var(--rr);background:var(--p5bg);padding:14px 16px">
+      <div style="font-size:13px;font-weight:600;color:var(--p5);margin-bottom:8px">India context — always include</div>
+      <div style="font-size:13px;color:#1e3a8a;line-height:1.7">42M thalassaemia carriers · PCPNDT Act · RBSK · DNA Bill 2019 + Puttaswamy · 26/11 DNA evidence · Sickle Cell Mission · Rajasthan/Chhattisgarh tribal sickle-cell prevalence · CCMB/CDFD Hyderabad.</div>
+    </div>
+  </div>
+</section>
+
+<!-- NAVIGATE TO OTHER CHAPTERS -->
+<div style="display:flex;gap:10px;flex-wrap:wrap;padding:20px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);align-items:center">
+  <span style="font-size:13px;color:var(--tx3);font-weight:600;margin-right:4px">Navigate:</span>
+  <a href="dashboard.html" style="padding:8px 16px;border-radius:8px;background:var(--p1);color:#fff;text-decoration:none;font-size:13px;font-weight:600">← Dashboard</a>
+  <a href="p1-ch8-research-methods.html" style="padding:8px 16px;border-radius:8px;border:1px solid var(--bdr);background:var(--bg);color:var(--tx2);text-decoration:none;font-size:13px;font-weight:600">Ch. 8 — Research methods</a>
+  <a href="p1-9-1-pillar1-family-methods.html" style="padding:8px 16px;border-radius:8px;border:1px solid var(--p1bdr);background:var(--p1bg);color:var(--p1);text-decoration:none;font-size:13px;font-weight:600">Start with Pillar 1 →</a>
+</div>
+
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-ch8-research-methods.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous Chapter</span>
+        <span class="chapter-nav-title">Research Methods</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-9-2-mendelian-genetics.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next Chapter</span>
+        <span class="chapter-nav-title">Mendelian Genetics in Man</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSb(){
+  document.getElementById('sb').classList.toggle('open');
+  document.getElementById('ovl').classList.toggle('on');
+}
+</script>
+</body>
+</html>

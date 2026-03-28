@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nature of Society · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Nature of Society</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Concept of Society</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Social Structure</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Social Groups</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Social Stratification</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Social Change & Control</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Social Structure</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Social Stratification</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Gemeinschaft-Gesellschaft</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 2.2</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Nature of Society</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 2.2</span>
+      <h1 class="chapter-title">Nature of Society<br><em>Social Structure · Social Groups · Social Stratification · Social Institutions</em></h1>
+      <p class="chapter-intro">Society is the organized ensemble of relationships through which humans live collectively. While culture is systems of meaning and knowledge, society is systems of relationships and organization. This unit covers foundational sociological concepts: what constitutes a society and how it differs from community and association; social structure as the enduring framework of roles, statuses, and institutions; the formation of social groups from primary face-to-face groups to large formal organizations; social stratification — the organized inequality that characterizes all complex societies; and the mechanisms through which societies maintain order and manage change. Social Structure, Social Stratification, and the Gemeinschaft-Gesellschaft distinction appear in 80%, 85%, and 75% of UPSC questions respectively. This unit integrates anthropology with sociology, drawing on classical theorists (Tönnies, Durkheim, Weber, Radcliffe-Brown) who shaped how anthropologists understand human social organization.</p>
+      <div class="tag-row">
+        <span class="chip">Gemeinschaft-Gesellschaft</span>
+        <span class="chip">Social Structure</span>
+        <span class="chip">Status & Role</span>
+        <span class="chip">Social Institutions</span>
+        <span class="chip c-gold">⭐ Social Stratification — Very High</span>
+        <span class="chip c-coral">20 marks asked (2018)</span>
+        <span class="chip">Caste System</span>
+        <span class="chip">Class Theory</span>
+        <span class="chip">Social Control</span>
+        <span class="chip">Social Movements</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Pillar 1 establishes core definitions (society vs. community vs. association) and key theoretical oppositions (Gemeinschaft/Gesellschaft, mechanical/organic solidarity). Pillar 2 (Social Structure) is fundamental — understand status, role, institution before moving to applications. Pillar 3 (Groups) covers formation and types. Pillar 4 (Stratification) is the heaviest exam focus — caste, class, and the Davis-Moore debate appear frequently. Pillar 5 (Change & Control) covers mechanisms of social order and transformation. Scholar rows give citation-ready theorists. PYQ panels show exact answer frameworks for frequently asked questions.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><h2>Concept of Society</h2></div>
+
+      <div class="acc-item" id="p1a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Definitions of Society</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Robert MacIver's Definition:</strong> "A system of usages and procedures, of authority and mutual aid, of many groupings and divisions, of controls of human behavior and of liberties. This ever-changing, complex system we call society. It is the network of social relationships, it always has a territorial basis, though that territory may change. It is more or less in a continuous process of readjustment."</p>
+          <p><strong>Ginsberg's Definition:</strong> "A collection of individuals united by certain relations or modes of behavior which mark them off from others forming an association with a common interest and sentiments, and conscious of some unity or continuing life in common."</p>
+          <p><strong>Spencer's Organic Analogy:</strong> Herbert Spencer compared society to a living organism — different organs (institutions) work together for the survival of the whole. This analogy was influential but is now critiqued for being too deterministic.</p>
+          <p><strong>Core Elements Common to All Definitions:</strong></p>
+          <ul>
+            <li>Collection or network of relationships between people.</li>
+            <li>Organized system with patterns, rules, institutions.</li>
+            <li>Sense of common identity or belonging.</li>
+            <li>Shared culture (meanings, values, norms).</li>
+            <li>Geographic/territorial basis (people in same area, though can be global now).</li>
+            <li>Continuity over time (persists despite individual deaths).</li>
+            <li>Self-sufficiency (can reproduce itself — new members born/socialized into it).</li>
+          </ul>
+          <p><strong>Society vs. Group:</strong> A group is a collection of people; society is a large-scale organized system. A family is a group; a nation is a society. Society encompasses many groups. Distinction is one of scale and complexity rather than kind.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "When defining society, reference MacIver or Ginsberg by name if possible. Emphasize the network/system aspect (not just people but relationships), organization and institutions, cultural sharing, and territorial basis. This shows you know classical definitions."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Characteristics of Society</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>1. Mutual Awareness & Interaction:</strong> Members recognize each other as part of the same society. Interaction is regular, patterned. People anticipate encountering others from their society; relationships have some stability.</p>
+          <p><strong>2. Common Territory:</strong> Societies have geographic boundaries (though these can be fluid and overlap). People share a space. Territory provides basis for resources, defines jurisdiction, creates shared environmental challenges.</p>
+          <p><strong>3. Interdependence:</strong> Members depend on each other for survival and fulfillment. Division of labor means no individual is self-sufficient; we depend on others' expertise. Economic, emotional, intellectual interdependence binds society.</p>
+          <p><strong>4. Culture:</strong> Societies share systems of meaning — language, values, norms, beliefs. Culture enables communication and coordination. Society cannot exist without shared culture.</p>
+          <p><strong>5. Continuity Over Time:</strong> Society persists despite membership changes. New members are born/immigrated; old members die/emigrate. Yet society continues. This is because society is an institution, not just an aggregate of individuals.</p>
+          <p><strong>6. Social Differentiation:</strong> All societies show some division of labor and specialization. People occupy different roles and have different statuses (age, gender, occupation, prestige). This differentiation is organized, patterned, not random.</p>
+          <p><strong>7. Sense of Identity/Belonging:</strong> Members recognize shared identity — "we are Indian," "we are American," "we are Maasai." This sense of belonging is emotional and practical. It shapes behavior and loyalty.</p>
+          <p><strong>8. Authority & Power Structure:</strong> Every society has mechanisms for making decisions and enforcing rules. Authority may be distributed (democratic), concentrated (autocratic), religious, traditional, or charismatic — but every society has authority.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked about society characteristics, choose 3–4 most important (mutual awareness, common territory, culture, differentiation) and explain each briefly with example. This is more effective than listing all 8 without detail."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Society vs. Community vs. Association</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Community:</strong> A group of people sharing geographic proximity and social ties. MacIver: "A community is a territorial group of people." Sense of belonging based partly on shared place. Examples: village, town, neighborhood, tribe.</p>
+          <p><strong>Association:</strong> A group formed for specific, explicit purposes. More formal, contractual, goal-oriented. Examples: business corporation, political party, church, school, voluntary club. Members join to achieve specific objectives.</p>
+          <p><strong>Comparison Table:</strong></p>
+          <div style="overflow-x:auto; margin: 1rem 0;">
+            <table class="compare">
+              <thead>
+                <tr><th>Feature</th><th>Community</th><th>Association</th><th>Society</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Basis</strong></td><td>Geographic + kinship</td><td>Explicit purpose/contract</td><td>Comprehensive, encompasses all</td></tr>
+                <tr><td><strong>Formation</strong></td><td>Natural, gradual</td><td>Intentional, deliberate</td><td>Evolves historically</td></tr>
+                <tr><td><strong>Membership</strong></td><td>Birth, residence (ascribed)</td><td>Voluntary joining (achieved)</td><td>Membership by birth or migration</td></tr>
+                <tr><td><strong>Relationships</strong></td><td>Multi-faceted, holistic</td><td>Single-purpose, segmental</td><td>Comprehensive network</td></tr>
+                <tr><td><strong>Sense of Identity</strong></td><td>Strong, emotional, "home"</td><td>Weaker, instrumental</td><td>Complex, multiple identities</td></tr>
+                <tr><td><strong>Duration</strong></td><td>Long-term</td><td>May be temporary</td><td>Long-term, persistent</td></tr>
+                <tr><td><strong>Examples</strong></td><td>Village, tribe, neighborhood</td><td>Corporation, party, club</td><td>Nation-state, empire</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p><strong>Tönnies' Gemeinschaft vs. Gesellschaft:</strong> Ferdinand Tönnies (1887) made the classic distinction:</p>
+          <ul>
+            <li><strong>Gemeinschaft (Community):</strong> Intimate, face-to-face relationships based on kinship, tradition, emotional bonds. "We-feeling" is strong. Relationships are ends in themselves, not means to external goals. Examples: family, village, traditional tribe. Associated with simpler, rural, agrarian societies.</li>
+            <li><strong>Gesellschaft (Association/Society):</strong> Impersonal, formal, contractual relationships based on explicit purposes. Relationships are instrumental — people are means to ends. "We-feeling" is weak; individual interests prevail. Examples: city, corporation, modern state. Associated with complex, urban, industrial societies.</li>
+          </ul>
+
+          <p><strong>Historical Transition (Tönnies' Argument):</strong> Tönnies saw Western history as a transition from Gemeinschaft to Gesellschaft. Modernization = shift from community (traditional, face-to-face, intimate) to society (urban, impersonal, contractual). This is largely inevitable but involves loss of community warmth and solidarity.</p>
+
+          <p><strong>Critique & Reality:</strong> The dichotomy is overstated. Real societies contain both elements. Even modern urban societies have communities (neighborhoods, ethnic enclaves, friend groups). Even traditional societies have associations (age grades, associations for trade). The distinction is more a spectrum than a binary. Also, Tönnies' nostalgia for Gemeinschaft can idealize the past.</p>
+
+          <p><strong>Durkheim's Parallel: Mechanical vs. Organic Solidarity:</strong> Émile Durkheim made a similar but distinct distinction:</p>
+          <ul>
+            <li><strong>Mechanical Solidarity (simple societies):</strong> Based on similarity — everyone does similar tasks, shares beliefs. Cohesion comes from likeness. Punishments are repressive (restore community through punishment). Low differentiation.</li>
+            <li><strong>Organic Solidarity (complex societies):</strong> Based on complementary differentiation — division of labor means people are interdependent though different. Cohesion comes from interdependence. Punishments are restitutive (restore relationships, not punish). High differentiation.</li>
+          </ul>
+
+          <p>Both Tönnies and Durkheim identified the same historical transformation: from intimate, similar communities to complex, differentiated societies. But Durkheim was less nostalgic — organic solidarity is a valid form of social cohesion, not a loss.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Gemeinschaft/Gesellschaft is frequently asked. Define both, cite Tönnies (1887), give examples, explain the historical transition, and mention the critique that it's overstated (real societies have both elements). If space, contrast with Durkheim's mechanical/organic solidarity. This shows depth."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a4">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Organic Analogy & Critique</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Spencer's Nine Analogies (between society and organism):</strong> Herbert Spencer argued that society resembles a living organism in nine respects:</p>
+          <ul>
+            <li>Growth — both societies and organisms grow larger and more complex.</li>
+            <li>Differentiation — parts become specialized (organs in body, institutions in society).</li>
+            <li>Integration — parts work together toward common survival.</li>
+            <li>Nutrition — both need resources (food for organism, economic production for society).</li>
+            <li>Circulation — both have distribution systems (blood for organism, commerce/communication for society).</li>
+            <li>Regulation — both have control centers (brain for organism, government for society).</li>
+            <li>Death — both have life cycles and eventual decline.</li>
+            <li>Reproduction — both can create new entities (offspring for organisms, colonies for societies).</li>
+          </ul>
+
+          <p><strong>Appeal of the Analogy:</strong> The organic analogy was powerful because: (1) it provided a systematic way to compare societies, (2) it suggested societies operate by "natural laws" like organisms, (3) it justified seeing society as a harmonious whole where each part serves the whole.</p>
+
+          <p><strong>Durkheim's Adoption & Refinement:</strong> Durkheim used the organic analogy but was more careful than Spencer. He emphasized that society, like an organism, depends on integration of diverse parts. Anomie (lack of integration) creates social pathology, just as disease affects organisms. But Durkheim was clear that analogy has limits.</p>
+
+          <p><strong>Critique of the Organic Analogy:</strong></p>
+          <ul>
+            <li><strong>Overintegration Assumption:</strong> The analogy suggests society is tightly integrated like an organism. But real societies have conflicts, contradictions, inefficiencies. Perfect integration is an ideal, not reality.</li>
+            <li><strong>Downplays Conflict:</strong> If society is like an organism where parts work together, then conflict and inequality seem pathological rather than structural. But functionalism has been critiqued for ignoring that inequality benefits some (elites) at expense of others (subordinates).</li>
+            <li><strong>Downplays History & Change:</strong> While organisms have fixed structures (anatomy), societies change historically. The analogy suggests stability, but societies transform radically.</li>
+            <li><strong>Neglects Agency & Resistance:</strong> Organisms don't resist; cells do what they're programmed to do. But humans resist, rebel, refuse their "role." The analogy misses agency.</li>
+            <li><strong>Reification:</strong> The analogy treats society as a real "thing" (like an organism) when it's actually a network of human relationships. This can obscure how humans create and recreate society.</li>
+          </ul>
+
+          <p><strong>Contemporary Status:</strong> The organic analogy is recognized as limited and now rarely used explicitly in anthropology/sociology. But functionalism (which the analogy inspired) remains influential, with the same strengths and weaknesses. Modern theory tries to avoid both the organic analogy's determinism and pure conflict theory's overemphasis on struggle.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "The organic analogy is less frequently asked than other topics, but if it comes up, explain Spencer's analogy, mention Durkheim's more careful use, give 2–3 critiques (integration assumption, ignores conflict, ignores agency), and conclude that it's now recognized as limited. Shows you understand its history and limitations."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#1e40af">FT</div>
+        <div>
+          <div class="scholar-name">Ferdinand Tönnies (1855–1936)</div>
+          <div class="scholar-tag">German Sociologist — Gemeinschaft and Gesellschaft</div>
+          <div class="scholar-text">Tönnies' landmark distinction between Gemeinschaft (community — intimate, traditional, face-to-face) and Gesellschaft (association/society — impersonal, formal, contractual) became foundational to sociology. His 1887 work <em>Gemeinschaft und Gesellschaft</em> provided a framework for understanding the historical transition from traditional to modern societies. Though the dichotomy is now recognized as overstated, it remains the essential vocabulary for these contrasts.</div>
+          <div class="scholar-use">📝 Use for: society definitions, traditional vs. modern, community concepts, social structure, modernization theory.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#7c3aed">ED</div>
+        <div>
+          <div class="scholar-name">Émile Durkheim (1858–1917)</div>
+          <div class="scholar-tag">French Sociologist — Mechanical/Organic Solidarity, Social Integration</div>
+          <div class="scholar-text">Durkheim proposed that simple societies are held together by mechanical solidarity (similarity, shared beliefs) while complex societies rely on organic solidarity (complementary differentiation, interdependence). His emphasis on integration and social cohesion shaped anthropological understanding of society. His concept of anomie (lack of integration/norms) explained social problems. More optimistic about modernity than Tönnies.</div>
+          <div class="scholar-use">📝 Use for: social integration, social solidarity, cohesion, anomie, comparison with Tönnies, division of labor.</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p1c">PILLAR 2</span><h2>Social Structure</h2></div>
+
+      <div class="acc-item" id="p2a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Concept of Social Structure</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Radcliffe-Brown's Definition:</strong> "The network of actually existing relations between individuals in a society." Social structure is not a theoretical abstraction but the concrete, observable system of relationships as people actually live them.</p>
+          <p><strong>Key Characteristics:</strong></p>
+          <ul>
+            <li><strong>Enduring Framework:</strong> Structure persists despite individual membership changes. New people come in; relationships continue. Structure is a system that transcends individuals.</li>
+            <li><strong>Patterned Relationships:</strong> Relationships follow patterns and expectations. How you relate to your mother, your employer, your neighbor are patterned by role and status (to be covered below). Repetition and predictability characterize structure.</li>
+            <li><strong>Observable in Behavior:</strong> Structure is not abstract theory but visible in how people actually behave — whom they marry, whom they live with, whom they obey, how resources are distributed.</li>
+            <li><strong>Constrains & Enables Action:</strong> Structure shapes what's possible and expected. You cannot just do anything; your position (age, gender, kinship, class) constrains options. But within constraints, people make choices and create meanings.</li>
+            <li><strong>Involves Institutions:</strong> Structure is organized around institutions (family, economy, polity, religion, education). These institutions have patterned roles, statuses, and relationships.</li>
+          </ul>
+
+          <p><strong>Social Morphology:</strong> Radcliffe-Brown emphasized studying the "social morphology" — the actual structure, not ideology or theory. Some anthropologists focused on formal institutions (kinship rules, political structures); Radcliffe-Brown insisted on studying actual relationships as people lived them.</p>
+
+          <p><strong>Form vs. Function (Merton's Distinction):</strong> Robert Merton distinguished between <strong>form</strong> (the structure itself — the relationships, roles) and <strong>function</strong> (what the structure does, how it maintains the larger system). Understanding structure requires both knowing the form and understanding functions.</p>
+
+          <p><strong>Structure & Change:</strong> While structure is relatively enduring, it's not static. Individuals' actions can reinforce or gradually modify structure. Revolutionary change challenges structure radically. But even in stable societies, structure undergoes slow transformation as institutions adapt to new conditions.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Social structure questions should get: (1) Radcliffe-Brown's definition, (2) emphasis on observable relationships not abstractions, (3) characteristics (enduring, patterned, constrains/enables), (4) distinction from ideology (what people say vs. what they do). This shows you understand structure as concrete social reality."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Status & Role: Core Elements of Structure</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Ralph Linton's Distinction (1936):</strong> Ralph Linton, in <em>The Study of Man</em>, distinguished status and role as two sides of the same structural position:</p>
+          <ul>
+            <li><strong>Status:</strong> A position in the social system (mother, student, teacher, clerk, chief). Status is the position itself. Examples: your status as "father," "lawyer," "elder."</li>
+            <li><strong>Role:</strong> The behavior and responsibilities associated with a status. The role of a mother includes caring for children, teaching them values, feeding them. The role of a teacher includes explaining material, assigning work, grading.</li>
+          </ul>
+
+          <p><strong>Analogy:</strong> Think of status as a position in a play (e.g., "Hamlet"); role as the script and performance for that position. The same person can occupy multiple statuses simultaneously (mother, worker, citizen) and perform multiple roles.</p>
+
+          <p><strong>Ascribed vs. Achieved Status:</strong></p>
+          <ul>
+            <li><strong>Ascribed:</strong> Assigned at birth or early in life based on characteristics you don't control. Examples: kinship (daughter, son), age (child, adult), gender, race/ethnicity (in societies where these are socially marked), caste (in caste systems).</li>
+            <li><strong>Achieved:</strong> Earned through your own actions. Examples: becoming a doctor (requires education/effort), becoming rich (requires work/luck), becoming famous (requires talent/effort).</li>
+            <li><strong>Reality Complexity:</strong> All statuses mix ascribed and achieved elements. Your nationality is ascribed (birth), but maintaining it requires participation (achieved). Your gender is ascribed, but how you express it varies (achieved). Class is partly inherited (ascribed) and partly earned (achieved).</li>
+          </ul>
+
+          <p><strong>Status Set (Merton):</strong> Robert Merton introduced the concept of a "status set" — the collection of all statuses a person holds simultaneously. A woman might simultaneously be a mother, teacher, daughter, friend, club member, citizen. These statuses can create conflicts if role expectations contradict (e.g., loyalty to family vs. loyalty to employer).</p>
+
+          <p><strong>Role Set (Merton):</strong> Similarly, a "role set" is the collection of roles associated with a single status. The role of "teacher" includes: explaining material, assigning homework, grading, maintaining discipline, attending meetings, mentoring students. These different role expectations can create role strain.</p>
+
+          <p><strong>Role Conflict vs. Role Strain:</strong></p>
+          <ul>
+            <li><strong>Role Conflict:</strong> Incompatible expectations from different roles within the role set. Example: teacher expected to be fair to all students but also to maintain discipline; sometimes fairness and discipline conflict.</li>
+            <li><strong>Role Strain:</strong> Incompatible expectations within a single role. Example: parent expected to be loving (nurturing, permissive) and authoritative (strict, discipline) simultaneously.</li>
+          </ul>
+
+          <p><strong>Role Socialization:</strong> People learn their roles through socialization. Parents teach gender roles; schools teach student role; workplaces teach occupational roles. Socialization makes roles feel natural — you internalize expectations and want to fulfill them.</p>
+
+          <p><strong>Role Performance & Identity:</strong> Erving Goffman argued that social life is like theater — people perform roles for different audiences. We have a "front stage" self (public role performance) and "backstage" self (private, less controlled). This doesn't mean roles are fake; rather, identity is partly constructed through role performance.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Status/role questions should define both clearly, cite Linton, distinguish ascribed/achieved, mention status set/role set (Merton), explain role conflict/strain with examples, and note that roles are learned through socialization. This comprehensive approach scores well."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Social Institutions & Functional Prerequisites</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Definition of Social Institution:</strong> An organized pattern of behavior centered around a fundamental human or social need. Institutions provide structured solutions to recurring problems. Examples: family (reproduction, child-rearing), religion (meaning, morality), economy (production/distribution), polity (authority, law), education (knowledge transmission).</p>
+
+          <p><strong>Characteristics of Institutions:</strong></p>
+          <ul>
+            <li>Patterned and stable (not random, repeated).</li>
+            <li>Organized around core functions (what the institution does).</li>
+            <li>Persist over time (transcend individuals).</li>
+            <li>Recognized by members (people know they belong to institutions).</li>
+            <li>Enforce norms (institutions have mechanisms to enforce expected behavior).</li>
+          </ul>
+
+          <p><strong>Primary/Basic Institutions (Universal):</strong> All societies must solve certain problems to survive and perpetuate:</p>
+          <ul>
+            <li><strong>Kinship/Family:</strong> Regulates reproduction and child-rearing; establishes descent groups; transmits property.</li>
+            <li><strong>Religion:</strong> Addresses ultimate meaning; provides moral framework; creates community ritual; explains the inexplicable.</li>
+            <li><strong>Economy:</strong> Produces, distributes, consumes material goods; organizes labor; manages resources.</li>
+            <li><strong>Polity/Government:</strong> Maintains order; makes decisions; settles disputes; defends against threats; organizes collective action.</li>
+            <li><strong>Education:</strong> Transmits knowledge and skills to next generation; socializes into culture; trains for roles.</li>
+          </ul>
+
+          <p><strong>Malinowski's Functional Approach:</strong> Bronislaw Malinowski argued that every institution meets a biological or psychological need. The family institution meets reproductive needs; religion meets psychological needs (meaning, comfort); economic institutions meet survival needs. This provides a systematic explanation for why institutions exist and why they take the forms they do.</p>
+
+          <p><strong>Talcott Parsons' AGIL Scheme:</strong> Talcott Parsons proposed that societies must solve four problems for survival. He labeled these the "AGIL" imperatives:</p>
+          <ul>
+            <li><strong>Adaptation (A):</strong> Adapt to physical environment; produce and distribute resources. Economic institution handles this.</li>
+            <li><strong>Goal Attainment (G):</strong> Achieve collective goals and mobilize resources for them. Political institution handles this.</li>
+            <li><strong>Integration (I):</strong> Integrate different groups and institutions; manage conflicts; maintain social cohesion. Legal, religious institutions, civil society handle this.</li>
+            <li><strong>Latency/Pattern Maintenance (L):</strong> Maintain cultural patterns; socialize new members; preserve values. Educational and familial institutions handle this.</li>
+          </ul>
+
+          <p><strong>Parsons argued every institution contributes to one or more of these functions. This provides a framework for understanding what institutions do and why they're necessary.</strong></p>
+
+          <p><strong>Critique:</strong> Functionalism (both Malinowski's and Parsons') assumes every practice is functional for the whole. But: (1) practices may serve elite interests, not whole society; (2) institutions can be dysfunctional (perpetuate inequality, slow adaptation); (3) not everything has obvious function (some practices persist through inertia); (4) ignores conflict between groups with different interests.</p>
+
+          <p><strong>Integration of Institutions:</strong> Institutions don't operate in isolation. Changes in one affect others. Industrialization transformed the economy, which affected the family (women entered workforce, family size decreased, marriage less economically necessary). Understanding society requires seeing these interconnections.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Institution questions: name the five primary institutions (kinship, religion, economy, polity, education), explain each briefly, mention Malinowski for functional approach and Parsons for AGIL scheme, note that institutions are interconnected. If possible, give an example showing how change in one affects others (e.g., technology affecting family structure)."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2a4">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Lévi-Strauss's Structural Approach to Society</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Contrast to Radcliffe-Brown:</strong> While Radcliffe-Brown focused on empirically observable relationships, Lévi-Strauss sought the abstract structures underlying behavior. He argued that surface variation masks deep structural principles that all human societies follow.</p>
+          <p><strong>Structures as Logical Systems:</strong> Lévi-Strauss treated social structures (especially kinship) as language-like systems where elements gain meaning through their relations, not inherent properties. Kinship terminology, like language, has deep grammar that organizes elements.</p>
+          <p><strong>Unconscious Structures of the Mind:</strong> Lévi-Strauss claimed these structures reflect the universal unconscious structures of the human mind. All human minds think through binary oppositions (nature/culture, raw/cooked, self/other). Because minds share these universal structures, cultures, though diverse, show common patterns.</p>
+          <p><strong>Example — Kinship Terminology Analysis:</strong> Lévi-Strauss analyzed kinship terms across cultures and showed that despite surface differences, they follow systematic principles. The exchange of women in marriage creates kinship structures; the rules of who can marry whom follow logical patterns reflecting unconscious mental operations.</p>
+          <p><strong>Implications:</strong> Different societies are different combinations of universal structural elements. Cultural diversity is not unlimited; it's limited diversity within universal constraints. This explains why anthropologists can find both universality and diversity in culture.</p>
+          <p><strong>Critique & Rejection of Radcliffe-Brown:</strong> Lévi-Strauss critiqued Radcliffe-Brown's empiricism as superficial. Radcliffe-Brown described what people do; Lévi-Strauss sought the logic underneath. But critics argued Lévi-Strauss was too abstract — the deep structures are unobservable and perhaps imposed by the analyst rather than discovered in data.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Lévi-Strauss is less frequently tested than Radcliffe-Brown, but if he appears, emphasize: (1) deep structures beneath surface variation, (2) language-like logic in kinship systems, (3) universal mental structures producing limited cultural diversity, (4) contrast to Radcliffe-Brown's empiricism. Showing familiarity with structuralism demonstrates theoretical depth."</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p1c">PILLAR 3</span><h2>Social Groups</h2></div>
+
+      <div class="acc-item" id="p3a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Types of Social Groups: Primary & Secondary</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Charles Horton Cooley's Primary Groups (1909):</strong> Cooley identified groups where people interact face-to-face in intimate, personal relationships. These are "primary" because they're fundamental to personality development and group cohesion.</p>
+          <ul>
+            <li><strong>Characteristics:</strong> Face-to-face interaction, intimacy (people know each other deeply), durability (long-term), small size, emotional intensity, shared identity.</li>
+            <li><strong>Examples:</strong> Family (the prototypical primary group), childhood peer group, close friendships, tight-knit village community, monastery community, army unit (in some conditions).</li>
+            <li><strong>Function:</strong> Primary groups provide emotional support, develop personality, create sense of belonging, transmit culture, give meaning to life.</li>
+          </ul>
+
+          <p><strong>Secondary Groups:</strong> By contrast, secondary groups are larger, more formal, goal-oriented, impersonal.</p>
+          <ul>
+            <li><strong>Characteristics:</strong> Formal (rules, structure), large size, impersonal (people related through specific role, not whole person), goal-oriented (exist for specific purpose), temporary or changeable membership, weaker emotional bonds.</li>
+            <li><strong>Examples:</strong> Corporations, government agencies, political parties, schools (as institutions), military (as organization), voluntary associations, professional societies.</li>
+            <li><strong>Function:</strong> Secondary groups accomplish large-scale goals (production, governance, education) that would be impossible in small primary groups. They enable specialization and scale.</li>
+          </ul>
+
+          <p><strong>Reality Complexity:</strong> The primary/secondary distinction is important but not absolute. Some groups have both aspects — a workplace becomes primary if you develop deep friendships; a family gathering is secondary if emotionally distant. Also, within secondary organizations, primary groups form (office friends, squad in military).</p>
+
+          <p><strong>William Sumner's In-Groups & Out-Groups (1906):</strong> William Graham Sumner distinguished:</p>
+          <ul>
+            <li><strong>In-Group:</strong> "We-group" with which people identify, show loyalty, feel belonging. Examples: your family, your nation, your religion, your sports team.</li>
+            <li><strong>Out-Group:</strong> "Other-group" from which in-group members feel distinct and separate. Often viewed with suspicion, hostility, or indifference. Example: from the perspective of Americans, foreigners are out-group; from the perspective of Christians, non-Christians are out-group.</li>
+            <li><strong>Ethnocentrism:</strong> Sumner showed that in-group members tend to judge out-groups by in-group standards and find them wanting. This is ethnocentrism — the belief that your group's ways are right and other ways are wrong. It creates in-group solidarity (good) but also prejudice and conflict.</li>
+          </ul>
+
+          <p><strong>Group Cohesion & External Threat:</strong> Sumner noted that external threats strengthen in-group solidarity. Conflict with an out-group can unite an in-group. Conversely, in-groups can fragment when there's no external enemy.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Social groups questions should define primary and secondary, cite Cooley, give examples of each, note that reality mixes both, mention Sumner's in/out-groups and ethnocentrism. This comprehensive approach shows you understand group dynamics."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Reference Groups & Relative Deprivation</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Herbert Hyman & Reference Groups (1942):</strong> Herbert Hyman and Robert Merton identified "reference groups" — groups people use as standards for evaluating themselves. You need not be a member of a reference group for it to influence you. Example: a young person might use professional athletes as reference group for physical fitness, even though not a member of their group.</p>
+          <ul>
+            <li><strong>Normative Reference Groups:</strong> Groups providing norms and values you adopt. Example: religious group provides moral standards you internalize.</li>
+            <li><strong>Comparative Reference Groups:</strong> Groups you compare yourself to for self-evaluation. Example: comparing your salary to colleagues' salaries; comparing your appearance to celebrities'.</li>
+          </ul>
+
+          <p><strong>Relative Deprivation (Samuel Stouffer, 1949):</strong> In a famous study of U.S. Army during WWII, Samuel Stouffer found that soldiers' satisfaction depended not on absolute conditions but on comparison to reference groups. Soldiers in Air Force (better educated, better paid) were LESS satisfied than soldiers in Military Police (lower ranked, lower paid) even though Air Force had objectively better conditions. Why? Because Air Force soldiers compared themselves to other educated professionals outside the military; Military Police soldiers compared themselves to uneducated peers. Satisfaction = actual conditions relative to reference group expectations.</p>
+
+          <p><strong>Implication — The Paradox of Rising Expectations:</strong> As conditions improve, expectations rise. A 10% pay raise is satisfying if reference group earns less, but unsatisfying if reference group earns more. This explains why progress doesn't always increase happiness — expectations rise with conditions. Also explains revolution: people rebel not when absolute conditions are worst but when conditions improve less than expectations (J.C. Davies' "revolution of rising expectations").</p>
+
+          <p><strong>Self-Reference Groups:</strong> People also use aspirational groups as reference — groups they're not in but want to join or emulate. This drives striving, improvement, but also dissatisfaction.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Reference groups questions are less common but important when asked. Define reference groups, distinguish normative/comparative, cite Stouffer's relative deprivation study, explain the paradox of rising expectations. The counterintuitive finding that better-off groups can be less satisfied shows sociological insight."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Formal & Informal Organizations</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Max Weber's Bureaucracy (1922):</strong> Max Weber described the ideal-typical bureaucracy — the characteristic form of formal organization in modern societies:</p>
+          <ul>
+            <li><strong>Hierarchy of Authority:</strong> Clear chain of command from top to bottom. Each person has one superior, supervises subordinates. Power is vertically distributed.</li>
+            <li><strong>Specialization & Division of Labor:</strong> Each position has specific functions and responsibilities. Tasks are divided and specialized for efficiency.</li>
+            <li><strong>Written Rules & Regulations:</strong> Operations guided by explicit written rules. Reduces individual discretion, ensures consistency.</li>
+            <li><strong>Impersonality:</strong> Officials act in their official capacity, not as whole persons. Decisions made "in the office," not based on personal feelings.</li>
+            <li><strong>Merit-Based Career Structure:</strong> Promotion based on qualifications and performance, not patronage or family connection. Career advancement is possible through bureaucratic ranks.</li>
+            <li><strong>Record-Keeping & Files:</strong> Extensive documentation. Every action recorded. Creates institutional memory and accountability.</li>
+          </ul>
+
+          <p><strong>Efficiency & Rationality:</strong> Weber argued bureaucracy is the most efficient form of large-scale organization. It standardizes procedures, eliminates favoritism, ensures consistency. This is why governments, corporations, schools adopt bureaucratic structure.</p>
+
+          <p><strong>Weber's Critique: The "Iron Cage" of Rationalization:</strong> Despite efficiency, Weber worried about bureaucracy's social costs. The "iron cage" of rationalization traps people in systems that, while efficient, are rigid, alienating, and dehumanizing. Bureaucracy drains meaning from work — you become cog in machine rather than agent with purpose.</p>
+
+          <p><strong>Informal Organizations (Mayo's Hawthorne Studies):</strong> Elton Mayo's famous studies of worker productivity at Western Electric's Hawthorne plant (1924–1933) discovered that formal structure doesn't determine all behavior. Despite management's attempt to control everything through formal rules, workers created informal groups, norms, and practices.</p>
+          <ul>
+            <li><strong>Informal Norms:</strong> Workers developed informal standards of acceptable productivity — they limited output even when incentivized to produce more, protecting slower workers from pressure.</li>
+            <li><strong>Informal Leadership:</strong> Natural leaders emerged within formal hierarchy — people workers actually listened to.</li>
+            <li><strong>Informal Communication:</strong> Gossip, rumor, informal networks carried more weight than official communication channels.</li>
+          </ul>
+
+          <p><strong>Human Relations School:</strong> Mayo's work launched the "human relations school" in management — recognizing that organizations are not purely rational machines but human systems with emotions, friendships, informal norms. Ignoring these human aspects leads to dysfunction. This was a critique of classical management theory's pure rationalism.</p>
+
+          <p><strong>Interaction of Formal & Informal:</strong> Real organizations always have both. Formal structure provides framework; informal organization fills gaps, provides meaning, creates human connection. Understanding organizations requires studying both.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Formal/informal organization questions: describe Weber's bureaucratic ideal-type (six characteristics), note that it prioritizes efficiency but creates 'iron cage' alienation, mention Mayo's Hawthorne studies showing informal groups and norms emerge within formal structure, conclude that real organizations have both elements. This balanced view is impressive."</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p1c">PILLAR 4</span><h2>Social Stratification</h2></div>
+
+      <div class="acc-item" id="p4a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Concept & Universality of Stratification</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Social stratification refers to the organized system of inequality in a society — the hierarchy of positions with unequal access to resources, power, and prestige. Some people are "above" and "below" others in ranked positions.</p>
+          <p><strong>Key Characteristics:</strong></p>
+          <ul>
+            <li>Organized system (not random, but patterned and institutionalized).</li>
+            <li>Unequal distribution of valued goods (wealth, power, prestige, education, health).</li>
+            <li>Hierarchy of positions (some positions have more of these valued goods than others).</li>
+            <li>Relatively stable over time (though can change).</li>
+            <li>Determined partly by birth/ascription (you're born into a position).</li>
+            <li>Justified by ideology (cultural beliefs explaining why inequality is right/necessary).</li>
+          </ul>
+
+          <p><strong>Is Stratification Universal? The Davis-Moore Debate:</strong></p>
+          <p><strong>Davis & Moore's Functional Necessity Theory (1945):</strong> Kingsley Davis and Wilbert Moore proposed that stratification is functionally necessary for all societies.</p>
+          <ul>
+            <li><strong>Argument:</strong> Different positions have different importance and require different skills. The most important positions (physician, judge, scientist) require scarce talents and long training. To motivate capable people to fill these positions, they must be rewarded with high income, prestige, power. Inequality is the mechanism by which societies ensure that the most important positions are filled by the most capable people.</li>
+            <li><strong>Example:</strong> We need doctors more than we need ditch-diggers. To get bright people to spend 12 years in medical training, we reward them with high pay and prestige. If doctors and ditch-diggers earned the same, few would become doctors. Thus, inequality serves the function of distributing talent to important positions.</li>
+            <li><strong>Implication:</strong> Stratification is not arbitrary oppression; it's a rational system for organizing talent.</li>
+          </ul>
+
+          <p><strong>Melvin Tumin's Critique (1953):</strong> Melvin Tumin attacked Davis-Moore on multiple grounds:</p>
+          <ul>
+            <li><strong>Unequal Opportunity:</strong> Stratification itself prevents talented poor people from reaching positions they could fill. A bright child born to poor parents gets worse education and fewer opportunities than a dull child born to rich parents. Thus, stratification prevents the most capable from filling positions — the opposite of Davis-Moore's claim.</li>
+            <li><strong>Perpetuates Inequality:</strong> High-status positions are filled by children of high-status parents because of inherited wealth and connections, not talent. Medical school fills with children of doctors and lawyers because they have resources for education, not because they're more talented.</li>
+            <li><strong>Talent Waste:</strong> Enormous talent is wasted when poor, oppressed people cannot access opportunities. A brilliant physicist born to a peasant family might never learn science.</li>
+            <li><strong>Motivational Fallacy:</strong> Evidence doesn't show that people only work hard if paid well. Intrinsic motivation (doing work you find meaningful), social prestige, and modest security can motivate. Some of the most talented people (artists, scientists, monks) pursue work they love despite low pay.</li>
+            <li><strong>Ideological Function:</strong> Davis-Moore theory serves an ideological function — it justifies existing inequality as necessary and natural. This discourages questioning or changing stratification.</li>
+          </ul>
+
+          <p><strong>Contemporary Position:</strong> Most sociologists recognize Tumin's critique as powerful. Some stratification may be functional, but: (1) the degree of inequality is usually much greater than functionally necessary, (2) stratification perpetuates itself, limiting mobility and talent circulation, (3) inequality has many sources beyond functional necessity (power, historical accident, exploitation).</p>
+
+          <p><strong>Universality vs. Variability:</strong> While virtually all societies show some inequality (few are perfectly egalitarian), the degree and type of stratification vary enormously. Egalitarian societies (e.g., many forager societies, some small communities) minimize inequality. Extremely stratified societies (e.g., feudal Europe, caste India, contemporary highly unequal nations) maximize inequality. The variation suggests inequality is not absolutely universal in form, though inequality is found in most societies.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Stratification questions should present Davis-Moore theory clearly (functional necessity argument with example), then present Tumin's critique (unequal opportunity, perpetuates inequality, talent waste, motivational fallacy, ideological function). Conclude that some stratification may be functional, but degree and type vary; not all inequality is necessary. This balanced, critical approach scores high."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Types of Stratification: Caste, Class, Estates, Slavery</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Four Major Types (with Examples):</strong></p>
+
+          <p><strong>1. CASTE:</strong> Ascriptive, religiously justified, endogamous.</p>
+          <ul>
+            <li>Membership determined entirely by birth (ascriptive). You cannot change caste.</li>
+            <li>Endogamous — marriage restricted within caste. Violations often punished severely.</li>
+            <li>Ritual hierarchy based on purity/impurity (in Hindu caste). Brahmins at top (pure); Untouchables at bottom (impure).</li>
+            <li>Hereditary occupation — traditionally each caste had assigned occupation.</li>
+            <li>Commensality restrictions — who you can eat with determined by caste.</li>
+            <li>Ideological justification — often through religion (karma/rebirth in Hinduism — your caste reflects past deeds).</li>
+            <li>Example: Traditional Hindu caste system in India.</li>
+          </ul>
+
+          <p><strong>2. CLASS:</strong> Achievement-based, economically defined, permeable.</p>
+          <ul>
+            <li>Membership based primarily on economic factors (wealth, occupation, income).</li>
+            <li>Achieved — you can change class through work, education, fortune (though difficult).</li>
+            <li>Permeable boundaries — people can move between classes (social mobility).</li>
+            <li>Not ritually justified — no religious basis for hierarchy (though ideology may claim meritocracy).</li>
+            <li>No marriage restrictions (no rule against marrying across classes, though social preference exists).</li>
+            <li>Example: Modern industrial societies (U.S., Britain, France) organized largely by class.</li>
+          </ul>
+
+          <p><strong>3. ESTATES (or Feudal Hierarchy):</strong> Hereditary, legal distinctions, tied to land.</p>
+          <ul>
+            <li>Hereditary — membership by birth, largely fixed.</li>
+            <li>Legal distinctions — different legal rights and obligations for different estates.</li>
+            <li>Tied to land — nobility owns land; peasants are bound to land they till.</li>
+            <li>Characterized medieval feudal Europe — estates of nobility, clergy, commoners.</li>
+            <li>Rights and obligations determined by estate status, not just economics.</li>
+            <li>Example: Medieval European feudalism.</li>
+          </ul>
+
+          <p><strong>4. SLAVERY:</strong> Extreme, total domination, chattel ownership.</p>
+          <ul>
+            <li>Enslaved people are property (chattel) owned by slaveholders.</li>
+            <li>Complete domination — slaveholders have legal authority over enslaved persons' bodies, labor, lives.</li>
+            <li>Hereditary (usually) — slave children are born enslaved.</li>
+            <li>Often justified racially (enslaved are of inferior race), religiously, or by conquest.</li>
+            <li>Extreme inequality — enslaved have minimal rights, no control over their labor/life.</li>
+            <li>Example: Slavery in U.S. South, Roman slavery, Islamic slavery.</li>
+          </ul>
+
+          <p><strong>Comparison Table:</strong></p>
+          <div style="overflow-x:auto; margin: 1rem 0;">
+            <table class="compare">
+              <thead>
+                <tr><th>Type</th><th>Basis</th><th>Mobility</th><th>Heredity</th><th>Justification</th><th>Permeability</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Caste</strong></td><td>Ritual purity</td><td>None</td><td>Fixed</td><td>Religious (karma)</td><td>Impermeable</td></tr>
+                <tr><td><strong>Class</strong></td><td>Economic</td><td>Possible</td><td>Partial</td><td>Merit/capability</td><td>Permeable</td></tr>
+                <tr><td><strong>Estates</strong></td><td>Legal/land</td><td>Minimal</td><td>Fixed</td><td>Divine right/order</td><td>Mostly closed</td></tr>
+                <tr><td><strong>Slavery</strong></td><td>Ownership</td><td>None (unless freed)</td><td>Fixed</td><td>Race/conquest</td><td>Impermeable</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p><strong>Mixed Systems:</strong> Real societies mix elements. Industrial nations are largely class-based but show caste-like features (racial stratification). India mixes traditional caste with modern class (educated people from low castes gain class status while retaining caste identity).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Types of stratification questions need clear definitions of all four types with key characteristics. The comparison table shows how they differ on basis, mobility, heredity, justification. If asked about a particular society, show how it mixes types (e.g., India: traditional caste + modern class; U.S.: primarily class but with racial caste-like elements). This sophistication impresses examiners."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Class Theory: Marx, Weber, Bourdieu</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Karl Marx's Class Theory:</strong> Marx defined class as relationship to means of production.</p>
+          <ul>
+            <li><strong>Two Main Classes:</strong> Bourgeoisie (own means of production — factories, land, capital) and proletariat (own only labor, must sell it to survive).</li>
+            <li><strong>Class Consciousness:</strong> Class is not just economic position but group awareness. When workers recognize shared interests opposed to capitalists, they develop class consciousness.</li>
+            <li><strong>Class Struggle:</strong> History is driven by conflict between classes. Workers eventually rebel, overthrow capitalism, establish socialism. Class struggle is the engine of historical change.</li>
+            <li><strong>Strength:</strong> Explains power relations and domination as rooted in economic structure. Shows how inequality is not natural but created by property relations.</li>
+            <li><strong>Weakness:</strong> May overemphasize economics; ignores status, prestige, other non-economic forms of power. Also, class consciousness among workers has been weaker than Marx expected (workers often don't see themselves as class-conscious revolutionaries).</li>
+          </ul>
+
+          <p><strong>Max Weber's Multidimensional Approach:</strong> Max Weber argued that class is only one dimension of stratification. Status (prestige/honor) and party (power/authority) are independent dimensions.</p>
+          <ul>
+            <li><strong>Class:</strong> Economic dimension — property, income, occupation.</li>
+            <li><strong>Status:</strong> Prestige dimension — social honor, respect, lifestyle. A priest might have low income but high status. A wealthy entrepreneur might have low status if considered disreputable.</li>
+            <li><strong>Party (Power):</strong> Political dimension — access to power, authority. A military general might have modest wealth but enormous power.</li>
+            <li><strong>Independence:</strong> These dimensions don't perfectly correlate. You can be rich (class) but low-status (e.g., crime boss), or high-status but poor (e.g., priest), or powerful but poor (e.g., revolutionary leader).</li>
+            <li><strong>Strength:</strong> Captures multidimensional nature of inequality. Explains why inequality is complex and not reducible to economics.</li>
+            <li><strong>Limitation:</strong> Less explanatory power than Marx about why inequality exists; more descriptive than explanatory.</li>
+          </ul>
+
+          <p><strong>Pierre Bourdieu's Cultural Capital:</strong> Pierre Bourdieu extended class analysis by introducing "capital" beyond just economic.</p>
+          <ul>
+            <li><strong>Economic Capital:</strong> Money, property, income.</li>
+            <li><strong>Cultural Capital:</strong> Education, knowledge, taste, language, manners. Educated families pass cultural capital to children through socialization. This capital is valued by educational and professional systems.</li>
+            <li><strong>Social Capital:</strong> Networks, connections, relationships. Access to powerful people through family, alumni networks, club membership. Creates opportunities.</li>
+            <li><strong>Symbolic Capital:</strong> Prestige, honor, status itself. What is recognized as valuable varies by culture but creates advantage.</li>
+            <li><strong>Habitus:</strong> Internalized dispositions — how you think, speak, behave. Shaped by social class background. Creates matching between class and life outcomes.</li>
+            <li><strong>Strength:</strong> Explains how inequality reproduces itself beyond just economics. Cultural capital is subtle but powerful — educated parents produce educated children not just through inheritance but through socialization and networks.</li>
+          </ul>
+
+          <p><strong>Comparison:</strong> Marx emphasizes economics and conflict; Weber recognizes multiple independent dimensions; Bourdieu shows how different forms of capital interconnect and reproduce inequality across generations.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Class theory questions: present Marx (economic, two classes, class consciousness, struggle), Weber (three independent dimensions: class, status, party), Bourdieu (economic, cultural, social, symbolic capital + habitus). Conclude that modern inequality is multidimensional and self-perpetuating. This comparative approach shows sophisticated understanding."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4a4">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>The Caste System in Sociological Perspective</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Louis Dumont's Homo Hierarchicus (1966):</strong> Dumont argued that caste is a holistic ideology based on the pure/impure opposition, not an economic system like class.</p>
+          <ul>
+            <li><strong>Purity-Impurity Axis:</strong> Fundamental principle distinguishing all castes. Pure (high-status) castes avoid pollution (contact with low-status castes, bodily waste). Impure (low-status) castes handle polluting work.</li>
+            <li><strong>Hierarchical Encompassment:</strong> The system is hierarchical and encompassing. Brahmin (most pure) encompasses all other castes ritually. The logic is "we encompass them, but they do not encompass us."</li>
+            <li><strong>Holism vs. Individualism:</strong> Dumont contrasted Indian caste (holistic — individual's status determined by group) with Western individualism (status achieved individually). Caste represents a fundamentally different worldview.</li>
+            <li><strong>Legitimacy:</strong> Caste is legitimized through Hindu philosophy — karma/dharma doctrine explains why hierarchy is just (you earned your caste through past deeds).</li>
+          </ul>
+
+          <p><strong>G.S. Ghurye's Caste Features (1932):</strong> G.S. Ghurye, an Indian sociologist, identified key features of the caste system:</p>
+          <ul>
+            <li>Hereditary membership in Jati (caste group).</li>
+            <li>Hierarchical ranking with Brahmin at top, Untouchables excluded.</li>
+            <li>Endogamy (marriage within caste).</li>
+            <li>Restrictions on commensality (who you eat with).</li>
+            <li>Restrictions on social intercourse and touch.</li>
+            <li>Hereditary occupation (though attenuated in modern times).</li>
+            <li>Civil and religious disabilities for lower castes.</li>
+          </ul>
+
+          <p><strong>M.N. Srinivas's Dominant Caste & Sanskritization:</strong> M.N. Srinivas showed that actual caste hierarchies are more complex than purely ritual ranking.</p>
+          <ul>
+            <li><strong>Dominant Caste:</strong> In villages, the highest-ranking caste is often not the Brahmins (ritually purest) but a caste with economic power and numerical strength. Landowing castes become dominant even if ritually lower-ranked. Power dynamics matter alongside ritual purity.</li>
+            <li><strong>Sanskritization:</strong> Lower castes can rise in status through adopting upper-caste practices (vegetarianism, giving up beef, Brahminic rituals). Over 1–2 generations, a caste can gain higher status without changing birth/occupation.</li>
+            <li><strong>Implication:</strong> Caste is more flexible than Dumont suggested. Ritual rank can change; economic and political power can override ritual ranking.</li>
+          </ul>
+
+          <p><strong>B.R. Ambedkar's Critique (1936):</strong> B.R. Ambedkar, an Untouchable leader and constitutional architect, argued that:</p>
+          <ul>
+            <li>Caste is a system of oppression that must be abolished, not reformed.</li>
+            <li>The karma doctrine (your caste reflects past deeds) is ideological justification for oppression — it individualizes structural injustice.</li>
+            <li>Brahminic Hinduism inherently supports caste hierarchy; it cannot be reformed from within.</li>
+            <li>Untouchables should reject Hinduism and adopt Buddhism, which explicitly rejects caste.</li>
+            <li>Annihilation of caste requires legal equality, inter-caste marriage, and social revolution.</li>
+          </ul>
+
+          <p><strong>Contemporary Caste & Class:</strong> Modern India is complex. Legal caste discrimination is abolished (Constitution of 1950 forbids caste-based discrimination). Yet caste persists: (1) marriage is largely within caste, (2) ritual practices continue, (3) violence against Dalits (formerly Untouchables) is common, (4) caste affects wealth, education, occupation. Simultaneously, class has emerged as independent dimension. A wealthy low-caste person has class status but may face caste discrimination. A poor high-caste person has ritual status but economic hardship.</p>
+
+          <p><strong>Postcolonial Critique (Nicholas Dirks):</strong> Dirks argues that modern rigid caste system was actually colonial construction. Pre-colonial caste was more contextual and fluid. British administration (Census, ethnography, law) transformed caste into a rigid all-determining system. Modern caste is partially a colonial artifact, not pure tradition.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Caste questions should present: (1) Dumont's purity-impurity ideology and holism, (2) Ghurye's structural features, (3) Srinivas's dominant caste and Sanskritization (showing flexibility), (4) Ambedkar's structural critique (caste oppression, karma ideology, need for abolition), (5) contemporary complexity (caste + class + legal abolition but persistent practice). This multifaceted approach shows deep understanding."</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p1c">PILLAR 5</span><h2>Social Change & Social Control</h2></div>
+
+      <div class="acc-item" id="p5a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Causes & Theories of Social Change</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Causes of Social Change:</strong></p>
+          <ul>
+            <li><strong>Technological Change:</strong> New tools, machines, transportation, communication transform how people work and live. Agricultural technology enabled settled civilization; industrial technology enabled mass production.</li>
+            <li><strong>Demographic Change:</strong> Population growth, migration, changes in fertility/mortality affect social structure. Aging population changes labor market, family structures, political priorities.</li>
+            <li><strong>Environmental/Ecological Change:</strong> Climate change, resource depletion, natural disasters force social adaptation. Drought may cause migration; resource scarcity may increase conflict.</li>
+            <li><strong>Cultural Contact & Diffusion:</strong> Contact with other societies brings new ideas, technologies, practices. Colonialism, trade, migration, media all spread culture change.</li>
+            <li><strong>Social Movements & Conflict:</strong> Organized groups pushing for change. Civil rights movements, labor movements, feminist movements challenge existing order.</li>
+            <li><strong>Economic Change:</strong> Economic crises, wealth accumulation, new economic forms (e.g., capitalism) reshape society.</li>
+          </ul>
+
+          <p><strong>Theories of Social Change:</strong></p>
+
+          <p><strong>1. Evolutionary Theory (Spencer, Parsons):</strong> Society evolves from simple to complex through stages, like biological evolution. Change is directional and progressive. Criticized for teleology (assuming progress toward modern society is inevitable) and ignoring non-linear change.</p>
+
+          <p><strong>2. Conflict Theory (Marx):</strong> Change results from conflict between groups with opposed interests. Capitalist/worker conflict drives history toward socialism. Change is revolutionary struggle. Strength: explains power and conflict. Weakness: sometimes understates gradual change; class consciousness hasn't developed as Marx predicted.</p>
+
+          <p><strong>3. Functionalist Theory (Parsons):</strong> Society is a system seeking equilibrium. Institutions adapt to maintain stability. Change occurs to restore equilibrium when disrupted. Strength: explains how societies respond to challenges. Weakness: assumes change is adaptive and consensus-based; ignores that change often results from coercion, not agreement.</p>
+
+          <p><strong>4. Cyclical Theory (Spengler, Sorokin):</strong> Societies go through cycles of growth, maturity, decline, like organisms. Oswald Spengler saw Western civilization in decline. Sorokin saw civilizations cycling through types. Speculative; hard to verify.</p>
+
+          <p><strong>5. World-Systems Theory (Wallerstein):</strong> The modern world is a single capitalist system with core (wealthy, dominant nations) and periphery (poor, dependent nations). Change occurs within this system; nations don't develop independently. Change in periphery serves core interests. Explains global inequality.</p>
+
+          <p><strong>Modernization Theory (1950s–60s):</strong> Assumed all societies progress toward "modern" (Western, industrial, democratic) form. Non-Western societies lagging behind would catch up through economic development, education. Now critiqued as ethnocentric and falsified by evidence that different societies follow different paths.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Change theory questions: mention multiple theories (evolutionary, conflict, functionalist, cyclical, world-systems), emphasize that change is multicausal and multi-directional (not always progressive). If space, critique evolutionary assumptions (Boas's historical particularism) and world-systems theory's explanatory power. Avoid treating any one theory as the whole truth."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Social Control: Maintaining Order</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Social control refers to mechanisms through which societies maintain order and enforce norms. All societies need ways to ensure that people follow rules, punish violations, and maintain cohesion.</p>
+
+          <p><strong>Formal Social Control:</strong> Official institutions and mechanisms:</p>
+          <ul>
+            <li><strong>Law:</strong> Written, official rules enforced by state authority. Violations punished by courts, police, prisons.</li>
+            <li><strong>Police:</strong> Enforce law; arrest violators.</li>
+            <li><strong>Courts:</strong> Judge violations; determine punishment.</li>
+            <li><strong>Prisons:</strong> Incarcerate criminals; attempt rehabilitation or incapacitation.</li>
+            <li><strong>Military:</strong> Enforce territorial integrity; maintain order in some situations.</li>
+            <li><strong>Administrative Agencies:</strong> Tax collection, regulation, licensing — enforce compliance.</li>
+          </ul>
+
+          <p><strong>Informal Social Control:</strong> Unofficial mechanisms within communities and groups:</p>
+          <ul>
+            <li><strong>Gossip & Rumor:</strong> Spreads information about norm violation; creates reputation damage.</li>
+            <li><strong>Ridicule & Shame:</strong> Mocking those who violate norms; shame is powerful in close communities.</li>
+            <li><strong>Ostracism & Social Exclusion:</strong> Refusing to interact with violators; excluding from group activities.</li>
+            <li><strong>Custom & Tradition:</strong> Expectations that "this is how we do things" enforce continuity.</li>
+            <li><strong>Peer Pressure:</strong> Group members enforce norms on each other.</li>
+            <li><strong>Family & Kinship Enforcement:</strong> Family members enforce norms; family reputation at stake.</li>
+          </ul>
+
+          <p><strong>Strengths & Limitations:</strong> Informal control is more effective in small communities where face-to-face relationships enforce reputation. Formal control is necessary in large, anonymous societies where informal mechanisms don't reach. But formal control is impersonal and may lack legitimacy; informal control is person-to-person but can be oppressive (group tyranny).</p>
+
+          <p><strong>Deviance & Durkheim:</strong> Émile Durkheim argued that deviance (violation of norms) is actually functional for society. Why? (1) It clarifies what norms are (punishment of murderer reminds us murder is wrong); (2) It promotes solidarity (unified response to deviance strengthens community); (3) It permits change (deviance may introduce new practices that eventually become normal). Durkheim was not saying deviance is good, but that some deviance is inevitable and serves functions.</p>
+
+          <p><strong>Merton's Strain Theory:</strong> Robert Merton argued that deviance results from strain between culturally emphasized goals (wealth, success) and institutionalized means to achieve them (education, hard work, luck). When gap is large — person wants success but sees no legitimate path to it — they may turn to illegitimate means (crime, fraud) or reject goals entirely (alienation). Different responses to strain: (1) conformity (accept goals and means), (2) innovation (accept goals, use illegitimate means), (3) retreatism (reject both goals and means), (4) rebellion (replace goals and means with new ones).</p>
+
+          <p><strong>Labeling Theory:</strong> Howard Becker argued that deviance is socially constructed — "deviance is not a quality that lies in behavior itself, but in the interaction between person who commits an act and those who respond to it." People become deviant when labeled deviant. Once labeled, they internalize the label and act according to it (self-fulfilling prophecy). Example: youth labeled "criminal" begins to see self as criminal and acts accordingly.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Control questions: define social control, distinguish formal (law, police, courts) and informal (gossip, shame, ostracism) mechanisms, mention that both are needed, cite Durkheim on deviance being functional, mention Merton's strain theory or Becker's labeling theory. This shows understanding of how societies maintain order and manage deviance."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Social Movements: Collective Action for Change</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> A social movement is organized collective action aimed at promoting or resisting social change. People come together, often across pre-existing group boundaries, to push for transformation.</p>
+
+          <p><strong>Types of Social Movements:</strong></p>
+          <ul>
+            <li><strong>Reformist/Reform Movements:</strong> Seek to modify existing system without fundamentally changing it. Examples: labor movements for worker rights (higher wages, safer conditions); civil rights movements for equal rights within existing political system; environmental movements for regulation of pollution.</li>
+            <li><strong>Revolutionary Movements:</strong> Seek to fundamentally transform or overturn existing system. Examples: communist revolution (overthrow capitalism), anti-colonial movements (remove colonizers), religious revolutions (Islam's early expansion transformed societies).</li>
+            <li><strong>Expressive Movements:</strong> Express grievance and identity more than seek specific policy change. Examples: some religious revivals, artistic movements, cultural movements asserting group identity.</li>
+            <li><strong>Resistance Movements:</strong> Resist unwanted change. Examples: movements opposing globalization, opposing immigration, opposing cultural change (conservative movements).</li>
+          </ul>
+
+          <p><strong>Resource Mobilization Theory (McCarthy & Zald, 1977):</strong> McCarthy and Zald argued that movements succeed based on their resources and ability to mobilize them. Movement needs: (1) funding, (2) organizational structure, (3) access to media, (4) alliances with other groups, (5) ability to recruit members. Movements with more resources are more likely to succeed. Implication: movement success is not just about depth of grievance but about capacity to organize and mobilize.</p>
+
+          <p><strong>New Social Movements:</strong> Since 1960s–70s, movements have emphasized identity and culture alongside material demands. Examples:</p>
+          <ul>
+            <li><strong>Feminist Movement:</strong> Challenges gender inequality; transforms culture and consciousness about women's roles.</li>
+            <li><strong>Environmental Movement:</strong> Challenges relationship with nature; transforms values about consumption, sustainability.</li>
+            <li><strong>LGBTQ+ Movement:</strong> Challenges heteronormative assumptions; transforms culture around sexuality and gender.</li>
+            <li><strong>Indigenous Movements:</strong> Assert indigenous identity and rights; challenge settler-colonial domination.</li>
+            <li><strong>Youth/Student Movements:</strong> Express youth identity and values; challenge authority and older generations' priorities.</li>
+          </ul>
+
+          <p><strong>Key Difference from Old Labor Movements:</strong> Old movements (labor, socialist) were class-based, seeking to transform economic system. New movements are identity-based (gender, sexuality, ethnicity, environment, culture), seeking to transform consciousness and values, not just economy. Both are important; both change society.</p>
+
+          <p><strong>Conditions for Movement Success:</strong></p>
+          <ul>
+            <li>Political opportunity structure (openness of political system, elite division, availability of allies).</li>
+            <li>Resource mobilization (funds, organization, media).</li>
+            <li>Frames/narratives (compelling story about what's wrong and how to fix it).</li>
+            <li>Pre-existing social networks (movements recruit through networks; networks provide solidarity).</li>
+            <li>Legitimacy (movement seen as just/right by broader public).</li>
+          </ul>
+
+          <p><strong>Failure & Co-optation:</strong> Movements can fail (not achieve goals), or be co-opted (system accommodates their demands without fundamental change, absorbing movement energy). Example: labor movements won worker protections but didn't transform capitalism. Feminism won legal equality but didn't transform patriarchal culture completely.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Movement questions: define social movements, distinguish types (reformist, revolutionary, expressive, resistance), mention resource mobilization theory, discuss new movements (identity-based) vs. old movements (class-based), give examples (civil rights, labor, feminist, environmental), discuss conditions for success. This comprehensive approach shows strong understanding."</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p1c">PYQ</span><h2>Past Year Questions — Nature of Society</h2></div>
+
+      <div id="p1pyq">
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Social Structure — Radcliffe-Brown & Lévi-Strauss (2021, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2021">2021</span>
+                <span>"Critically examine the concept of social structure with reference to the contributions of Radcliffe-Brown and Lévi-Strauss."</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants clear exposition of both approaches (Radcliffe-Brown empirical/observable vs. Lévi-Strauss abstract/unconscious), explicit strengths and weaknesses of each, and balanced conclusion. Students who favor one without genuinely engaging the other lose 3–4 marks. Must cite by name and provide substantive contrast.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (2 marks):</strong> Social structure is the enduring network of relationships in a society. Two major approaches: Radcliffe-Brown's empiricism and Lévi-Strauss's structuralism. Understanding both reveals strengths and limits of each.</li>
+                  <li><strong>Radcliffe-Brown's Approach (5–6 marks):</strong> (a) Definition: "Network of actually existing relations between individuals in a society." (b) Emphasis on observable relationships, not abstractions. (c) Social morphology — studying actual behavior and relationships as lived. (d) Concerned with function — how structure maintains society. (e) Structural-functionalism — parts serve the whole. (f) Example: studying actual kinship relations, not just rules.</li>
+                  <li><strong>Radcliffe-Brown's Strengths (2 marks):</strong> Grounded in empirical observation. Provides concrete understanding of how societies actually organize. Explains persistence and order of social systems. Methodologically rigorous.</li>
+                  <li><strong>Radcliffe-Brown's Weaknesses (2 marks):</strong> May miss unconscious patterns underlying behavior. Functionalism can assume all that exists is functional (circular reasoning). Emphasizes stability; less effective at explaining change. Ignores hidden meanings and internal contradictions.</li>
+                  <li><strong>Lévi-Strauss's Approach (5–6 marks):</strong> (a) Seeks deep structures beneath surface variation. (b) Structures are abstract, often unconscious. (c) Language-like logic in kinship and myth. (d) Universal structures of human mind underlying diverse cultures. (e) Binary oppositions (nature/culture, raw/cooked) as fundamental organizing principles. (f) Example: kinship terminology analysis reveals underlying logical structures despite surface differences.</li>
+                  <li><strong>Lévi-Strauss's Strengths (2 marks):</strong> Reveals patterns that empiricism might miss. Explains cultural universals despite diversity. Highlights how mind structures experience. Intellectually sophisticated analysis.</li>
+                  <li><strong>Lévi-Strauss's Weaknesses (2 marks):</strong> Abstract structures are unobservable; difficult to verify. May impose analyst's categories rather than discover them. Ignores historical specificity and lived experience. Deterministic — structures seem to determine culture. Limited explanation of change.</li>
+                  <li><strong>Synthesis & Assessment (2 marks):</strong> Both approaches offer valid insights. Radcliffe-Brown grounds us in observable reality; Lévi-Strauss reveals hidden patterns. Ideal approach integrates: understanding actual relationships (empiricism) while recognizing underlying logical structures (structuralism). Neither alone sufficient for complete understanding.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>social structure</span><span>network of relationships</span><span>Radcliffe-Brown</span><span>observable</span><span>empirical</span><span>structural-functionalism</span><span>Lévi-Strauss</span><span>deep structures</span><span>abstract</span><span>unconscious</span><span>language-like</span><span>binary oppositions</span><span>kinship</span><span>synthesis</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> Full engagement with both approaches + strengths of each + clear weaknesses + synthesis showing that both are necessary = 18–20/20. Most students score 12–14 by presenting both without genuine critical comparison.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Davis-Moore Functional Theory of Stratification (2018, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2018">2018</span>
+                <span>"Discuss the functional theory of social stratification. How far is it satisfactory?"</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants clear exposition of Davis-Moore theory (functional necessity argument), concrete example, full Tumin critique, and balanced conclusion that acknowledges some stratification may be functional but excessive inequality is not. Students who only present Davis-Moore without engaging Tumin seriously lose 4–5 marks.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Definition & Introduction (1–2 marks):</strong> Social stratification is organized system of inequality. Davis-Moore theory argues stratification is functionally necessary and inevitable. This became influential functional theory of inequality.</li>
+                  <li><strong>Davis-Moore Theory — Core Argument (4–5 marks):</strong> (a) Different positions have different importance and require different qualifications. (b) To motivate qualified people to fill difficult, important positions, must offer greater rewards (income, prestige, power). (c) Inequality is the mechanism distributing talent to positions. (d) Therefore, stratification is necessary for survival and operation of complex societies. (e) Without inequality, most capable would not pursue difficult positions, and society would suffer.</li>
+                  <li><strong>Davis-Moore Example (1–2 marks):</strong> Physicians require 12 years of education (medical school + training). Very demanding. Without high pay, prestige, and job security, few talented people would become physicians. Society needs physicians. Therefore, inequality (doctor's salary >> janitor's salary) is functionally necessary to ensure physician positions filled by capable people.</li>
+                  <li><strong>Tumin's Critique — Part 1: Unequal Opportunity (2–3 marks):</strong> Stratification creates unequal opportunity. Bright child of poor parent gets worse education, fewer opportunities than dull child of wealthy parent. Therefore, stratification prevents talented people from reaching positions they could fill. This contradicts Davis-Moore's claim that inequality ensures talent reaches important positions.</li>
+                  <li><strong>Tumin's Critique — Part 2: Perpetuation & Talent Waste (2 marks):</strong> High-status positions filled by inheritance of privilege, not by talent. Medical school filled with children of doctors and lawyers (have resources) not necessarily most talented children. Enormous talent wasted when bright people born into poverty cannot access opportunities.</li>
+                  <li><strong>Tumin's Critique — Part 3: Motivational Fallacy (1–2 marks):</strong> Evidence doesn't support that people need large inequalities to motivate hard work. Scientists, artists, monks, teachers often pursue meaningful work despite modest pay. Intrinsic motivation (work that feels meaningful), social prestige (modest kind), and security motivate people. Large inequalities not necessary.</li>
+                  <li><strong>Tumin's Critique — Part 4: Ideological Function (1–2 marks):</strong> Davis-Moore theory serves ideological function — justifies existing inequality as natural and necessary. This discourages questioning inequality or seeking change. Ideology masquerading as objective analysis.</li>
+                  <li><strong>Contemporary Evidence (1–2 marks):</strong> Modern research supports Tumin. Nations with more equal income distribution (Scandinavia) are as functional/successful as more unequal nations. Countries with intense inequality (U.S., India) have significant talent waste and dysfunction. Suggests inequality is greater than functionally necessary.</li>
+                  <li><strong>Conclusion — Qualified Assessment (2 marks):</strong> Some stratification may be functionally necessary to motivate difficult roles. But: (1) degree of current inequality usually exceeds necessity, (2) stratification perpetuates itself and limits talent circulation, (3) inequality has multiple sources beyond functional necessity (power, historical accident, exploitation). Davis-Moore captures something real but overstates the necessity of inequality. Full critical perspective requires Tumin's counterargument.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Davis Moore</span><span>functional necessity</span><span>inequality</span><span>talent distribution</span><span>important positions</span><span>rewards</span><span>Tumin</span><span>unequal opportunity</span><span>talent waste</span><span>perpetuation</span><span>ideological</span><span>physician example</span><span>qualified assessment</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> Full Davis-Moore + concrete example + comprehensive Tumin critique (all four points) + contemporary evidence + balanced conclusion = 18–20/20. Most students score 12–15 by presenting Davis-Moore and 1–2 Tumin points without depth or evidence.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Gemeinschaft & Gesellschaft (2016, 15 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2016">2016</span>
+                <span>"Distinguish between Gemeinschaft and Gesellschaft with reference to modern Indian society."</span>
+                <span class="pyq-marks">15 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants clear definitions of both concepts, cite Tönnies (1887), explain historical transition, THEN apply to Indian context showing how India contains both elements (rural Gemeinschaft, urban Gesellschaft), and note that pure dichotomy is oversimplified. Students who define but don't apply to India lose 4–5 marks.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (1–2 marks):</strong> Tönnies' 1887 distinction between Gemeinschaft (community) and Gesellschaft (association/society) provides framework for understanding social organization and change. Both exist in modern societies; the distinction helps analyze different social forms.</li>
+                  <li><strong>Gemeinschaft Definition (2–3 marks):</strong> Intimate, face-to-face relationships based on kinship, tradition, emotional bonds. Members have "we-feeling" — strong sense of belonging. Relationships are ends in themselves, not instrumental. Primary group characteristics. Example: family, traditional village, tribal community.</li>
+                  <li><strong>Gesellschaft Definition (2–3 marks):</strong> Impersonal, formal, contractual relationships based on explicit purposes. Relationships are instrumental — people are means to ends. "We-feeling" is weak; individual interests prevail. Secondary group characteristics. Example: city, corporation, modern nation-state, market exchange.</li>
+                  <li><strong>Historical Transition (2 marks):</strong> Tönnies saw Western history as transition from Gemeinschaft (rural, agrarian, traditional) to Gesellschaft (urban, industrial, modern). Modernization involves shift from intimate communities to impersonal associations. This transition is ongoing globally.</li>
+                  <li><strong>Application to India — Rural Gemeinschaft (2–3 marks):</strong> Traditional Indian villages show Gemeinschaft characteristics: kinship-based organization (joint families, extended kinship networks), face-to-face relationships, strong community identity (village-level solidarity), shared traditions and practices, emotional bonds, relationships embedded in long-term context. Caste system (hereditary, endogamous) is Gemeinschaft-like institution.</li>
+                  <li><strong>Application to India — Urban Gesellschaft (2–3 marks):</strong> Modern Indian cities (Delhi, Mumbai, Bangalore) show Gesellschaft characteristics: impersonal market exchanges, formal employment relationships, contractual associations (companies, NGOs, political parties), weak kinship bonds (nuclear families), geographic mobility, relationships based on instrumental purposes. Individual achievement (class) increasingly important alongside birth (caste).</li>
+                  <li><strong>Simultaneity & Complexity (1–2 marks):</strong> Modern India contains both simultaneously. Even in cities, kinship and caste remain important. Even in villages, modern technology and commerce introduce Gesellschaft elements. Pure dichotomy is oversimplified. Indian society is hybrid — blending traditional and modern, Gemeinschaft and Gesellschaft.</li>
+                  <li><strong>Critique & Nuance (1–2 marks):</strong> Tönnies' dichotomy, while useful, is somewhat romanticizes Gemeinschaft (traditional communities had oppression, inequality) and ignores that modern Gesellschaft can develop communities (neighborhoods, online communities). Dichotomy is more spectrum than binary. Also, India's path is not purely Tönnies' Western model — it has unique forms of Gemeinschaft and Gesellschaft based on Indian context.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Gemeinschaft</span><span>Gesellschaft</span><span>Tönnies</span><span>1887</span><span>face-to-face</span><span>kinship</span><span>emotional bonds</span><span>we-feeling</span><span>impersonal</span><span>contractual</span><span>India</span><span>rural village</span><span>urban city</span><span>caste</span><span>family</span><span>modernization</span><span>transition</span><span>hybrid</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> Definition of both concepts + Tönnies citation + clear historical transition + detailed application to Indian villages AND cities + nuance about simultaneity/spectrum = 13–15/20. Most students score 9–11 by defining without adequate Indian examples or without noting both elements exist in modern India.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Davis-Moore & Tumin (2014, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2014">2014</span>
+                <span>"Explain Davis and Moore's theory of social stratification and Tumin's critique."</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants equal treatment of both Davis-Moore and Tumin. Explain both fully, then compare strengths/weaknesses. Students who heavily favor one side lose balance marks. Concrete examples required.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (1–2 marks):</strong> The Davis-Moore theory and Tumin's critique represent competing perspectives on whether social stratification is functionally necessary or structurally oppressive.</li>
+                  <li><strong>Davis-Moore Theory — Full Exposition (6 marks):</strong> (a) Authored by Kingsley Davis and Wilbert Moore (1945). (b) Core claim: Stratification is functionally necessary for society to function. (c) Logic: Different positions differ in importance (some are essential, others less so) and in required qualifications (some require scarce skills/long training, others don't). (d) Motivation problem: To get capable people to pursue difficult positions, society must offer greater rewards (income, prestige, job security). (e) Therefore, unequal rewards are necessary to distribute talent to important positions. (f) Without inequality, talented people wouldn't become doctors/engineers/scientists; society would lack these essential services. (g) Implication: Inequality is not oppressive but rational system ensuring capable people fill important roles.</li>
+                  <li><strong>Davis-Moore Example (2 marks):</strong> Physician requires 12 years post-secondary education, long working hours, life-and-death responsibility. Medical school is expensive and difficult. Without high pay, prestige, and secure employment, most talented young people would choose easier careers. Yet society needs physicians. Therefore, inequality (doctor earning 5–10x janitor's salary) is necessary incentive. Alternative: without inequality, fewer become physicians; medical care suffers; society declines.</li>
+                  <li><strong>Tumin's Critique — Full Exposition (6 marks):</strong> (a) Melvin Tumin (1953) launched comprehensive critique. (b) Unequal Opportunity: Stratification is self-perpetuating. It creates unequal opportunity — wealthy can afford education, poor cannot. Bright poor child loses out to dull rich child. Stratification prevents talent circulation, preventing the most capable from reaching important positions. (c) Talent Waste: Enormous talent is wasted when poor people cannot access education/opportunities. How many potential physicians, scientists, leaders born into poverty never develop their abilities? (d) Perpetuation: High-status positions filled largely by inheritance of privilege (doctor's children become doctors because they have resources), not by talent. (e) Motivational Fallacy: Evidence doesn't support that large inequalities are necessary for motivation. Scientists, artists, activists, teachers pursue meaningful work despite modest pay. Intrinsic motivation (meaningful work), social recognition, and basic security motivate most people. (f) Ideological Function: Davis-Moore theory justifies existing inequality as natural and necessary. Discourages questioning inequality; perpetuates system.</li>
+                  <li><strong>Tumin Examples (1–2 marks):</strong> Intelligence is distributed randomly across socioeconomic classes, but opportunity is not. Many gifted poor children never get education to develop talents; many privileged mediocre children receive extensive education. Also: most functional important positions (teacher, nurse, social worker) are modestly paid; many highly paid positions (entertainment, sports) are not functionally essential. Suggests pay doesn't correlate with functional necessity.</li>
+                  <li><strong>Comparison & Synthesis (2–3 marks):</strong> Davis-Moore captures something true: some inequality may motivate important role-filling. But Tumin shows: (1) degree of inequality is usually greater than functionally necessary, (2) inequality perpetuates itself through unequal opportunity, (3) talent circulation is hampered, (4) inequality serves to justify itself ideologically. Modern research (comparative studies showing successful countries with relatively equal distribution, e.g., Scandinavia) supports Tumin. Some stratification may be necessary; excessive stratification is not.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Davis Moore theory</span><span>functional necessity</span><span>Tumin critique</span><span>unequal opportunity</span><span>talent waste</span><span>perpetuation</span><span>motivation</span><span>ideology</span><span>physician example</span><span>physician-janitor wage gap</span><span>intelligent poor</span><span>privilege inheritance</span><span>research evidence</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> Full Davis-Moore + full Tumin + concrete examples for each + balanced comparison + contemporary evidence = 18–20/20. Most students score 12–15 by presenting both but not with equal depth, or lacking examples, or without genuine comparison.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Social Control & Mechanisms (2011, 15 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2011">2011</span>
+                <span>"Discuss the concept of social control and its mechanisms."</span>
+                <span class="pyq-marks">15 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants definition of social control, distinction between formal (law, police, courts) and informal (gossip, shame, custom) mechanisms, explanation of why both needed, examples from diverse societies, and theoretical perspective (Durkheim on deviance, Merton on strain theory). Students who just list mechanisms without explanation lose 3–4 marks.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Definition (2 marks):</strong> Social control refers to all mechanisms through which societies ensure that members conform to norms and rules. Every society must maintain order and enforce expectations. Without control mechanisms, society would descend into chaos.</li>
+                  <li><strong>Formal Control Mechanisms (3–4 marks):</strong> Official institutions designed to enforce order. (a) Law: written rules enforced by state. (b) Police: enforce laws, arrest violators. (c) Courts: judge cases, determine punishment. (d) Prisons: incarcerate violators. (e) Military: maintain order, defend territory. (f) Administrative agencies: collect taxes, issue licenses, regulate conduct. Formal control is necessary in large, anonymous societies where informal mechanisms don't reach everyone.</li>
+                  <li><strong>Informal Control Mechanisms (3–4 marks):</strong> Unofficial mechanisms in communities and groups. (a) Gossip & Rumor: spreads information about violations, damages reputation. (b) Shame & Ridicule: powerful in close communities; violators feel shame. (c) Ostracism & Exclusion: refusing to interact with violators. (d) Custom & Tradition: "This is how we do things" enforces conformity. (e) Peer Pressure: group members pressure each other to conform. (f) Family Enforcement: family enforces norms; family reputation at stake. Informal control is effective in small, face-to-face communities.</li>
+                  <li><strong>Examples from Different Societies (2 marks):</strong> Hunter-gatherer bands: almost purely informal control (gossip, ostracism). Village societies: mix of informal (community norms) and formal (headman's authority, councils). Modern nation-states: extensive formal control (courts, police, law) alongside informal (families, schools, peer groups).</li>
+                  <li><strong>Strengths & Limitations (2 marks):</strong> Informal control: effective in small groups, more humane, based on relationships. Limitations: doesn't work in large anonymous societies; can be oppressive (group tyranny, exclusion). Formal control: necessary in large societies, impersonal, rule-based. Limitations: impersonal, may lack legitimacy, expensive, can be tyrannical.</li>
+                  <li><strong>Theoretical Perspective — Durkheim on Deviance (1–2 marks):</strong> Durkheim argued that deviance (norm violation) is functional for society. Why? (1) Punishment clarifies what norms are (capital punishment shows we consider murder wrong). (2) Punishment creates solidarity (unified response to deviance unites community). (3) Deviance permits change (new behaviors start as deviance, may become normal). Therefore, some deviance is inevitable and serves functions.</li>
+                  <li><strong>Theoretical Perspective — Strain Theory (Optional, 1 mark):</strong> Merton's strain theory: deviance results from gap between cultural goals (wealth, success) and institutionalized means (education, hard work). High strain → more deviance. Control mechanisms must manage this strain, either by reducing strain (making means available) or by socializing people to accept goals/means.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>social control</span><span>maintain order</span><span>formal mechanisms</span><span>law</span><span>police</span><span>courts</span><span>prisons</span><span>informal mechanisms</span><span>gossip</span><span>shame</span><span>ostracism</span><span>custom</span><span>family</span><span>Durkheim</span><span>deviance</span><span>solidarity</span><span>Merton</span><span>strain theory</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> Definition + four formal mechanisms + four informal mechanisms + examples from different societies + strengths/limitations + Durkheim on deviance = 13–15/20. Most students score 9–11 by listing mechanisms without explaining why, or without theoretical perspective, or without examples.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p1c">QUIZ</span><h2>Practice Questions — Nature of Society</h2></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- ENRICHMENT: PDF Ch2 additions for Society -->
+
+    <!-- Goffman's Total Institutions -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🏛️ Goffman's Total Institutions &amp; Dramaturgical Theory</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Erving Goffman</strong> (Asylums, 1961) defined a <strong>Total Institution</strong> as "a place of residence and work where a large number of like-situated individuals, cut off from the wider society for an appreciable period of time, together lead an enclosed, formally administered round of life."</div>
+        <div class="v-cards">
+          <div class="v-card c1">
+            <div class="v-card-head">5 Types of Total Institutions</div>
+            <div class="v-card-body">
+              1. <strong>Care of incapable harmless</strong> — homes for blind, aged, orphanages<br>
+              2. <strong>Care of incapable threat</strong> — mental hospitals, leprosaria (protect society from perceived threat)<br>
+              3. <strong>Protection of community from danger</strong> — prisons, concentration camps<br>
+              4. <strong>Instrumental purposes</strong> — army barracks, ships, boarding schools, labor camps<br>
+              5. <strong>Religious retreats</strong> — monasteries, convents, ashrams
+            </div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">Key Processes in Total Institutions</div>
+            <div class="v-card-body">
+              <strong>Mortification of self:</strong> Stripping of pre-existing identity — uniform dress, assigned numbers, loss of personal belongings, enforced schedules.<br>
+              <strong>Role dispossession:</strong> The individual loses their normal social roles (worker, parent, citizen) and becomes just an inmate/recruit.<br>
+              <strong>Contamination:</strong> Privacy is violated — forced exposure to others' bodily functions, surveillance, communal living.<br>
+              <strong>Privileges system:</strong> Obedience is rewarded with small privileges; disobedience with sanctions — inducing conformity through micro-management.
+            </div>
+          </div>
+          <div class="v-card c3">
+            <div class="v-card-head">Relevance &amp; Contemporary Significance</div>
+            <div class="v-card-body">
+              <strong>Power-knowledge nexus:</strong> Foucault extended Goffman's insight — total institutions are mechanisms of discipline and normalisation in modernity.<br>
+              <strong>Indian context:</strong> JJBs (juvenile justice), prisons, mental asylums, army cantonment life, ashrams can all be analysed as total institutions.<br>
+              <strong>Critique:</strong> Goffman underestimated inmates' agency — resistance, "secondary adjustments" (working the system) are common. Total institutions are never fully totalising.<br>
+              <strong>COVID quarantine:</strong> Hospitals-as-total-institutions during pandemic showed how institutional control affects selfhood.
+            </div>
+          </div>
+        </div>
+        <div class="v-highlight"><strong>Goffman's Dramaturgical Theory (The Presentation of Self in Everyday Life, 1959):</strong> Social life is a theatrical performance. <em>Front stage</em> = public self-presentation (controlled, managed for audience). <em>Back stage</em> = private self (less controlled, informal). <em>Impression management</em> = the effort to control how others perceive you. In total institutions, the backstage is eliminated — persons can no longer manage their impression, destroying the self they constructed in everyday life. UPSC 2020 (15M): "Discuss Erving Goffman's concept of total institutions and its relevance in contemporary society."</div>
+      </div>
+    </div>
+
+    <!-- Banton's Basic/General/Independent Roles + Master Status -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🎭 Status &amp; Role: Master Status, Banton's Scale &amp; Role Conflict/Strain</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Master Status</strong> (Hughes, developed by sociologists): In every society, one status tends to overshadow all others or is given more importance — this is the master status. Gender, race, and caste in highly stratified societies are classic master statuses. They shape life chances (income, occupation, education, social networks) far beyond the specific status domain.</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Status Type</div><div>Ascribed Status</div><div>Achieved Status</div></div>
+          <div class="v-table-row"><div>Definition</div><div>Based on birth — sex, age, caste, race. Accorded without personal effort.</div><div>Based on personal merit, choices, actions.</div></div>
+          <div class="v-table-row"><div>Criteria</div><div>Age, sex, caste, race</div><div>Qualities, qualifications, abilities</div></div>
+          <div class="v-table-row"><div>Nature</div><div>Rigid and stable; basis doesn't change easily</div><div>Flexible; changes with achievements</div></div>
+          <div class="v-table-row"><div>Mobility</div><div>Restricted (e.g., Indian caste almost unchanged for centuries)</div><div>Freedom of mobility</div></div>
+          <div class="v-table-row"><div>Issue (Davis)</div><div>Rigidity and restricted mobility</div><div>Excess specialisation → uncontrolled individualism → loss of social cohesion</div></div>
+        </div>
+        <div class="v-def"><strong>Banton's Scale of Role Independence (1965):</strong> Roles vary in how independent they are of other roles. Basic roles (most dependent) → General roles → Independent roles (least dependent on other roles).</div>
+        <div class="v-points">
+          <div class="v-point"><div class="v-point-icon">A</div><div class="v-point-text"><strong>Basic Roles</strong> — Determined by sex and age; ascribed at birth; shape conduct across a large number of social contexts. Sex roles are the most pervasive basic roles — they influence virtually all other interactions.</div></div>
+          <div class="v-point"><div class="v-point-icon">B</div><div class="v-point-text"><strong>General Roles</strong> — Mostly assigned on merit; important in many contexts (e.g., occupational roles shape responses to the person in work and social settings).</div></div>
+          <div class="v-point"><div class="v-point-icon">C</div><div class="v-point-text"><strong>Independent Roles</strong> — Determined by merit but with very little implication for other roles. Leisure roles (golfer in a golf club) are independent — limited influence outside that specific setting.</div></div>
+        </div>
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Role Conflict</div>
+            <div class="v-compare-item">Conflict between roles associated with <em>two different statuses</em></div>
+            <div class="v-compare-item">Example: A woman who is both a mother (requires being home) and a professional (requires presence at office) — competing demands of two different statuses create conflict.</div>
+            <div class="v-compare-item">Managed by: <em>role compartmentalization</em> (keeping roles separate), priority-setting, structural accommodation.</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Role Strain</div>
+            <div class="v-compare-item">Conflict <em>within a single status</em> — incompatible responsibilities within one role</div>
+            <div class="v-compare-item">Example: A teacher expected to be both nurturing (student's emotional needs) and rigorous (academic standards) — both part of the single "teacher" role but sometimes incompatible.</div>
+            <div class="v-compare-item">Managed by: role performance adjustments, prioritising aspects of the role, seeking institutional support.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Social Structure vs Organisation (Firth) + Reference Groups -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🏗️ Social Structure vs Social Organisation (Firth) &amp; Reference Groups</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Social Structure (Firth, 1956)</div>
+            <div class="v-compare-item">Encompasses the more <strong>fundamental social relations</strong> that shape a society's basic form</div>
+            <div class="v-compare-item">Acts as <strong>constraints</strong> on individual actions — the more stable, enduring aspects of social life</div>
+            <div class="v-compare-item">Embodies the <strong>continuity principle</strong> — persistent elements across time</div>
+            <div class="v-compare-item">Example: Caste system in India represents continuity — decides social standing, occupation, marriage prospects from birth</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Social Organisation (Firth, 1956)</div>
+            <div class="v-compare-item">Refers to the <strong>choices and decisions</strong> made within social relationships</div>
+            <div class="v-compare-item">Focuses on <strong>dynamic aspects</strong> — individual agency and potential for change</div>
+            <div class="v-compare-item">Embodies the <strong>variation principle</strong> — capacity for change and individual choice</div>
+            <div class="v-compare-item">Example: Within caste-based society, if individuals from different castes form a trade union — that's social organisation overriding structural constraints</div>
+          </div>
+        </div>
+        <div class="v-def"><strong>Reference Group</strong> (Hyman, developed by Merton): A social group that an individual uses as a standard for self-evaluation and to guide attitudes, values, and behaviour. People compare themselves to members of their reference group and may strive to conform to its norms, even without being actual members.</div>
+        <div class="v-points">
+          <div class="v-point"><div class="v-point-icon">🔼</div><div class="v-point-text"><strong>Sanskritisation (M.N. Srinivas):</strong> Lower castes or tribal groups emulate a dominant/dvija caste to claim higher social status — the higher caste becomes a <em>positive reference group</em>. Surajit Sinha observed the Bhumij tribe of Barabhum emulating high-status Rajputs (Kshatriyaization), adopting Rajput customs and transforming their social identity.</div></div>
+          <div class="v-point"><div class="v-point-icon">🔄</div><div class="v-point-text"><strong>Westernisation:</strong> Higher castes and elites using Western society as a reference group — seen as a symbol of power, modernity, and progress. Both Sanskritisation and Westernisation demonstrate reference group dynamics operating simultaneously in Indian society.</div></div>
+          <div class="v-point"><div class="v-point-icon">📊</div><div class="v-point-text"><strong>Composite Model of Caste Mobility:</strong> Upward — Sanskritisation, Westernisation, Kshatriya politicization, Vaishya modernization, neo-globalization. Downward — Tribalization, de-Sanskritization, Peasantization, Brahmin/upper caste losing ground.</div></div>
+        </div>
+        <div class="v-highlight"><strong>Anomie (Durkheim &amp; Merton):</strong> Social structure breakdown leads to anomie — normlessness arising when society fails to provide clear behavioural guidelines. Merton's strain theory: anomie arises from a disconnect between culturally defined goals (success, wealth) and the legitimate means available to achieve them. When goals are internalised but means are blocked, deviance results (innovation, ritualism, retreatism, rebellion).</div>
+      </div>
+    </div>
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-2-1-nature-culture-civilization.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Nature of Culture & Civilization</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-2-3-marriage.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Marriage</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"Ferdinand Tönnies' distinction between Gemeinschaft and Gesellschaft primarily reflects the difference between:",opts:["Wealthy and poor communities","Traditional kinship-based communities and modern contractual associations","Rural and urban geography","Eastern and Western societies"],a:1,exp:"Tönnies (1887) distinguished Gemeinschaft (intimate, face-to-face, kinship-based, emotional) from Gesellschaft (impersonal, formal, contractual, instrumental). This captures the transition from traditional to modern social organization. While often geographic (rural vs. urban), the core is about type of relationships and organization, not just location."},
+  {q:"In Radcliffe-Brown's structural-functional approach, social structure is best understood as:",opts:["Abstract logical patterns underlying society","The network of actually existing relations between individuals","The formal institutions and organizations","Historical evolution of social forms"],a:1,exp:"Radcliffe-Brown defined social structure as 'the network of actually existing relations between individuals in a society.' He emphasized empirical observation of real relationships, not abstract theorizing. This grounding in actual social reality is what distinguished his approach."},
+  {q:"Davis and Moore's functional theory of stratification proposes that inequality is necessary to:",opts:["Prevent revolution and maintain elite power","Distribute talent to important positions through differential rewards","Maximize economic productivity in capitalist systems","Reflect natural differences in human intelligence and ability"],a:1,exp:"Davis & Moore (1945) argued that different positions have different importance and require different qualifications. To motivate capable people to fill difficult, important positions (physician, scientist), society must offer higher rewards. Inequality is the mechanism for talent distribution, not about intelligence or preventing rebellion."},
+  {q:"Which of the following would be an example of formal social control?",opts:["A teenager being ridiculed by friends for wearing 'uncool' clothes","Gossip about a neighbor's moral failings","A court hearing and conviction for theft","Family members enforcing traditional dinner-time etiquette"],a:2,exp:"Formal control operates through official institutions (law, courts, police, military, administrative agencies) with written rules and official enforcement. A court conviction uses formal legal processes. The other options are examples of informal control (peer ridicule, gossip, family enforcement)."},
+  {q:"Melvin Tumin's critique of Davis-Moore theory centers primarily on the argument that:",opts:["Inequality reduces motivation and economic productivity","Stratification perpetuates itself and prevents talented people from accessing opportunities","Different jobs have different importance requiring different pay","Formal legal systems are more effective than informal norms in maintaining order"],a:1,exp:"Tumin argued that stratification creates unequal opportunity — bright poor children lose access while mediocre rich children are educated. This contradicts Davis-Moore: stratification doesn't distribute talent; it wastes talent and perpetuates inequality across generations. Tumin showed how the system self-perpetuates rather than meritocratically distributing talent."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

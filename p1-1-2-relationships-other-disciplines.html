@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anthropology & Other Disciplines · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Anthropology & Other Disciplines</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Anthropology & Sociology</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Anthropology & Psychology</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Anthropology & History</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Anthropology & Biology</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Anthropology & Economics, Political Science, Linguistics</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Anthropology & Sociology</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Culture & Personality</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Economic Anthropology</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 1.2</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Anthropology & Other Disciplines</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 1.2</span>
+      <h1 class="chapter-title">Anthropology & Other Disciplines<br><em>Bridging Biology, Social Sciences & Humanities</em></h1>
+      <p class="chapter-intro">Anthropology does not exist in isolation — it draws from and contributes to multiple disciplines. Understanding anthropology's relationships with other sciences is essential for grasping its distinctive position in the intellectual landscape. With biology, anthropology grounds human nature in evolutionary and genetic reality. With sociology, it shares methods and interest in human society but differs in scope and approach. With psychology, it explores how culture shapes personality and cognition. With history, it provides comparative and temporal depth. With economics, political science, and linguistics, it provides cross-cultural frameworks that challenge Western assumptions. This unit examines these disciplinary relationships, showing how anthropology synthesizes insights from multiple fields while maintaining its distinctive holistic and comparative perspective. UPSC frequently tests understanding of these relationships — questions ask how anthropology differs from or relates to other disciplines.</p>
+      <div class="tag-row">
+        <span class="chip">Anthropology-Sociology Distinction</span>
+        <span class="chip">Culture-Personality School</span>
+        <span class="chip">Ethnohistory</span>
+        <span class="chip">Evolutionary Biology</span>
+        <span class="chip c-gold">⭐ Relationships — High PYQ</span>
+        <span class="chip c-coral">10-15 marks typical</span>
+        <span class="chip">Economic Anthropology</span>
+        <span class="chip">Sapir-Whorf Hypothesis</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Each pillar focuses on one disciplinary relationship. Read with mindset: "What can anthropology contribute to this discipline? What can this discipline contribute to anthropology? How are they similar? How do they differ?" The scholar cards highlight key thinkers in each relationship. PYQ panels show how these relationships are tested in exams — comparative analytical thinking is rewarded.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Anthropology & Sociology</span></div>
+
+      <div class="acc-item" id="p1a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Similarities & Shared Domain</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p>Anthropology and sociology are often confused because they share significant overlap in subject matter, methods, and interests.</p>
+          <p><strong>Shared Domains:</strong></p>
+          <ul>
+            <li><strong>Human Society & Culture:</strong> Both disciplines study how humans live together, create institutions, develop shared meanings, and transmit culture across generations.</li>
+            <li><strong>Social Organization:</strong> Kinship, family, stratification, institutions — both anthropology and sociology analyze how societies organize themselves.</li>
+            <li><strong>Fieldwork Methods:</strong> Both use participant observation, interviews, ethnographic description. Ethnography is not unique to anthropology — sociologists conduct ethnography too (street gangs, hospital wards, corporations).</li>
+            <li><strong>Theoretical Interests:</strong> Both ask: How do societies change? How do norms develop? How are power and inequality structured? What is culture?</li>
+            <li><strong>Comparative Framework:</strong> Both compare different groups within or across societies to identify patterns.</li>
+            <li><strong>Historical Consciousness:</strong> Both recognize societies have histories and change over time.</li>
+          </ul>
+          <p><strong>Disciplinary Kinship:</strong> Sociology emerged in 19th century Europe (Comte, Marx, Durkheim, Weber) studying industrial European societies. Anthropology emerged studying non-industrial, non-Western societies. But intellectually they are cousins — both interested in society systematically. Some early anthropologists and sociologists (like A.R. Radcliffe-Brown) explicitly tried to unite them as "comparative sociology" studying ALL societies systematically.</p>
+          <p><strong>Key Conceptual Overlap:</strong></p>
+          <ul>
+            <li><strong>Social Structure:</strong> How relationships are organized and constrained. Both disciplines analyze structural patterns.</li>
+            <li><strong>Institutions:</strong> Family, religion, economy, polity — organized systems serving social functions. Both disciplines study institutions.</li>
+            <li><strong>Socialization:</strong> How people learn social norms and roles. Both disciplines study socialization processes.</li>
+            <li><strong>Deviance & Conformity:</strong> How societies maintain norms and respond to violations. Both disciplines interested.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "When discussing similarities: avoid saying they are 'the same' — they share methods and interests but differ fundamentally in scope, perspective, and approach (see next accordion). The relationship is kinship, not identity."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Key Differences — Scope, Methods, Perspective</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>The Classic Distinction:</strong></p>
+          <ul>
+            <li><strong>Sociology = complex modern societies</strong> (urban, industrial, nation-states)</li>
+            <li><strong>Anthropology = small-scale, preliterate, non-Western societies</strong></li>
+          </ul>
+          <p>This historical distinction is blurring — anthropologists study modern cities, sociologists study rural villages. But it captures something real about the disciplines' different orientations.</p>
+          <p><strong>Difference 1 — Spatial Scope & Scale:</strong></p>
+          <ul>
+            <li><strong>Sociology typically studies LARGE-SCALE societies:</strong> Millions of people, complex division of labor, formal institutions, written law, mass communication. Focus on institutions (family, education, economy), social class, urbanization, bureaucracy.</li>
+            <li><strong>Anthropology typically studies SMALL-SCALE societies:</strong> Hundreds or thousands of people, face-to-face interaction, kinship-based organization, oral tradition, limited division of labor. Focus on TOTAL CULTURE, COMPLETE COMMUNITY.</li>
+            <li><strong>Implication:</strong> When studying small communities, you can understand WHOLE SOCIETY — all relationships connect. Sociology studies PARTIAL systems (one institution, one class, one organization) within larger society.</li>
+          </ul>
+          <p><strong>Difference 2 — Quantitative vs. Qualitative Methods:</strong></p>
+          <ul>
+            <li><strong>Sociology more quantitative:</strong> Surveys, statistics, large samples, hypothesis testing. Can survey thousands, use statistical analysis.</li>
+            <li><strong>Anthropology more qualitative:</strong> Participant observation, interviews, ethnographic description, case studies. Intensive study of smaller groups.</li>
+            <li><strong>Implication:</strong> Sociological method produces generalizable statistics ("X% of population holds Y belief"). Anthropological method produces thick description and contextual understanding. Different types of knowledge.</li>
+          </ul>
+          <p><strong>Difference 3 — Temporal Scope:</strong></p>
+          <ul>
+            <li><strong>Sociology essentially synchronic:</strong> Focuses on contemporary society. Historical interest is secondary. Even when studying history, focus is relatively recent past.</li>
+            <li><strong>Anthropology essentially diachronic:</strong> Concerned with LONG TIME-DEPTH. Prehistory (millions of years), ancient societies, historical change, evolution of culture. Archaeology provides temporal dimension going back to human origins.</li>
+            <li><strong>Implication:</strong> Anthropological question: "How did this practice originate? How has it changed across human history?" Sociological question: "How does this practice function in modern society?"</li>
+          </ul>
+          <p><strong>Difference 4 — Unit of Analysis:</strong></p>
+          <ul>
+            <li><strong>Sociology typically isolates one institution or system:</strong> Studies family in isolation, or economy in isolation, or education. Institutions are separated analytically.</li>
+            <li><strong>Anthropology insists on holistic analysis:</strong> Cannot study kinship without understanding economics, religion, and mythology simultaneously. Everything is interconnected in lived experience.</li>
+            <li><strong>Implication:</strong> Anthropological insight: change family system → changes economic system → changes political organization. Sociological approach might miss these interconnections by treating institutions in isolation.</li>
+          </ul>
+          <p><strong>Difference 5 — Comparative Framework:</strong></p>
+          <ul>
+            <li><strong>Sociology:</strong> Comparative often means comparing different social groups WITHIN one society (different classes, ethnic groups, regions). Macro-sociology compares different modern societies, but usually large complex ones.</li>
+            <li><strong>Anthropology:</strong> Comparison is across MAXIMUM DIVERSITY — comparing societies separated by geography, history, development level. Seeks universal patterns AND culturally specific variations across all humanity.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Differences question: Structure as five dimensions (scale, methods, time-depth, unit of analysis, comparison). Don't just list differences — show HOW these differences generate distinctive knowledge. Example: Anthropology's small-scale, holistic approach reveals how seemingly isolated customs interconnect; Sociology's large-scale, quantitative approach reveals statistical patterns and trends. Each is suited to different kinds of questions."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Points of Divergence & Mutual Critique</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Historical Attempts at Integration:</strong></p>
+          <ul>
+            <li><strong>A.R. Radcliffe-Brown:</strong> Wanted unified "comparative sociology" studying societies at all scales and levels of development using same framework. Argued tribal and modern societies both operate on structural principles — should be analyzed with same toolkit.</li>
+            <li><strong>Result:</strong> Never fully achieved. The disciplines maintained separate identities. But the attempt shows deep intellectual kinship and possibility of integration.</li>
+          </ul>
+          <p><strong>Anthropological Critique of Sociology:</strong></p>
+          <ul>
+            <li><strong>Ethnocentrism:</strong> Sociology emerged studying Western societies and often takes Western assumptions (individualism, nation-state, market economy) as universal norms. Sociology can be blind to cultural alternatives.</li>
+            <li><strong>Reductionism:</strong> Breaking society into isolated institutions (economy, politics, family) misses how they interconnect. Holistic understanding requires seeing whole system.</li>
+            <li><strong>Presentism:</strong> Focusing on contemporary society ignores deep historical factors. Many institutions make sense only when understood in historical context.</li>
+            <li><strong>Quantitative Bias:</strong> Not everything important is countable. Meanings, symbols, qualitative experience can be missed by statistics.</li>
+          </ul>
+          <p><strong>Sociological Critique of Anthropology:</strong></p>
+          <ul>
+            <li><strong>Romanticism of "Primitive":</strong> Early anthropology sometimes idealized non-Western societies as "authentic," "organic," free from alienation. This romantic othering can misrepresent actual complexity and suffering in non-Western contexts.</li>
+            <li><strong>Limited Generalizability:</strong> Case studies of single villages are fascinating but cannot be generalized. Sociology's larger samples and statistical methods produce more generalizable knowledge about broad patterns.</li>
+            <li><strong>Lack of Engagement with Modernity:</strong> For most people, "modernity" (cities, nation-states, industrial economy) is THEIR society. Anthropology historically ignored modern societies. Need to study contemporary urban peoples in their actual contexts.</li>
+            <li><strong>Ahistoricism in Functionalism:</strong> Functionalist anthropology (Malinowski, Radcliffe-Brown) explains culture by present functions, ignoring history. Why do people have THIS practice? Answer: "It serves functions." But this ignores historical origins and contingency.</li>
+          </ul>
+          <p><strong>Contemporary Convergence:</strong> Modern anthropology and sociology increasingly overlap. Urban anthropologists study modern cities using ethnography. Sociologists conduct ethnographic fieldwork. The boundary blurs. But disciplinary traditions remain distinct enough that different approaches are still recognizable.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Divergence question: Show you understand BOTH disciplines' strengths and weaknesses. Anthropological holism is powerful but makes large-scale generalization difficult. Sociological statistics reveal patterns but can miss meanings. Each discipline's critique of the other is legitimate. Strong answer acknowledges complexity rather than choosing sides."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1a4">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Comparative Table: Sociology vs. Anthropology</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <table class="compare">
+            <thead><tr><th>Dimension</th><th>Sociology</th><th>Anthropology</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Origin/History</strong></td><td>19th century Europe (Comte, Durkheim, Marx, Weber); emerged studying industrial European society</td><td>19th century, but focused on non-Western societies; colonial context</td></tr>
+              <tr><td><strong>Primary Societies Studied</strong></td><td>Complex modern societies, mostly Western, urban, industrial</td><td>Small-scale, non-industrial, preliterate (historically); now increasingly diverse</td></tr>
+              <tr><td><strong>Scale of Study</strong></td><td>Large-scale (thousands/millions); partial systems (one institution)</td><td>Small-scale (hundreds/thousands); complete communities or cultures</td></tr>
+              <tr><td><strong>Methodological Preference</strong></td><td>Quantitative (surveys, statistics); macro-level analysis</td><td>Qualitative (participant observation, ethnography); micro-level analysis</td></tr>
+              <tr><td><strong>Time Perspective</strong></td><td>Synchronic (contemporary); recent history</td><td>Diachronic (long time-depth); prehistory to present</td></tr>
+              <tr><td><strong>Unit of Analysis</strong></td><td>Institutions (family, economy, education, polity) often studied in isolation</td><td>Total culture; holistic integration of all aspects</td></tr>
+              <tr><td><strong>Comparison Scope</strong></td><td>Mostly comparing groups within one society or other modern societies</td><td>Comparing ALL societies across all human history</td></tr>
+              <tr><td><strong>Key Questions</strong></td><td>How do institutions function? What causes social change? How is inequality structured? What drives modernization?</td><td>What makes humans human? How did culture originate? How do all societies solve universal problems? How do meanings interconnect?</td></tr>
+              <tr><td><strong>Distinctive Contribution</strong></td><td>Statistical patterns, institutional analysis, understanding modern societies in detail</td><td>Cross-cultural comparison, long historical perspective, holistic understanding, diversity of human possibilities</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#7c3aed">ARB</div>
+        <div>
+          <div class="scholar-name">A.R. Radcliffe-Brown (1881–1955)</div>
+          <div class="scholar-tag">Structural Functionalist — Bridge Between Anthropology and Sociology</div>
+          <div class="scholar-text">Proposed "comparative sociology" as unified discipline studying all societies using same framework. Argued that tribal and modern societies both operate on structural principles that could be analyzed comparatively. Influenced both British anthropology and sociology. Though his vision of unified discipline was never fully realized, he showed deep intellectual kinship between fields. His functional approach influenced both disciplines.</div>
+          <div class="scholar-use">📝 Use for: relationships between anthropology and sociology, structural functionalism, comparative framework, historical unity of social sciences.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#1e40af">EM</div>
+        <div>
+          <div class="scholar-name">Émile Durkheim (1858–1917)</div>
+          <div class="scholar-tag">Founding Sociologist — Created Sociology as Discipline</div>
+          <div class="scholar-text">Pioneered scientific sociology. Argued society operates according to laws like physics and biology. Studied suicide rates comparatively to show social facts (rather than individual psychology) determine behavior. His work established sociology as distinct from psychology and philosophy. Though Durkheim focused on modern Europe, his comparative method and scientific ambitions parallel anthropology's project. Both disciplines claim to study society scientifically.</div>
+          <div class="scholar-use">📝 Use for: disciplinary foundations, comparative method, social facts concept (which anthropology adopted), scientific study of society.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Anthropology & Psychology</span></div>
+
+      <div class="acc-item" id="p2a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Culture & Personality School — Psychological Anthropology Foundations</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Culture and Personality School (1920s–1950s)</strong> represents the deepest engagement between anthropology and psychology. The central question: <strong>How does culture shape personality?</strong> Or inversely: <strong>How do personalities aggregate to create culture?</strong></p>
+          <p><strong>Franz Boas & Diffusionism:</strong> Boas and his students (Ruth Benedict, Margaret Mead, Abraham Kardiner) argued that CULTURE, not innate biology, is the primary determinant of personality and behavior. This was radical — it challenged biological determinism (the idea that biology determines personality, intelligence, social behavior).</p>
+          <p><strong>Ruth Benedict (1887–1948) — Patterns of Culture (1934):</strong></p>
+          <ul>
+            <li>Argued each culture has a distinctive ETHOS or PATTERN — a coherent worldview and value system that shapes how members think and feel.</li>
+            <li>Case studies: Pueblo peoples (Zuni, Hopi) are APOLLONIAN — emphasizing harmony, restraint, balance. Kwakwaka'wakw (Northwest Coast) are DIONYSIAN — emphasizing excess, emotional expression, competitive display.</li>
+            <li>These patterns are NOT rooted in biology but CULTURAL — transmitted through child-rearing, socialization, myths, and institutions.</li>
+            <li>Implication: if you grow up in Apollonian culture, you develop Apollonian personality. If in Dionysian culture, Dionysian personality. Same biological potentials, different cultural molding.</li>
+            <li><strong>Influence on Psychology:</strong> Benedict's work challenged psychological universalism. Psychologists must account for cultural variation in how minds develop and function.</li>
+          </ul>
+          <p><strong>Margaret Mead (1901–1978) — Coming of Age in Samoa (1928):</strong></p>
+          <ul>
+            <li>Conducted fieldwork in Samoa and documented that adolescence is NOT inherently a period of "storm and stress" (as Western psychology claimed based on American teens). Samoan adolescence is calm and relatively conflict-free.</li>
+            <li>Explanation: American culture emphasizes individual achievement, competition, rapid change — creating adolescent anxiety. Samoan culture emphasizes communal harmony and gradual role transitions — adolescence is smooth transition.</li>
+            <li>Conclusion: Adolescent "storm and stress" is not biological inevitability but cultural artifact of competitive modern society.</li>
+            <li><strong>Later Critique:</strong> Samoa expert Derek Freeman challenged Mead's account as romanticized — Samoan society had more conflict than Mead depicted. The debate shows complexity of ethnographic interpretation and theory-laden nature of observation.</li>
+          </ul>
+          <p><strong>Abraham Kardiner (1891–1981) — Basic Personality Structure:</strong></p>
+          <ul>
+            <li>Bridged anthropology and psychoanalysis. Argued that child-rearing practices create a "basic personality structure" characteristic of the culture.</li>
+            <li>For example: cultures that toilet-train early create different personality structures than cultures with relaxed toilet training. Child-rearing = personality template.</li>
+            <li>This basic personality then reinforces the culture's institutions, creating positive feedback loop.</li>
+            <li>Applied psychoanalytic concepts (unconscious, defense mechanisms) to cross-cultural understanding.</li>
+          </ul>
+          <p><strong>Key Insight — Culture-Personality Connection:</strong> The school showed that what seem like personality traits ("Americans are individualistic," "Japanese are group-oriented") are actually products of cultural values, child-rearing, institutions, not innate national character or race.</li>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Culture-Personality school: emphasize that it challenged biological determinism by showing culture shapes personality. Benedict's patterns, Mead's adolescence study, Kardiner's basic personality structure all illustrate mechanism: cultural practices → personality formation → cultural reproduction. This is powerful anthropological contribution to psychology."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Psychological Anthropology & Cognitive Approaches</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p>Beyond Culture-Personality school, anthropology and psychology interact through cognitive and psychological anthropology.</p>
+          <p><strong>Cognitive Anthropology (1960s–present):</strong> Studies how people THINK about their world — how knowledge is organized, how categories are formed, how concepts are encoded in language. Bridges anthropology and cognitive psychology.</p>
+          <ul>
+            <li><strong>Color Terminology:</strong> Early cognitive anthropological research examined color terminology across languages. English distinguishes "blue" and "green"; some languages lump them as one color. Is this because speakers perceive differently? Not necessarily — they PERCEIVE same wavelengths but CATEGORIZE differently. Demonstrates language-culture shapes conceptual organization, not perception itself.</li>
+            <li><strong>Kinship Terminology:</strong> How do different languages/cultures categorize relatives? English: mother, aunt, grandmother (distinct terms). Some languages: one term for mother and mother's sisters (in English you'd say "mother-equivalent person"). The terminology reflects cultural kinship principles (who you're connected to, inheritance lines, marriage rules).</li>
+            <li><strong>Ethnobotany/Ethnozoology:</strong> How do different cultures classify plants and animals? Anthropological research on indigenous classification systems revealed they are LOGICAL and SOPHISTICATED — not random. Maya botanical taxonomy reveals detailed knowledge of plant properties.</li>
+          </ul>
+          <p><strong>Ethnopsychology & Psychological Anthropology:</strong> Examines culture-specific understandings of mind, emotion, motivation. What is "emotion" in different cultures?</p>
+          <ul>
+            <li><strong>Emotion Across Cultures:</strong> Western psychology treats emotions as individual psychological states (sadness, anger, joy). Anthropological research shows emotion is CULTURALLY CONSTRUCTED. Some cultures recognize emotions unknown in English. Some suppress emotions that Westerners freely express.</li>
+            <li><strong>Example:</strong> Japanese concept of <em>amae</em> (sweet dependence on another) doesn't have English equivalent. Thai concept of <em>kreng jai</em> (considerate deference) is culturally specific emotional stance. These aren't deficient translations of English emotions — they're different emotion concepts rooted in different cultural values.</li>
+            <li><strong>Mental Illness:**</strong> What counts as "mental illness" varies culturally. Hearing voices might be shamanic calling in one culture, psychiatric symptom in another. Anthropological research on mental health reveals culture shapes which experiences are deemed pathological.</li>
+          </ul>
+          <p><strong>Psychoanalytic Anthropology:</strong> Application of Freudian concepts to cross-cultural understanding.</p>
+          <ul>
+            <li><strong>Malinowski & Oedipus Complex:</strong> Malinowski's study of Trobriand Islanders was partly designed to test Freud's Oedipus complex (psychological conflict between father and son over mother). Trobriands are matrilineal — mother's brother (not father) is authority figure. Malinowski found psychological tensions run between son and mother's brother, not father. This suggested Oedipus complex is culturally contingent, not universal. Father-son conflict arises when father is authority figure — in matrilineal society with different authority structure, conflict is elsewhere.</li>
+            <li><strong>Implication:</strong> Fundamental psychological structures (unconscious, defense mechanisms, family dynamics) may be universal human potentials, but how they MANIFEST depends on cultural structure.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Psychological anthropology: Cognitive anthropology shows mind is culturally shaped (color terms, kinship concepts, plant classification). Ethnopsychology shows emotion and mental concepts are culturally constructed. Psychoanalytic anthropology (Malinowski) shows even seemingly universal psychological structures (Oedipus) are culturally contingent. All point to: psychology and culture are inseparable."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#dc2626">RB</div>
+        <div>
+          <div class="scholar-name">Ruth Fulton Benedict (1887–1948)</div>
+          <div class="scholar-tag">Cultural Anthropologist — Patterns of Culture (1934)</div>
+          <div class="scholar-text">Pioneered culture and personality school. Argued each culture has distinctive patterns (ethos) that shape personality of members. Demonstrated that seemingly fundamental personality traits are culturally molded, not biologically determined. Her work challenged psychological universalism and showed how child-rearing and values create distinctive personality types. Also contributed to applied anthropology during WWII, attempting to understand Japanese and German national character.</div>
+          <div class="scholar-use">📝 Use for: culture-personality connection, psychological anthropology, challenging biological determinism, Apollonian/Dionysian distinction, cultural relativism applied to psychology.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#0369a1">MM</div>
+        <div>
+          <div class="scholar-name">Margaret Mead (1901–1978)</div>
+          <div class="scholar-tag">Cultural Anthropologist — Coming of Age in Samoa (1928)</div>
+          <div class="scholar-text">Conducted fieldwork in Samoa showing that adolescence is NOT inherently period of "storm and stress" — Samoan adolescents experience smooth transition, unlike Western teens. Demonstrated adolescent conflicts are cultural product, not biological inevitability. Her work challenged psychological universalism and showed how cultural context shapes developmental trajectories. Later work on intergenerational communication, child development, and nuclear family implications for modern society. Though later scholarship has critiqued some of her ethnographic claims, her influence on anthropology-psychology relationship is immense.</div>
+          <div class="scholar-use">📝 Use for: culture-personality school, adolescent development, psychological anthropology, relativism in development, cultural construction of life stages, public anthropology.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#7c2d12">AK</div>
+        <div>
+          <div class="scholar-name">Abraham Kardiner (1891–1981)</div>
+          <div class="scholar-tag">Psychoanalytic Anthropologist — Basic Personality Structure</div>
+          <div class="scholar-text">Bridged anthropology and Freudian psychoanalysis. Proposed that child-rearing practices create "basic personality structure" characteristic of culture. This personality structure then perpetuates the culture's institutions, creating feedback loop. Integrated psychological concepts (unconscious, defenses, fantasy) into anthropological analysis. Though some later anthropologists critiqued the determinism of personality approaches, Kardiner showed productive dialogue between psychology and anthropology.</div>
+          <div class="scholar-use">📝 Use for: culture-personality school, psychoanalytic anthropology, child-rearing and personality, feedback between culture and psychology, basic personality structure concept.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Anthropology & History</span></div>
+
+      <div class="acc-item" id="p3a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Ethnohistory — Blending Anthropological & Historical Methods</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Ethnohistory</strong> is a field that explicitly bridges anthropology and history, using both ethnographic fieldwork and historical documents to understand cultures through time.</p>
+          <p><strong>What Ethnohistory Does:</strong></p>
+          <ul>
+            <li>Studies non-literate or partially literate peoples using BOTH oral traditions (collected ethnographically) AND written documents (colonial records, missionary accounts, traveler narratives, government archives).</li>
+            <li>For peoples with oral tradition, ethnographer interviews elders about history, migrations, conflicts, legends. These oral accounts are treated as historical DATA, not mere folklore.</li>
+            <li>For colonized peoples, colonial documents provide crucial information about how colonization was imposed, how indigenous peoples resisted, how societies transformed under colonial rule.</li>
+            <li>Ethnohistory is particularly important for understanding indigenous peoples' histories — providing alternative perspective to colonial written history which often erases indigenous agency.</li>
+          </ul>
+          <p><strong>Franz Boas & Historical Particularism:**</strong> Boas's approach was partially ethnohistorical. He collected oral traditions and genealogies from Northwest Coast peoples, documenting their histories. He argued each culture has UNIQUE history of diffusion, migration, and local adaptation — not universal evolutionary development. This historical particularism required treating oral traditions as historical sources.</p>
+          <p><strong>Example of Ethnohistorical Research:**</p>
+          <ul>
+            <li><strong>Indian Removal & Trail of Tears:</strong> Ethnohistorians studied Cherokee nation's forced removal from Southeast to Oklahoma. Using oral histories collected from Cherokee descendants combined with government documents and missionary records, they reconstructed the tragedy from Cherokee perspective — not just the government's official record.</li>
+            <li><strong>Colonial Impact Studies:</strong> Ethnohistorians examine how colonial conquest transformed indigenous societies. Used indigenous oral accounts (how conquest was experienced), colonial documents (how colonizers planned), and archaeological evidence (material culture change). Integration of multiple perspectives.</li>
+          </ul>
+          <p><strong>Relationship to Anthropology & History:</strong></p>
+          <ul>
+            <li><strong>From Anthropology:</strong> Takes ethnographic methods (fieldwork, interviews, participant observation), emphasis on cultural understanding, comparative perspective.</li>
+            <li><strong>From History:</strong> Uses documentary sources, contextualizes in historical periods, traces causation and change through time, concerns with accuracy of sources.</li>
+            <li><strong>Distinctive Contribution:</strong> Recovers histories of peoples who left no written records or whose histories were distorted by colonial documents. Gives voice to "peoples without history" (as Eric Wolf titled his book).</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Ethnohistory: Emphasize it bridges anthropology and history by using BOTH oral traditions (anthropological fieldwork) and documents (historical sources). This is particularly important for indigenous peoples whose histories were marginalized or erased in written history. Ethnohistory recovers hidden histories and challenges official narratives."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Prehistory as Bridge — Archaeology & Human History</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>The History-Prehistory Gap:</strong> History is study of societies WITH WRITTEN RECORDS — last 5,000 years. Prehistory is period WITHOUT written records — the first 3+ million years of human existence.</p>
+          <p><strong>Archaeology as Bridge:</strong> Archaeology spans the history-prehistory gap. It uses <strong>MATERIAL EVIDENCE</strong> (artifacts, structures, faunal and botanical remains) to reconstruct societies with or without written records.</p>
+          <p><strong>How Archaeology Connects to History & Anthropology:</strong></p>
+          <ul>
+            <li><strong>For Historical Period (with some written records):</strong> Archaeology provides INDEPENDENT evidence of how people actually lived, supplementing written records which often reflect elite perspectives. Example: historical documents say "peasants lived in squalor" — archaeology excavates actual peasant dwellings, revealing greater material complexity than written accounts suggest.</li>
+            <li><strong>For Prehistoric Period (no written records):</strong> Archaeology is THE ONLY source of evidence. Tells story of human evolution, tool development, settlement patterns, domestication of plants and animals, emergence of cities and states.</li>
+            <li><strong>Connection to Anthropological Theory:</strong> Archaeology tests anthropological theories about human nature, cultural evolution, and social organization. If anthropological theory says "all human societies organize kinship through descent groups," archaeology examines whether material settlement patterns (house arrangements, segregation of male/female spaces) support this.</li>
+          </ul>
+          <p><strong>Dating Methods Connect Disciplines:</strong> Archaeological dating techniques (radiocarbon, potassium-argon, dendrochronology, stratigraphic) are physical/chemical methods. This creates interdisciplinary collaboration — physicists, chemists, geologists contribute to archaeological chronology. History and anthropology depend on these dating methods to establish absolute timescales.</p>
+          <p><strong>Material Culture & Meaning:</strong> A key anthropological-archaeological insight: <strong>material objects have meanings</strong>. A pot is not just container — it embodies social relationships, values, identity. Ceramic style tells us about social boundaries, trade connections, cultural identities. Interpreting material culture requires anthropological understanding of meaning-making.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Prehistory bridge: Show archaeology connects history (recent, documented) and anthropology (diverse societies, universal patterns) by providing evidence from MATERIAL CULTURE. Dating methods are crucial — radiocarbon dating established absolute chronology, enabling connection of archaeological sequences to historical periods. This illustrates integration of disciplines around central problems."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Historiography vs. Anthropology — Different but Compatible</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Fundamental Distinction:</strong></p>
+          <ul>
+            <li><strong>History:</strong> Focuses on UNIQUE EVENTS and SPECIFIC SOCIETIES in documented past. Seeks to explain WHY this happened, at this time, in this place — understanding historical contingency.</li>
+            <li><strong>Anthropology:</strong> Seeks COMPARATIVE PATTERNS ACROSS SOCIETIES and TIME. Looks for universal processes, cross-cultural regularities, patterns that transcend particular history.</li>
+          </ul>
+          <p><strong>Different Goals, Different Methods:**</p>
+          <ul>
+            <li><strong>Historian:</strong> "Why did French Revolution happen?" Examines specific causes (Enlightenment ideas, peasant grievances, financial crisis, leadership personalities). Answer is unique explanation for particular event.</li>
+            <li><strong>Anthropologist:</strong> "How do revolutions happen? What triggers social upheaval? How do societies transition from one political form to another?" Compares multiple revolutions (French, Russian, Chinese, Cuban) to identify common patterns and specific variations.</li>
+            <li><strong>Historian writes narrative:</strong> Chronological story of events, how one thing led to another.</li>
+            <li><strong>Anthropologist constructs comparison:</strong> Identifies similarities and differences across cases, tests explanatory hypotheses.</li>
+          </ul>
+          <p><strong>Contemporary Convergence — Historical Anthropology:**</p>
+          <ul>
+            <li>Since 1980s, field of "historical anthropology" or "anthropology of history" has emerged that doesn't treat history and anthropology as opposed but integrated.</li>
+            <li><strong>Historical Anthropology asks:</strong> How do societies create and understand their own histories? What are official histories vs. counter-narratives? How do different groups remember past? How are historical narratives used for contemporary identity claims?</li>
+            <li><strong>Example:</strong> Studying how Indian nationalism constructed a Hindu past (glorifying ancient empires, playing down Muslim period). This is both historical research (what actually happened) and anthropological research (how history is constructed and used for identity).</li>
+            <li><strong>Benefit of Integration:</strong> Anthropological comparative perspective shows what is UNIVERSAL in how societies relate to their past, what is CULTURALLY SPECIFIC in Indian vs. Western approaches to history.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "History-Anthropology relationship: Don't present as opposition but different but compatible emphases. History = unique events, narrative, specific causation. Anthropology = patterns, comparison, universal processes. Contemporary historical anthropology integrates both — understanding both what makes a society unique AND what patterns it shares with others."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#7c2d12">EB</div>
+        <div>
+          <div class="scholar-name">Eric Wolf (1923–1999)</div>
+          <div class="scholar-tag">Historical Anthropologist — Europe and the People Without History (1982)</div>
+          <div class="scholar-text">Pioneered historical anthropology by tracing how European colonialism integrated previously independent peoples into global capitalism. Showed that "tribal" societies were not timeless but had histories of migration, trade, conflict. Challenged anthropology's ahistoricism by demonstrating how contemporary "tribal" peoples were products of specific historical processes (colonial conquest, trade disruption, forced migration). Integrated world history and anthropology — showing global processes shape local societies.</div>
+          <div class="scholar-use">📝 Use for: historical anthropology, colonialism's impact, integrating history and anthropology, world systems theory, indigenous peoples' agency in history.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Anthropology & Biology / Natural Sciences</span></div>
+
+      <div class="acc-item" id="p4a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Physical Anthropology's Biological Foundation</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Physical Anthropology is Applied Biology — studying humans as biological organisms.</strong> It depends fundamentally on evolutionary biology, genetics, comparative anatomy, and physiology.</p>
+          <p><strong>Evolutionary Biology Foundation:</strong></p>
+          <ul>
+            <li><strong>Darwin's Theory of Evolution:</strong> The foundation for understanding humans are animals that evolved. Natural selection, adaptation, survival of fittest — these principles explain human anatomy, physiology, and behavior.</li>
+            <li><strong>Comparative Anatomy:</strong> Physical anthropologists compare human skeleton with other primates (apes, monkeys). Similarities (shared bones, muscles, organs) reflect common ancestry. Differences show human-specific adaptations (bipedalism, large brain, small teeth).</li>
+            <li><strong>Paleoanthropology (Paleobiology):</strong> Studying fossil humans requires paleontology methods — dating fossils, analyzing stratigraphy, interpreting evolutionary lineages from skeletal morphology.</li>
+          </ul>
+          <p><strong>Genetics & Molecular Biology Foundation:</strong></p>
+          <ul>
+            <li><strong>DNA Analysis:</strong> Modern physical anthropology uses DNA to understand human evolution and variation. Ancient DNA from fossils reveals when species interbred (Neanderthals interbred with modern humans), migration patterns, admixture history.</li>
+            <li><strong>Population Genetics:</strong> Understanding genetic variation within and between human populations requires understanding allele frequencies, mutation rates, gene flow, genetic drift — all from population genetics.</li>
+            <li><strong>Genetic Adaptation:</strong> Understanding how humans adapted to high altitude (Tibetans), to dairy farming (lactose tolerance), to tropical environments (skin pigmentation) requires understanding genetic basis of traits and selection pressures.</li>
+          </ul>
+          <p><strong>Human Physiology & Medicine:</strong> Understanding human growth, development, nutrition, disease requires knowledge of physiology, anatomy, biomechanics, medical science. Forensic anthropology requires knowledge of pathology, trauma, cause of death determination.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Physical anthropology is applied biology. Emphasize evolutionary framework (humans as evolved organisms), genetic understanding (variation and adaptation), and comparative method (comparing humans with other primates). Show how biological anthropology is embedded in broader biological sciences while asking distinctive questions about humans."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Human Ecology & Ecological Anthropology</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Human Ecology</strong> bridges anthropology with ecology and environmental science. It studies how humans interact with their environment — how they adapt to environments, how they use resources, how environments shape societies.</p>
+          <p><strong>Ecological Anthropology:</strong></p>
+          <ul>
+            <li><strong>Human Adaptation:</strong> How do humans adapt biologically and culturally to diverse environments? Tropical rainforest peoples develop different adaptive strategies than Arctic hunters or desert pastoralists. Adaptation is both biological (body size, metabolism, physiology) and cultural (technology, social organization, seasonal movement patterns).</li>
+            <li><strong>Julian Steward's Cultural Ecology (1950s):</strong> Pioneered ecological approach to anthropology. Argued environment shapes cultural adaptation — societies operating in same environment develop similar institutions. Desert pastoralists worldwide have segmentary lineage organization. Tropical rainforest swidden agriculturalists have dispersed villages. This isn't universal law but general pattern reflecting environmental constraints.</li>
+            <li><strong>Roy Rappaport's Ecosystem Approach (1960s):</strong> Studied Papua New Guinea highlanders' ritual cycles and showed rituals functioned to regulate human-environment relationships. Pigs were sacrificed in rituals → ritual regulated pig population → pigs didn't overgraze → sustainable resource use. Ritual appeared religious but functioned ecologically. Integration of cultural and ecological analysis.</li>
+          </ul>
+          <p><strong>Contemporary Concerns — Anthropology of Climate & Environment:</strong></p>
+          <ul>
+            <li><strong>Climate Change Anthropology:</strong> How do communities experience and respond to environmental change? Anthropological research on indigenous peoples shows their traditional ecological knowledge is valuable for understanding climate impacts and developing adaptation strategies.</li>
+            <li><strong>Conservation Anthropology:</strong> Indigenous territories have better conservation outcomes than government-protected areas. Anthropological research shows indigenous management practices are sustainable. Integration of indigenous knowledge with conservation science produces better results.</li>
+            <li><strong>Environmental Justice:</strong> Anthropologists study how environmental costs (pollution, resource extraction) are unequally borne by poorest and most marginalized populations. Landfills in poor neighborhoods, extractive industries on indigenous lands — environmental racism and injustice.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Human ecology: Show how anthropology bridges culture and environment. Cultural practices are adaptations to environments. Steward's cultural ecology and Rappaport's ecosystem analysis show how culture maintains ecological balance. Contemporary: indigenous knowledge and conservation, climate change impacts on local communities, environmental justice. This shows anthropology is engaged with urgent environmental problems."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Collaboration with Geology & Other Sciences</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Interdisciplinary Collaboration in Paleoanthropology & Archaeology:</strong></p>
+          <ul>
+            <li><strong>Geology & Stratigraphy:</strong> Understanding archaeological sites requires geological knowledge. Stratigraphy (layering of soil) provides relative dating. Geological features (volcanic ash layers) provide absolute dating reference points. Geologists and archaeologists collaborate to understand site formation.</li>
+            <li><strong>Physics & Chemistry (Dating Methods):</strong> Radiocarbon dating (14C) is physics-based. Potassium-argon dating (K-Ar) is physics-chemistry. These methods require physicists and chemists' expertise. Anthropologists use results to establish chronology.</li>
+            <li><strong>Paleobiology & Paleontology:</strong> Studying fossil humans uses paleontological methods. Comparative anatomy with fossil primates requires paleontological expertise. Some leading paleoanthropologists have training in both anthropology and paleontology.</li>
+            <li><strong>Botany & Zoology:</strong> Understanding past environments and how humans adapted, anthropologists analyze ancient plant and animal remains. Paleobotany (ancient plants) and zooarchaeology (ancient animals) provide environmental context for human archaeological sites.</li>
+          </ul>
+          <p><strong>Multidisciplinary Excavation Teams:</strong> Modern archaeological projects are multidisciplinary. A single excavation might include anthropologists, geologists, botanists, zoologists, physicists (for dating), chemists (for soil analysis), conservation specialists. Different expertise contributes to understanding sites.</p>
+          <p><strong>Neuroanthropology (Emerging Field):</strong> Integration of neuroscience and anthropology. How does brain development (evolutionary and ontogenetic) relate to culture? How do cultural practices shape neural development? How does culture shape cognitive capacities? This frontier area asks how biology and culture coconstitute each other at neurobiological level.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Anthropology-Natural Sciences relationship: Emphasize multidisciplinary collaboration. Paleoanthropology and archaeology depend on geology, physics, chemistry for understanding sites and dating fossils. Ecology depends on botany and zoology. This shows anthropology is not isolated discipline but part of broader scientific enterprise."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#065f46">JS</div>
+        <div>
+          <div class="scholar-name">Julian Steward (1902–1972)</div>
+          <div class="scholar-tag">Ecological Anthropologist — Cultural Ecology Pioneer</div>
+          <div class="scholar-text">Founded ecological anthropology by arguing environment shapes cultural adaptation. Societies in similar environments develop similar institutional solutions. Studied Great Basin hunter-gatherers and Peruvian mountain communities, showing how environmental constraints determined settlement patterns, food procurement, social organization. His cultural ecology framework became major anthropological approach. Showed how anthropology bridges biological and cultural understanding through focus on human-environment interaction.</div>
+          <div class="scholar-use">📝 Use for: ecological anthropology, human-environment interaction, environmental determinism (balanced), cultural adaptation, historical materialism in anthropology.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Anthropology & Economics, Political Science, Linguistics</span></div>
+
+      <div class="acc-item" id="p5a1">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Economic Anthropology — Beyond Market Capitalism</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Economic Anthropology</strong> challenges the assumption that ALL economies operate like capitalist markets. It reveals diverse forms of economic organization across cultures.</p>
+          <p><strong>The Substantivist-Formalist Debate (1950s–1970s):</strong></p>
+          <ul>
+            <li><strong>Formalists (neoclassical economists):</strong> Argued economics is universal — all economies operate on principles of scarcity, efficiency, profit-maximization. Market capitalism is UNIVERSAL HUMAN TENDENCY. Non-capitalist economies are just earlier stages of same development.</li>
+            <li><strong>Substantivists (led by Karl Polanyi):</strong> Argued economics is CULTURALLY EMBEDDED. In many societies, economy is not separate system but embedded in social, religious, political relationships. Gift economy, barter, redistribution through chiefs — these are not "pre-capitalist" stages but legitimate economic systems operating on different principles.</li>
+          </ul>
+          <p><strong>Polanyi's Three Types of Economic Integration:</strong></p>
+          <ul>
+            <li><strong>Reciprocity:</strong> Gift exchange creating mutual obligations. Malinowski's kula ring, potlatch on Northwest Coast — gifts create alliances and social bonds. Reciprocity is balanced: if I give you gift, you're obligated to eventually reciprocate.</li>
+            <li><strong>Redistribution:</strong> Central authority collects goods and redistributes them. Chiefdoms and early states — chief collects tribute and redistributes to followers. Potlatch is also redistribution — chief displays wealth by destroying it, redistributing to people. Redistribution creates hierarchy but also social solidarity.</li>
+            <li><strong>Market Exchange:</strong> Impersonal buying and selling for profit. Relatively recent historical development. Markets assume detachment between transactors — I don't need to know you; price determines exchange.</li>
+          </ul>
+          <p><strong>Contemporary Economic Anthropology:**</strong></p>
+          <ul>
+            <li><strong>Substantivist Position Prevailed:</strong> Most anthropologists now accept economies are culturally diverse. Capitalist market is ONE form, not universal.</li>
+            <li><strong>Moral Economy:</strong> People make economic decisions not purely for profit but for moral reasons. In many cultures, sharing is valued over accumulation. Putting family/community welfare above individual gain is "rational" in cultural context, even if not profit-maximizing.</li>
+            <li><strong>Informal Economy:</strong> In both developing and developed countries, much economic activity is informal (outside state regulation) — street vending, remittances, barter. Anthropological research on informal economies shows they're not marginal but essential to survival of billions.</li>
+          </ul>
+          <p><strong>Contribution to Economics:</strong> Anthropology challenges economists' assumption that humans are profit-maximizing rational actors. Humans are cultural actors with diverse goals (status, family honor, spiritual fulfillment) that shape economic behavior.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Economic anthropology: Central insight is economy is CULTURALLY EMBEDDED, not universal. Substantivism vs. Formalism debate shows this. Three types of integration (reciprocity, redistribution, market). Gift economy (kula ring, potlatch) examples. Show how Malinowski's kula challenged assumption all exchange is profit-driven. This demonstrates anthropology's comparative contribution."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5a2">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Political Anthropology — Diversity of Political Organization</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Political Anthropology</strong> studies forms of political organization, power, governance across diverse societies. Key insight: <strong>POWER AND GOVERNANCE exist in ALL societies, not just states.</strong></p>
+          <p><strong>Types of Political Organization (Service 1962, refined by Elman Service):</strong></p>
+          <ul>
+            <li><strong>Band:</strong> Smallest political unit (25–50 people). Egalitarian — no permanent leader. Decisions by consensus. Found in hunter-gatherer societies. Leadership is achieved (best hunter is respected) not inherited. E.L. Service's example: Australian Aboriginal bands.</li>
+            <li><strong>Tribe:</strong> Larger than band (100s–1000s), but still egalitarian. Leadership may exist but limited authority. Descent groups (clans) are political units. Found in horticulturalists and pastoralists. Example: many African pastoralists organized into tribes.</li>
+            <li><strong>Chiefdom:</strong> Centralized authority. Chief holds power inherited or achieved. Redistributive economy — chief collects tribute and redistributes. Ranked society — chief has higher status than commoners. Not yet "state" because lacking bureaucracy and laws.</li>
+            <li><strong>State:</strong> Centralized authority with bureaucracy, formal laws, monopoly on force. Large scale (thousands+). Stratified into classes. Permanent institutions outlasting individuals. Example: all modern nation-states.</li>
+          </ul>
+          <p><strong>Segmentary Lineage Systems:</strong> Some societies without centralized authority maintain order through segmentary systems. E.E. Evans-Pritchard's study of Nuer pastoralists showed how lineage segments (patrilineal descent groups) form alliances at different levels. Conflict at local level, but segments unite against common outside enemy. No central authority, yet society is organized.</p>
+          <p><strong>Power & Authority:**</p>
+          <ul>
+            <li><strong>Power:</strong> Ability to make others do what you want, through force if necessary.</li>
+            <li><strong>Authority:</strong> Power accepted as legitimate. When people obey because they think the leader HAS RIGHT to command, that's authority.</li>
+            <li><strong>Anthropological insight:</strong> Not all authority is state-based. Religious authority (shamans, priests), achieved authority (respected hunters), hereditary authority (chiefs) — diverse forms of authority exist.</li>
+          </ul>
+          <p><strong>Contemporary Political Anthropology:**</strong></p>
+          <ul>
+            <li><strong>Politics in Modern States:</strong> Anthropologists study politics in modern nations — how nation-states are imagined, how nationalism is constructed, how power operates in modern contexts (bureaucracies, NGOs, movements).</li>
+            <li><strong>Political Resistance & Social Movements:</strong> Study how marginalized groups resist — protests, revolutions, identity movements. Anthropological research on indigenous movements, labor movements, women's movements, LGBTQ movements.</li>
+            <li><strong>Governmentality:</strong> How states shape subjects through various mechanisms (census, law, administration). Michel Foucault's concept adapted by anthropologists to understand how power operates not just through coercion but through shaping of knowledge and subjectivity.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Political anthropology: Key insight is governance exists at all scales (band to state). Evans-Pritchard's Nuer and segmentary lineage systems show egalitarian societies maintain order without centralized authority. This challenges assumption that "proper government" requires state. Show how political anthropology contributes cross-cultural comparison of power and authority."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5a3">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Linguistic Anthropology — Language & Culture Integration</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Linguistic Anthropology</strong> examines language as cultural phenomenon — how language encodes culture, how language and thought relate, how people use language in social contexts.</p>
+          <p><strong>Sapir-Whorf Hypothesis (Linguistic Relativity):</strong></p>
+          <ul>
+            <li><strong>Edward Sapir & Benjamin Whorf (1920s–1940s):</strong> Proposed that language shapes how speakers think about world.</li>
+            <li><strong>Classic Examples:</strong> Inuit languages have multiple words for "snow" (different crystal forms) while English has only one. This reflects that snow is crucial for Inuit survival (hunting, transportation) — language encodes what's important. English-speakers might not notice fine distinctions Inuit speakers make. Language shapes perception and cognition.</li>
+            <li><strong>Color Terms:</strong> English distinguishes "blue" and "green" as separate colors. Some languages lump them as one color. Does this affect perception? Not necessarily perception of wavelengths, but CATEGORIZATION. How we divide the color spectrum into categories reflects cultural priorities.</li>
+            <li><strong>Linguistic Determinism vs. Relativity:</strong> Strong form (linguistic determinism) says language DETERMINES thought — if your language lacks word for concept, you can't think it. Weaker form (linguistic relativity) says language INFLUENCES thought — makes some concepts easier, others harder.</li>
+            <li><strong>Current Consensus:</strong> Strong determinism is too strong. Humans can think in any language, and languages can borrow words for new concepts. But linguistic relativity is supported — language does influence habitual thinking, what is easy to express, what is taken for granted.</li>
+          </ul>
+          <p><strong>Ethnography of Communication:</strong> How do different societies use language? What is considered appropriate speech? What is impolite?</p>
+          <ul>
+            <li><strong>Directness vs. Indirectness:</strong> Some cultures value direct speech ("tell me plainly what you think"). Others value indirectness ("good communication requires reading between lines"). Neither is universal human nature — both are culturally learned.</li>
+            <li><strong>Gender & Language:</strong> Do men and women speak differently? Sociolinguistic research shows patterns in different speech communities — sometimes gender differences are large, sometimes small. Difference is culturally constructed, not biologically essential.</li>
+            <li><strong>Code-Switching:</strong> Bilingual/multilingual people switch languages depending on context. This code-switching is systematic, rule-governed, and socially meaningful. Shows language use is embedded in social identity and power relations.</li>
+          </ul>
+          <p><strong>Language Evolution & Anthropology:</strong> Linguistic anthropology contributes to understanding human origins. Language is universal human ability — all humans have language. How did language originate? Comparative linguistics reconstructs proto-languages and historical relationships between languages, revealing migration patterns and contact history.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Linguistic anthropology: Sapir-Whorf is most famous concept — show linguistic RELATIVITY (not determinism). Language categories reflect cultural priorities (Inuit snow, Dani colors). Ethnography of communication shows language use varies culturally (directness, gender, politeness). This demonstrates language is not transparent vehicle for thought but culturally embedded system of meaning-making."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#0369a1">KP</div>
+        <div>
+          <div class="scholar-name">Karl Polanyi (1886–1964)</div>
+          <div class="scholar-tag">Economic Anthropologist — The Great Transformation (1944)</div>
+          <div class="scholar-text">Pioneered substantivist economics by arguing economy is socially embedded, not autonomous sphere. Identified three types of economic integration (reciprocity, redistribution, market exchange). Showed market economy is recent historical development, not universal human tendency. His work challenged economists' assumption of profit-maximizing rationality. Argued ancient and non-Western economies operated on different principles reflecting different values and social organization.</div>
+          <div class="scholar-use">📝 Use for: economic anthropology, substantivism vs. formalism, gift economy, reciprocity and redistribution, critique of market capitalism as universal.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#7c2d12">EEP</div>
+        <div>
+          <div class="scholar-name">E.E. Evans-Pritchard (1902–1973)</div>
+          <div class="scholar-tag">Political Anthropologist — Nuer Segmentary Lineage System</div>
+          <div class="scholar-text">Conducted fieldwork among Nuer pastoralists in Sudan. Documented segmentary lineage system — patrilineal descent groups that form alliances at different levels. Showed egalitarian society (no central chief) maintains order through segmentary organization and balanced opposition between segments. His work demonstrated governance exists without state. Later converted to Catholicism and wrote about religion. Influential in both political and religious anthropology.</div>
+          <div class="scholar-use">📝 Use for: political anthropology, segmentary lineage systems, egalitarian societies, non-state governance, lineage as basis of social organization.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#1e3a8a">BW</div>
+        <div>
+          <div class="scholar-name">Benjamin Lee Whorf (1897–1941)</div>
+          <div class="scholar-tag">Linguistic Anthropologist — Sapir-Whorf Hypothesis</div>
+          <div class="scholar-text">Working with Edward Sapir, developed theory that language shapes thought. Studied Hopi language and found it expressed radically different worldview than Indo-European languages. Hopi temporal concepts, space concepts, and how language categorizes reality differs from English. Though strong version of linguistic determinism has been critiqued, the core insight that language influences habitual thinking patterns remains influential in linguistics, cognitive science, and anthropology.</div>
+          <div class="scholar-use">📝 Use for: linguistic anthropology, Sapir-Whorf hypothesis, language-thought relationships, cultural relativity applied to language, Hopi as example of linguistic diversity.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider" id="ppyq">
+        <span class="pillar-badge" style="background:#fef3c7;color:#78350f;border:1px solid #fcd34d">PYQ PANEL</span>
+        <h2>Past Year Questions</h2>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>2021 — Discuss the relationship between Anthropology and Sociology. [15 marks]</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <div class="pyq-step-eg">
+            <strong>Model Answer Framework:</strong><br>
+            <strong>Intro (1-2 mins):</strong> "Anthropology and sociology are closely related disciplines that share common interests in human society but differ in scope, scale, and approach. Understanding their relationship requires appreciating both their kinship and distinctions."<br>
+            <strong>Main Point 1 — Similarities (4-5 mins):</strong><br>
+            • Both study human society and culture<br>
+            • Both use fieldwork methods (participant observation, interviews)<br>
+            • Both analyze social organization, institutions, stratification<br>
+            • Both seek to understand how people live together and create meaning<br>
+            • Both are comparative frameworks<br>
+            <strong>Main Point 2 — Key Differences (6-7 mins):</strong><br>
+            Structure by four dimensions:<br>
+            1. Scale & Scope: Sociology studies LARGE-SCALE complex modern societies; Anthropology studies small-scale, often preliterate societies<br>
+            2. Methods: Sociology quantitative (surveys, statistics); Anthropology qualitative (ethnography, case studies)<br>
+            3. Temporal: Sociology synchronic (contemporary); Anthropology diachronic (long historical depth)<br>
+            4. Unit of Analysis: Sociology isolates institutions; Anthropology insists on holistic integration<br>
+            <strong>Main Point 3 — Distinctive Contributions (2-3 mins):</strong><br>
+            Anthropology contributes: cross-cultural comparative perspective, long historical view, holistic understanding of culture<br>
+            Sociology contributes: large-scale pattern recognition, statistical evidence, understanding of modern institutions and inequality<br>
+            <strong>Conclusion:</strong> Rather than competing disciplines, anthropology and sociology are complementary. Integration of both perspectives — anthropological holism with sociological scale analysis — produces fuller understanding of human society.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>2018 — Describe the relationship between Anthropology and Psychology. [15 marks]</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <div class="pyq-step-eg">
+            <strong>Model Answer Framework:</strong><br>
+            <strong>Intro:</strong> "Anthropology and psychology intersect in culture-and-personality school and psychological anthropology, revealing that human psychology is culturally shaped, not biologically universal."<br>
+            <strong>Main Point 1 — Culture-Personality School (6-7 mins):</strong><br>
+            • Ruth Benedict: patterns of culture shape personalities (Apollonian vs. Dionysian)<br>
+            • Margaret Mead: Coming of Age in Samoa — adolescent crisis is cultural, not biological<br>
+            • Abraham Kardiner: child-rearing practices create basic personality structure<br>
+            • Key insight: seemingly universal personality traits are culturally molded<br>
+            <strong>Main Point 2 — Psychological Anthropology (5-6 mins):</strong><br>
+            • Cognitive anthropology: how culture shapes categorization and thought (color terms, kinship concepts)<br>
+            • Ethnopsychology: emotion, mental health, concepts of mind are culturally constructed<br>
+            • Psychoanalytic anthropology: Malinowski's testing of Oedipus complex showed psychological structures are culturally contingent<br>
+            <strong>Main Point 3 — Theoretical Implications (2-3 mins):</strong><br>
+            Anthropological contribution: challenges psychological universalism. What psychology treats as universal traits (individual personality, adolescent anxiety, family dynamics) are culturally produced. Psychology must account for cultural variation.<br>
+            <strong>Conclusion:</strong> Integration of anthropology and psychology produces richer understanding of human nature — universal biological potentials expressed through cultural diversity.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>2014 — Write a note on the relationship between Anthropology and History. [10 marks]</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <div class="pyq-step-eg">
+            <strong>Model Answer Framework (250-300 words):</strong><br>
+            <strong>Opening:</strong> Anthropology and history share interests in past and human experience but approach them differently. Their relationship is one of complementary perspectives.<br>
+            <strong>Differences:</strong> History focuses on unique events and specific societies with written records. Anthropology seeks comparative patterns across societies and time periods, including prehistoric era. Historian explains WHY something happened; anthropologist seeks UNIVERSAL PATTERNS.<br>
+            <strong>Connections - Ethnohistory:</strong> Ethnohistory explicitly bridges both disciplines, using oral traditions (ethnographic fieldwork) and written documents (historical sources) to understand societies through time. Particularly important for indigenous peoples whose histories were marginalized in colonial written record. Example: ethnohistorical research on Indian removal (Trail of Tears) combines Cherokee oral traditions with government documents.<br>
+            <strong>Archaeology Bridge:</strong> Archaeology spans history-prehistory gap using material evidence. Connects prehistoric anthropology (millions of years) with historical periods (documented past). Dating methods (radiocarbon, etc.) provide chronology linking archaeological sequences to historical periods.<br>
+            <strong>Contemporary Integration:</strong> Field of "historical anthropology" integrates both perspectives. Asks how societies construct and use their own histories. Shows what is universal (all societies relate to past) and culturally specific (different ways societies remember and interpret past).<br>
+            <strong>Conclusion:</strong> Rather than opposed, anthropology and history are complementary. Together they provide both unique event explanation and comparative pattern understanding of human experience across time.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>2009 — Discuss the relationship between Social Anthropology and Sociology. [15 marks]</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <div class="pyq-step-eg">
+            <strong>Model Answer Framework:</strong><br>
+            <strong>Intro:</strong> "Social anthropology and sociology emerged from common intellectual roots but developed distinctive identities. They share interests in human society but differ fundamentally in scope, methods, and theoretical orientation."<br>
+            <strong>Shared Intellectual Heritage:</strong> Both emerged in 19th century as scientific study of society. Both developed from interest in how societies organize themselves, how meaning is created, how inequality is structured. Early attempts (Radcliffe-Brown) to unite them as "comparative sociology" studying all societies.<br>
+            <strong>Key Differences (structure by three dimensions):</strong><br>
+            1. GEOGRAPHICAL & TEMPORAL SCOPE: Sociology developed studying Western modern societies (Europe, USA); Social anthropology studying non-Western societies. Sociology focuses on contemporary; anthropology includes deep history and prehistory.<br>
+            2. METHODOLOGICAL APPROACH: Sociology quantitative and large-scale (surveys, statistics); Social anthropology qualitative and small-scale (ethnography, case studies). Sociology studies PARTIAL SYSTEMS (one institution); anthropology studies TOTAL CULTURES (holistic integration).<br>
+            3. THEORETICAL ORIENTATION: Sociology emerged from European intellectual tradition (Marx, Durkheim, Weber); social anthropology incorporated functionalism and structure. Different theoretical frameworks generate different questions and insights.<br>
+            <strong>Contemporary Convergence:</strong> Modern anthropologists study cities, sociologists conduct ethnographies. Boundary is blurring. But disciplinary traditions maintain distinct identities and approaches.<br>
+            <strong>Distinctive Contributions Each Offers:</strong> Sociology: large-scale pattern analysis, understanding institutions in modern context, statistical evidence. Social Anthropology: cross-cultural comparison, long historical perspective, understanding meaning systems and total social organization in diverse contexts.<br>
+            <strong>Conclusion:</strong> Integration of both perspectives produces fuller understanding than either alone. Sociological analysis of contemporary institutions combined with anthropological comparative-historical perspective addresses human society in full complexity.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>2005 — Explain how anthropological perspective enriches our understanding of economic systems. [15 marks]</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <div class="pyq-step-eg">
+            <strong>Model Answer Framework:</strong><br>
+            <strong>Intro:</strong> "Economic anthropology reveals that economy is culturally embedded and diverse. Mainstream economics assumes all economies operate on profit-maximization principles; anthropology shows this is culturally specific assumption, not universal truth."<br>
+            <strong>Main Point 1 — Substantivism vs. Formalism (5-6 mins):</strong><br>
+            Formalist economists: All economies follow universal principles of scarcity and efficiency. Economics is universal science.<br>
+            Substantivist anthropologists (Polanyi): Economy is SOCIALLY EMBEDDED. Different societies organize economy around different principles reflecting their values and social organization.<br>
+            <strong>Main Point 2 — Diverse Forms of Economic Integration (6-7 mins):</strong><br>
+            • Reciprocity: Gift exchange (kula ring, potlatch) creating social bonds and obligations. Malinowski showed gift exchange is economically sophisticated system based on different principles than market exchange.<br>
+            • Redistribution: Central authority collects and redistributes. Creates hierarchy but also solidarity. Early states and chiefdoms organized this way.<br>
+            • Market Exchange: Impersonal buying-selling for profit. Relatively recent in human history, not universal or inevitable endpoint.<br>
+            <strong>Main Point 3 — Enriching Understanding (2-3 mins):</strong><br>
+            • Shows economic behavior motivated by multiple values (status, family honor, spiritual fulfillment, not just profit)<br>
+            • Reveals importance of informal economy (street vending, barter, remittances) that economists often ignore<br>
+            • Demonstrates sustainability of traditional economies that modern capitalism threatens<br>
+            • Shows how "economic rationality" is culturally defined<br>
+            <strong>Conclusion:</strong> Anthropological perspective reveals economy as cultural system reflecting and producing distinctive ways of organizing society and creating meaning. This enriches economics beyond narrow profit-maximization model.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz">
+      <div class="pillar-divider" id="pquiz">
+        <span class="pillar-badge" style="background:#ede9fe;color:#3730a3;border:1px solid #c4b5fd">QUIZ</span>
+        <h2>Practice Quiz</h2>
+      </div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- PDF ENRICHMENT: 8 discipline comparison tables from AnthroEdge -->
+    <div class="acc-item" id="p1_disc_tables">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Comprehensive Comparison: Anthropology vs All Related Disciplines — Table Format</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <p>The following tables summarise the key similarities and differences between Anthropology and each related discipline as per the UPSC syllabus. These are directly tested in UPSC Mains.</p>
+
+        <div class="v-section">A. Anthropology vs History</div>
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Aspect</th><th>Similarities</th><th>Differences</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Subject Matter</strong></td><td>Both study the past of human societies</td><td>History: causes of events; Anthropology: past as part of <em>evolution</em> of human beings, institutions, and civilisations</td></tr>
+              <tr><td><strong>Scope</strong></td><td>Both rely on evidence-based investigation</td><td>History: focuses on important people/famous events; Anthropology: considers society as a whole, gives equal importance to all humans</td></tr>
+              <tr><td><strong>Approach</strong></td><td>Both use various methods including archival research</td><td>Anthropology's temporal and geographic scope is <em>wider</em>; History's depth in understanding specific events is greater</td></tr>
+              <tr><td colspan="3"><strong>Conclusion:</strong> History provides anthropology a chronological framework; anthropology provides history a broader social and cultural context for events.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-section">B. Anthropology vs Economics</div>
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Aspect</th><th>Similarities</th><th>Differences</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Subject Matter</strong></td><td>Both concerned with production, distribution, and consumption of goods/services</td><td>Economics is <em>normative</em> (how people should act); Anthropology is <em>descriptive</em> (what people actually do and why)</td></tr>
+              <tr><td><strong>Scope</strong></td><td>Both use participant observation and interviews</td><td>Economics: formal, large-scale market systems, price mechanisms; Anthropology: non-market exchange (reciprocity, redistribution), how culture shapes production</td></tr>
+              <tr><td><strong>Approach</strong></td><td>Both study economic behaviour of agents</td><td>Economic anthropologists dispute "rational economic man" — arguing social, cultural, and political forces shape decisions; economists assume self-interest</td></tr>
+              <tr><td colspan="3"><strong>Example — Economic Anthropology:</strong> Studying role of kinship in economic transactions in a rural community using participant observation.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-section">C. Anthropology vs Sociology</div>
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Aspect</th><th>Similarities</th><th>Differences</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Subject Matter</strong></td><td>Both study human social behaviour and institutions</td><td>Sociology: focused on <em>social structure</em>; Anthropology: focused on <em>culture</em></td></tr>
+              <tr><td><strong>Scope</strong></td><td>Both use qualitative and quantitative methods</td><td>Sociology: typically focused on modern/complex societies; Anthropology: traditionally studied small-scale, non-Western, and preliterate societies</td></tr>
+              <tr><td><strong>Time Frame</strong></td><td>Both interested in social/cultural factors shaping human behavior</td><td>Sociology: focused on the <em>present</em>; Anthropology: interested in past, present, and future — concerned with evolutionary history of societies</td></tr>
+              <tr><td colspan="3"><strong>Kroeber's famous observation:</strong> Called anthropology and sociology "twin sisters" — they share methods and subjects but differ in emphasis and scale.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-section">D. Anthropology vs Psychology</div>
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Aspect</th><th>Similarities</th><th>Differences</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Subject Matter</strong></td><td>Both concerned with human behaviour</td><td>Psychology: study of the <em>individual</em>; Anthropology: study of the <em>group</em></td></tr>
+              <tr><td><strong>Methods</strong></td><td>Both use interviews and observation</td><td>Psychology: quantitative — experiments, IQ tests, statistical analysis; Anthropology: qualitative — participant observation, ethnographic interviews, case studies</td></tr>
+              <tr><td><strong>Time Frame</strong></td><td>Both interested in cultural/social factors shaping behaviour</td><td>Psychology: focused on <em>development of the individual</em>; Anthropology: concerned with <em>evolution of human societies</em></td></tr>
+              <tr><td colspan="3"><strong>Intersection:</strong> Culture-and-Personality school (Mead, Benedict, Kardiner) bridges both disciplines — studying how culture shapes personality and vice versa.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-section">E. Anthropology vs Political Science</div>
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Aspect</th><th>Similarities</th><th>Differences</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Subject Matter</strong></td><td>Both study human societies and governance</td><td>Political Science: focused on <em>modern, Western</em> societies; Anthropology: interested in <em>traditional, non-Western</em> societies and pre-state political forms</td></tr>
+              <tr><td><strong>Methods</strong></td><td>Both use fieldwork and analysis</td><td>Political Science: quantitative — election data, surveys, comparative political analysis; Anthropology: qualitative — ethnographic fieldwork, participant observation</td></tr>
+              <tr><td><strong>Focus</strong></td><td>Both study political behaviour and institutions</td><td>Political Science: political institutions and current governance; Anthropology: evolution of political institutions, stateless societies, kinship-based authority</td></tr>
+              <tr><td colspan="3"><strong>Example:</strong> Political scientist studies cultural values affecting democratic participation; anthropologist examines how cultural practices affect social hierarchy — the same phenomenon from complementary angles.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-section">F. Anthropology vs Life Sciences</div>
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Aspect</th><th>Similarities</th><th>Differences</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Subject Matter</strong></td><td>Both concerned with the study of living organisms</td><td>Anthropology: <em>social science</em> — focused on social and cultural aspects; Life Sciences (zoology, anatomy, physiology): <em>natural sciences</em> — biological mechanisms</td></tr>
+              <tr><td><strong>Human Evolution</strong></td><td>Both study human evolution</td><td>Anthropology: focuses on cultural and behavioral aspects of evolution; Life Sciences: examine genetic and biological changes over time</td></tr>
+              <tr><td colspan="3"><strong>Collaboration Example:</strong> Bio-cultural anthropology integrates genetics and epidemiology to explain how spread of agricultural practices in malaria-prone regions led to selection for sickle cell trait.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-section">G. Anthropology vs Medical Science</div>
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Aspect</th><th>Similarities</th><th>Differences</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Subject Matter</strong></td><td>Both concerned with the study of humans and health</td><td>Anthropology: <em>social science</em> — social, cultural context of health; Medical Science: <em>natural science</em> — biological disease mechanisms, diagnosis, treatment</td></tr>
+              <tr><td><strong>Scope</strong></td><td>Both use interviews and fieldwork</td><td>Anthropology: holistic — health within socio-cultural, ecological, historical contexts; Medical Science: specialised — biological disease at individual/cellular level</td></tr>
+              <tr><td><strong>Approach</strong></td><td>Both study health determinants</td><td>Anthropology: cultural determinants, traditional medicine, illness as social experience; Medical Science: biological determinants, clinical diagnosis, pharmacological intervention</td></tr>
+              <tr><td colspan="3"><strong>Applied Example:</strong> Medical anthropology bridges both — Arthur Kleinman's Explanatory Model shows how patient's cultural beliefs shape illness experience and treatment compliance.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-section">H. Anthropology vs Earth Sciences</div>
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Aspect</th><th>Similarities</th><th>Differences</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Subject Matter</strong></td><td>Both study the material record of Earth and life on it</td><td>Earth Sciences (geology, palaeontology): study of Earth's physical history; Anthropology: study of human adaptation to and modification of the environment</td></tr>
+              <tr><td><strong>Methods</strong></td><td>Both use stratigraphic analysis and dating methods</td><td>Anthropology adds cultural analysis to physical evidence; Earth Sciences focus purely on physical processes</td></tr>
+              <tr><td colspan="3"><strong>Intersection:</strong> Geoarchaeology and palaeoclimatology combine both disciplines — understanding how climate change drove human evolution (e.g., savannah expansion → bipedalism in Africa).</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-highlight">
+          <strong>UPSC Summary Rule:</strong> Anthropology is always <em>broader in scope and more holistic</em> than the discipline it is being compared with. History is deeper in specific events; Economics is more normative; Sociology focuses more on structure; Psychology on the individual; Political Science on formal governance. Anthropology uniquely integrates ALL these perspectives with a cross-cultural, evolutionary lens.
+        </div>
+      </div>
+    </div>
+
+<div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-1-1-meaning-scope-anthropology.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Meaning, Scope & Development</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-1-3-main-branches-anthropology.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Main Branches of Anthropology</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"The relationship between Anthropology and Sociology is best characterized as:",opts:["They are completely identical disciplines","They are independent disciplines with no overlap","They are closely related but differ in scope (Sociology: large-scale modern; Anthropology: small-scale), scale of analysis (quantitative vs. qualitative), and temporal focus (synchronic vs. diachronic)","Sociology is a subfield of Anthropology"],a:2,exp:"While anthropology and sociology share methods and interests, they differ in: SCALE (sociology studies modern complex societies; anthropology studies small-scale societies), METHODS (sociology quantitative; anthropology qualitative), and TEMPORAL SCOPE (sociology synchronic/contemporary; anthropology diachronic/historical). These differences generate distinctive insights."},
+  {q:"Margaret Mead's 'Coming of Age in Samoa' contributed to culture-and-personality anthropology by demonstrating that:",opts:["Adolescence is biologically determined period of storm and stress worldwide","Samoan adolescents are inferior to American adolescents","Adolescent conflicts are culturally produced — Samoan culture provides smooth transition while American culture creates anxiety","Personality is unchangeable after childhood"],a:2,exp:"Mead showed adolescent 'storm and stress' observed in America is NOT biological inevitability but CULTURAL PRODUCT. American culture emphasizing competition and rapid change creates anxiety; Samoan culture emphasizing harmony and gradual transition produces calm adolescence. This demonstrated culture shapes personality and developmental experience."},
+  {q:"The Sapir-Whorf hypothesis in linguistic anthropology suggests that:",opts:["All languages are identical in structure and meaning","Language determines thought completely (linguistic determinism)","Language influences how speakers habitually think and categorize experience, but does not completely determine thought (linguistic relativity)","Language is irrelevant to culture"],a:2,exp:"The Sapir-Whorf hypothesis in its RELATIVE form (widely accepted) argues language influences habitual thinking. Example: Inuit languages have multiple snow terms reflecting importance of snow to Inuit survival. This shapes what speakers notice and how they categorize. Strong determinism (language absolutely determines thought) is rejected, but relativity (language influences thinking) is supported."},
+  {q:"Karl Polanyi's substantivist economics contributed to anthropology by arguing:",opts:["All economies are profit-driven market systems","Economy is socially EMBEDDED and diverse — reciprocity, redistribution, and market exchange are three distinct types of economic integration reflecting different cultural values","Economics should be studied only quantitatively","Traditional economies are less rational than capitalist economies"],a:1,exp:"Polanyi's substantivism challenged formalist economists' assumption that all economies are market-profit driven. He identified three forms of integration (reciprocity: gift exchange; redistribution: central authority; market: profit-driven exchange). Each reflects different cultural organization and values. This showed economy is culturally embedded, not universal system."},
+  {q:"E.E. Evans-Pritchard's study of Nuer segmentary lineage system demonstrated that:",opts:["Only states with centralized authority can maintain order","Egalitarian societies without chiefs cannot function","Governance exists in non-state forms — segmentary lineage organization maintains order through balanced opposition between descent groups at different levels","All societies naturally develop centralized leadership"],a:2,exp:"Evans-Pritchard's research among Nuer pastoralists showed that despite lacking central chief, they maintained order through segmentary lineage organization. Patrilineal groups formed alliances at different levels. Segments unified against common enemies. This demonstrated that governance and order exist WITHOUT state — political anthropology insight that authority takes diverse forms."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

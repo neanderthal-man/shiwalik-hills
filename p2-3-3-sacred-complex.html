@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sacred Complex &amp; Great-Little Traditions · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Sacred Complex & Great/Little Traditions</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>The Sacred Complex — Concept, Components & Application</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Great & Little Traditions — Redfield, Marriott & Beyond</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Hinduism as Civilization — Great & Little Tradition Content</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Sacred Geography & Pilgrimage Networks</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Sacred Complex</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Universalisation</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Parochialization</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 3.3</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 2 › Sacred Complex &amp; Great-Little Traditions</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 2 · Unit 3.3</span>
+      <h1 class="chapter-title">Sacred Complex &amp; Great/Little Traditions<br><em>Marriott · Vidyarthi · Redfield · Universalization/Parochialization</em></h1>
+      <p class="chapter-intro">The Sacred Complex (McKim Marriott, L.P. Vidyarthi) and the Great-Little Tradition framework (Robert Redfield, refined by Marriott) are the two core conceptual tools for understanding Indian religion as a dynamic, layered system. These concepts explain HOW Hinduism works across regions and communities — integrating local folk practices with pan-Indian Sanskrit traditions. Both have been asked at 15–20 marks in UPSC Mains.</p>
+      <div class="tag-row">
+        <span class="chip">Sacred Complex</span>
+        <span class="chip">McKim Marriott</span>
+        <span class="chip">L.P. Vidyarthi — Gaya</span>
+        <span class="chip c-gold">⭐ Great/Little Traditions — High PYQ</span>
+        <span class="chip">Universalization</span>
+        <span class="chip">Parochialization</span>
+        <span class="chip c-coral">20 marks asked (2018)</span>
+        <span class="chip">Sacred Geography</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Pillar 1 covers Sacred Complex (3 components + Gaya example). Pillar 2 covers Great-Little Traditions and Marriott's refinement — the universalization/parochialization bidirectional model. Pillar 3 gives content depth on Hindu Great and Little Traditions. Pillar 4 covers sacred geography — useful for adding empirical examples to any answer.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>The Sacred Complex — Concept, Components &amp; Application</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🛕 Sacred Complex — Concept and Scholarly Origins</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>The concept of the <strong>Sacred Complex</strong> was introduced by <strong>McKim Marriott</strong> in his village study of <em>Kishan Garhi</em>, Uttar Pradesh (1955), and then systematically developed by <strong>L.P. Vidyarthi</strong> in his landmark study of Gaya, Bihar (<em>The Sacred Complex in Hindu Gaya</em>, 1961).</p>
+          <p><strong>Definition:</strong> The Sacred Complex refers to the cluster of sacred entities, sacred performances, and sacred specialists that together constitute the religious life of a community, locality, or sacred place. It is not merely the sum of religious objects and rituals but their SYSTEMIC INTEGRATION — how they form a coherent religious ecosystem.</p>
+          <p><strong>Why "Complex"?</strong> The term "complex" emphasizes that these three dimensions — geography, performance, and specialists — are INTERCONNECTED and mutually sustaining. Sacred specialists derive their role from the sacred geography; sacred performances are conducted at sacred geographic locations; sacred geography achieves meaning through the performances conducted there. Remove any one component and the system weakens.</p>
+          <p><strong>Significance:</strong></p>
+          <ul>
+            <li><strong>Integrates Local and Translocal:</strong> The Sacred Complex shows how a local religious site (Gaya, Varanasi) is connected to all-India Hindu traditions through pilgrimage, ritual specialists, and textual traditions.</li>
+            <li><strong>Beyond Textual Religion:</strong> Shows that Hinduism is NOT just the Great Tradition of Sanskrit texts — it is a living, place-based, specialist-maintained religion with its own local logic.</li>
+            <li><strong>Unit of Analysis:</strong> The Sacred Complex provides a unit of analysis for comparative study of Hindu sacred sites — one can compare Gaya, Varanasi, Mathura, Puri by mapping their sacred complexes.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Always define Sacred Complex as THREE COMPONENTS together (not just listing them separately). Vidyarthi's Gaya study is the example to use — know all three components as they apply to Gaya specifically."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1b">
+        <div class="acc-head" onclick="acc(this)"><span>📍 Vidyarthi's Study of Gaya — Sacred Complex in Action</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>L.P. Vidyarthi's <em>The Sacred Complex in Hindu Gaya</em> (1961) is the masterwork application of the Sacred Complex framework. Gaya (Bihar) is one of Hinduism's most important pilgrimage sites — particularly for ancestor worship (<em>pinda-dana</em>/shraddha).</p>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin:1rem 0;">
+            <div class="callout blue">
+              <strong>1. SACRED GEOGRAPHY</strong><br>
+              The sacred landscape of Gaya:<br>
+              • Vishnupada Temple (footprint of Vishnu — the holiest spot)<br>
+              • Falgu River (for ritual bathing — said to flow underground at Gaya)<br>
+              • 45 sacred spots (Vedis/altars) distributed around Gaya for pinda-dana<br>
+              • Brahma Kund, Pretashila (hill for ancestor rites)<br>
+              • Bodh Gaya (Buddha's enlightenment) — 12 km away, adds Buddhist dimension
+            </div>
+            <div class="callout green">
+              <strong>2. SACRED PERFORMANCES</strong><br>
+              The rituals that animate the geography:<br>
+              • Shraddha/Pinda-dana: offering rice balls (pindas) to ancestors at the 45 vedis<br>
+              • Pilgrims travel from all over India (and diaspora) to perform this rite<br>
+              • Rituals extend over 1–17 days for complete performance<br>
+              • Gaya Mahatmya texts prescribe the exact sequence of rituals<br>
+              • Liberation (moksha) for ancestors is the ultimate goal
+            </div>
+            <div class="callout coral">
+              <strong>3. SACRED SPECIALISTS</strong><br>
+              The human infrastructure:<br>
+              • <strong>Gayawal Pandas:</strong> Hereditary priests who guide pilgrims through the ritual sequence<br>
+              • Maintain extensive <em>bahis</em> (genealogical registers) — pilgrim families recorded across generations<br>
+              • Specialized knowledge of which veди to visit, which mantras to chant<br>
+              • Monopoly on specific ritual services — each panda family has its "territory"<br>
+              • Also: temple priests, barbers (ritual haircuts), astrologers, flower vendors
+            </div>
+          </div>
+
+          <p><strong>Key Insights from Gaya:</strong></p>
+          <ul>
+            <li><strong>Integration of Local and National:</strong> Gayawal pandas connect individual families from all over India to the ancestral ritual complex of Gaya. A farmer from Tamil Nadu performing shraddha at Gaya is connected to both his local Brahmin tradition AND the pan-Indian Sanskrit tradition of ancestor worship.</li>
+            <li><strong>Network Creation:</strong> The sacred complex creates three kinds of networks — spatial (pilgrimage routes converging on Gaya), social (panda-pilgrim hereditary relationships across generations), and temporal (ancestral death calendar determining when families return).</li>
+            <li><strong>Economic Dimension:</strong> Gaya's economy is substantially organized around the sacred complex — pandas, temple staff, dharmashala owners, sweet sellers, flower vendors all depend on the pilgrimage economy. The sacred complex IS the local economy for Gaya.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For a 15-mark Sacred Complex question: Define + Three components + Gaya example for EACH component + Key insight (local-translocal integration) + mention the BAHIS (genealogical registers) — this specific detail shows deep preparation."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1c">
+        <div class="acc-head" onclick="acc(this)"><span>🔗 Other Applications — Varanasi, Puri, Tirupati</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>The Sacred Complex framework has been applied to other pilgrimage cities:</p>
+          <p><strong>Varanasi (Kashi):</strong> Diana Eck's <em>Banaras: City of Light</em> (1982) — the most important Hindu sacred city. Sacred geography: 100+ ghats along the Ganga; Vishvanatha temple (Shiva's city); Manikarnika ghat (most sacred cremation ground). Sacred performances: daily Ganga aarti; cremations (Varanasi cremation ensures moksha); Kashi Yatra (pilgrimage circuit). Sacred specialists: thousands of pandas, Mahapatra priests (for death rites), Dom caste (maintains cremation fires).</p>
+          <p><strong>Puri (Jagannath):</strong> Sacred geography: Jagannath Temple (one of the four Char Dhams). Sacred performances: Rath Yatra (chariot festival — largest religious procession in India; Lord Jagannath emerges from temple for all). Sacred specialists: 6,000+ servitors (sevaits) with hereditary duties within the Jagannath Temple — each family has a specific ritual role (cooking, bathing the deity, decorating, etc.).</p>
+          <p><strong>Tirupati-Balaji:</strong> Richest temple in the world (annual income ~Rs 3,000 crore). Sacred geography: hilltop Venkateswara temple at Tirumala. Sacred performances: darshan, tonsure (head-shaving as offering). Sacred specialists: TTD (Tirumala Tirupati Devasthanams) — a modern bureaucratized management of an ancient sacred complex.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Having 2–3 additional examples beyond Gaya (Varanasi, Puri, Tirupati) shows breadth. One paragraph each is enough — focus on which elements of the Sacred Complex (geography, performance, specialists) are particularly distinctive at each site."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c3aed">MM</div>
+        <div>
+          <div class="scholar-name">McKim Marriott</div>
+          <div class="scholar-tag">Anthropologist — University of Chicago</div>
+          <div class="scholar-text">Introduced the Sacred Complex concept through his Kishan Garhi village study (1955). Developed universalization/parochialization as a refinement of Redfield's Great-Little Tradition. Later proposed "ethnosociology" as an alternative to Western social science frameworks for understanding India. His contributions to Indian religious studies are foundational.</div>
+          <div class="scholar-use">📝 Use for: Sacred Complex concept, Great-Little Tradition, universalization/parochialization, ethnosociology, village religion studies.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#b45309">LPV</div>
+        <div>
+          <div class="scholar-name">L.P. Vidyarthi</div>
+          <div class="scholar-tag">Anthropologist — Ranchi University (India)</div>
+          <div class="scholar-text"><em>The Sacred Complex in Hindu Gaya</em> (1961) — the definitive application and elaboration of the Sacred Complex framework. Identified the three components (sacred geography, sacred performances, sacred specialists) through intensive fieldwork at Gaya. His framework became the standard for studying Hindu pilgrimage cities. Also contributed to applied anthropology and tribal studies.</div>
+          <div class="scholar-use">📝 Use for: Sacred Complex application, Gaya study, Hindu pilgrimage studies, anthropological study of religion in India.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Great &amp; Little Traditions — Redfield, Marriott &amp; Beyond</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📚 Redfield's Great-Little Tradition Framework</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>Robert Redfield introduced the Great Tradition / Little Tradition distinction in <em>Peasant Society and Culture</em> (1956) as a framework for understanding how civilization maintains itself across literate elites and non-literate village communities.</p>
+          <p><strong>GREAT TRADITION:</strong></p>
+          <ul>
+            <li>The systematic, self-conscious, reflective tradition of the literate elite — theologians, philosophers, Sanskrit scholars, monks.</li>
+            <li>Transmitted through TEXTS: Sanskrit scriptures, Vedic commentaries, philosophical treatises, religious literature.</li>
+            <li>Maintained in INSTITUTIONS: universities (Nalanda, Takshashila), monasteries, major temples.</li>
+            <li>Tends toward UNIVERSALISM and SYSTEMATIZATION: abstract concepts applicable across localities.</li>
+            <li>In India: Vedic-Upanishadic tradition, Brahmanical ritual, Vedanta philosophy, Agamic temple traditions, Sanskrit epics.</li>
+          </ul>
+          <p><strong>LITTLE TRADITION:</strong></p>
+          <ul>
+            <li>The local, folk, popular traditions of village communities — oral, non-reflective, highly variable across regions.</li>
+            <li>Transmitted through PRACTICE: rituals passed from mother to daughter, local oral epics, seasonal festivals.</li>
+            <li>Not codified — varies enormously from village to village and region to region.</li>
+            <li>In India: Village goddess worship (<em>gramadevata</em>), local heroes and saints, folk healing, oral versions of epics, nature worship.</li>
+          </ul>
+          <p><strong>Redfield's Dynamics:</strong> Great and Little Traditions are in CONTINUOUS INTERACTION — they borrow from, influence, and reshape each other. The distinction is ANALYTICAL, not a description of two separate spheres. The same deity may appear in both: Vishnu in Sanskrit texts (Great Tradition) becomes Vitthal at Pandharpur in Maharashtra — a regional form with bhakti devotional practice that links Great and Little.</p>
+          <p><strong>Critique of Redfield:</strong> Redfield's original framework implied the relationship was mostly ONE-WAY — Great Tradition civilizing the Little Tradition. Marriott showed it is bidirectional, which is a major advance.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "When defining Great Tradition, always give: text-based + elite/literate + universal + systematized. For Little Tradition: oral + folk/village + local + variable. Then IMMEDIATELY move to Marriott's refinement — bidirectional flow."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2b">
+        <div class="acc-head" onclick="acc(this)"><span>🔄 Universalization &amp; Parochialization — Marriott's Refinement</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>McKim Marriott refined and vastly improved Redfield's framework with the concepts of <strong>Universalization</strong> and <strong>Parochialization</strong> — showing that the Great-Little Tradition relationship is BIDIRECTIONAL and CONTINUOUS, not a one-way civilizing process.</p>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:1rem 0;">
+            <div class="callout blue">
+              <strong>UNIVERSALIZATION</strong> (Upward Flow: Little → Great)<br><br>
+              Local practices, deities, and ideas are TAKEN UP by the Great Tradition — elevated, Sanskritized, systematized, given pan-Indian legitimacy.<br><br>
+              <strong>Examples:</strong><br>
+              • A local tribal goddess becomes identified with Durga — her worship Sanskritized, her temple given a Sanskrit myth (Devi Mahatmyam)<br>
+              • Bhakti poet-saints (Kabir, Tukaram, Mirabai) — from low/non-Brahmin backgrounds — their compositions enter pan-Indian devotional literature<br>
+              • Village hero (vira) becomes a regional deity with Sanskrit genealogy<br>
+              • Local healing rituals incorporated into Ayurvedic Great Tradition
+            </div>
+            <div class="callout coral">
+              <strong>PAROCHIALIZATION</strong> (Downward Flow: Great → Little)<br><br>
+              Elements of the Great Tradition flow DOWN to village level — adopted, adapted, simplified, localized, given regional flavour.<br><br>
+              <strong>Examples:</strong><br>
+              • Sanskrit festival of Holi (described in Puranas) celebrated locally with regional customs, local legends, and folk songs<br>
+              • Ramayana (Sanskrit Great Tradition) retold in hundreds of regional oral versions — Ramcharitmanas (Tulsidas, Awadhi), Kamba Ramayanam (Tamil), etc.<br>
+              • Brahmanical life-cycle ceremonies (samskaras) adapted with local customs in each region<br>
+              • Sanskrit philosophical concepts simplified into folk wisdom and proverbs
+            </div>
+          </div>
+
+          <p><strong>Marriott's Key Insight:</strong> The process is BIDIRECTIONAL and CONTINUOUS — simultaneously, Little Tradition elements are being universalized (moving upward) while Great Tradition elements are being parochialized (moving downward). This creates a living, dynamic religious civilization — not a static hierarchy.</p>
+          <p><strong>Connection to Srinivas's Sanskritization:</strong> Srinivas's Sanskritization concept (lower castes adopting upper-caste practices to claim higher status) is essentially a SOCIAL dimension of universalization — a lower-caste group parochialized (localized) a Great Tradition practice and used it to claim Great Tradition legitimacy.</p>
+          <p><strong>Milton Singer's Contribution:</strong> Milton Singer (<em>When a Great Tradition Modernizes</em>, 1972) argued that the primary MECHANISM of universalization-parochialization in India has been the <strong>Bhakti movement</strong>. Bhakti poets (Kabir, Tukaram, Mirabai, Chaitanya) translated between Great and Little traditions — using vernacular languages to bring Vedantic concepts to village communities while simultaneously elevating folk devotional practices to pan-Indian status.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For a 20-mark Great-Little Tradition question: (1) Redfield's definitions (2) Marriott's bidirectional refinement with examples of both flows (3) Milton Singer's Bhakti mechanism (4) Connection to Sanskritization (5) Critique: is the distinction artificial? (6) Value: captures how Hindu civilization maintains unity in diversity."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e40af">RR</div>
+        <div>
+          <div class="scholar-name">Robert Redfield</div>
+          <div class="scholar-tag">Anthropologist — University of Chicago — Peasant Society and Culture (1956)</div>
+          <div class="scholar-text">Introduced the Great Tradition/Little Tradition framework for understanding peasant civilizations. Developed the concept of the "folk-urban continuum" and "little community." His work on peasant society and civilization influenced both Marriott and Milton Singer. His framework was refined by Marriott to show bidirectionality.</div>
+          <div class="scholar-use">📝 Use for: Great-Little Tradition origins, peasant society concept, folk-urban continuum, comparative study of civilizations.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">MS</div>
+        <div>
+          <div class="scholar-name">Milton Singer</div>
+          <div class="scholar-tag">Anthropologist — University of Chicago — When a Great Tradition Modernizes (1972)</div>
+          <div class="scholar-text">Studied Madras (Chennai) Brahmin community to understand how Great Tradition modernizes. Introduced the concept of "cultural performances" — specific events (concerts, festivals, lectures) where Great Tradition is enacted. Argued Bhakti is the primary mechanism linking Great and Little traditions in India. Developed "cultural compartmentalization" to describe how Brahmins maintained traditional identity while adopting modernity.</div>
+          <div class="scholar-use">📝 Use for: Bhakti as universalization-parochialization mechanism, cultural performances, modernity and tradition, Great Tradition study.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Hinduism as Civilization — Great &amp; Little Tradition Content</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📖 The Hindu Great Tradition — Textual Foundations</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>The Hindu Great Tradition rests on a vast textual and institutional foundation:</p>
+          <p><strong>Sacred Literature — Shruti and Smriti:</strong></p>
+          <ul>
+            <li><strong>Shruti ("heard"):</strong> The Vedas (Rig, Sama, Yajur, Atharva) and Upanishads — eternally valid, revealed/heard truths. The Brahmin's authority derives from knowledge of Shruti. Shruti cannot be altered or questioned — it is the absolute authority.</li>
+            <li><strong>Smriti ("remembered"):</strong> Dharmashastra (Manu Smriti, Yajnavalkya Smriti), Puranas (18 major; stories of deities, cosmology, genealogies), Epics (Mahabharata, Ramayana). Humanly composed but authoritative and sacred.</li>
+            <li><strong>Philosophical Schools (Darshanas):</strong> Six orthodox schools — Vedanta (Advaita of Shankara: non-dualism; Vishishtadvaita of Ramanuja: qualified non-dualism; Dvaita of Madhva: dualism), Samkhya, Yoga, Nyaya, Vaisheshika, Mimamsa. These constitute the systematic intellectual tradition.</li>
+          </ul>
+          <p><strong>Brahmanical Ritual Tradition:</strong> Vedic sacrifice (yajna), 16 life-cycle rituals (samskaras), temple worship (puja). The BRAHMIN's monopoly on Vedic ritual is the institutional basis of the Great Tradition.</p>
+          <p><strong>The Bhakti Challenge to Great Tradition:</strong> The Bhakti movement (7th–17th century) challenged Brahmanical ritual monopoly. Saints like Ramananda, Kabir, Tukaram, Mirabai, Chaitanya composed in vernacular languages, emphasized personal devotion over ritual, accepted devotees across caste lines. This created new Little Tradition channels that eventually became Great Tradition — the Bhagavata Purana (devotional theology), Ramcharitmanas (Tulsidas), Varkari tradition (Maharashtra). Bhakti is the most important mechanism of universalization-parochialization.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For Great Tradition: Shruti-Smriti distinction + six darshanas + Brahmanical ritual + BHAKTI as internal reformer/innovator. The Bhakti point connects Great Tradition to Marriott's framework and shows dynamic rather than static tradition."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3b">
+        <div class="acc-head" onclick="acc(this)"><span>🌿 Little Traditions — Village and Folk Religion</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>Village religion in India has distinctive features that exist in dialogue with but distinct from the Sanskrit Great Tradition:</p>
+          <p><strong>1. Gramadevata (Village Deity):</strong> Every village has a protective deity — almost always female, often associated with disease prevention or fertility. Examples: Sitala Mata (smallpox/disease goddess — widespread in North India), Pattini (South India), Yellamma (Deccan). These deities receive animal sacrifice in many regions — contrasting sharply with the ahimsa of the Brahmanical Great Tradition. The gramadevata is often not mentioned in any Sanskrit text — purely local.</p>
+          <p><strong>2. Kuladevata (Lineage Deity) and Ishtadevata (Personal Deity):</strong> Each lineage has its own deity connected to its founding ancestor. A family's kuladevata is the most intimate divine connection — worshipped at births, deaths, marriages.</p>
+          <p><strong>3. Tree and Nature Worship:</strong> Peepal tree (sacred to both Hindus and Buddhists — Buddha's enlightenment), Neem (Sitala Ma), Banyan (Shiva association). River and lake worship — local bodies of water have their own deities.</p>
+          <p><strong>4. Oral Epic Traditions:</strong> Regional oral versions of Ramayana and Mahabharata often differ significantly from Sanskrit versions — low-caste heroes, feminist retellings (Sita as stronger character in some folk versions), local settings. Paula Richman's edited volume <em>Many Ramayanas</em> (1991) documents 300+ Ramayana traditions across India.</p>
+          <p><strong>5. Spirit Possession and Healing:</strong> Bhuta worship (Karnataka), Devi possession, exorcism traditions — healing traditions that are entirely outside the Sanskrit Great Tradition but serve vital community health functions.</p>
+          <p><strong>Great-Little Interaction in Practice:</strong> A local disease goddess (Little Tradition) may be given a Sanskrit myth identifying her with Durga (universalization). The Sanskrit festival of Navratri (Great Tradition) is celebrated with local folk songs, local dances, and locally specific goddesses (parochialization). The line is constantly being crossed and redrawn — which is why the system works as a civilization-wide integration.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Little Tradition question: give gramadevata + oral epics + nature worship + spirit possession + then IMMEDIATELY show how they interact with Great Tradition (universalization examples). The interaction is the key theoretical point — not just listing Little Tradition elements."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Sacred Geography &amp; Pilgrimage Networks</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🗺️ Sacred Geography of India — The Divine Landscape</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>India has an elaborate sacred geography that integrates the national and local through pilgrimage networks. Diana Eck's <em>India: A Sacred Geography</em> (2012) is the most comprehensive modern analysis.</p>
+
+          <table class="compare">
+            <thead><tr><th>Sacred System</th><th>Sites</th><th>Deity/Significance</th><th>Integration Function</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Char Dham</strong> (Four Abodes)</td><td>Badrinath (N), Puri (E), Dwarka (W), Rameswaram (S)</td><td>Vishnu/Shiva; India's four cardinal points</td><td>Integrates all of India as sacred territory; pilgrimage maps the subcontinent</td></tr>
+              <tr><td><strong>Sapta Puri</strong> (Seven Holy Cities)</td><td>Ayodhya, Mathura, Haridwar, Varanasi, Kanchipuram, Ujjain, Dwarka</td><td>Various; all grant moksha to those who die there</td><td>Pan-Indian sacred urban network</td></tr>
+              <tr><td><strong>Jyotirlinga</strong> (12 Shiva Shrines)</td><td>Somnath, Mallikarjuna, Mahakala (Ujjain), Omkareshvara, etc.</td><td>Shiva — 12 manifestations of the linga of light</td><td>Shaivaite pan-Indian network; integrates all regions</td></tr>
+              <tr><td><strong>Shakti Pithas</strong> (51 Goddess Shrines)</td><td>Distributed across South Asia; Kamakhya (Assam), Vaishno Devi (J&amp;K), etc.</td><td>Goddess/Devi — body parts of Sati fell here</td><td>Tantric/Shakta pan-India network; includes Northeast</td></tr>
+              <tr><td><strong>Sacred Rivers</strong></td><td>Ganga, Yamuna, Saraswati, Narmada, Godavari, Krishna, Kaveri</td><td>Each river is a goddess; bathing liberates</td><td>Rivers as linear pilgrimage routes connecting regions</td></tr>
+            </tbody>
+          </table>
+
+          <p><strong>Kumbh Mela at Prayagraj:</strong> The largest periodic pilgrimage gathering on earth — held at the Triveni Sangam (confluence of Ganga-Yamuna-mythical Saraswati). 2013 Maha Kumbh: 50+ million people attended — the largest gathering of human beings in history by any measure. This is the ultimate expression of the sacred complex on a national scale: sacred geography (Sangam), sacred performance (ritual bathing), sacred specialists (akharas of sadhus, pandas).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Sacred geography is excellent for adding examples in ANY question on Indian religion or society. A quick mention of Char Dham (creates sacred map of India) or Kumbh Mela (largest human gathering) adds concreteness and impresses examiners."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4b">
+        <div class="acc-head" onclick="acc(this)"><span>🚶 Pilgrimage — Social Integration and its Limits</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>Victor Turner's concept of <strong>Communitas</strong> — derived from his analysis of Christian pilgrimage — has been applied to Hindu pilgrimage. Turner argued pilgrimage creates a liminal, communal state where normal social distinctions are temporarily suspended (all pilgrims are equal before the deity). In Hindu pilgrimage, this is partially true:</p>
+          <p><strong>Where Turner's Communitas Applies:</strong> At major sacred bathing sites (Kumbh Mela ghats), people of all castes bathe in the same river on the same day. At Bhakti shrines (Pandharpur Vitthal temple — Warkari tradition), devotees of all castes march together, sing together, and are declared spiritually equal by the saint-tradition.</p>
+          <p><strong>Where it Doesn't Apply:</strong> Caste distinctions persist even on pilgrimage. Untouchables may be denied entry to major temples (the Jagannath Temple at Puri historically excluded Untouchables — still contested). Separate dharmashalas (rest houses) for different castes on pilgrimage routes. Brahmin pandas serve Brahmin pilgrims; lower-caste pilgrims get different (lower-status) ritual specialists.</p>
+          <p><strong>Peter van der Veer's Critique:</strong> Pilgrimage is also a site of power and competition — between different sectarian groups, between pandas over pilgrims, between local and central authorities. The communitas model romanticizes what is also a contested social arena.</p>
+          <p><strong>Integration Function:</strong> Despite its limitations, pilgrimage networks perform crucial integration functions for Indian civilization: (1) Create shared sacred geography creating a sense of "India" as a sacred whole; (2) Allow regional traditions to interact at national sacred sites; (3) Transmit cultural practices across regions; (4) Create economic networks connecting villages to pilgrimage cities.</p>
+
+          <div id="p4pyq">
+            <div class="pyq-section">
+              <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Sacred Complex — Gaya (2021, 15 marks)</span><span>▼</span></div>
+              <div class="pyq-body">
+                <div class="pyq-card">
+                  <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                    <span class="pyq-year-badge y2021">2021</span>
+                    <span>"Discuss the concept of Sacred Complex with reference to an Indian example."</span>
+                    <span class="pyq-marks">15 marks</span>
+                  </div>
+                  <div class="pyq-card-body">
+                    <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants: concept definition + three components named + one example worked through all three components in detail + broader significance. Gaya is the standard example — use it.</div>
+                    <ol class="pyq-steps">
+                      <li><strong>Introduction:</strong> Sacred Complex concept — Marriott (Kishan Garhi, 1955) and Vidyarthi (Gaya, 1961). Clusters of sacred entities, performances, and specialists constituting religious life of a community/place.</li>
+                      <li><strong>Three Components:</strong> Define all three clearly — sacred geography, sacred performances, sacred specialists — and their interrelation (why all three together = "complex").</li>
+                      <li><strong>Gaya Application — Sacred Geography:</strong> Vishnupada temple, 45 vedis, Falgu River, Pretashila.</li>
+                      <li><strong>Gaya Application — Sacred Performances:</strong> Shraddha/pinda-dana for ancestors; millions travel from across India specifically for this rite.</li>
+                      <li><strong>Gaya Application — Sacred Specialists:</strong> Gayawal pandas with bahis (genealogical registers); hereditary monopoly over pilgrims.</li>
+                      <li><strong>Key Significance:</strong> Sacred Complex integrates local and translocal. Gaya is locally specific but serves an all-India function. Shows Hinduism is not just textual but place-based, specialist-maintained, and performance-enacted.</li>
+                      <li><strong>Connection to Great-Little Tradition:</strong> The Sacred Complex at Gaya links Great Tradition (Sanskrit shraddha rituals; Vishnu theology) with Little Tradition (local pandas, specific landscape, family ancestral memory).</li>
+                    </ol>
+                    <div class="pyq-keywords">
+                      <span>Sacred Complex</span><span>sacred geography</span><span>sacred performances</span><span>sacred specialists</span><span>McKim Marriott</span><span>L.P. Vidyarthi</span><span>Gaya</span><span>pinda-dana</span><span>Gayawal pandas</span><span>bahis</span><span>Vishnupada</span><span>translocal integration</span>
+                    </div>
+                    <div class="score-tip">💯 <strong>Score Tip:</strong> The specific detail of BAHIS (genealogical registers maintained by pandas going back generations) is a distinguishing detail that shows deep preparation — mention it explicitly for 1–2 extra marks.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pyq-section">
+              <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Great and Little Traditions (2018, 20 marks)</span><span>▼</span></div>
+              <div class="pyq-body">
+                <div class="pyq-card">
+                  <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                    <span class="pyq-year-badge y2018">2018</span>
+                    <span>"Critically examine the concepts of 'Great Tradition' and 'Little Tradition' with reference to India."</span>
+                    <span class="pyq-marks">20 marks</span>
+                  </div>
+                  <div class="pyq-card-body">
+                    <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> "Critically examine" = define + application to India + examples of both traditions + Marriott's refinement (universalization/parochialization) + Milton Singer + critiques of the framework + assessment. 20 marks requires all of these.</div>
+                    <ol class="pyq-steps">
+                      <li><strong>Redfield's Original Distinction (4 marks):</strong> Great Tradition (literate, text-based, universal, systematic) vs. Little Tradition (oral, folk, local, variable). Both in continuous interaction.</li>
+                      <li><strong>India's Great Tradition (2 marks):</strong> Vedic-Brahmanical texts (Shruti, Smriti), philosophical schools (Vedanta), institutional religion (major temples, Sanskrit universities like Nalanda). Bhakti movement as internal reformer.</li>
+                      <li><strong>India's Little Tradition (2 marks):</strong> Gramadevata worship, oral epics (300+ Ramayanas), nature worship, spirit possession healing.</li>
+                      <li><strong>Marriott's Refinement (4 marks):</strong> Universalization (local → Great Tradition: tribal goddess becomes Durga) and Parochialization (Great → local: Sanskrit Holi becomes regional festival). Bidirectional, continuous, simultaneous.</li>
+                      <li><strong>Milton Singer's Bhakti Mechanism (2 marks):</strong> Bhakti as primary vehicle of universalization-parochialization; vernacular devotional poetry bridges traditions.</li>
+                      <li><strong>Critiques (3 marks):</strong> (a) Artificial dichotomy — in practice they are always intertwined; (b) Elite bias — "Little" implies inferior; (c) Does not capture REGIONAL traditions (e.g., Tamil Sangam literature is a Great Tradition, not village-level).</li>
+                      <li><strong>Assessment (3 marks):</strong> Despite critiques, the framework captures the dynamic integration of India's religious civilization — how unity-in-diversity is maintained across the subcontinent.</li>
+                    </ol>
+                    <div class="pyq-keywords">
+                      <span>Redfield</span><span>Great Tradition</span><span>Little Tradition</span><span>Marriott</span><span>universalization</span><span>parochialization</span><span>Bhakti</span><span>Milton Singer</span><span>Sanskritization</span><span>gramadevata</span><span>bidirectional</span>
+                    </div>
+                    <div class="score-tip">💯 <strong>Score Tip:</strong> The critiques section is what "critically examine" requires — many students only describe the framework without critiquing it, capping themselves at 12–13/20. The distinction between Marriott's refinement (bidirectional) and Redfield's original (implied one-way) is the key conceptual move.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+
+    <!-- NATURE-MAN-SPIRIT COMPLEX -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Nature-Man-Spirit Complex — Vidyarthi's Maler Study</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌿 Nature-Man-Spirit Complex — Concept &amp; Framework</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">Nature-Man-Spirit Complex (L.P. Vidyarthi, 1963)</div>
+            <div class="v-def-body">Prof. L.P. Vidyarthi, in his book <em>The Maler: Nature-Man-Spirit Complex in a Hill Tribe of Bihar</em> (1963), developed a methodological framework to analytically study the complex interrelationship of <strong>Nature</strong> (ecology/habitat), <strong>Man</strong> (social institutions), and <strong>Spirit</strong> (supernatural world) in tribal life. This framework revealed how these three dimensions are mutually interdependent and inseparable in understanding tribal civilization.</div>
+          </div>
+
+          <div class="v-section">The Three Dimensions</div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">1. NATURE (Ecology/Habitat)</div>
+              <div class="v-card-body">The physical environment that determines subsistence, livelihood, and daily rhythms. For the Maler (Sauria Paharia), the Rajmahal Hills of Bihar were their habitat. They practiced shifting cultivation (jhum) in forests, collected forest produce (tubers, fruits, herbs), and hunted animals. Nature = the material basis of tribal existence.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">2. MAN (Social Institutions)</div>
+              <div class="v-card-body">Human social organization: family structures, marriage systems, kinship, socialization, and the life cycle. Vidyarthi documented the Maler's marriage system, family organization, personality formation through socialization (enculturation), and the course of life (birth, puberty, marriage, death rituals — samskaras equivalent in tribal context).</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">3. SPIRIT (Supernatural World)</div>
+              <div class="v-card-body">The world of spirits, deities, and supernatural forces that mediate between humans and nature. The Maler used the common term <em>Gossaiyan</em> for different spirits guiding a Maler's destiny: <strong>Beru Gossaiyan</strong> (Sun God), <strong>Belpu Gossaiyan</strong> (Moon God), <strong>Bindke Gossaiyan</strong> (Star God), and numerous nature spirits. Spirit world = the symbolic-religious interface between ecology and society.</div>
+            </div>
+          </div>
+
+          <div class="v-highlight"><strong>Core Theoretical Insight:</strong> The three dimensions are <em>interdependent and mutually complementary</em>. The Maler's close interaction with and dependence on nature gave rise to their belief in spirits — the supernatural world mediates the human fear of and dependence on nature. Khallu (shifting cultivation practice) → Social Institution (family labor organization) → Gossaiyan spirits (propitiated before forest clearing). You cannot understand any one dimension without the others.</div>
+
+          <div class="v-section">Vidyarthi's Study of the Maler (Sauria Paharia)</div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Dimension</th><th>Maler Expression</th><th>Analytical Significance</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Nature</strong></td><td>Rajmahal Hills habitat; shifting cultivation (Khallu); forest gathering; hunting</td><td>Ecology determines subsistence mode, seasonal calendar, and spatial organization</td></tr>
+                <tr><td><strong>Man</strong></td><td>Patrilineal family; bride-price marriage; life-cycle ceremonies; clan organization</td><td>Social institutions regulate resource distribution and reproduce the community</td></tr>
+                <tr><td><strong>Spirit</strong></td><td>Gossaiyan spirits (Sun, Moon, Stars, forest spirits); village headman as religious mediator; propitiation rituals before forest clearing</td><td>Spirit beliefs explain natural events (illness, drought, good harvest) and regulate human behavior toward nature</td></tr>
+                <tr><td><strong>Interconnection</strong></td><td>Tribal headman (Manjhi) performs rituals to propitiate village deities before agricultural operations</td><td>Spirit → Nature interface mediates human relationship with ecology through religious practice</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-section">Comparison: Sacred Complex vs. Nature-Man-Spirit Complex</div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">SACRED COMPLEX (Vidyarthi 1961)</div>
+              <div class="v-compare-body">
+                <ul>
+                  <li>Context: Hindu pilgrimage cities (Gaya, Varanasi, Puri)</li>
+                  <li>Focus: Interaction of Sacred Geography + Sacred Performances + Sacred Specialists</li>
+                  <li>Operates at the level of <strong>pan-Hindu civilization</strong> — integration of local and translocal dimensions</li>
+                  <li>Relevant for: understanding how Hinduism integrates diverse local traditions into a unified civilizational framework</li>
+                  <li>Great Tradition (Brahminic Sanskrit) and Little Tradition (village folk) interact through the sacred city</li>
+                </ul>
+              </div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">NATURE-MAN-SPIRIT COMPLEX (Vidyarthi 1963)</div>
+              <div class="v-compare-body">
+                <ul>
+                  <li>Context: Tribal forest communities (Maler/Sauria Paharia of Rajmahal Hills)</li>
+                  <li>Focus: Interaction of Ecology (habitat) + Social Institutions (family, kinship) + Spirit World (Gossaiyan)</li>
+                  <li>Operates at the level of <strong>tribal ecological civilization</strong> — integration of subsistence, society, and religion</li>
+                  <li>Relevant for: understanding tribal spirituality as ecology-based, not separate from material existence</li>
+                  <li>No Great/Little Tradition distinction — tribal religion is holistic and locally embedded</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="v-section">Relevance for Sustainable Development</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">🌱</div><div class="v-point-text"><strong>Ecological Knowledge Embedded in Spirit Beliefs:</strong> Spirit propitiation before forest clearing (asking permission from forest spirits) functions as a cultural mechanism for sustainable forest use. Prohibitions on cutting certain "sacred groves" (Devan) reflect ecological wisdom encoded in religious practice. Nature-Man-Spirit Complex explains HOW tribal peoples have maintained ecological balance for millennia through spiritual regulation of resource use.</div></div>
+            <div class="v-point"><div class="v-point-icon">⚖️</div><div class="v-point-text"><strong>UPSC Exam Connection (2021 PYQ):</strong> "Explain the impact of the concept of Nature-Man-Spirit complex on sustainable use of natural resources with suitable examples." — The answer should show: Maler + forest spirits → sustainable shifting cultivation; tribal sacred groves → biodiversity conservation; tribal headman's ritual role in natural resource management.</div></div>
+            <div class="v-point"><div class="v-point-icon">🏛️</div><div class="v-point-text"><strong>Policy Implications:</strong> PESA Act (1996) and Forest Rights Act (2006) recognize tribal communities' customary rights over forest resources — a formal legal recognition that the Nature-Man-Spirit nexus constitutes a valid system of resource governance that the colonial state had overridden.</div></div>
+          </div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Nature-Man-Spirit Complex has appeared directly in PYQ 2021 (sustainable natural resources). Always: (1) Define the three dimensions clearly with Maler examples; (2) Explain the INTERDEPENDENCE (this is the core insight — not just three separate things but a unified complex); (3) Show how spirit beliefs function as ecological management tools; (4) Give policy connections (FRA 2006, PESA 1996). Distinguish it from Sacred Complex — both by Vidyarthi but for different contexts (Hindu city vs. tribal ecology)."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1b4332">LPV</div>
+        <div>
+          <div class="scholar-name">L.P. Vidyarthi</div>
+          <div class="scholar-tag">Indian Anthropologist — Ranchi University — Two landmark studies (1961 &amp; 1963)</div>
+          <div class="scholar-text">Produced TWO foundational contributions: (1) <em>Sacred Complex in Hindu Gaya</em> (1961) — applying Redfield-Marriott framework to Gaya pilgrimage city, showing Sacred Geography + Performances + Specialists as integrated system; (2) <em>The Maler</em> (1963) — developing Nature-Man-Spirit Complex framework for tribal Bihar. Both works show ecological and religious dimensions of Indian civilization as integrated systems rather than separate domains.</div>
+          <div class="scholar-use">📝 Use for: Sacred Complex, Nature-Man-Spirit, tribal religion, pilgrimage sociology, Indian anthropology, sustainable resource use.</div>
+        </div>
+      </div>
+    </section>
+
+          <div class="pillar-divider"><span class="pillar-badge p5c">QUIZ</span><span>Practice Questions — Sacred Complex &amp; Great/Little Traditions</span></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/4</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-3-2-caste-system-india.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Caste System in India</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-3-4-world-religions-indian-society.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">World Religions & Indian Society</span>
+      </a>
+    </div>
+  </main>
+</div>
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"The three components of the Sacred Complex (as identified by Vidyarthi) are:",opts:["Vedas, Puranas, and Upanishads","Sacred geography, sacred performances, and sacred specialists","Temple, priest, and pilgrimage route","Brahmin, Kshatriya, and Vaishya"],a:1,exp:"L.P. Vidyarthi's Sacred Complex framework has three components: (1) Sacred geography — the sacred landscape (temples, rivers, ghats, vedis at Gaya), (2) Sacred performances — rituals, festivals, pilgrimages (pinda-dana at Gaya), (3) Sacred specialists — priests, pandas, astrologers (Gayawal pandas who maintain bahis/genealogical registers). All three work together as a system."},
+  {q:"Marriott's concept of 'universalization' refers to:",opts:["The spread of Hinduism to other countries through missionaries","Local practices being taken up and integrated into the Great Tradition","The Great Tradition flowing down to village level and being localized","The universal equality of all humans in Hindu philosophical thought"],a:1,exp:"Universalization (upward flow, Little → Great Tradition): local practices, deities, and ideas are elevated into the Great Tradition — a tribal goddess gets a Sanskrit myth identifying her with Durga; Bhakti saint-poets compose vernacular devotional literature that enters pan-Indian canon. The complementary process is parochialization (downward flow: Sanskrit festival adopted locally with regional customs). Marriott showed the relationship is BIDIRECTIONAL — correcting Redfield's implied one-way civilizing process."},
+  {q:"Robert Redfield's 'Great Tradition' refers to:",opts:["The oral folk traditions of village communities","The systematic, self-conscious tradition of the literate elite (texts, philosophy, theology)","The tradition of the Great Mughal court only","Hindu traditions exclusively — excluding Buddhist and Jain traditions"],a:1,exp:"Great Tradition = the systematic, reflective tradition maintained by literate specialists — Sanskrit scholars, theologians, philosophers. In India: Vedic-Brahmanical texts, philosophical schools (Vedanta etc.), institutionalized temple traditions. It contrasts with the Little Tradition = oral, folk, variable village-level traditions. Both interact continuously — this interaction is the key dynamic of Indian civilization."},
+  {q:"L.P. Vidyarthi's study of Gaya demonstrated that the Sacred Complex:",opts:["Exists only in Buddhist sacred sites, not Hindu ones","Integrates local and translocal religious dimensions through sacred geography, performances, and specialists","Proves that pilgrimage is economically exploitative and should be discouraged","Showed that Untouchables were excluded from all sacred sites in India"],a:1,exp:"Gaya demonstrates the Sacred Complex: sacred geography (Vishnupada temple, 45 vedis, Falgu River), sacred performances (pinda-dana drawing millions of pilgrims for ancestor liberation), and sacred specialists (Gayawal pandas with genealogical registers/bahis). The local complex connects to the all-India Hindu tradition — showing how the Sacred Complex integrates local religious life with pan-Indian traditions."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

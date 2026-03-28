@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kinship · Descent · Alliance · Terminology</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Kinship</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Concept of Kinship & Types of Kin</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Descent Systems</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Kinship Terminology Systems</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Alliance Theory (Lévi-Strauss)</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Kinship in India</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Kinship Terminology</span><div class="freq-bar"><div class="freq-fill" style="width:90%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Descent Systems</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Alliance Theory</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Indian Kinship Zones</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 2.5</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Kinship</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 2.5</span>
+      <h1 class="chapter-title">Kinship<br><em>Descent Systems · Kinship Terminology · Alliance Theory · Kinship in India</em></h1>
+      <p class="chapter-intro">Kinship is the foundational organizing principle of all societies. Understanding how societies classify relatives, trace descent, arrange marriages, and structure obligations reveals the deep architecture of social life. From Morgan's 19th-century taxonomy to Lévi-Strauss's structuralist revolution, kinship theory has generated some of anthropology's most rigorous cross-cultural analysis. UPSC repeatedly asks about descent systems (unilineal vs. bilateral), terminology systems (especially Crow-Omaha), and Iravati Karve's regional zones of Indian kinship — this topic appears in 8+ recent papers.</p>
+      <div class="tag-row">
+        <span class="chip">Descent & Lineage</span>
+        <span class="chip">Kinship Terminology</span>
+        <span class="chip">Marriage Alliance</span>
+        <span class="chip c-gold">⭐ High PYQ Frequency</span>
+        <span class="chip c-coral">Crow-Omaha systems</span>
+        <span class="chip">Lévi-Strauss</span>
+        <span class="chip">Iravati Karve</span>
+        <span class="chip">Genealogical Method</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Master Pillar 1 (definitions), then memorize the descent system types in Pillar 2. The six terminological systems (Pillar 3) are core — create mental flash cards. Pillar 4 (Lévi-Strauss) is theory-heavy and exam-critical. Pillar 5 (Indian kinship) bridges to Paper 2. Scholars give you citation-ready names; PYQs have complete model frameworks. Practice the quiz on terminology before attempting past papers.</div>
+    </section>
+
+    <!-- PILLAR 1: Concept of Kinship & Types of Kin -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Concept of Kinship & Types of Kin</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>👥 What is Kinship?</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">KINSHIP</div>
+            <div class="v-def-body">Socially recognized relationships of relatedness among people. Governs <strong>marriage, inheritance, residence, ritual participation, and mutual obligation</strong> in virtually all human societies.<br><br>⚠️ <strong>Key principle:</strong> Kinship is NOT purely biological — it is a <em>cultural and social construction</em> that may or may not follow genetic principles.</div>
+          </div>
+          <div class="v-section">Three Categories of Kinship Relations</div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">🩸 Consanguineal (Blood)</div>
+              <div class="v-card-body">Related by descent — real or <em>fictive</em> (as society defines it). Parents, siblings, cousins. In some societies, breast-feeding relatives (milk-kin) count as consanguineal.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">💍 Affinal (Marriage)</div>
+              <div class="v-card-body">Related through marriage (in-laws). Creates complex reciprocal obligations — bride-price, bride-service, extended affinal networks.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">🤝 Fictive Kinship</div>
+              <div class="v-card-body">Ritual or social kinship without biological basis. <strong>Compadrazgo</strong> (godparenthood in Latin America), ritual siblings, adoptive kin, initiation-created kinship.</div>
+            </div>
+          </div>
+          <div class="v-highlight"><strong>Core Insight:</strong> Every society has rules about who can marry whom, who inherits from whom, who lives with whom, and who has obligations of support. Kinship is the cultural framework answering these "who" questions.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Always emphasize kinship is CULTURAL, not determined by biology. A society's kinship system is one of its most conservative institutions — yet it is a human invention. This distinction matters for essay structure."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Degrees of Kinship</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-section">Classification by Degrees</div>
+          <table class="v-table">
+            <thead><tr><th>Degree</th><th>Who</th><th>Examples</th><th>Count (Murdock)</th></tr></thead>
+            <tbody>
+              <tr><td>Primary Kin</td><td>Closest recognized relatives</td><td>Father, mother, brother, sister, son, daughter, wife, husband</td><td>8 types universally</td></tr>
+              <tr><td>Secondary Kin</td><td>Each primary's primary kin</td><td>Grandparents, aunts, uncles, cousins, parents-in-law, siblings-in-law</td><td>33 types cross-culturally</td></tr>
+              <tr><td>Tertiary Kin</td><td>Secondary's primary kin</td><td>Great-grandparents, great-aunts, great-uncles and their descendants</td><td>Increasingly distant, less defined</td></tr>
+            </tbody>
+          </table>
+          <div class="v-section">Bilateral vs. Unilateral Reckoning</div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">Bilateral Reckoning</div>
+              <div class="v-compare-body"><ul>
+                <li>Traced through <strong>BOTH parents equally</strong></li>
+                <li>You have both a mother's side and a father's side</li>
+                <li>Common in modern Euro-American societies</li>
+                <li>Creates a personal KINDRED — unique to each ego, not a corporate group</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">Unilateral Reckoning</div>
+              <div class="v-compare-body"><ul>
+                <li>Traced through <strong>ONE parent's line only</strong></li>
+                <li>Patrilineal (father's line) or Matrilineal (mother's line)</li>
+                <li>Creates <strong>corporate lineages</strong> with strong group identity</li>
+                <li>Groups can own land, take revenge, conduct rituals as a unit</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-highlight"><strong>Ego-Centered vs. Group-Centered:</strong> Bilateral kindred is ego-centered (unique to that individual — cannot own land or conduct revenge as a group). Lineages are group-centered corporate units with property, rituals, and collective identity.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Primary vs. secondary kin distinction is foundational. When asked about marriage rules or kinship behavior, examiners expect you to show whether PRIMARY (universal) or SECONDARY (system-variable) kin are involved. This demonstrates cross-cultural analytical depth."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📊 The Genealogical Method (W.H.R. Rivers)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">GENEALOGICAL METHOD</div>
+            <div class="v-def-body">Systematic procedure for collecting kinship data through extended interviews. Developed by <strong>W.H.R. Rivers (1910)</strong> during fieldwork among the Toda of Nilgiri Hills, South India. Gold standard for kinship fieldwork.</div>
+          </div>
+          <div class="v-section">Rivers's Key Innovation</div>
+          <div class="v-highlight"><strong>Separated KINSHIP TERMS (what people call relatives) from KINSHIP BEHAVIOR (how they actually treat relatives).</strong> You cannot assume a term tells you the behavior or obligations — "brother" in one system may have very different rights and duties than in another.</div>
+          <div class="v-section">Genealogical Chart Symbols (Still in Use)</div>
+          <div class="v-strip">
+            <span class="v-tag"><strong>△</strong> = male</span>
+            <span class="v-tag"><strong>○</strong> = female</span>
+            <span class="v-tag"><strong>=</strong> = marriage</span>
+            <span class="v-tag"><strong>|</strong> = descent/filiation</span>
+            <span class="v-tag"><strong>—</strong> = sibling</span>
+          </div>
+          <div class="v-section">Method Procedure</div>
+          <div class="v-flow">
+            <div class="v-step"><div class="v-step-num">1</div><div class="v-step-content"><div class="v-step-title">Start with an informant</div><div class="v-step-text">Record their parents, siblings, children, spouse</div></div></div>
+            <div class="v-step"><div class="v-step-num">2</div><div class="v-step-content"><div class="v-step-title">Expand to collaterals</div><div class="v-step-text">Record parents' siblings and their descendants; grandparents, cousins</div></div></div>
+            <div class="v-step"><div class="v-step-num">3</div><div class="v-step-content"><div class="v-step-title">Record kinship TERMS</div><div class="v-step-text">What does this person CALL each relative — not just the biological description</div></div></div>
+            <div class="v-step"><div class="v-step-num">4</div><div class="v-step-content"><div class="v-step-title">Record BEHAVIOR</div><div class="v-step-text">Avoidance rules, joking relationships, support obligations, inheritance rules, marriage eligibility</div></div></div>
+          </div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">✅ Strengths</div>
+              <div class="v-compare-body"><ul>
+                <li>Allows cross-cultural comparison using standardized data</li>
+                <li>Genealogies can be mapped and analyzed structurally</li>
+                <li>Reveals hidden patterns in kinship organization</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">⚠️ Limitations</div>
+              <div class="v-compare-body"><ul>
+                <li>Time-consuming; requires skilled interviewing</li>
+                <li>Discussing deceased individuals may be taboo in some cultures</li>
+                <li>Formal genealogy may miss informal kinship relationships</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked about kinship fieldwork — mention Rivers and the genealogical method. Then emphasize: TERMS SEPARATE FROM BEHAVIOR. This single insight revolutionized kinship study."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🤝 Kinship Behavior: Joking & Avoidance Relationships</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">😄 Joking Relationships</div>
+              <div class="v-compare-body"><ul>
+                <li><strong>Definition:</strong> Licensed relationship with permitted frivolity, teasing, mockery, even ritual insult — neither party takes offense</li>
+                <li><strong>Common with:</strong> Cross-cousins (MBD, FZD), grandparents–grandchildren, some in-laws</li>
+                <li><strong>Function:</strong> Manages potential conflict by turning tension into humor. Cross-cousin joking coexists with cross-cousin marriage preference — the teasing may be flirtation</li>
+                <li><strong>Radcliffe-Brown (1924):</strong> Joking manages structurally <em>strained</em> relationships</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">🚫 Avoidance Relationships</div>
+              <div class="v-compare-body"><ul>
+                <li><strong>Definition:</strong> Highly formal, restrained relationship with EXPLICIT behavioral restrictions</li>
+                <li><strong>Common:</strong> Mother-in-law avoidance (cannot eat together, make eye contact, speak directly), father-in-law avoidance, sister-in-law avoidance</li>
+                <li><strong>Function:</strong> Manages SEXUAL TENSION — strict avoidance prevents inappropriate behavior, protects the marriage</li>
+                <li><strong>Classic case:</strong> Radcliffe-Brown's "Mother's Brother in South Africa" — MB is rival to father for authority; avoidance is a structural necessity</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-highlight"><strong>Radcliffe-Brown's Principle:</strong> Structural distance and solidarity determine behavior. Close, mutually dependent relationships have formal constraints (avoidance). Distant or competitive relationships may have license (joking). Both manage structural tension in the kinship system.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Good essay mentions Radcliffe-Brown's insight on STRUCTURAL TENSION. Don't just list joking and avoidance — explain WHY they occur. The mother-in-law avoidance example is classic. Shows social function of kinship rules."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e40af">WHR</div>
+        <div>
+          <div class="scholar-name">W.H.R. Rivers</div>
+          <div class="scholar-tag">British Psychologist-Anthropologist — Genealogical Method (1910)</div>
+          <div class="scholar-text">Pioneer of the genealogical method for kinship data collection. Fieldwork among Toda (Nilgiri Hills) and Melanesians. Revolutionary insight: separate kinship TERMS from kinship BEHAVIOR. His genealogical charts and systematic interviews set the standard for comparative kinship studies. Influenced Malinowski and Radcliffe-Brown.</div>
+          <div class="scholar-use">📝 Use for: kinship data collection, genealogical method, term vs. behavior distinction, pioneer fieldwork methods.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#0f3460">ABR</div>
+        <div>
+          <div class="scholar-name">A.R. Radcliffe-Brown</div>
+          <div class="scholar-tag">British Structural-Functionalist — Mother's Brother, Joking & Avoidance</div>
+          <div class="scholar-text">Developed theory of kinship behavior as response to structural tension. Famous studies: "The Mother's Brother in South Africa" and "The Mother's Brother in South Africa" (1924). Argued that joking and avoidance relationships manage structurally strained positions. All kinship behavior is functionally integrated into the kinship system as a whole.</div>
+          <div class="scholar-use">📝 Use for: kinship behavior, joking and avoidance relationships, structural explanation of social rules, comparative kinship, functional integration.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2: Descent Systems -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Descent Systems</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔗 Unilineal Descent: Patrilineal & Matrilineal</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">UNILINEAL</div>
+            <div class="v-def-body">Descent traced through ONE sex only. Creates <strong>corporate lineages</strong> — bounded groups who share descent from a common ancestor through a single line and share property, rank, and identity.</div>
+          </div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">♂ Patrilineal Descent</div>
+              <div class="v-compare-body"><ul>
+                <li>Traced through <strong>males (father's line)</strong></li>
+                <li>Sons carry on lineage; daughters marry out</li>
+                <li>Property passes father → sons</li>
+                <li>Residence typically patrilocal</li>
+                <li>Authority with senior males</li>
+                <li><strong>Indian examples:</strong> Most Hindu castes (gotra), Munda (Khuntkatti), most North Indian communities</li>
+                <li>~65% of world's societies</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">♀ Matrilineal Descent</div>
+              <div class="v-compare-body"><ul>
+                <li>Traced through <strong>females (mother's line)</strong></li>
+                <li>Property passes through mother's line → sister's sons</li>
+                <li>Jural authority: wife's brother (MB), not husband</li>
+                <li>Residence typically matrilocal</li>
+                <li><strong>Matrilineal Puzzle:</strong> Husband vs. wife's brother compete for authority over children</li>
+                <li><strong>Indian examples:</strong> Khasi (Meghalaya) — youngest daughter inherits house; Garo (Meghalaya); Nayar (Kerala — historically)</li>
+                <li>~15% of world's societies</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-section">Key Concepts in Unilineal Systems</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">📌</div><div class="v-point-text"><strong>Lineage:</strong> Unilineal descent group tracing from a known common ancestor. Can be patrilineage or matrilineage. Has demonstrable genealogical connection.</div></div>
+            <div class="v-point"><div class="v-point-icon">📌</div><div class="v-point-text"><strong>Clan:</strong> Larger grouping claiming descent from a common ancestor — often mythical or totemic. Cannot always demonstrate actual genealogical link.</div></div>
+            <div class="v-point"><div class="v-point-icon">📌</div><div class="v-point-text"><strong>Phratry:</strong> A grouping of two or more clans claiming common relationship (not always demonstrable). Intermediate unit between clan and moiety.</div></div>
+            <div class="v-point"><div class="v-point-icon">📌</div><div class="v-point-text"><strong>Moiety:</strong> When a society is divided into two halves for marriage purposes. Each moiety is exogamous (must marry into the other half).</div></div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "For Indian kinship: Patrilineal = North India (gotra, sapinda rules). Matrilineal = Khasi, Garo, historically Nayar. The matrilineal puzzle is high-value UPSC topic — husband competes with wife's brother for authority over children. Structural instability of matrilineal systems."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌍 Bilateral, Ambilineal & Double Descent</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-head">⚖️ Bilateral (Cognatic)</div>
+              <div class="v-card-body">Kinship traced through BOTH parents equally. Inherit from both sides. <strong>Kindred:</strong> personal network unique to each individual — ego-centered, not a corporate group. Cannot own land or seek revenge as a unit. Common in modern Euro-American societies.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-head">🔀 Ambilineal (Optative)</div>
+              <div class="v-card-body">Individuals CHOOSE which lineage to affiliate with — father's or mother's. Choice may be made at different stages of life or based on property access. Creates overlapping, non-exclusive groups. Also called "cognatic descent groups." Example: some Polynesian societies (Maori hapū).</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-head">🔄 Double Descent</div>
+              <div class="v-card-body">BOTH patrilineal AND matrilineal descent operate simultaneously — but for different purposes! Patrilineage controls: movable property (cattle), political offices. Matrilineage controls: land, ritual rights. Example: <strong>Yako of Nigeria</strong> (Daryll Forde). Rare but theoretically significant.</div>
+            </div>
+          </div>
+          <div class="v-section">Why These Systems Exist</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">💡</div><div class="v-point-text"><strong>Bilateral:</strong> Favors flexibility — each generation can form new alliances. Common where land is not scarce and geographic mobility is valued.</div></div>
+            <div class="v-point"><div class="v-point-icon">💡</div><div class="v-point-text"><strong>Ambilineal:</strong> Provides maximum flexibility — individuals choose whichever lineage offers best opportunities, then commit.</div></div>
+            <div class="v-point"><div class="v-point-icon">💡</div><div class="v-point-text"><strong>Double Descent:</strong> Allows different types of property to be managed through different kin networks — sophisticated solution to complex inheritance problems.</div></div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Double descent (Yako/Forde) is frequently asked as a short note. Key point: BOTH systems operate — but for different types of property/rights. This is NOT bilateral (which ignores lineages). Double descent = two lineage systems operating in parallel for different domains."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">DF</div>
+        <div>
+          <div class="scholar-name">Daryll Forde</div>
+          <div class="scholar-tag">British Anthropologist — Yako, Double Descent (1950s)</div>
+          <div class="scholar-text">Studied the Yako of Nigeria and documented a rare case of double descent — simultaneous patrilineal and matrilineal descent for different properties and roles. Showed that kinship systems are more variable and complex than earlier anthropologists thought. Demonstrated how structural complexity can serve social functions.</div>
+          <div class="scholar-use">📝 Use for: descent system variation, complex kinship organization, property systems, African kinship.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3: Kinship Terminology Systems -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Kinship Terminology Systems</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📖 Morgan's Classification (1871) — Descriptive vs. Classificatory</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">MORGAN 1871</div>
+            <div class="v-def-body"><strong>Lewis H. Morgan</strong> — "Systems of Consanguinity and Affinity of the Human Family" (1871). First systematic cross-cultural comparison of kinship terminology. Founded comparative kinship studies.</div>
+          </div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">Descriptive Systems</div>
+              <div class="v-compare-body"><ul>
+                <li>Each relative has a <strong>unique, specific term</strong></li>
+                <li>Father is "father" — not merged with uncles or any other</li>
+                <li>Terms describe exact genealogical position</li>
+                <li>Found in: European societies, some others</li>
+                <li>Reveals: nuclear family emphasis, bilateral kinship</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">Classificatory Systems</div>
+              <div class="v-compare-body"><ul>
+                <li>Relatives of the <strong>same type are merged</strong> under one term</li>
+                <li>Father and father's brother both called "father"</li>
+                <li>Mother and mother's sister both called "mother"</li>
+                <li>Found in: most non-Western societies</li>
+                <li>Reveals: lineage structure — parallel relatives treated as equivalent</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-highlight"><strong>Morgan's Error:</strong> He assumed classificatory terminology reflected actual group marriage (e.g., all "fathers" were actual genetic fathers from a group marriage). This is WRONG. The terms reflect social roles and lineage membership, not actual multiple paternity. Morgan's terminology was correct; his evolutionary interpretation was wrong.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Descriptive vs. classificatory: key is that classificatory systems MERGE relatives who have similar social roles (all brothers of father = 'father'). Does NOT mean group marriage. Morgan's terminology → valuable; Morgan's evolutionary interpretation → discredited."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🎯 The Six Classic Kinship Terminologies (Murdock, 1949)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-highlight"><strong>Key Principle:</strong> HOW a society classifies COUSINS reveals its deepest kinship logic. Cousin terms are the diagnostic key to the entire kinship system.</div>
+          <div class="v-section">The Six Classic Systems (Murdock, 1949)</div>
+          <table class="v-table">
+            <thead><tr><th>System</th><th>Parallel Cousins</th><th>Cross-Cousins</th><th>Associated With</th><th>Example Societies</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Hawaiian</strong> (Generational)</td><td>Called sibling terms (brother/sister)</td><td>Called sibling terms (same as parallel)</td><td>Bilateral or ambilineal descent</td><td>Hawaii, Polynesia, Inuit</td></tr>
+              <tr><td><strong>Eskimo</strong> (Lineal)</td><td>Distinct cousin terms</td><td>Distinct cousin terms (same as parallel)</td><td>Bilateral, nuclear family emphasis</td><td>Euro-American, most modern Western</td></tr>
+              <tr><td><strong>Iroquois</strong></td><td>Merged with siblings (brother/sister)</td><td>Distinct cross-cousin terms (not siblings)</td><td>Unilineal descent; cross-cousin marriage</td><td>Iroquois, many tribal societies worldwide</td></tr>
+              <tr><td><strong>Crow</strong></td><td>Merged with siblings</td><td>FZD = "aunt" / MBS = "son" (matrilineal logic)</td><td><strong>Matrilineal descent</strong></td><td>Crow (Native American), some African tribes</td></tr>
+              <tr><td><strong>Omaha</strong></td><td>Merged with siblings</td><td>FZD = "sister" / MBD = "mother" (patrilineal logic)</td><td><strong>Patrilineal descent</strong></td><td>Omaha (Native American), many patrilineal African</td></tr>
+              <tr><td><strong>Sudanese</strong> (Descriptive)</td><td>All relatives distinct terms</td><td>All relatives distinct terms</td><td>Complex patrilineal + class distinctions</td><td>Arab societies, some African</td></tr>
+            </tbody>
+          </table>
+          <div class="v-section">Crow-Omaha Special Logic (Exam Favourite)</div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">Crow System (Matrilineal Logic)</div>
+              <div class="v-compare-body"><ul>
+                <li>Father's sister's daughter (FZD) = called "aunt/grandmother"</li>
+                <li>Father's sister's son (FZS) = called "father" (because in your MATRILINEAGE, your father's sister's son holds father's social position)</li>
+                <li>Mother's brother's children = "son/daughter"</li>
+                <li>Logic: <strong>matrilineal membership</strong> overrides genealogical generation</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">Omaha System (Patrilineal Logic)</div>
+              <div class="v-compare-body"><ul>
+                <li>Mother's brother's daughter (MBD) = called "mother" (because in your PATRILINEAGE, your mother's brother's daughter is equivalent to your mother's generation)</li>
+                <li>Mother's brother's son = called "mother's brother"</li>
+                <li>Father's sister's children = "nephew/niece"</li>
+                <li>Logic: <strong>patrilineal membership</strong> overrides genealogical generation</li>
+                <li>Crow and Omaha are MIRROR IMAGES of each other</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-mnemonic">
+            <div class="v-mnemonic-label">🧠 Remember: CROW vs OMAHA</div>
+            <div class="v-mnemonic-text"><strong>CROW = MATRIlineal logic</strong> (M for Matri, M for Matrilineal — Crow flies on the matrilineal side)<br><strong>OMAHA = PATRIlineal logic</strong> (O for One patriline — Omaha runs one patrilineal line)<br>Both: descent group membership overrides genealogical generation in assigning kin terms</div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Crow-Omaha are exam classics because they test deep understanding. Key: explain the LOGIC, not just the terms. Crow reflects matrilineal logic; Omaha reflects patrilineal logic. They are mirror images. Best answers explain why FZD is called 'aunt' in Crow — because in matrilineal system, father's sister's children share father's matrilineage."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔬 Terminological Logic & Component Analysis</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">Radcliffe-Brown: Structure → Terminology</div>
+              <div class="v-compare-body"><ul>
+                <li>Kinship TERMINOLOGY reflects social STRUCTURE</li>
+                <li>If father + father's brother share one term: they have functionally equivalent roles in society (both are authority figures of same lineage)</li>
+                <li>Terminology is a MIRROR of actual social relationships</li>
+                <li>Cross-cultural study: find terminology → infer social structure</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">Lévi-Strauss: Terminology → Exchange Structure</div>
+              <div class="v-compare-body"><ul>
+                <li>Kinship terminology reflects the MARRIAGE EXCHANGE SYSTEM, not just social roles</li>
+                <li>Cross-cousin terms reveal whether cross-cousin marriage is prescribed, preferred, or prohibited</li>
+                <li>Crow-Omaha: reflect a MARRIAGE PROHIBITION system (you cannot marry into the lineages of your cross-cousins)</li>
+                <li>Terminology is a GUIDE to who you can and cannot marry</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-section">Componential Analysis — A Third Approach</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">🔍</div><div class="v-point-text"><strong>What it is:</strong> Formal semantic analysis — breaking kinship terms into their underlying semantic components (generation, sex, lineal/collateral, relative age, etc.)</div></div>
+            <div class="v-point"><div class="v-point-icon">🔍</div><div class="v-point-text"><strong>Key components:</strong> Generation (G+1, G0, G-1), Sex (male/female), Lineal vs. Collateral, Cross vs. Parallel, Relative age (elder/younger sibling distinction in many societies)</div></div>
+            <div class="v-point"><div class="v-point-icon">🔍</div><div class="v-point-text"><strong>Goal:</strong> Identify the minimal contrasting features that distinguish one kin category from another — like a linguistic phonological analysis applied to kinship</div></div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Two main theories: Radcliffe-Brown (terminology mirrors social structure) vs. Lévi-Strauss (terminology mirrors exchange system). Both are correct — terminology reflects multiple aspects of kinship simultaneously. Best answers acknowledge both dimensions."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c3aed">LHM</div>
+        <div>
+          <div class="scholar-name">Lewis H. Morgan</div>
+          <div class="scholar-tag">American Lawyer-Anthropologist — Systems of Consanguinity (1871)</div>
+          <div class="scholar-text">Published first systematic cross-cultural comparison of kinship terminology. Distinguished descriptive from classificatory systems. Argued (erroneously) that non-Western systems were less precise. Despite his evolutionary bias, he demonstrated that kinship systems are systematic and correlate with social structure — founding insight of comparative kinship studies.</div>
+          <div class="scholar-use">📝 Use for: history of kinship theory, descriptive vs. classificatory distinction, kinship and social structure correlation, comparative method foundations.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e1e2e">GPM</div>
+        <div>
+          <div class="scholar-name">George Peter Murdock</div>
+          <div class="scholar-tag">American Anthropologist — Six-Type Classification (1949)</div>
+          <div class="scholar-text">Analyzed kinship terminologies from hundreds of societies and identified six main types based on cousin classification. Showed that cousin terms are the KEY to understanding the whole system. The six types are still used in textbooks. Emphasized that terminology is a window into social organization.</div>
+          <div class="scholar-use">📝 Use for: six kinship types, cousin classification, kinship systems worldwide, relationship between terminology and social structure.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4: Alliance Theory -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Alliance Theory (Lévi-Strauss)</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>💍 The Elementary Structures of Kinship — Marriage as Exchange</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">LÉVI-STRAUSS</div>
+            <div class="v-def-body"><strong>Elementary Structures of Kinship (1949).</strong> Core Thesis: Marriage is fundamentally an EXCHANGE of women between groups. The incest taboo is NOT just a negative prohibition — it is a POSITIVE rule obligating exchange and creating alliance between groups.</div>
+          </div>
+          <div class="v-section">The Three-Part Logic of Alliance Theory</div>
+          <div class="v-flow">
+            <div class="v-step">
+              <div class="v-step-num">1</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Incest Taboo = Obligation to Give</div>
+                <div class="v-step-text">By prohibiting marriage within your group, the incest taboo FORCES you to give women to other groups. This is a <em>positive social force</em>, not merely negative restriction.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">2</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Giving Creates Obligation to Receive</div>
+                <div class="v-step-text">When Group A gives a woman to Group B, Group B is now obligated to reciprocate — either immediately or in the future. This creates reciprocal alliance between groups.</div>
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-num">3</div>
+              <div class="v-step-content">
+                <div class="v-step-title">Alliance = Foundation of Human Society</div>
+                <div class="v-step-text">These exchange networks create social solidarity among groups that would otherwise be strangers or enemies. Marriage exchange is the <em>original</em> form of human sociality.</div>
+              </div>
+            </div>
+          </div>
+          <div class="v-section">Two Great Types of Marriage Systems</div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">Elementary Structures</div>
+              <div class="v-compare-body"><ul>
+                <li>Society itself specifies whom to marry</li>
+                <li>Positive marriage rule — must marry someone from a specific category</li>
+                <li>Example: Dravidian — must marry cross-cousin (MBD or FZD)</li>
+                <li>Creates predictable, direct exchange cycles</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">Complex Structures</div>
+              <div class="v-compare-body"><ul>
+                <li>Society only specifies whom NOT to marry</li>
+                <li>Negative marriage rule — prohibitions only (incest, clan exogamy)</li>
+                <li>Example: Western nuclear family — only prohibit close kin; market of potential spouses remains open</li>
+                <li>Creates indirect, complex exchange networks</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Lévi-Strauss is fundamental — incest taboo is POSITIVE, not just negative. The taboo forces exchange, which creates alliance, which is the foundation of society. Elementary structures (prescriptive — must marry X) vs. Complex structures (only prohibitions — marry anyone except Y). This distinction is frequently asked."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔄 Restricted Exchange: Direct Exchange Between Two Groups</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">RESTRICTED EXCHANGE</div>
+            <div class="v-def-body">Two groups exchange women directly and bilaterally. Group A gives to Group B; Group B gives to Group A. Flow is <strong>symmetrical</strong>. Associated with <strong>bilateral cross-cousin marriage.</strong></div>
+          </div>
+          <div class="v-flow">
+            <div class="v-step"><div class="v-step-num">1</div><div class="v-step-content"><div class="v-step-title">Group A gives women to Group B</div><div class="v-step-text">A woman from A marries a man in B</div></div></div>
+            <div class="v-step"><div class="v-step-num">2</div><div class="v-step-content"><div class="v-step-title">Group B gives women back to Group A</div><div class="v-step-text">Simultaneously or in next generation — B woman marries A man</div></div></div>
+            <div class="v-step"><div class="v-step-num">3</div><div class="v-step-content"><div class="v-step-title">Bilateral Cross-Cousin Marriage</div><div class="v-step-text">Marrying BOTH MBD (mother's brother's daughter) AND FZD (father's sister's daughter) — because they are the same person in a two-group system</div></div></div>
+          </div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">✅ Advantages</div>
+              <div class="v-compare-body"><ul>
+                <li>Immediate reciprocity — balanced, stable exchange</li>
+                <li>Strong alliance between two specific groups</li>
+                <li>Predictable — know exactly who you will marry</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">⚠️ Limitations (Lévi-Strauss)</div>
+              <div class="v-compare-body"><ul>
+                <li>Creates only a CLOSED two-group system</li>
+                <li>Does not build broader social networks</li>
+                <li>Alliance is between just two groups, not across society</li>
+                <li>Less "integrative" than generalized exchange</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Restricted exchange = bilateral cross-cousin marriage = two groups swapping women directly. Lévi-Strauss's insight: even though it creates strong bilateral alliance, it's limited to TWO groups. Contrast with generalized exchange which can integrate an entire society."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌊 Generalized Exchange: Indirect Exchange in a Cycle</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">GENERALIZED EXCHANGE</div>
+            <div class="v-def-body">Women flow in ONE DIRECTION around a cycle: Group A gives to B, B gives to C, C gives to A. No direct return between any two groups. Associated with <strong>matrilateral cross-cousin marriage (MBD).</strong></div>
+          </div>
+          <div class="v-flow">
+            <div class="v-step"><div class="v-step-num">1</div><div class="v-step-content"><div class="v-step-title">Group A → Group B</div><div class="v-step-text">A gives women to B (A women marry B men)</div></div></div>
+            <div class="v-step"><div class="v-step-num">2</div><div class="v-step-content"><div class="v-step-title">Group B → Group C</div><div class="v-step-text">B gives women to C (B women marry C men)</div></div></div>
+            <div class="v-step"><div class="v-step-num">3</div><div class="v-step-content"><div class="v-step-title">Group C → Group A (closing the cycle)</div><div class="v-step-text">C gives women back to A. The cycle is complete.</div></div></div>
+          </div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">✅ Advantages</div>
+              <div class="v-compare-body"><ul>
+                <li>Can integrate <strong>MANY groups</strong> in one exchange cycle</li>
+                <li>Creates wide-ranging social solidarity across society</li>
+                <li>Lévi-Strauss: generalized exchange is <em>superior</em> — integrates more groups, creates more social cohesion</li>
+                <li>Example: Kachin of Burma (MBD marriage)</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">⚠️ Limitations</div>
+              <div class="v-compare-body"><ul>
+                <li>Requires <em>trust</em> — no immediate return; must trust the cycle will close</li>
+                <li>If one group defects (refuses to give women), the whole cycle breaks</li>
+                <li>One group (wife-receivers) always in debt to another (wife-givers) — can create status hierarchy</li>
+                <li>Risk: exploitation if wife-givers exploit wife-receivers</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Generalized exchange is Lévi-Strauss's 'higher' form — integrates entire societies not just pairs. But requires TRUST. The Kachin example (MBD marriage creating A→B→C→A cycle) is the classic illustration. Key term: MATRILATERAL cross-cousin marriage (always prefer mother's brother's daughter)."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔙 Patrilateral Cross-Cousin Marriage: The Weak Form of Exchange</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">PATRILATERAL</div>
+            <div class="v-def-body">Prefer to marry <strong>Father's Sister's Daughter (FZD)</strong> — the reverse of matrilateral. Women flow in ONE direction in one generation, then REVERSE in the next — creating an alternating pattern.</div>
+          </div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">Why Lévi-Strauss Considered it "Weak"</div>
+              <div class="v-compare-body"><ul>
+                <li>If your father's sister married into Group B, your FZD is from B</li>
+                <li>When you marry her, women flow from B to A in <em>this</em> generation</li>
+                <li>But in the previous generation, women flowed from A to B (your FZ went to B)</li>
+                <li>Pattern ALTERNATES each generation — never builds a sustained alliance</li>
+                <li>Each generation has to create alliance <em>anew</em> — no cumulative trust built</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">Comparison: Three Types at a Glance</div>
+              <div class="v-compare-body">
+                <strong>Bilateral:</strong> marry both MBD + FZD (restricted exchange, direct reciprocity)<br><br>
+                <strong>Matrilateral (MBD):</strong> generalized exchange, unidirectional, integrates many groups<br><br>
+                <strong>Patrilateral (FZD):</strong> alternating direction, "weak" alliance, re-creates each generation
+              </div>
+            </div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Patrilateral = FZD preference = weak form of exchange (Lévi-Strauss). Alliance alternates each generation without accumulating. Matrilateral = MBD preference = generalized exchange = strong alliance that builds over time. The comparison between all three types is a classic UPSC short note."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1a472a">CLS</div>
+        <div>
+          <div class="scholar-name">Claude Lévi-Strauss</div>
+          <div class="scholar-tag">French Structuralist — Elementary Structures of Kinship (1949)</div>
+          <div class="scholar-text">Revolutionary structuralist analysis of kinship as a system of exchange. Argued that marriage is fundamentally the exchange of women between groups, creating alliance. Distinguished restricted exchange (bilateral, balanced) from generalized exchange (one-directional, more integrative). His coupling of kinship terminology to marriage rules showed that kinship systems are total structures. Profoundly influenced anthropology, philosophy, and literary theory.</div>
+          <div class="scholar-use">📝 Use for: alliance theory, kinship as exchange, restricted vs. generalized exchange, marriage rules and terminology systems, structuralism in anthropology, incest taboo and social obligation.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5: Kinship in India -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Kinship in India</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🗺️ Iravati Karve's Kinship Zones (1965) — North vs. South Divide</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">KARVE 1965</div>
+            <div class="v-def-body"><strong>Iravati Karve</strong> — "Kinship Organization in India" (1965). Identified major regional kinship zones correlating with linguistic and cultural regions of India. The <strong>North–South divide</strong> is the fundamental axis.</div>
+          </div>
+          <div class="v-section">Karve's Four Kinship Zones</div>
+          <table class="v-table">
+            <thead><tr><th>Zone</th><th>Region</th><th>Descent</th><th>Marriage</th><th>Kinship Type</th><th>Key Feature</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Northern Zone</strong></td><td>UP, Bihar, Rajasthan, MP, Punjab</td><td>Patrilineal</td><td>NO cross-cousin marriage; village exogamy; gotra exogamy</td><td>Lineal (Eskimo-type)</td><td>Parallel cousins = siblings; must marry outside village AND gotra</td></tr>
+              <tr><td><strong>Southern Zone</strong></td><td>Tamil Nadu, Kerala, Andhra, Karnataka</td><td>Patrilineal OR matrilineal</td><td>Cross-cousin marriage PREFERRED (especially MBD); uncle-niece marriage allowed</td><td>Dravidian (Iroquois-type)</td><td>Cross-cousins = potential spouses; uncle-niece marriage common</td></tr>
+              <tr><td><strong>Central Zone</strong></td><td>Maharashtra, Goa, Chhattisgarh tribal belt</td><td>Patrilineal</td><td>Transitional — some cross-cousin marriage in some groups; not universal</td><td>Mixed / transitional</td><td>Buffer zone between North and South patterns</td></tr>
+              <tr><td><strong>Eastern Zone</strong></td><td>Bengal, Odisha, Assam, Northeast</td><td>Patrilineal (plains) / Matrilineal (tribal)</td><td>Cross-cousin marriage in tribal areas (Naga, Garo); not in caste Hindu communities</td><td>Mixed — tribal vs. caste distinct</td><td>Greatest diversity; tribal systems different from caste systems</td></tr>
+            </tbody>
+          </table>
+          <div class="v-highlight"><strong>The Great North–South Divide:</strong> North India = lineal kinship (cousins distinguished from siblings), NO cross-cousin marriage, village exogamy, gotra exogamy. South India = Dravidian kinship (parallel cousins = siblings, cross-cousins = potential spouses), cross-cousin and uncle-niece marriages preferred.</div>
+          <div class="v-mnemonic">
+            <div class="v-mnemonic-label">🧠 Remember the Divide</div>
+            <div class="v-mnemonic-text"><strong>North:</strong> "Cannot marry cousin — they are like a sibling"<br><strong>South:</strong> "MUST marry cross-cousin — they are the ideal spouse"<br>These are MIRROR OPPOSITES reflecting fundamentally different kinship logics.</div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Karve's zones appear in almost every UPSC exam. Master the North–South contrast first (it's the core). Key terms: village exogamy + gotra exogamy (North); cross-cousin + uncle-niece marriage (South). Also link to Dravidian kinship system for depth."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>💍 Dravidian Kinship System & Prescriptive Alliance</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">DRAVIDIAN</div>
+            <div class="v-def-body">One of the world's most distinctive kinship systems, found in Dravidian-speaking South India. A classic example of Lévi-Strauss's PRESCRIPTIVE ALLIANCE — society positively specifies who one MUST marry.</div>
+          </div>
+          <div class="v-section">Four Key Features</div>
+          <div class="v-points">
+            <div class="v-point"><div class="v-point-icon">1️⃣</div><div class="v-point-text"><strong>Cross-cousins merged with spouse:</strong> Mother's Brother's Daughter (MBD) and Father's Sister's Daughter (FZD) are called by the same terms as spouse or potential spouse — marriage is not just permitted, it is OBLIGATORY in many communities</div></div>
+            <div class="v-point"><div class="v-point-icon">2️⃣</div><div class="v-point-text"><strong>Parallel cousins merged with siblings:</strong> Father's Brother's Children and Mother's Sister's Children = brothers and sisters. Marriage with them = incest (as bad as sibling marriage)</div></div>
+            <div class="v-point"><div class="v-point-icon">3️⃣</div><div class="v-point-text"><strong>Bifurcate merging terminology:</strong> Parallel relatives merged (father + FB = "father"; mother + MZ = "mother"). Cross relatives distinguished. This is Iroquois-type terminology.</div></div>
+            <div class="v-point"><div class="v-point-icon">4️⃣</div><div class="v-point-text"><strong>Uncle-niece marriage:</strong> Man marries his sister's daughter (FZD for the woman). Common in some Tamil and Telugu communities — a man's sister's daughter is his ideal spouse (she is both FZD and ideal cross-cousin)</div></div>
+          </div>
+          <div class="v-highlight"><strong>Why this is Elementary Structure (Lévi-Strauss):</strong> Dravidian system directly specifies whom you MUST marry (your cross-cousin). This creates direct bilateral exchange — restricted exchange in Lévi-Strauss's framework. The terminology itself is a marriage rule.</div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Dravidian kinship = cross-cousin marriage + uncle-niece marriage + South India + prescriptive alliance. Connect to Lévi-Strauss (elementary structures) and Karve (Southern zone). Uncle-niece marriage surprises students — note it is LEGAL and PREFERRED in Tamil and Telugu communities."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🧬 Gotra & Sapinda System — Patrilineal Exogamy</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <div class="v-def-term">GOTRA</div>
+            <div class="v-def-body"><strong>Gotra</strong> = patrilineal exogamous clan. Literally "cow pen" (Vedic origin). Traced to a Vedic rishi (sage) — e.g., Gotra Bhargava (sage Bhrigu), Gotra Gautama. <strong>Rule: MUST marry outside one's gotra.</strong> This is the North Indian core marriage rule.</div>
+          </div>
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-head">Gotra — Clan Level Exogamy</div>
+              <div class="v-compare-body"><ul>
+                <li>Patrilineal clan traced to a Vedic sage</li>
+                <li>All members of same gotra = "brothers and sisters" (cannot marry)</li>
+                <li>Woman takes husband's gotra at marriage</li>
+                <li>Gotra is lifelong for men; women change gotra at marriage</li>
+                <li>Used in wedding rituals to verify no gotra overlap</li>
+                <li>Legal: Hindu Marriage Act 1955 implies gotra exogamy (though not explicit)</li>
+              </ul></div>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-head">Sapinda — Generational Prohibition</div>
+              <div class="v-compare-body"><ul>
+                <li>Prohibits marriage within 5–7 generations on father's side and 3 generations on mother's side</li>
+                <li>"Sapinda" = sharing the same piṇḍa (ancestral rice ball offering) — ritual unity with close ancestors</li>
+                <li>Hindu Marriage Act 1955 codifies: cannot marry within 3 degrees on mother's side, 5 degrees on father's side</li>
+                <li>Sapinda restriction is in addition to gotra — both must be satisfied</li>
+                <li>Why different degrees? Father's patriline is larger/more extended; mother's less so</li>
+              </ul></div>
+            </div>
+          </div>
+          <div class="v-strip">
+            <span class="v-tag"><strong>Village exogamy (North):</strong> Must marry outside village</span>
+            <span class="v-tag"><strong>Gotra exogamy:</strong> Must marry outside patrilineal clan</span>
+            <span class="v-tag"><strong>Sapinda:</strong> Cannot marry within 5 paternal / 3 maternal generations</span>
+            <span class="v-tag"><strong>Pravara:</strong> Further subdivision of gotra by specific lineage branches</span>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Gotra + sapinda together define North Indian Hindu marriage rules. They are BOTH prohibitions (who you CANNOT marry) — contrasting with South Indian prescriptive rules (who you MUST marry). Mention Hindu Marriage Act 1955 codification for modern relevance."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌿 Tribal Kinship in India</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-highlight"><strong>Key Point:</strong> Indian tribal societies display remarkable kinship diversity — each major group has distinctive descent, residence, and marriage patterns. Tribals are NOT uniform — they show the full range of kinship systems found worldwide.</div>
+          <div class="v-section">Major Tribal Kinship Systems</div>
+          <div class="v-sites">
+            <div class="v-site">
+              <div class="v-site-name">Toda (Nilgiri Hills, TN)</div>
+              <div class="v-site-loc">South India — Nilgiri Hills</div>
+              <ul class="v-site-facts">
+                <li>Patrilineal clan system (modi = clan)</li>
+                <li>Historic <strong>fraternal polyandry</strong> — woman married all brothers of a family simultaneously (rare globally)</li>
+                <li>No formal divorce — husband's brothers all shared conjugal rights</li>
+                <li>W.H.R. Rivers studied Toda (genealogical method developed here)</li>
+              </ul>
+            </div>
+            <div class="v-site">
+              <div class="v-site-name">Khasi (Meghalaya)</div>
+              <div class="v-site-loc">Northeast India — matrilineal zone</div>
+              <ul class="v-site-facts">
+                <li><strong>Matrilineal</strong> — property + clan membership through mother</li>
+                <li>Matrilocal — husband moves to wife's house</li>
+                <li>Youngest daughter inherits family house (khadduh)</li>
+                <li>Mother's brother (kni) = authority figure (not father)</li>
+                <li>High female autonomy but NOT matriarchy — men still hold political power</li>
+              </ul>
+            </div>
+            <div class="v-site">
+              <div class="v-site-name">Garo (Meghalaya)</div>
+              <div class="v-site-loc">Northeast India — matrilineal zone</div>
+              <ul class="v-site-facts">
+                <li><strong>Matrilineal</strong> — clan (mahari) through mother</li>
+                <li>Matrilocal residence; husband is often "nokrom" (son-in-law manager)</li>
+                <li>Younger daughters preferred to inherit (similar to Khasi)</li>
+                <li>Cross-cousin marriage common — uncle-niece often</li>
+              </ul>
+            </div>
+            <div class="v-site">
+              <div class="v-site-name">Munda (Jharkhand)</div>
+              <div class="v-site-loc">Chotanagpur Plateau</div>
+              <ul class="v-site-facts">
+                <li><strong>Patrilineal</strong> — Khuntkatti system (original land-clearers' rights)</li>
+                <li>Clan (gotra) exogamy</li>
+                <li>Sarna religion; clan-based ritual identity</li>
+                <li>Cross-cousin marriage permitted (unlike North Indian caste Hindus)</li>
+              </ul>
+            </div>
+            <div class="v-site">
+              <div class="v-site-name">Naga (Nagaland)</div>
+              <div class="v-site-loc">Northeast India</div>
+              <ul class="v-site-facts">
+                <li>Patrilineal, village exogamy</li>
+                <li>Complex inter-village kinship networks through marriage alliances</li>
+                <li>Warrior tradition historically integrated with kinship obligations</li>
+                <li>Age-grade systems cut across lineage lines</li>
+              </ul>
+            </div>
+          </div>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Tribal kinship examples: Toda (polyandry + patrilineal), Khasi + Garo (matrilineal, matrilocal — but NOT matriarchal), Munda (patrilineal Khuntkatti). The Khasi distinction — matrilineal ≠ matriarchal — is frequently tested. Women inherit and have autonomy but men still hold political authority."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#8b3a3a">IK</div>
+        <div>
+          <div class="scholar-name">Iravati Karve</div>
+          <div class="scholar-tag">Indian Sociologist-Anthropologist — Kinship Organization in India (1965)</div>
+          <div class="scholar-text">Landmark regional survey of Indian kinship systems. Identified major kinship zones (Northern, Southern, Central, Eastern) correlating with linguistic and cultural regions. Demonstrated fundamental North-South divide: North India has lineal kinship with gotra exogamy and village exogamy; South India has Dravidian kinship with cross-cousin marriage. Her work is foundational for understanding Indian kinship variation and has become standard material in UPSC.</div>
+          <div class="scholar-use">📝 Use for: regional kinship variation in India, North-South kinship divide, Dravidian kinship system, gotra exogamy, cross-cousin marriage in South, civilizational-level kinship patterns.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#2d4236">KG</div>
+        <div>
+          <div class="scholar-name">Kathleen Gough</div>
+          <div class="scholar-tag">American Anthropologist — Nayar Kinship, Matrilineal Puzzle (1961)</div>
+          <div class="scholar-text">Studied Nayar (Kerala) matrilineal kinship system. Co-authored with David Schneider the concept of the "matrilineal puzzle" — the structural instability of matrilineal systems caused by the tension between husbands and wife's brothers for control of women and children. Her work on Nayar showed how matrilineality creates tensions that often lead to patrilinealization or modification over time.</div>
+          <div class="scholar-use">📝 Use for: matrilineal kinship, Nayar society, matrilineal puzzle, husband-wife's brother tension, kinship system instability and change, South Indian kinship.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p1c">PAST YEAR QUESTIONS</span><span>Kinship — High-Frequency Topics</span></div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Morgan's Classification of Kinship Systems (2023, 20m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2023">2023</span>
+              <span>"Describe Morgan's classification of kinship systems. How far is it valid in the light of modern anthropological understanding?"</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants Morgan's ORIGINAL dichotomy (descriptive vs. classificatory) + acknowledgment that he was foundationally important but also flawed (ethnocentric). Murdock's refinement to 6 types helps show evolution of theory. Students should mention that classification itself is sound but Morgan's evolutionary ranking (non-Western = "barbarous") is wrong.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (2 marks):</strong> Morgan's 1871 "Systems of Consanguinity..." as foundational work. First systematic cross-cultural comparison. Distinguished descriptive from classificatory systems. Argued kinship terminology reflects social structure — revolutionary insight.</li>
+                <li><strong>Morgan's Dichotomy (6 marks):</strong> (a) Descriptive: each kin type has unique term — genealogical precision emphasized. (b) Classificatory: merges different kin under one term — reveals social groupings. Examples: English Eskimo (semi-descriptive); Hawaiian (highly classificatory).</li>
+                <li><strong>Morgan's Evolutionary Framework (2 marks):</strong> He ranked these: descriptive = "advanced," classificatory = "barbarous/savage." This ranking was ETHNOCENTRIC — reflected Victorian bias toward Western systems as superior. WRONG interpretation.</li>
+                <li><strong>Strengths of Morgan (3 marks):</strong> (a) Demonstrated kinship is SYSTEMATIC, not random. (b) Connected terminology to SOCIAL STRUCTURE — this link is fundamental. (c) Comparative method — cross-cultural analysis became possible. (d) Highlighted that terminology is cultural, not biological.</li>
+                <li><strong>Limitations & Critiques (4 marks):</strong> (a) Ethnocentrism — ranking systems as superior/inferior is unjustifiable. (b) His descriptive/classificatory binary is oversimplified — Murdock's 6-type system better captures variation. (c) Focused on terminology but ignored BEHAVIOR (Rivers's later correction). (d) Assumed kinship terminology was universal — actually varies radically by context.</li>
+                <li><strong>Modern Refinements (2 marks):</strong> Murdock (1949) — 6-type classification based on cousin terms. Radcliffe-Brown — kinship terminology reflects FUNCTIONAL roles (structural-functionalist correction). Component analysis (Goodenough) — formal semantic approach. Lévi-Strauss — coupling terminology to marriage rules (structural analysis).</li>
+                <li><strong>Validity Today:</strong> Morgan's basic insight (terminology reflects structure) is VALID. His 6-type Murdock classification is standard. But his evolutionary ranking is INVALID. Modern anthropology sees different systems as ALTERNATIVE SOLUTIONS to organizing kinship, not as stages in a hierarchy.</li>
+                <li><strong>Conclusion (1 mark):</strong> Morgan established the field of comparative kinship; his dichotomy framework is foundational but superseded by more nuanced analyses. Essential historical reference, but modern study uses Murdock, structural, or semantic approaches.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Morgan 1871</span><span>descriptive vs. classificatory</span><span>Hawaiian</span><span>Eskimo</span><span>ethnocentrism</span><span>Murdock 6 types</span><span>terminology and structure</span><span>genealogical method</span><span>cross-cultural comparison</span><span>evolutionary ranking (invalid)</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Answer is strongest if you: (1) explain descriptive/classificatory clearly with examples, (2) acknowledge Morgan's foundational importance, (3) critique his evolutionary ranking, (4) mention Murdock as refinement. 16–18/20 with these elements.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Lévi-Strauss Elementary Structures & Alliance Theory (2021, 20m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2021">2021</span>
+              <span>"Discuss the elementary structures of kinship as given by Lévi-Strauss. How do restricted and generalized exchange create different forms of social solidarity?"</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants full Lévi-Straussian FRAMEWORK: (1) incest taboo as creating exchange obligation, (2) prescriptive marriage rules, (3) restricted vs. generalized exchange with STRUCTURAL consequences, (4) how each creates different solidarity patterns. Students who don't explain SOLIDARITY outcomes lose marks.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (2 marks):</strong> Lévi-Strauss's 1949 "Elementary Structures of Kinship" — structural revolution in kinship theory. Elementary structures = prescriptive systems (specify who you must marry). Marriage as EXCHANGE, not individual choice. Incest taboo as POSITIVE force (creates obligation to exchange).</li>
+                <li><strong>Core Theory (5 marks):</strong> (a) Incest taboo: forces you to give women outside your group, receive them from others — creates RECIPROCITY. (b) "Gift of a woman" as fundamental social bond. (c) Elementary structures have PRESCRIPTIVE marriage rules (not just negative prohibitions). (d) Terminology and marriage rules are LOCKED — system predicts who is marriageable. (e) Exchange creates alliance between groups.</li>
+                <li><strong>Restricted Exchange (5 marks):</strong> (a) DIRECT, BILATERAL exchange between two groups. A gives to B, B gives to A. (b) Usually bilateral cross-cousin marriage — marry both MBD and FZD (or they're the same). (c) Associated with moiety systems — two groups exchange directly. (d) BALANCED — each side gets equal return. (e) SIMPLE — easy to understand; stable. (f) Limited SCOPE — restricted to two partners. (g) Kariera (Australian aboriginal) example. (h) Solidarity: creates BALANCED reciprocity, mutual obligation, but limited integration.</li>
+                <li><strong>Generalized Exchange (5 marks):</strong> (a) INDIRECT, ONE-DIRECTIONAL exchange in a cycle. A→B→C→A around. (b) Matrilateral cross-cousin marriage (MBD preferred) — wife-receiver in this generation becomes wife-giver next generation. (c) Creates ranked cycle of wife-givers (superior) and wife-takers (inferior). (d) Incorporates MULTIPLE groups in one system. (e) LESS BALANCED — no direct return. (f) Risk: if chain breaks, whole system collapses. (g) Kachin (Burma) example. (h) Solidarity: creates STRONGER interdependence, more integrative, higher-order solidarity — all groups bound together in single cycle.</li>
+                <li><strong>Solidarity Outcomes Comparison (2 marks):</strong> Restricted exchange = balanced but LIMITED. Generalized exchange = integrative but FRAGILE. Lévi-Strauss argued generalized is "higher" form of solidarity because it integrates more groups — creates cosmic order, reciprocal interdependence. But it risks collapse.</li>
+                <li><strong>Strengths (1 mark):</strong> Brilliant integration of kinship terminology, marriage rules, and social structure. Explains why societies adopt different exchange forms. Shows kinship is not random but SYSTEMATIC.</li>
+                <li><strong>Critiques (Optional for full marks):</strong> (a) Assumes prescriptive rules are universal — actually many societies have only PROHIBITIVE rules. (b) Ignores women's agency — assumes women are passive objects of exchange. (c) Structuralism can be overly formal, ignoring historical change and individual variation.</li>
+                <li><strong>Conclusion (1 mark):</strong> Lévi-Strauss's exchange theory fundamentally reshaped kinship studies. Elementary vs. complex structures, restricted vs. generalized exchange remain key concepts for understanding marriage patterns globally.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Lévi-Strauss</span><span>Elementary Structures</span><span>prescriptive marriage</span><span>incest taboo</span><span>exchange</span><span>restricted exchange</span><span>generalized exchange</span><span>bilateral cross-cousin</span><span>matrilateral cross-cousin</span><span>solidarity</span><span>Kariera</span><span>Kachin</span><span>structuralism</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Critical distinction: RESTRICTED = balanced, bilateral, simple, limited scope. GENERALIZED = integrated, one-directional, complex, risky. If you explain both AND their different solidarity outcomes, you get 18–19/20.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Descent Systems — Types & Functions (2019, 20m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2019">2019</span>
+              <span>"Describe the major systems of descent found in human societies. What are the social functions of descent groups in maintaining social order?"</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants: (1) clear definitions of patrilineal, matrilineal, bilateral, (2) structural features of each (residence, property, authority), (3) FUNCTIONS of descent groups (property control, ritual identity, political organization, law enforcement). Don't just describe — EXPLAIN WHY societies have descent groups.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (2 marks):</strong> Descent systems classify people into groups based on kinship. All societies have some form of descent reckoning — fundamental organizing principle. Types: unilineal (patrilineal, matrilineal) and bilateral/ambilineal.</li>
+                <li><strong>Patrilineal Descent (4 marks):</strong> (a) Descent traced through FATHER's line only. Sons carry on lineage; daughters marry out. (b) Creates corporate patrilineage — property inheritance, land rights flow patrilineally. (c) Patrilocal residence — bride moves to groom's village. (d) Exogamous at lineage/clan level — marry outside own patriline. (e) Authority concentrated in father/senior men. (f) Examples: most upper-caste Hindu, Arab societies, Chinese lineages, African pastoralists. (g) Frequency: ~60% of societies.</li>
+                <li><strong>Matrilineal Descent (4 marks):</strong> (a) Descent through MOTHER's line. Property passes mother → sister's son. (b) Creates matrilineage — women stay in natal home; men move for marriage. (c) Matrilocal residence (or woman's group retains authority). (d) Unique TENSION: husband is outside matrilineage; wife's brother is jural authority over children. (e) Examples: Khasi, Garo, some African societies. (f) Frequency: ~15% of societies. (g) Structural instability: matrilineal puzzle — tension between husband (sentiment, daily care) and wife's brother (jural authority).</li>
+                <li><strong>Bilateral/Ambilineal Descent (3 marks):</strong> (a) Bilateral: traced through BOTH parents. Kindred = ego-centered, unbounded, not a corporate group. (b) Common in modern societies. (c) Ambilineal (rare): individual chooses affiliation with mother's or father's line.</li>
+                <li><strong>Social Functions of Descent Groups (5 marks):</strong> (a) PROPERTY CONTROL: lineage owns land, houses, herds — inheritance follows descent rule. (b) RITUAL IDENTITY: lineage participates in ancestral rites; maintains cohesion through ritual. (c) POLITICAL ORGANIZATION: lineage is unit of voting, decision-making, law enforcement. Elders of lineage (or clan) judge disputes. (d) LEGAL RESPONSIBILITY: lineage collectively responsible for debts, revenge, compensation. Blood feuds involve whole lineage. (e) MARRIAGE REGULATION: lineage/clan defines exogamy rules. Incest defined at lineage level. (f) MUTUAL AID: lineage members obliged to support each other — sharing resources, joint labor, hospitality. (g) IDENTITY & RANK: lineage membership determines social position, ritual rank (caste-like functions).</li>
+                <li><strong>Descent Groups & Social Order (2 marks):</strong> Descent groups are the PRIMARY means of organizing large societies without centralized states. In tribal/village societies, descent groups handle property, law, ritual, politics — everything. They create PREDICTABLE STRUCTURE where everyone knows their place.</li>
+                <li><strong>Comparative Implications (1 mark):</strong> Choice of descent system (patrilineal, matrilineal, bilateral) has CASCADE EFFECTS on residence, inheritance, property, authority, marriage, ritual — EVERYTHING is affected.</li>
+                <li><strong>Conclusion (1 mark):</strong> Descent systems are not arbitrary — they are adaptive to environmental and social conditions. Patrilineality suits pastoral, agricultural, and aristocratic societies (property concentration, political power). Matrilineality found in certain horticultural contexts. Bilateral found in modern, individual-property-oriented societies.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>patrilineal</span><span>matrilineal</span><span>bilateral</span><span>lineage</span><span>clan</span><span>descent group</span><span>patrilocal residence</span><span>matrilocal residence</span><span>property inheritance</span><span>exogamy</span><span>authority</span><span>ritual</span><span>law enforcement</span><span>political organization</span><span>mutual aid</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Structure matters: (1) define each type clearly, (2) explain structural consequences (residence, property, authority), (3) then address FUNCTIONS comprehensively. Best answers link descent system TYPE to its FUNCTIONS — e.g., "patrilineality centralizes property in male line, so inheritance rules reflect this; matrilineality's tension is because husband and wife's brother both have claims." This shows understanding, not just memorization. 17–19/20 with comprehensive functional analysis.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Iravati Karve's Kinship Zones in India (2017, 20m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2017">2017</span>
+              <span>"Explain Iravati Karve's classification of kinship zones in India. What are the cultural and linguistic correlates of the North-South kinship divide?"</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants: (1) Karve's ZONE classification, (2) North-South divide explained in detail, (3) CULTURAL/LINGUISTIC correlates (Sanskrit vs. Dravidian), (4) specific features of each zone (cross-cousin marriage, gotra, residence, terminology). Students should show Karve demonstrated that kinship is NOT uniform in India — it follows CIVILIZATIONAL patterns.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (2 marks):</strong> Iravati Karve (1965) "Kinship Organization in India" — landmark regional survey. Showed kinship is NOT uniform across India but varies by linguistic/cultural region. Identified FOUR kinship zones; the NORTHERN and SOUTHERN zones are most distinct.</li>
+                <li><strong>Northern Zone (6 marks):</strong> (a) Linguistic basis: SANSKRIT literary tradition. (b) Kinship type: Lineal (Eskimo-like) — cousins distinguished from siblings. (c) Marriage rule: CROSS-COUSIN MARRIAGE FORBIDDEN — no MBD, FZD marriage. Instead, VILLAGE EXOGAMY (marry outside own village) + GOTRA EXOGAMY (cannot marry same gotra). (d) Residence: Patrilocal (bride moves). (e) Descent: Patrilineal. (f) Terminology: Lineal emphasis — cousins as separate category. (g) Property: Patrilineal inheritance, daughters historically excluded. (h) Societies: Upper-caste Hindu, much of North India.</li>
+                <li><strong>Southern Zone (6 marks):</strong> (a) Linguistic basis: DRAVIDIAN languages (Tamil, Telugu, Kannada, Malayalam). (b) Kinship type: Dravidian — prescriptive alliance structure. (c) Marriage rule: CROSS-COUSIN MARRIAGE PREFERRED, especially matrilateral (MBD). Some regions practice UNCLE-NIECE MARRIAGE (maman). FZD marriage less common. (d) Residence: Patrilocal (but with matrilateral ties retained). (e) Descent: Patrilineal (with matrilateral emphasis). (f) Terminology: Dravidian type — merges cross-cousins with spouse terms. (g) Property: Patrilineal; matrilateral ties remain. (h) Societies: Dravidian-speaking populations, much of South India.</li>
+                <li><strong>Central & Eastern Zones (2 marks):</strong> Transitional; mixed features. Not as sharply defined as North-South.</li>
+                <li><strong>Theoretical Significance (3 marks):</strong> (a) Karve demonstrated kinship variation FOLLOWS LINGUISTIC/CULTURAL REGIONS, not individual castes. (b) North = Sanskrit zone = lineal, no cross-cousin marriage, exogamy emphasis. South = Dravidian zone = cross-cousin marriage, prescriptive alliance. (c) This suggests CIVILIZATIONAL-LEVEL kinship philosophies — not just local custom. (d) North and South represent opposite kinship solutions: North emphasizes DISTANCE between groups (exogamy, no cousin marriage); South emphasizes INTEGRATION through preferred marriage with relatives.</li>
+                <li><strong>Cultural/Linguistic Correlates (1 mark):</strong> Sanskrit traditions emphasize Vedic purity, gotra system, ritual distance. Dravidian traditions (older substrate?) emphasize kinship integration, marriage alliance with family.</li>
+                <li><strong>Conclusion (1 mark):</strong> Karve's work is foundational for understanding Indian kinship. Shows India's kinship is NOT a single "system" but varies regionally and is tied to deep linguistic/cultural structures.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Iravati Karve</span><span>kinship zones</span><span>Northern zone</span><span>Southern zone</span><span>Sanskrit</span><span>Dravidian</span><span>cross-cousin marriage</span><span>gotra exogamy</span><span>village exogamy</span><span>lineal kinship</span><span>Dravidian kinship</span><span>prescriptive alliance</span><span>patrilocal</span><span>matrilateral</span><span>linguistic correlates</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Best answers detail BOTH zones comprehensively, then explain why the difference (linguistic/cultural basis = Sanskrit vs. Dravidian traditions). North-South comparison is THE key insight. Mention that Karve's regional framework shows Indian kinship is not one thing but multiple systems. 17–19/20 with full zone details + theoretical insight.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Crow-Omaha Kinship Terminology Systems (2015, 15m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2015">2015</span>
+              <span>"Discuss the Crow and Omaha kinship terminology systems with examples. How do they reflect descent system organization?"</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants: (1) clear explanation of Crow and Omaha terminology separately, (2) HOW they classify key relatives (FZ, MBD, MB, etc.), (3) WHY they classify this way (reflective of MATRILINEAL and PATRILINEAL descent logic), (4) at least one example society for each. Students who just list terminology without explaining LOGIC lose marks.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (1 mark):</strong> Crow and Omaha are among the most striking kinship terminologies — they seem illogical genealogically but are perfectly logical from descent perspective. These systems are CENTRAL to understanding how terminology reflects social structure.</li>
+                <li><strong>Crow System (4 marks):</strong> (a) MATRILINEAL emphasis. (b) Key feature: FZD (father's sister's daughter) is called by the SAME TERM as F (father). Seems bizarre — calling your father's sister's daughter "aunt" but calling a woman of father's sister's generation "father"? (c) LOGIC: In matrilineal system, your father's sister is OUTSIDE your matrilineage (she married out). But her daughter and granddaughter through female line ARE IN the matrilineage, in positions equivalent to father's generation. So FZD ≈ father in terms of LINEAGE POSITION. (d) Similarly, MB and MBS are called by distinct terms because mother's brother is lineage authority; his son is too. (e) Reflects MATRILINEAL DESCENT GROUP organization. (f) Crow, some other matrilineal societies.</li>
+                <li><strong>Omaha System (4 marks):</strong> (a) PATRILINEAL emphasis (mirror image of Crow). (b) Key feature: MBD (mother's brother's daughter) is called by the SAME TERM as M (mother). (c) LOGIC: In patrilineal system, your mother's brother (MB) is OUTSIDE your patrilineage (he belongs to mother's father's lineage). But his daughter, in the female line to ego's MB, is in a position equivalent to mother's brother's lineage. She marries OUT to produce children for her husband's lineage. But her genealogical position is "mother-like" — she IS a potential source of wives for your patrilineage. (d) MB and MBS are called "uncle" and "uncle's son" — they are mother's line males who received a wife from your lineage. (e) Reflects PATRILINEAL DESCENT GROUP organization and the flow of women between patrilineages. (f) Omaha, some other patrilineal societies.</li>
+                <li><strong>Comparison (2 marks):</strong> Crow and Omaha are NOT randomly different — they are MIRROR IMAGES reflecting opposite descent systems. Both make perfect sense from descent perspective even though genealogically distant relatives are merged. This demonstrates that terminology is not about genealogical accuracy but about SOCIAL STRUCTURE.</li>
+                <li><strong>Significance (3 marks):</strong> (a) These systems prove Radcliffe-Brown's thesis: terminology reflects social structure. (b) They show descent group membership is MORE IMPORTANT than genealogical distance in determining kinship classification. (c) They illustrate how different societies solve the problem of organizing descent groups — matrilineal societies use Crow logic, patrilineal use Omaha logic. (d) Understanding these systems requires understanding DESCENT ORGANIZATION.</li>
+                <li><strong>Conclusion (1 mark):</strong> Crow and Omaha are exam classics because they beautifully demonstrate the marriage of form (terminology) and function (descent system). Mastering them shows understanding of kinship theory at the deepest level.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Crow system</span><span>Omaha system</span><span>FZD called "aunt"</span><span>MBD called "mother"</span><span>matrilineal logic</span><span>patrilineal logic</span><span>descent group</span><span>lineage membership</span><span>terminology reflects structure</span><span>mirror image systems</span><span>genealogical vs. social logic</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Examiners love this question because it tests deep understanding. The KEY is explaining LOGIC, not just listing terms. If you explain that Crow reflects "your father's sister marries out but her daughter IS in your matrilineage in positions equivalent to father" — you're showing UNDERSTANDING. Best answers explicitly compare and explain both systems + their theoretical significance. 13–14/15 with full explanations.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Joking & Avoidance Relationships (2012, 10m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2012">2012</span>
+              <span>"Write a comprehensive note on joking and avoidance relationships in kinship systems. What functions do they serve?"</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Short answer expecting: (1) clear definition and examples of each, (2) listing of common joking/avoidance relationships, (3) FUNCTIONAL explanation (what social purpose do they serve?). Mention Radcliffe-Brown's structural explanation.</div>
+              <ol class="pyq-steps">
+                <li><strong>Joking Relationships (3 marks):</strong> (a) Licensed relationship with permitted frivolity, teasing, mockery, obscenity. (b) Common with: cross-cousins (especially mother's brother's children), grandparents-grandchildren, some in-laws. (c) Function: MANAGES TENSION. Cross-cousin joking may coexist with cross-cousin marriage preference — teasing is flirtation. Grandparent-grandchild joking (especially grandmother-grandson) may be light-hearted teasing that bonds generations. (d) Radcliffe-Brown: joking manages structurally strained relationships.</li>
+                <li><strong>Avoidance Relationships (3 marks):</strong> (a) Formal, restrained relationship with explicit behavioral restrictions. (b) Common avoidances: mother-in-law (avoid being alone; avoid eye contact; don't eat together), father-in-law, wife's sister, paternal aunt. (c) Function: PREVENTS SEXUAL TENSION. Strict avoidance protects marriages. (d) Radcliffe-Brown: "Mother's Brother in South Africa" — MB is potential rival to father; avoidance necessary.</li>
+                <li><strong>Theoretical Insight (2 marks):</strong> Joking and avoidance are opposite responses to structural TENSION in kinship. Structural distance or potential rivalry produces these behavioral patterns. In same society, you might joke with cross-cousins but avoid wife's mother — both serving to manage structural relationships.</li>
+                <li><strong>Significance (2 marks):</strong> These patterns show kinship is not just about classification but about BEHAVIOR and OBLIGATION. They reveal deep structural features — where societies perceive tension, they impose rules (avoidance) or permit license (joking). This is Radcliffe-Brown's functional approach at its best.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>joking relationships</span><span>avoidance relationships</span><span>cross-cousins</span><span>mother-in-law avoidance</span><span>structural tension</span><span>Radcliffe-Brown</span><span>functional explanation</span><span>marriage protection</span><span>generational bonding</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> For a 10-mark "note," be concise but comprehensive. Define both clearly, give 2–3 examples each, then explain function. Mention Radcliffe-Brown's structural explanation. 8–9/10 with these elements.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Matrilineal vs. Patrilineal Descent with Indian Examples (2010, 15m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2010">2010</span>
+              <span>"Describe the distinction between matrilineal and patrilineal descent with appropriate examples from India."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants clear structural comparison + INDIAN EXAMPLES. Not just abstract definitions. Indian tribal and caste examples demonstrate kinship variation.</div>
+              <ol class="pyq-steps">
+                <li><strong>Patrilineal Descent (5 marks):</strong> (a) Definition: traced through father's line. Sons carry on; daughters marry out. (b) Features: patrilocal residence, patrilineal property, exogamous lineage/clan. (c) Authority: father and senior men. (d) INDIAN EXAMPLES: Most upper-caste Hindu societies (Brahmin, Kshatriya, Vaishya), gotra-based kinship, Munda (patrilineal with Khuntkatti system), many Hindu castes. (e) Gotra: patrilineal exogamous clan; cannot marry within gotra. Sapinda: further restriction to 5–7 generations agnatic.</li>
+                <li><strong>Matrilineal Descent (5 marks):</strong> (a) Definition: traced through mother's line. Property passes mother → sister's son. (b) Features: matrilocal residence, matrilineal property, wife's brother has jural authority (not husband). (c) STRUCTURAL TENSION: husband is outside matrilineage. Wife's brother's interest in children (lineage membership) conflicts with husband's interest. (d) INDIAN EXAMPLES: Khasi (Meghalaya) — youngest daughter inherits house; husband moves in. Property matrilineal; mother's brother is authority. Garo (Meghalaya) — matrilineal, matrilocal, relatively high women's status. Nayar (Kerala) — historically matrilineal (Taliyan system), now patrilineal, but matrilateral ties remain. (e) Matrilineal puzzle: structural instability; risk of patrilinealization over time.</li>
+                <li><strong>Comparison & Consequences (3 marks):</strong> Patrilineality → patrilocal residence, paternal authority, inheritance to sons, corporate patrilineages. Matrilineality → matrilocal residence, wife's brother authority (tension), inheritance to sister's sons, corporate matrilineages but structurally unstable.</li>
+                <li><strong>Significance (2 marks):</strong> India has BOTH patrilineal (majority) and matrilineal (tribal, some South Indian) systems. This diversity shows kinship organization is culturally variable. The differences are not random — they have structural consequences for residence, authority, property, marriage.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>patrilineal</span><span>matrilineal</span><span>patrilocal</span><span>matrilocal</span><span>gotra</span><span>sapinda</span><span>Khasi</span><span>Garo</span><span>Nayar</span><span>Munda</span><span>property inheritance</span><span>authority</span><span>matrilineal puzzle</span><span>structural tension</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Make sure you USE Indian examples, not just generic examples. Gotra for patrilineal North India; Khasi/Garo for matrilineal South India. This shows knowledge of actual Indian kinship systems. 13–14/15 with Indian context.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p1c">QUIZ</span><span>Practice Questions — Kinship, Descent & Terminology</span></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- ENRICHMENT: PDF Ch3 additions for Kinship -->
+
+    <!-- Kroeber's 8 Criteria of Kinship Terminology -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>📊 Kroeber's 8 Criteria (Determinants) of Kinship Terminology — UPSC 2023</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def">In a landmark <strong>1909 paper</strong>, Alfred Louis Kroeber identified the underlying principles that determine how kinship terms are assigned — why different relatives receive the same term (classification) or different terms (description). He proposed <strong>8 criteria</strong> (later Lowie added a 9th — polarity). These criteria explain the logic behind all kinship terminological systems and underlie Murdock's (1949) six-fold classification (Hawaiian, Eskimo, Iroquois, Crow, Omaha, Sudanese).</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>#</div><div>Criterion</div><div>Definition</div><div>Example</div></div>
+          <div class="v-table-row"><div>1</div><div><strong>Generation</strong></div><div>Relations from different generations receive different terms. Most kinship systems recognise this. However, Omaha and Crow terminologies collapse across generations — a father's sister's son (nephew) may be called "father."</div><div>Father vs. Son vs. Grandfather — all different generations, all different terms. Exception: Omaha system classifies MBD (mother's brother's daughter) with own daughter.</div></div>
+          <div class="v-table-row"><div>2</div><div><strong>Sex (Sex of Relative)</strong></div><div>Relatives of different sexes receive different terms. Very common across cultures.</div><div>Father ≠ Mother; Uncle ≠ Aunt; Brother ≠ Sister. English distinguishes sex of relative. Some languages have sex-neutral terms (English "cousin" is sex-neutral).</div></div>
+          <div class="v-table-row"><div>3</div><div><strong>Affinity</strong></div><div>Consanguineal (blood) and affinal (by marriage) relatives are terminologically distinguished. Not found in societies with strong cross-cousin marriage preferences.</div><div>Father vs. Father-in-law; Mother vs. Mother-in-law. Exception: in societies preferring cross-cousin marriage, FB (father's brother) = FiL (father-in-law) — same term.</div></div>
+          <div class="v-table-row"><div>4</div><div><strong>Collaterality</strong></div><div>Distinction between lineal kin (direct ancestors/descendants) and collateral kin (relatives connected through siblings). Father ≠ Uncle because one is lineal, the other collateral.</div><div>Father vs. Uncle (FB/MB); Son vs. Nephew. Eskimo/Descriptive systems maximise collaterality — many distinct terms. Hawaiian/Classificatory systems minimise it — "father" = FB.</div></div>
+          <div class="v-table-row"><div>5</div><div><strong>Bifurcation</strong></div><div>Recognition that relatives may be traced through either a male or female connecting relative (i.e., the sex of the connecting/linking relative matters, not just the relative's own sex).</div><div>Hindu India: mother's parents = Nana/Nani; father's parents = Dada/Dadi — distinguished because the connecting relative (mother vs. father) differs. Bifurcate systems reflect unilineal descent logic.</div></div>
+          <div class="v-table-row"><div>6</div><div><strong>Sex of Speaker</strong></div><div>The term used for a relative varies depending on whether the speaker is male or female.</div><div>Haida people of Pacific Northwest: two different words for "father" — one used by sons, another by daughters. Some Dravidian languages have distinct terms by speaker's sex.</div></div>
+          <div class="v-table-row"><div>7</div><div><strong>Relative Age</strong></div><div>Within a generation, terms distinguish between older and younger kin.</div><div>Telugu: "anna" (elder brother) vs. "thammudu" (younger brother). Hindi: "bhaiya" (elder)/informal "chhotu" (younger). Tamil, Kannada similarly distinguish elder/younger siblings. Reflects seniority-based social hierarchy.</div></div>
+          <div class="v-table-row"><div>8</div><div><strong>Decedence (Deceased vs. Living)</strong></div><div>Different terms assigned to a relative depending on whether that relative is alive or dead. Found in very few societies only.</div><div>Rare: some societies use special vocabulary when referring to deceased kin to show respect or to distinguish the living from the spirits.</div></div>
+          <div class="v-table-row"><div>9</div><div><strong>Polarity</strong> (Lowie)</div><div>Recognition that a relationship consists of two parties — the relationship is seen from both sides with reciprocal terms.</div><div>Aunt ↔ Niece; Uncle ↔ Nephew. English "cousin" violates polarity — both parties use the same term. In many Indian languages, there are distinct terms (FZD = "athai-magan/pen") reflecting directional polarity.</div></div>
+        </div>
+        <div class="v-highlight"><strong>Relevance of Kinship Terms (Rivers/Radcliffe-Brown):</strong> W.H.R. Rivers argued that kinship terminology preserves evidence of past social practices. In Hindu society, "Devar" (husband's younger brother) and "Mausi" (mother's sister) may reflect extinct levirate and sororate practices respectively. Radcliffe-Brown argued that kinship terminology reveals the social structure of a society — by studying terminology, we understand social organisation.</div>
+        <div class="acc-eg">🎯 <strong>Examiner Tip (UPSC 2023, 15M — Kroeber's contribution to kinship studies):</strong> "Kroeber's 1909 paper is the foundation of all systematic kinship terminology analysis. In a 15-mark answer on Kroeber, start with these 8 criteria (with examples) — this is his primary contribution. Then discuss his cultural relativism (kinship systems must be understood within their cultural context), his cross-cultural comparative framework, and his typological approach. Show you know his limitations: overemphasis on terminology over social practice, static analysis. End with his legacy — basis for Murdock's 6-fold classification."</div>
+      </div>
+    </div>
+
+    <!-- A.L. Kroeber's Full Contribution -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🏛️ A.L. Kroeber's Contribution to Kinship Studies — Full Answer Framework</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Alfred Louis Kroeber (1876–1960)</strong> was an American anthropologist and student of Franz Boas, best known for his work on Native American cultures of California and his foundational contributions to kinship studies. His 1909 paper "Classificatory Systems of Relationship" laid the systematic groundwork for understanding how kinship terminology operates cross-culturally. His work synthesised biological kinship (consanguinity) with cultural constructs — showing that kinship is not simply biology but a culturally organised system of meaning.</div>
+        <div class="v-compare">
+          <div class="v-compare-col c1">
+            <div class="v-compare-head">🌟 Key Contributions</div>
+            <ul style="padding-left:16px;line-height:1.9;font-size:13px">
+              <li><strong>8 Criteria of Kinship Terminology (1909):</strong> Identified the logical principles underlying all kinship terminological systems (see previous accordion). This systematic framework enabled cross-cultural comparison for the first time.</li>
+              <li><strong>Kinship Typology &amp; Classification:</strong> Developed a detailed typology of kinship systems based on terminology — paved the way for Murdock's (1949) six-fold classification (Eskimo, Hawaiian, Iroquois, Crow, Omaha, Sudanese).</li>
+              <li><strong>Cultural Relativism in Kinship:</strong> Argued against ethnocentric interpretations. Kinship systems must be understood within their specific cultural context, not judged by Western standards. Each system reflects the social values and descent rules of its society.</li>
+              <li><strong>Kinship as Cultural Construct:</strong> By treating kinship as a cultural construct rather than purely biological, Kroeber shifted the focus from genetics to social meaning — how societies CHOOSE to categorise biological relationships culturally.</li>
+              <li><strong>Comparative and Historical Approach:</strong> Conducted extensive cross-cultural comparisons (esp. Native American societies). Showed kinship systems are dynamic — they evolve historically in response to social changes.</li>
+              <li><strong>Integration with Social Institutions:</strong> Showed kinship systems interact with marriage, inheritance, residence, and political organisation — kinship cannot be understood in isolation (anticipating Radcliffe-Brown's structural analysis).</li>
+              <li><strong>Native American Kinship:</strong> Seminal work on California and other Native American kinship systems — detailed analysis showing their underlying social structures and cultural patterns.</li>
+            </ul>
+          </div>
+          <div class="v-compare-col c2">
+            <div class="v-compare-head">⚠️ Limitations / Criticisms</div>
+            <ul style="padding-left:16px;line-height:1.9;font-size:13px">
+              <li><strong>Overemphasis on Terminology:</strong> Critics argue Kroeber focused too heavily on kinship terms at the expense of actual social practices and lived relationships — "paper kinship" vs. real kinship behaviour</li>
+              <li><strong>Static Analysis:</strong> Kroeber's approach was largely descriptive and classificatory — it lacked analysis of how kinship systems change dynamically over time or how individuals negotiate kinship in practice</li>
+              <li><strong>Underestimation of Agency:</strong> His structural focus underestimated individual agency and the role of personal relationships — kin terms don't capture the warmth, conflict, or creative adaptation within kinship networks</li>
+              <li><strong>Limited to Formal Terminology:</strong> Actual kinship behaviour (joking relations, avoidance, gift exchange, cooperation) cannot be read off from terminology alone — Radcliffe-Brown and later Schneider went beyond terms</li>
+              <li><strong>Kroeber vs. Rivers:</strong> Kroeber argued kinship terms are purely linguistic/psychological categories with no necessary connection to actual social practices. Rivers argued terminology REFLECTS extinct social practices. Modern consensus follows Rivers.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="v-highlight"><strong>Legacy and Significance:</strong> Despite limitations, Kroeber's work laid the foundation for all systematic kinship studies. His typology and comparative approach shaped Murdock's cross-cultural analysis in <em>Social Structure</em> (1949). His cultural relativism became central to American anthropological method. His distinction between classificatory and descriptive terminology (building on Morgan's earlier work) remains analytically useful. Modern kinship studies (Schneider, Carsten) build on AND critique Kroeber's framework.</div>
+        <div class="acc-eg">🎯 <strong>Examiner Tip (UPSC 2023 15M):</strong> "Structure: (1) Introduction — Kroeber in Boasian tradition; (2) 8 criteria — core contribution; (3) Cultural relativism; (4) Kinship as cultural construct; (5) Comparative approach + Native American work; (6) Limitations (terminology-bias, static); (7) Legacy — Murdock's 6 terminologies, modern studies. Use the Kroeber vs. Rivers debate as a 'critical angle.' Always connect to the UPSC syllabus: 'kinship terminology (descriptive and classificatory)' — Kroeber is the key figure for this topic."</div>
+      </div>
+    </div>
+
+    <!-- Filiation and Complementary Filiation -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🔗 Filiation &amp; Complementary Filiation (Fortes) — Descent vs. Kinship</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def">Concepts developed by British anthropologist <strong>Meyer Fortes</strong>, primarily through his fieldwork among the <strong>Tallensi of Ghana</strong>. Filiation and complementary filiation distinguish between formal membership in a descent group (which follows strict descent rules) and the broader web of kinship that every individual maintains with relatives outside their official descent group.</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Concept</div><div>Definition</div><div>Example</div></div>
+          <div class="v-table-row"><div><strong>Descent</strong></div><div>The rule by which membership in a corporate descent group (lineage, clan) is transmitted — patrilineal (through father) or matrilineal (through mother). Descent confers rights, duties, and group membership across generations.</div><div>A Nuer man is a member of his father's patrilineal lineage. He will inherit cattle, land rights, and bride wealth entitlements through that lineage.</div></div>
+          <div class="v-table-row"><div><strong>Filiation</strong></div><div>The allocation of an individual to a specific descent group through the parent-child link. Filiation is the <em>mechanism</em> by which descent operates — it is the specific parent-to-child recognition that places a person within a descent group. Distinguished from descent: descent spans multiple generations; filiation is the single parent-child link.</div><div>A Tallensi child's filiation to his father's patrilineage is established at birth through recognition of paternity. This single link (ego ← father) grants membership in the father's lineage.</div></div>
+          <div class="v-table-row"><div><strong>Complementary Filiation</strong></div><div>In societies with unilineal descent groups, individuals nonetheless maintain significant kinship links with relatives OUTSIDE their own descent group — i.e., through the "other" parent. These links complement (not contradict) the descent group membership. They provide an alternative network of rights, support, and relationships.</div><div>In patrilineal Tallensi society, a man belongs to his father's lineage (descent). BUT he also maintains important ties with his mother's lineage (complementary filiation). When seeking ritual protection or during disputes with his own lineage, he can turn to his maternal kin.</div></div>
+          <div class="v-table-row"><div><strong>Fortes's Tallensi Study</strong></div><div>Among Tallensi of Ghana, Fortes found that individuals treat their complementary filiation links as DIFFERENT from their lineage links, yet equally essential. The lineage provides political and property rights; complementary filiation links provide ritual support and emotional sustenance — they operate in different but complementary domains.</div><div>"The Dynamics of Clanship Among the Tallensi" (1945): lineage = jural/political; maternal kin = mystical/ritual/emotional. A complete person requires both sets of ties.</div></div>
+        </div>
+        <div class="v-highlight"><strong>Why This Distinction Matters:</strong> Complementary filiation explains why people in strictly patrilineal societies still have important relationships with their mother's kin — without contradicting the patrilineal rule. It shows that kinship is more complex than formal descent rules suggest. Fortes's insight: formal descent rules determine corporate group membership; but actual kinship behaviour (who you turn to for help, ritual, protection) draws on both sides. This "dual anchorage" is universal in unilineal societies.</div>
+        <div class="v-highlight"><strong>Descent Theory vs. Alliance Theory — The Great Debate:</strong><br>
+        • <strong>Descent Theory</strong> (Fortes, Evans-Pritchard, Radcliffe-Brown) emphasises how descent groups (lineages, clans) organise social life — society is a structure of corporate descent groups linked through rights, duties, and property. Marriage creates affinal links between descent groups.<br>
+        • <strong>Alliance Theory</strong> (Lévi-Strauss, <em>Elementary Structures of Kinship</em> 1949) emphasises marriage as exchange between groups — the incest taboo forces men to give their sisters/daughters to other groups, creating alliances. Society is a system of exchanging groups, not just co-residing descent groups.<br>
+        • <strong>Modern synthesis:</strong> Both perspectives capture real aspects of social organisation. Descent theory better explains corporate group structure; alliance theory better explains cross-group relationships and marriage patterns. In practice, all societies use both principles.</div>
+        <div class="acc-eg">🎯 <strong>Examiner Tip (UPSC 2016, 20M — "cardinal points of descent and alliance theories"):</strong> "Filiation is a precise technical term — using it signals advanced preparation. Fortes's Tallensi work is the canonical example. For 20-mark answers on descent and alliance: (1) define descent theory (corporate groups, rights, Fortes/Evans-Pritchard); (2) define alliance theory (exchange, incest taboo, Lévi-Strauss); (3) compare: descent = structure of groups; alliance = structure of relations between groups; (4) critique each; (5) complementary filiation shows the two are not mutually exclusive."</div>
+      </div>
+    </div>
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-2-4-family.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous Chapter</span>
+        <span class="chapter-nav-title">Family</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-3-economic-organisation.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next Chapter</span>
+        <span class="chapter-nav-title">Economic Organisation</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"In kinship terminology, the Iroquois system differs from the Eskimo (Lineal) system in that:",opts:["Iroquois merges all cousins with siblings; Eskimo distinguishes cousins from siblings","Iroquois distinguishes parallel cousins from siblings but merges cross-cousins as distinct; Eskimo distinguishes all cousins from siblings","Both are the same system","Iroquois is matrilineal; Eskimo is patrilineal"],a:1,exp:"Iroquois system: parallel cousins (FBC, MZC) are called by SIBLING terms (brother/sister); cross-cousins (FZC, MBC) get distinct terms. This reveals a society with unilineal descent and cross-cousin marriage rules. Eskimo (our system): ALL cousins, whether parallel or cross, are distinguished from siblings and called 'cousin.' Iroquois reflects lineage structure; Eskimo emphasizes nuclear family."},
+  {q:"Lévi-Strauss argued that the incest taboo functions to:",opts:["Prevent genetic deformities (biological function)","Obligate groups to exchange women and create reciprocal alliance between groups","Protect the nuclear family from internal conflict","Enforce patriarchal control over women"],a:1,exp:"Lévi-Strauss's revolutionary insight: incest taboo is NOT a negative constraint but a POSITIVE social force. By prohibiting marriage within your group, it OBLIGES you to give women outside and receive them from others — creating exchange and alliance. This creates reciprocal obligation between groups and is the foundation of human society."},
+  {q:"The Crow kinship terminology system is characterized by merging relatives in ways that reflect:",opts:["Patrilineal descent — father's line dominance","Matrilineal descent — mother's line dominance","Bilateral descent — equal emphasis on both lines","Cross-cousin marriage prohibition"],a:1,exp:"Crow: FZD (father's sister's daughter) is called 'aunt' in some contexts but 'father' in lineage context because in a MATRILINEAL system, father's sister married OUT of the lineage, but her daughter through female line IS IN the matrilineage in a position equivalent to father's generation. The system reflects MATRILINEAL LOGIC. Omaha does the same for PATRILINEAL systems."},
+  {q:"Iravati Karve's classification identified a fundamental kinship divide between North and South India. The Northern zone is characterized by:",opts:["Cross-cousin marriage and Dravidian terminology","Lineal kinship, gotra exogamy, NO cross-cousin marriage, village exogamy","Matrilineal descent and matrilocal residence","Matrilateral cross-cousin marriage preference"],a:1,exp:"Northern zone: Sanskrit literary tradition, lineal kinship (cousins distinguished from siblings), NO cross-cousin marriage (marriage forbidden with MB's daughter or F's sister's daughter), GOTRA EXOGAMY (cannot marry same patrilineal clan), VILLAGE EXOGAMY. This contrasts with South (Dravidian kinship, cross-cousin marriage preferred, especially MBD)."},
+  {q:"The 'matrilineal puzzle' refers to:",opts:["Why matrilineal societies are rare","Why matrilineal systems are structurally unstable due to tension between husbands and wife's brothers for authority over children","Why matrilineal descent is genetically superior","Why matrilineal societies have high divorce rates due to women's freedom"],a:1,exp:"Kathleen Gough & David Schneider's 'matrilineal puzzle': In matrilineal systems, the HUSBAND and WIFE'S BROTHER are in structural competition. Husband provides daily care and sexual access; wife's brother has lineage authority and jural rights over the woman and her children. This creates tension — should the children be raised with the father or uncle? The puzzle is that matrilineal systems create this irresolvable tension, making them structurally less stable than patrilineal or bilateral systems."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

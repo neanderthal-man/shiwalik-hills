@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.1 Tribal Policies, Plans & PVTGs | P2 Anthropology</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Tribal Policies, Plans & PVTGs</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Colonial Tribal Policy: Isolation to Assimilation</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Post-Independence Tribal Policy Framework</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>PVTGs: Definition, Criteria & Recognition</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>PVTG Development Programmes & Schemes</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Tribal Research Institutes & Anthropological Research</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">PVTG</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Policies</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Panch Sheel</span><div class="freq-bar"><div class="freq-fill" style="width:65%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 9.1</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 2 › Tribal Policies, Plans & PVTGs</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 2 · Unit 9.1</span>
+      <h1 class="chapter-title">Tribal Policies, Plans & PVTGs<br><em>Colonial to Contemporary · 75 Particularly Vulnerable Groups</em></h1>
+      <p class="chapter-intro">This unit covers India's tribal policies across three eras: colonial (1757-1947) characterized by hostility, subjugation, and resource extraction; post-Independence (1947-2024) marked by constitutional protection, development planning, and Nehru's Panch Sheel principles; and contemporary (2023+) with PM-JANMAN scheme targeting 75 Particularly Vulnerable Tribal Groups (PVTGs). The unit integrates anthropological research (K.S. Singh's People of India project), policy frameworks (Constitutional Schedules, Tribal Sub-Plans), and contact ethics (Jarawa, Sentinelese). PVTG statistics, Panch Sheel principles, and PM-JANMAN constitute high-frequency UPSC topics.</p>
+      <div class="tag-row">
+        <span class="chip">Colonial Tribal Policy</span>
+        <span class="chip">Panch Sheel</span>
+        <span class="chip">PVTG · 75 Groups</span>
+        <span class="chip">PM-JANMAN 2023</span>
+        <span class="chip c-gold">⭐ High PYQ Freq</span>
+        <span class="chip">Constitutional Safeguards</span>
+        <span class="chip">Forest Rights Act</span>
+        <span class="chip">People of India</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Pillar 1 provides historical context on colonial exploitation. Pillar 2 emphasizes Nehru's vision and constitutional framework. Pillar 3 requires memorization: 75 PVTGs in 18 states + 1 UT with specific criteria. Pillar 4 details current schemes (PM-JANMAN is 2023 and frequently asked). Pillar 5 discusses research and contact dilemmas. Master all 5 pillars for comprehensive 20-mark answers.</div>
+    </section>
+
+    <!-- PILLAR 1: COLONIAL TRIBAL POLICY -->
+    <section id="p1">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Colonial Tribal Policy: Isolation to Assimilation</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📜 Three Phases of British Tribal Policy</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body"><div class="v-timeline"><div class="v-tl-item"><div class="v-tl-year">1757-1850s</div><div class="v-tl-dot"></div><div class="v-tl-content"><div class="v-tl-title">Phase 1: Isolation & Hostility</div><div class="v-tl-text">British viewed tribal forests as revenue sources and tribal peoples as obstacles to colonial extraction. Tribal forest lands declared "reserved".</div></div></div><div class="v-tl-item"><div class="v-tl-year">1850s-1920s</div><div class="v-tl-dot"></div><div class="v-tl-content"><div class="v-tl-title">Phase 2: Military Subjugation & Criminal Classification</div><div class="v-tl-text">Major tribal rebellions crushed militarily. Criminal Tribes Act 1871 classified nomadic tribes as "inherently criminal by birth."</div></div></div><div class="v-tl-item"><div class="v-tl-year">1920s-1947</div><div class="v-tl-dot"></div><div class="v-tl-content"><div class="v-tl-title">Phase 3: Administrative Assimilation</div><div class="v-tl-text">British shifted to "benevolent administration." Created "Scheduled Districts" with special administrators. Goal was cultural assimilation.</div></div></div></div></div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚖️ Criminal Tribes Act 1871 & Its Legacy</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body"><div class="v-def"><div class="v-def-term">Criminal Tribes Act 1871</div><div class="v-def-body">Colonial legislation that declared certain tribes — based on colonial classification — as "criminal by birth." Blamed tribal resistance to colonialism as inherent criminality.</div></div><div class="v-points"><div class="v-point"><div class="v-point-icon">⚖️</div><div class="v-point-text"><strong>Eugenic Logic:</strong> Applied pseudo-scientific racial thinking to justify oppression</div></div><div class="v-point"><div class="v-point-icon">🔓</div><div class="v-point-text"><strong>Repeal:</strong> Officially repealed in 1952 by independent India</div></div><div class="v-point"><div class="v-point-icon">📊</div><div class="v-point-text"><strong>Legacy:</strong> Psychological trauma, social stigma, economic marginalization persist</div></div></div></div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌲 Forest Acts & Tribal Displacement</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Forest Acts 1865 & 1878:</strong> The British employed German forester Dietrich Brandeis to rationalize Indian forests for revenue extraction. The acts classified forests into Reserved (state-controlled), Protected (state with limited access), and Village forests.</p>
+          <p><strong>Impact on Tribes:</strong> Tribal peoples had used forests for millennia for hunting, gathering, shifting cultivation. The Forest Acts CRIMINALIZED these traditional practices. Tribals gathering forest products became POACHERS. This was perhaps the single most DESTRUCTIVE colonial policy toward tribal economies.</p>
+          <p><strong>Loss of Livelihood:</strong> Displacement from forests forced tribes into agricultural labor, indentured labor, or pauperization. The colonial period saw massive tribal impoverishment as forest access was restricted.</p>
+          <p><strong>Post-Colonial Reversal:</strong> Forest Rights Act 2006 recognizes tribal forest rights, reversing colonial forest exclusion. This shows constitutional commitment to rectifying colonial injustice.</p>
+        </div>
+      </div>
+
+      <div class="callout coral">
+        <strong>Criminal Tribes Act 1871 — Frequently Asked</strong><br>
+        Know the 3 phases of colonial tribal policy, the CTA as key discriminatory law, its repeal in 1952 and replacement with Habitual Offenders Act. Understand forest acts' impact on tribal displacement.
+      </div>
+    </section>
+
+    <!-- PILLAR 2: POST-INDEPENDENCE FRAMEWORK -->
+    <section id="p2">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Post-Independence Tribal Policy Framework</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>💡 Panch Sheel: Nehru's Five Principles (1959)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Panch Sheel:</strong> Jawaharlal Nehru enunciated these five principles in 1959, REJECTING colonial assimilationism. These are FOUNDATIONAL to India's tribal policy.</p>
+          <p><strong>The Five Principles:</strong></p>
+          <ol>
+            <li><strong>Development from their own genius:</strong> Tribes should develop according to their own cultural values, NOT forced into mainstream Hindu/Indian culture.</li>
+            <li><strong>Respect for tribal rights in land and forests:</strong> Tribes have HISTORICAL RIGHTS to traditional lands and forests. These must be protected.</li>
+            <li><strong>Train tribal leadership:</strong> Development should be led by tribal leaders, not imposed by outsiders. Build tribal community capacity.</li>
+            <li><strong>Govern through tribal management:</strong> Tribal areas governed through tribal institutions (Fifth and Sixth Schedules), not by outsiders.</li>
+            <li><strong>Judge results by human character quality, not statistics:</strong> Success measured by whether tribal dignity and autonomy are strengthened — NOT just economic numbers.</li>
+          </ol>
+          <p><strong>Significance:</strong> Panch Sheel was REVOLUTIONARY — repudiation of colonial assimilationism, assertion of tribal RIGHTS rather than "civilizing mission." Remains ideological foundation of Indian tribal policy.</p>
+          <p><strong>Examiner Favorite:</strong> "Write a note on Panch Sheel. How relevant today?" is a CLASSIC 15-mark question showing deep understanding.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📜 Constitutional Safeguards: Fifth & Sixth Schedules</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Fifth Schedule (Art. 244):</strong> Applies to Scheduled Areas in States outside Northeast with tribal populations. Special governance features:</p>
+          <ul>
+            <li>Central government has more oversight; state power limited</li>
+            <li>Tribal advisory councils must be consulted</li>
+            <li>Restrictions on land alienation — tribals cannot easily lose land to non-tribals</li>
+            <li>Special officers protect tribal interests</li>
+          </ul>
+          <p><strong>Sixth Schedule (Art. 244):</strong> Applies to Northeast (Assam, Meghalaya, Tripura, Mizoram) with tribal majority. Provides for AUTONOMOUS DISTRICT COUNCILS with significant powers:</p>
+          <ul>
+            <li>District councils can pass laws on local matters</li>
+            <li>Greater tribal self-governance than Fifth Schedule</li>
+            <li>Protects tribal culture, language, religion</li>
+          </ul>
+          <p><strong>Function:</strong> Both protect tribal lands, governance, and cultural autonomy. Responses to colonial displacement and assimilationism.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📋 Dhebar Commission (1960-61) & Tribal Sub-Plan</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Dhebar Commission (1960-61):</strong> First commission specifically on tribal development. Chaired by U.N. Dhebar, examined tribal welfare across India.</p>
+          <p><strong>Key Contributions:</strong></p>
+          <ul>
+            <li>Identified 180+ tribal groups requiring development focus</li>
+            <li>Introduced term "Primitive Tribal Groups" (PTGs) — communities with pre-agricultural technology, low literacy, stagnant population</li>
+            <li>Recommended INTEGRATED TRIBAL DEVELOPMENT PROJECTS (ITDPs) — comprehensive development addressing multiple sectors</li>
+          </ul>
+          <p><strong>Tribal Sub-Plan (TSP, 1974 onwards):</strong> 5-year plans began earmarking SPECIFIC FUNDS for Scheduled Tribe development. Ensures dedicated resources for tribal welfare, not leftover discretionary funds.</p>
+          <p><strong>Renamed:</strong> TSP became "Scheduled Tribe Component of Plan" in 12th Plan onwards — same concept, updated terminology.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⏱️ Post-Independence Timeline</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <table class="compare">
+            <thead><tr><th>Year</th><th>Event</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1950</strong></td><td>Constitution adopted; Fifth & Sixth Schedules defined</td></tr>
+              <tr><td><strong>1952</strong></td><td>Criminal Tribes Act repealed; Habitual Offenders Act replaces it</td></tr>
+              <tr><td><strong>1959</strong></td><td>Panch Sheel enunciated by Nehru</td></tr>
+              <tr><td><strong>1960-61</strong></td><td>Dhebar Commission; introduced PTG concept; ITDP recommendation</td></tr>
+              <tr><td><strong>1974</strong></td><td>Tribal Sub-Plan (TSP) initiated</td></tr>
+              <tr><td><strong>2006</strong></td><td>Forest Rights Act; PTGs renamed PVTGs (75 official groups)</td></tr>
+              <tr><td><strong>2023</strong></td><td>PM-JANMAN launched — Rs 24,000 crore for all 75 PVTGs</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3: PVTG DEFINITION -->
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📋 Key Committees, Commissions & Five-Year Plan Approaches</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-table">
+            <div class="v-table-title">10 Key Committees & Commissions on Tribal Policy</div>
+            <table>
+              <thead><tr><th>Committee</th><th>Year</th><th>Key Recommendation</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Elwin Committee</strong></td><td>1959</td><td>Examination of Multi-Purpose Development Blocks for tribal development</td></tr>
+                <tr><td><strong>Dhebar Commission</strong></td><td>1961</td><td>Integrated approach; identified PTGs; Tribal Sub-Plan strategy; MADA introduced</td></tr>
+                <tr><td><strong>Lokur Committee</strong></td><td>1965</td><td>Defined criteria for STs — primitive traits, distinct culture, geographic isolation, shyness of contact, backwardness</td></tr>
+                <tr><td><strong>Shilu Ao Committee</strong></td><td>1966</td><td>Policy of progressive advancement and economic betterment for tribal integration</td></tr>
+                <tr><td><strong>L.P. Vidyarthi Expert Committee</strong></td><td>1972</td><td>Formulated new strategy during the Fifth Five-Year Plan; anthropological perspective in tribal development</td></tr>
+                <tr><td><strong>Sivaraman Committee</strong></td><td>1978</td><td>Sub-plan approach for development in backward areas; recommended TSP</td></tr>
+                <tr><td><strong>Bhuria Committee</strong></td><td>1991</td><td>Recommendations leading directly to enactment of PESA Act, 1996</td></tr>
+                <tr><td><strong>Bhuria Commission</strong></td><td>2002-04</td><td>Fifth Schedule, tribal land, forests, health, education, Panchayats, tribal women</td></tr>
+                <tr><td><strong>Mungekar Committee</strong></td><td>2005</td><td>Administration and governance issues; noted non-direction from Centre to states on critical tribal issues</td></tr>
+                <tr><td><strong>Bandopadhyay Committee</strong></td><td>2006</td><td>Development and governance in Left-Wing Extremist (LWE) areas</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-table">
+            <div class="v-table-title">Five-Year Plans and Their Approach to Tribal Development</div>
+            <table>
+              <thead><tr><th>Plan</th><th>Period</th><th>Key Tribal Development Approach</th></tr></thead>
+              <tbody>
+                <tr><td><strong>1st Plan</strong></td><td>1951-56</td><td>Community Development Programme; assistance to develop tribal resources while preserving cultural traits</td></tr>
+                <tr><td><strong>2nd Plan</strong></td><td>1956-61</td><td>Establishment of Special Multi-purpose Tribal (SMPT) Blocks in 115 initial tribal blocks</td></tr>
+                <tr><td><strong>3rd Plan</strong></td><td>1961-66</td><td>SMPT Blocks renamed Tribal Development Blocks (TDB) in areas with over 60% tribal population</td></tr>
+                <tr><td><strong>4th Plan</strong></td><td>1969-74</td><td>Targeted programs: Small Farmers Development Agencies + Tribal Development Agencies (TDA)</td></tr>
+                <tr><td><strong>5th Plan</strong></td><td>1974-79</td><td><strong>Tribal Sub-Plan (TSP)</strong> adopted to narrow development gap; PTGs identified</td></tr>
+                <tr><td><strong>6th Plan</strong></td><td>1980-85</td><td>Continuation of TSP; Modified Area Development Approach (MADA) for smaller pockets</td></tr>
+                <tr><td><strong>7th Plan</strong></td><td>1985-90</td><td>Emphasis on TDB development and administrative structures; strengthening grassroots institutions</td></tr>
+                <tr><td><strong>8th Plan</strong></td><td>1992-97</td><td>Focus on equity, participation, and protection of tribal economy and rights; TSP renamed STC</td></tr>
+                <tr><td><strong>9th Plan</strong></td><td>1997-02</td><td>Decentralized planning, Panchayati Raj, PESA implementation; tribal rights protection</td></tr>
+                <tr><td><strong>10th Plan</strong></td><td>2002-07</td><td>Livelihood support, infrastructure, education, health, housing for tribal development</td></tr>
+                <tr><td><strong>11th Plan</strong></td><td>2007-12</td><td>Inclusive growth and sustainable development; greater tribal participation in planning</td></tr>
+                <tr><td><strong>12th Plan</strong></td><td>2012-17</td><td>Addressing tribal challenges, proactive planning, monitoring and evaluation emphasis</td></tr>
+              </tbody>
+            </table>
+            <div class="v-table-note">Key UPSC Fact: TSP (Tribal Sub-Plan) introduced in 1974 during 5th Plan = most important tribal development mechanism. Renamed Scheduled Tribes Component (STC) in 8th Plan. David Arnold's three-phase analysis: Pre-mid 19th C (sovereignty contest) → 1850-1919 (resource control, governance institutions) → 1919-1947 (nationalism + tribal rights recognition).</div>
+          </div>
+        </div>
+      </div>
+
+    <section id="p3">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>PVTGs: Definition, Criteria & Recognition</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📝 PTG → PVTG: Terminology Evolution (2006)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>PTG (Primitive Tribal Groups, 1960):</strong> Dhebar Commission classified certain groups as PTGs based on pre-agricultural technology, low literacy, stagnant population. Original term used for 70+ identified groups.</p>
+          <p><strong>Problem:</strong> "Primitive" carries pejorative connotations — implying "backward" or "less civilized." Anthropologists moved away from this terminology.</p>
+          <p><strong>PVTG (Particularly Vulnerable Tribal Groups, 2006):</strong> Government officially renamed PTGs as PVTGs — emphasizing VULNERABILITY due to socioeconomic marginalization, NOT inherent "primitiveness." The new term is politically and scientifically more appropriate.</p>
+          <p><strong>Current Status:</strong> 75 PVTGs officially recognized across 18 States + 1 Union Territory (Andaman & Nicobar Islands). This is a CRITICAL STATISTIC to memorize for UPSC.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>✅ Four PVTG Criteria (Dhebar Commission & Government)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <table class="compare">
+            <thead><tr><th>Criterion</th><th>Definition</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1. Pre-agricultural Technology</strong></td><td>Hunting, gathering, shifting cultivation; NOT fully sedentary agriculture</td></tr>
+              <tr><td><strong>2. Stagnant/Declining Population</strong></td><td>Growth rate slower than national average; may be declining</td></tr>
+              <tr><td><strong>3. Extremely Low Literacy</strong></td><td>Literacy rate FAR below state/national average (often < 20%)</td></tr>
+              <tr><td><strong>4. Subsistence-Level Economy</strong></td><td>Living at bare survival level; minimal income above subsistence</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Cumulative Vulnerability:</strong> PVTGs exhibit ALL FOUR characteristics simultaneously. The combination creates MULTIPLE LAYERS of vulnerability — economic, educational, technological, demographic.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🗺️ 75 PVTGs: Distribution & Notable Groups</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>CRITICAL for UPSC:</strong> The number "75" is almost ALWAYS asked. "How many PVTGs are recognized in India?" Answer: <strong>75 (across 18 states + 1 UT)</strong>.</p>
+          <p><strong>Regional Distribution:</strong></p>
+          <ul>
+            <li><strong>Andaman & Nicobar Islands:</strong> 4 PVTGs (Sentinelese, Jarawa, Shompen, Great Andamanese) — TRIBAL ISOLATION CASES</li>
+            <li><strong>Andhra Pradesh/Telangana:</strong> Chenchu, Korwa, Yanadi</li>
+            <li><strong>Chhattisgarh:</strong> Baiga, Hill Maria, Muria, Kamar</li>
+            <li><strong>Jharkhand:</strong> Birhor, Asur, Mal Pahariya, Korwa</li>
+            <li><strong>Odisha:</strong> Bondas, Didayis, Kutia Kondh, Saura</li>
+            <li><strong>Tamil Nadu:</strong> Toda, Kota, Irula, Paniya</li>
+            <li><strong>Northeast:</strong> Various tribal groups with pre-agricultural practices</li>
+          </ul>
+          <p><strong>Notable PVTGs (media attention, vulnerability):</strong></p>
+          <ul>
+            <li><strong>Sentinelese:</strong> Completely uncontacted tribe (50-150 population). No outside contact policy since 1956. Hostile to intruders.</li>
+            <li><strong>Jarawa:</strong> Hunter-gatherers; limited contact initiated 1998 (controversial). Supreme Court banned Andaman Trunk Road tourism (2002).</li>
+            <li><strong>Chenchu:</strong> Forest hunters; significant population; extensively studied</li>
+            <li><strong>Birhor:</strong> Nomadic hunters; severely marginalized</li>
+            <li><strong>Toda:</strong> Pastoral group; distinct language and culture; hill-based Tamil Nadu</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📊 ST vs PVTG Comparison</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <table class="compare">
+            <thead><tr><th>Aspect</th><th>Scheduled Tribes</th><th>PVTG</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Number</strong></td><td>750+ recognized tribes</td><td>75 PVTGs (subset)</td></tr>
+              <tr><td><strong>Technology</strong></td><td>Diverse (agricultural, pastoral, etc.)</td><td>Pre-agricultural only</td></tr>
+              <tr><td><strong>Literacy</strong></td><td>Varies</td><td>Extremely low (often <20%)</td></tr>
+              <tr><td><strong>Population</strong></td><td>Mixed trends</td><td>Stagnant or declining</td></tr>
+              <tr><td><strong>Policy Focus</strong></td><td>General reservations, welfare</td><td>INTENSIVE: C-cum-D, PM-JANMAN, special support</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Key Distinction:</strong> All PVTGs are STs, but NOT all STs are PVTGs. PVTGs are the MOST VULNERABLE requiring specialized intense efforts.</p>
+        </div>
+      </div>
+
+      <div class="callout gold">
+        <strong>75 PVTGs in 18 States + 1 UT — Memorize This Number</strong><br>
+        Almost guaranteed in UPSC questions. When asked about PVTGs: "75 officially recognized PVTGs distributed across 18 states and 1 union territory (Andaman & Nicobar), including highly isolated groups like Sentinelese and Jarawa."
+      </div>
+    </section>
+
+    <!-- PILLAR 4: DEVELOPMENT PROGRAMMES -->
+    <section id="p4">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>PVTG Development Programmes & Schemes</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>💰 PM-JANMAN 2023: Rs 24,000 Crore Flagship Scheme</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>PM-JANMAN = PM Janjati Adivasi Nyaya Maha Abhiyan (2023):</strong> India's CURRENT flagship scheme for PVTG development. Total allocation: <strong>Rs 24,000 crore</strong> — MAJOR investment signaling government commitment.</p>
+          <p><strong>Scope (9 Ministries):</strong> Ministry of Tribal Affairs (lead), Rural Development, Education, Health, Housing, Roads, Agriculture, Labour, Panchayati Raj.</p>
+          <p><strong>Components (Multi-Sectoral):</strong></p>
+          <ul>
+            <li>Housing: Pucca houses for PVTG families</li>
+            <li>Health: Mobile clinics, ANM services, nutrition, MMR/IMR reduction</li>
+            <li>Water & Sanitation: Safe drinking water, toilets, hygiene</li>
+            <li>Road Connectivity: All-weather roads to services</li>
+            <li>Electricity & Digital: Solar power, internet access</li>
+            <li>Education: Schools, EMRS, vocational training</li>
+            <li>Livelihood: Skill training, MFP market linkages</li>
+            <li>Cultural Preservation: Language, arts, cultural institutions</li>
+          </ul>
+          <p><strong>Coverage:</strong> ALL 75 PVTGs across 18 states + 1 UT.</p>
+          <p><strong>Examiner Significance:</strong> PM-JANMAN (2023) is RECENT — almost guaranteed in 2024-2025 papers. Questions likely: "What is PM-JANMAN? Objectives and components?"</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌳 Forest Rights Act 2006: Tribal Rights Recognition</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Full Name:</strong> The Scheduled Castes and Scheduled Tribes (Recognition of Forest Rights) Act, 2006</p>
+          <p><strong>Historical Context:</strong> Directly reverses colonial Forest Acts (1865, 1878) that criminalized tribal forest use. FRA 2006 recognizes tribal RIGHTS to forests.</p>
+          <p><strong>Two Categories of Rights:</strong></p>
+          <ul>
+            <li><strong>Individual Forest Rights:</strong> ST individuals can claim usufruct rights on up to 4 hectares. Can harvest timber, minor forest produce, medicinal plants.</li>
+            <li><strong>Community Forest Rights:</strong> ST communities can collectively manage forest areas, access bamboo, water, pasture. Can form forest management councils.</li>
+          </ul>
+          <p><strong>Implementation:</strong> Gram Sabhas initiate claims; community recognizes ST/traditional forest dwellers with historical rights; rights recorded in government records. Requires community consensus.</p>
+          <p><strong>Impact:</strong> Enables millions of tribal users to legally access forests, practice traditional livelihoods without fear of law. Increases tribal income through MFP sales.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏫 EMRS & Other Development Schemes</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Eklavya Model Residential Schools (EMRS):</strong> High-quality boarding schools for ST children in remote areas. 1 EMRS per ST-concentrated block. Target: 740 schools by 2023. PVTG children given priority. Focus on STEM education + tribal language/culture preservation.</p>
+          <p><strong>Conservation-cum-Development (C-cum-D):</strong> Plans specifically targeting PVTGs with 100% central government funding. Integrates CONSERVATION (tribal culture, forest habitat) with DEVELOPMENT (livelihood, health, education).</p>
+          <p><strong>Van Dhan Vikas Kendras:</strong> Forest Wealth Development Centers — clusters of tribal entrepreneurs trained in processing Minor Forest Produce (MFP). Increases MFP value; links tribals to markets.</p>
+          <p><strong>TRIFED (Tribal Cooperative Marketing Development Federation):</strong> National-level body creating market linkages for tribal MFP products. "Tribes India" brand sells tribal products nationally and internationally.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚠️ PVTG Development Challenges: Contact Ethics</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Contact Ethics Dilemma:</strong> Some PVTGs (Sentinelese, Jarawa) have isolation histories. Development requires contact. Question: Should we contact them? Is isolation protection or deprivation?</p>
+          <p><strong>Sentinelese Case:</strong> Estimated 50-150 population on North Sentinel Island. Completely uncontacted; have killed intruders. Indian government maintains non-contact policy since 1956. Medical anthropologists debate ethics of maintaining isolation.</p>
+          <p><strong>Jarawa Case:</strong> Limited contact initiated 1990s. Controversy over "Jarawa tourism" — media covered naked Jarawa on roads. Supreme Court ordered tourism ban on Andaman Trunk Road (2002) to prevent exploitation.</p>
+          <p><strong>Cultural Change Question:</strong> Does development inevitably erode tribal culture? PVTG development involves schooling, modern medicine, market integration — all change traditional practices. Some scholars see this as inevitable modernization. Others see loss of indigenous knowledge and autonomy.</p>
+          <p><strong>UNDRIP (UN Declaration on Rights of Indigenous Peoples, 2007):</strong> International standard requiring "Free, Prior and Informed Consent" (FPIC) of indigenous communities BEFORE any development. India is signatory. FPIC principle means tribal consent is MANDATORY.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5: RESEARCH & NGOs -->
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚠️ 10 Critical Issues Facing PVTGs — With Case Studies</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-cards v-cards-2">
+            <div class="v-card c1">
+              <div class="v-card-title">a. Identification Inconsistency</div>
+              <div class="v-card-body">Different states employ diverse methods to identify PVTGs. Loose consideration of MoTA's guidelines results in inconsistency. <br><em>Case Study:</em> <strong>Nitin Rai (2010)</strong> — Soliga Tribe, Karnataka: studied economic impact of state forest policies on traditional livelihoods including honey collection and shifting cultivation.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">b. Outdated Information</div>
+              <div class="v-card-body">Synonyms for the same group often appear in the list (e.g., Mankidia and Birhor in Odisha). AnSI notes pressing need for modernisation of lists. <br><em>Case Study:</em> <strong>Govind Kelkar (2002)</strong> — Sahariya Tribe, MP: explored Sahariya's struggle to access education due to language barrier and cultural differences.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">c. Shortcomings in Baseline Surveys</div>
+              <div class="v-card-body">Baseline surveys exist for only ~40 of 75 PVTGs. This hampers effective execution of welfare schemes. <br><em>Case Study:</em> <strong>Manish Chandi (2006)</strong> — Jarawas of Andaman: examined health crises from contact with outsiders and transmission of diseases like measles.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">d. Uneven Welfare Benefits</div>
+              <div class="v-card-body">Certain PVTGs receive benefits in limited areas but are neglected in others (e.g., Lanjia Saora in Odisha). <br><em>Case Study:</em> <strong>Felix Padel (2010)</strong> — Dongria Kondh, Odisha: "Out of This Earth" reveals mining conflicts in Niyamgiri Hills and tribe's resistance to losing sacred lands.</div>
+            </div>
+            <div class="v-card c5">
+              <div class="v-card-title">e. Effects of Developmental Projects</div>
+              <div class="v-card-body">Tribal communities, especially PVTGs, suffer negative effects from large-scale projects (dams, mines) as noted by Standing Committee 2002. <br><em>Case Study:</em> <strong>Tarun Chhabra (2009)</strong> — Toda Tribe, Nilgiri Hills: "The Toda Landscape" shows decline in Toda's unique embroidery art and languages.</div>
+            </div>
+            <div class="v-card c6">
+              <div class="v-card-title">f. Denial of Land Rights</div>
+              <div class="v-card-body">Forced removal for conservation (Baiga families from Achanakmar Tiger Reserve 2009). Despite FRA, habitat rights are infringed. <br><em>Case Study:</em> <strong>Nandini Sundar (2007)</strong> — Baiga Tribe, Chhattisgarh/MP: tribe's struggles with legal barriers in accessing forest resources post-FRA.</div>
+            </div>
+          </div>
+
+          <div class="v-cards v-cards-2">
+            <div class="v-card c1">
+              <div class="v-card-title">g. Livelihood Challenges</div>
+              <div class="v-card-body">Shrinking forests and conservation policies affect ability to gather Non-Timber Forest Produce (NTFP). Lack of market awareness leads to exploitation by intermediaries and middlemen.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">h. Health Concerns</div>
+              <div class="v-card-body">PVTGs face numerous health issues due to poor living conditions, lack of healthcare access, and deforestation. <strong>Uncontacted tribes</strong> like Sentinelese in Andaman are at significant risk if exposed to diseases from outsiders (COVID-19 spread to Great Andamanese tribals).</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">i. Education Gap</div>
+              <div class="v-card-body">Literacy, especially among women, remains low within PVTGs — averaging 30-40%. Language barriers, cultural differences, and distance to schools compound the problem.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">j. Andaman & Nicobar Vulnerabilities</div>
+              <div class="v-card-body">Outsiders' influence has disrupted land use, sea usage, and biodiversity. Despite legal orders to close The Andaman Trunk Road (ATR) to protect tribes like the Jarawa, violations continue — including intrusive "human safaris" that treat tribals as tourist attractions.</div>
+            </div>
+          </div>
+
+          <div class="v-highlight">
+            <strong>Triumph Case Study — Dongria Kondh (Niyamgiri):</strong> The decades-long movement by the Dongria Kondh against bauxite mining was rewarded when the Supreme Court (2013) decreed they would have a decisive say in Vedanta's mining project. The 12 Gram Sabhas unanimously prohibited mining — a landmark recognition that <em>cultural rights over sacred hills supersede corporate rights over minerals</em>. NGO: Niyamgiri Suraksha Samiti facilitated this process.
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏛️ National Advisory Council Recommendations on PVTGs</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-points">
+            <div class="v-points-title">NAC Recommendations — UPSC Ready</div>
+            <div class="v-point">
+              <div class="v-point-icon">📊</div>
+              <div class="v-point-content">The Ministry of Tribal Affairs should create a <strong>specially designed census for PVTGs</strong> including the status of their socio-economic indicators. A Human Development Index specifically for PVTGs should be developed (announced June 2023 by Union Tribal Affairs Minister for ~28 lakh PVTG people).</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">🚫</div>
+              <div class="v-point-content"><strong>Displacement of PVTGs</strong> should be considered as the last option. If inevitable, appropriate rehabilitation measures should be formed beforehand to prevent any culture shock.</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">📉</div>
+              <div class="v-point-content">Prepare a <strong>vulnerability index</strong> for PVTGs; allocate resources on the basis of degree of vulnerability — not administrative convenience.</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">📖</div>
+              <div class="v-point-content">Create awareness about available laws like <strong>PESA, FRA</strong>, etc. among the tribals themselves — empower them to demand their rights.</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">💼</div>
+              <div class="v-point-content">Develop <strong>livelihood strategies</strong> based on a rights-based and felt-needs approach. Design development programmes respecting tribal priorities, not bureaucratic efficiency.</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">🌿</div>
+              <div class="v-point-content">Conservation and enhancement of existing livelihoods via Tribal Research Institutes and TRIFED. Examples: <em>Irula</em> — snake venom extraction; <em>Kattunaikan</em> — honey collection; <em>Kotas</em> — metal work.</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">🍚</div>
+              <div class="v-point-content">Extension of <strong>food security schemes</strong> to PVTGs on a priority basis. PVTGs should be first in the queue, not the last.</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">🤝</div>
+              <div class="v-point-content">Involve <strong>NGOs and anthropologists</strong> for capacity building of tribals for social mobilisation, governance, and programme implementation — not just as researchers but as facilitators.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <section id="p5">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Tribal Research Institutes & Anthropological Research</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔬 Tribal Research Institutes (TRIs)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Overview:</strong> Almost every state with tribal population has established a TRI. Functions:</p>
+          <ul>
+            <li>Documentation: Recording tribal history, culture, languages, oral traditions</li>
+            <li>Research: Studying tribal societies, problems, development needs</li>
+            <li>Policy Advice: Providing research-based recommendations to government</li>
+            <li>Capacity Building: Training tribal leaders, scholars, researchers</li>
+            <li>Preservation: Archiving tribal knowledge, languages, cultural artifacts</li>
+          </ul>
+          <p><strong>Institutional Partnership:</strong> TRIs collaborate with universities, Anthropological Survey of India, international research bodies. Ensures local relevance and global standards.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🗺️ "People of India" Project: 4,635 Communities (1985-92)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Anthropological Survey of India (AnSI):</strong> Government's premier anthropological research institution.</p>
+          <p><strong>"People of India" Project (1985-1992):</strong> LANDMARK multi-year project under K.S. Singh (Director General of AnSI). Aimed to comprehensively document ALL communities in India.</p>
+          <p><strong>Scope & Output:</strong></p>
+          <ul>
+            <li>Documented 4,635 distinct communities across India</li>
+            <li>Published 43 volumes of detailed ethnographic studies</li>
+            <li>Covered scheduled tribes, scheduled castes, other communities</li>
+            <li>First-ever comprehensive taxonomy of Indian communities</li>
+          </ul>
+          <p><strong>Key Finding:</strong> Project found that ONLY approximately 25% of those officially classified as "Scheduled Tribes" strictly met anthropological tribal criteria. Some "STs" are actually Hindu castes that got scheduled. This raised questions about ST categorization.</p>
+          <p><strong>UPSC Frequency:</strong> "People of India project documented X communities" — ALMOST GUARANTEED stat question. Answer: <strong>4,635 communities in 43 volumes, 1985-92, K.S. Singh</strong>.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🤝 NGO Role & Action Anthropology</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Types of NGOs in Tribal Welfare:</strong></p>
+          <ul>
+            <li>Advocacy NGOs: Fight for tribal rights; document atrocities; conduct litigation</li>
+            <li>Implementation NGOs: Run schools, clinics, livelihood programs (Gram Vikas, PRADAN, Eklavya)</li>
+            <li>Research NGOs: Conduct anthropological research; document traditional knowledge</li>
+            <li>Resource Management NGOs: Help communities manage forests, water, commons</li>
+          </ul>
+          <p><strong>Notable NGOs:</strong> Seva Bharati, Gram Vikas, PRADAN, Eklavya Foundation, IUCN-NatCom.</p>
+          <p><strong>Action Anthropology Model (Sol Tax):</strong> Modern tribal research increasingly uses action anthropology — anthropologists work WITH communities on development, rights documentation, livelihood. More ethical and effective than pure knowledge extraction. Participatory Rural Appraisal (PRA) methods involve tribal communities in research design and interpretation.</p>
+        </div>
+      </div>
+
+      <div class="callout blue">
+        <strong>People of India Project: 4,635 Communities in 43 Volumes (1985-92, K.S. Singh)</strong><br>
+        Frequently tested stat. Landmark AnSI project documenting all Indian communities. Key finding: only 25% of official "Scheduled Tribes" meet anthropological tribal criteria. Shows complexity of tribal classification.
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🤝 10 Roles of NGOs in Tribal Welfare + Notable NGOs</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-table">
+            <div class="v-table-title">10 Roles of NGOs in Tribal Welfare (PDF Source: VisionIAS AnthroEdge)</div>
+            <table>
+              <thead><tr><th>#</th><th>Role</th><th>Description</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td><strong>Preserving Indigenous Knowledge</strong></td><td>Document tribal communities' traditional knowledge about forests, environment, flora, and fauna threatened by industrialisation</td></tr>
+                <tr><td>2</td><td><strong>Health & Medical Practices</strong></td><td>Promote and preserve tribal medical practices; address health issues; educate tribes about hygiene and holistic well-being</td></tr>
+                <tr><td>3</td><td><strong>Empowering Tribal Youth</strong></td><td>Partner with local bodies for youth engagement; impart vocational training and skill development using audio-visual aids</td></tr>
+                <tr><td>4</td><td><strong>Government Policy Awareness</strong></td><td>Bridge the information gap between tribes and policies; educate tribes about government schemes; empower to access rights</td></tr>
+                <tr><td>5</td><td><strong>Livelihood Enhancement</strong></td><td>Facilitate income-generating activities; provide skill training for employment and entrepreneurship; reduce subsistence dependence</td></tr>
+                <tr><td>6</td><td><strong>Cultural Preservation</strong></td><td>Support and revive tribal art forms, crafts, music, and dance; promote cultural pride and identity</td></tr>
+                <tr><td>7</td><td><strong>Women Empowerment</strong></td><td>Advocate for gender equality among tribal communities; provide skill development and economic empowerment for tribal women</td></tr>
+                <tr><td>8</td><td><strong>Education Advancement</strong></td><td>Facilitate access to quality education for tribal children; organise workshops to improve learning outcomes</td></tr>
+                <tr><td>9</td><td><strong>Social Advocacy</strong></td><td>Advocate for human rights and dignity of tribal communities; raise awareness about discrimination and social issues</td></tr>
+                <tr><td>10</td><td><strong>Collaborative Development</strong></td><td>Engage tribal communities in collaborative development initiatives; address multifaceted challenges through holistic approaches</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-table">
+            <div class="v-table-title">Important NGOs Working with Tribal Communities in India</div>
+            <table>
+              <thead><tr><th>Organisation</th><th>Region / State</th><th>Tribe Served</th><th>Key Activities</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Vanavasi Kalyan Ashram</strong></td><td>Central & Eastern India tribal belts</td><td>Wide range of tribes across states</td><td>Education, health, socio-economic development among tribal communities</td></tr>
+                <tr><td><strong>Tribal Health Initiative (THI)</strong></td><td>Sittilingi valley, Tamil Nadu</td><td>Malavasi tribe</td><td>Hospital, community health programs, organic farming initiatives</td></tr>
+                <tr><td><strong>BAIF Development Research Foundation</strong></td><td>Maharashtra, Rajasthan, Gujarat, Karnataka</td><td>Various tribal communities</td><td>Livestock breeding, watershed development, agri-based livelihoods</td></tr>
+                <tr><td><strong>Gram Vikas</strong></td><td>Odisha, Jharkhand, Chhattisgarh, MP, AP</td><td>Various tribal communities</td><td>Sustainable water supply systems, sanitation infrastructure</td></tr>
+                <tr><td><strong>SPREAD</strong> (Society for Promotion of Rural Education and Development)</td><td>Koraput, Odisha</td><td>Tribal communities of Koraput</td><td>Education, health, sustainable agriculture, community rights</td></tr>
+                <tr><td><strong>Ekal Vidyalaya</strong></td><td>Jharkhand, Chhattisgarh, Odisha, NE States</td><td>Wide range of tribes</td><td>One-teacher schools, health initiatives, digital literacy programs</td></tr>
+                <tr><td><strong>Samerth Charitable Trust</strong></td><td>Gujarat, Chhattisgarh</td><td>Various tribal communities</td><td>Education, health, livelihoods, disaster risk reduction</td></tr>
+                <tr><td><strong>Tribal Development Foundation</strong></td><td>Andhra Pradesh</td><td>Chenchu tribe (PVTG)</td><td>Education, health, agriculture, women's empowerment</td></tr>
+                <tr><td><strong>Niyamgiri Suraksha Samiti</strong></td><td>Niyamgiri Hills, Odisha</td><td>Dongria Kondh</td><td>Aided 12 Gram Sabhas to reject Vedanta's bauxite mining project; landmark SC 2013 case</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-compare">
+            <div class="v-compare-col">
+              <div class="v-compare-header">Challenges Facing NGOs</div>
+              <ul class="v-compare-list">
+                <li><strong>Power Imbalance:</strong> Disproportionate foreign funding turns some NGOs into MNC-like entities</li>
+                <li><strong>Funds Misuse:</strong> Can facilitate tax evasion and money laundering (e.g., Sabrang Trust case)</li>
+                <li><strong>Token NGOs:</strong> Only ~1.5% of India's 1-2 million NGOs actively engage in development</li>
+                <li><strong>Political Entanglement:</strong> Some NGOs engage in political activism or act as proxies for foreign interests</li>
+                <li><strong>Urban Concentration:</strong> Centralisation limits rural/remote tribal outreach</li>
+                <li><strong>Governance Issues:</strong> Weak structures hinder transparency and efficient functioning</li>
+              </ul>
+            </div>
+            <div class="v-compare-col">
+              <div class="v-compare-header">NGO Strengths Over Government</div>
+              <ul class="v-compare-list">
+                <li><strong>Grassroots Connect:</strong> Better understanding of local tribal culture, language, and needs</li>
+                <li><strong>Flexibility:</strong> Can quickly adapt programmes unlike bureaucratic government schemes</li>
+                <li><strong>Advocacy:</strong> Can hold government accountable through litigation and public pressure</li>
+                <li><strong>Community Trust:</strong> Often more trusted than government officials by tribal communities</li>
+                <li><strong>Innovation:</strong> Pilot programmes that can be scaled by government (e.g., THI organic farming model)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <section id="pyq">
+      <h2 style="border-bottom:3px solid #d4a574;padding-bottom:0.5rem;margin:2rem 0;">Past Year Questions & Examiner Framework</h2>
+
+      <div class="pyq-section">
+        <div class="pyq-card">
+          <div class="pyq-head" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge">2023 · 20 Marks</span>
+            <span class="pyq-text">"What are Particularly Vulnerable Tribal Groups (PVTGs)? Discuss the policy measures for their development in India."</span>
+            <span class="pyq-arrow">▼</span>
+          </div>
+          <div class="pyq-body">
+            <div class="examiner-pattern">
+              <strong>Pattern:</strong> Define PVTG (rename from PTG 2006) → Dhebar criteria (4 elements) → 75 PVTGs in 18 states + 1 UT → policy measures (C-cum-D, ITDP, TSP, PM-JANMAN 2023) → challenges
+            </div>
+            <div class="pyq-steps">
+              <strong>Framework for 18+ marks:</strong>
+              <ol>
+                <li><strong>Definition (3 marks):</strong> "75 PVTGs officially recognized across 18 states and 1 union territory. Renamed from PTG in 2006."</li>
+                <li><strong>Criteria (4 marks):</strong> Pre-agricultural technology, stagnant/declining population, extremely low literacy, subsistence economy.</li>
+                <li><strong>Policy Measures (6 marks):</strong> C-cum-D, ITDPs, TSP, PM-JANMAN (Rs 24,000 cr), EMRS schools, Forest Rights Act 2006.</li>
+                <li><strong>Examples (3 marks):</strong> PM-JANMAN components: housing, health, roads, education, livelihood.</li>
+                <li><strong>Challenges (4 marks):</strong> Contact ethics, cultural change, implementation gaps, FPIC compliance.</li>
+              </ol>
+            </div>
+            <div class="pyq-keywords">
+              <strong>Keywords:</strong> PVTG, 75 communities, Dhebar, pre-agricultural, PM-JANMAN, Rs 24,000 crore, Forest Rights Act, EMRS, FPIC, Sentinelese, Jarawa
+            </div>
+            <div class="score-tip">
+              <strong>Scoring Tip:</strong> Use exact "75 PVTGs in 18 states + 1 UT." Reference PM-JANMAN 2023 as recent flagship. Mention Sentinelese/Jarawa contact ethics. This shows specific and sophisticated knowledge.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-card">
+          <div class="pyq-head" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge">2021 · 15 Marks</span>
+            <span class="pyq-text">"Write a note on Panch Sheel. How relevant is it in contemporary India's tribal development policy?"</span>
+            <span class="pyq-arrow">▼</span></div>
+          <div class="pyq-body">
+            <div class="examiner-pattern">
+              <strong>Pattern:</strong> Define Panch Sheel (5 principles, Nehru 1959) → contrast colonial assimilationism → assess current relevance (strengths vs limitations)
+            </div>
+            <div class="pyq-steps">
+              <strong>Framework for 12-15 marks:</strong>
+              <ol>
+                <li><strong>Context (3 marks):</strong> Nehru 1959, explicitly rejecting colonial assimilationism. Foundation of India's tribal policy.</li>
+                <li><strong>Five Principles (5 marks):</strong> Own genius, land/forest rights, tribal leadership, tribal management, human character quality.</li>
+                <li><strong>Contrast (2 marks):</strong> Colonial: assimilation, extraction. Panch Sheel: respect, rights, autonomy. Revolutionary shift.</li>
+                <li><strong>Relevance (4 marks):</strong> Strengths — ideals in Constitutional Schedules, FRA 2006, PM-JANMAN. Limitations — dams, mines often proceed without tribal consent. Gap between principle and practice.</li>
+              </ol>
+            </div>
+            <div class="score-tip">
+              <strong>Key:</strong> Show Panch Sheel as REVOLUTIONARY in 1959 AND as ASPIRATIONAL standard India falls short of today. Critical stance demonstrates sophisticated understanding. Mention specific projects violating Panch Sheel (dam displacement, mining without consent).
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-card">
+          <div class="pyq-head" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge">2019 · 15 Marks</span>
+            <span class="pyq-text">"Discuss the role of NGOs and Tribal Research Institutes in tribal development in India."</span>
+            <span class="pyq-arrow">▼</span></div>
+          <div class="pyq-body">
+            <div class="examiner-pattern">
+              <strong>Pattern:</strong> Define TRIs → AnSI & People of India project → NGO types and functions → examples → interface and critique
+            </div>
+            <div class="pyq-steps">
+              <strong>Framework for 12-15 marks:</strong>
+              <ol>
+                <li><strong>TRIs (3 marks):</strong> Every ST state has TRI for documentation, research, policy advice, capacity building.</li>
+                <li><strong>People of India (3 marks):</strong> K.S. Singh, 1985-92, 4,635 communities, 43 volumes. Found only 25% of official STs meet tribal criteria.</li>
+                <li><strong>NGOs (4 marks):</strong> Implementation, advocacy, research, resource management types. Gram Vikas, PRADAN, Eklavya examples.</li>
+                <li><strong>Action Anthropology (3 marks):</strong> Sol Tax model — anthropologists work WITH communities. Participatory methods (PRA). Modern ethical approach.</li>
+                <li><strong>Assessment (2 marks):</strong> "TRIs and NGOs crucial for government-community bridge. But effectiveness depends on genuine tribal participation and sustained resources."</li>
+              </ol>
+            </div>
+            <div class="score-tip">
+              <strong>Structure:</strong> Define TRIs and NGOs separately. Give specific examples (K.S. Singh, Gram Vikas, PRADAN). Acknowledge strengths AND limitations (funding dependency, power dynamics). Show understanding of action anthropology as modern ethical approach.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHOLAR SPOTLIGHT -->
+    <section id="scholars" style="margin:2rem 0;">
+      <h2 style="border-bottom:3px solid #d4a574;padding-bottom:0.5rem;">Key Scholars & Their Contributions</h2>
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background: linear-gradient(135deg, #2C5F5F, #4A9F9E); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.5rem;">KS</div>
+        <div class="scholar-info">
+          <h3>K.S. Singh (1932-2011)</h3>
+          <p><strong>Position:</strong> Director General, Anthropological Survey of India; <strong>Project:</strong> "People of India" (1985-1992)</p>
+          <p><strong>Contribution:</strong> Documented 4,635 communities in 43 volumes. First systematic taxonomy of Indian communities. Key finding: only 25% of official "STs" strictly meet tribal criteria. Landmark work showing tribal classification complexity.</p>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background: linear-gradient(135deg, #1a3a3a, #2d5f5f); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.5rem;">VE</div>
+        <div class="scholar-info">
+          <h3>Verrier Elwin (1902-1964)</h3>
+          <p><strong>Origin:</strong> British-born anthropologist; strong tribal advocate; Nehru advisor</p>
+          <p><strong>Works:</strong> Gond, Khond, Nagaland tribal ethnographies</p>
+          <p><strong>Contribution:</strong> Non-assimilationist tribal development perspective. Argued for tribal autonomy and cultural protection. Influenced Panch Sheel philosophy.</p>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background: linear-gradient(135deg, #5a2a4a, #8b3a62); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.5rem;">GG</div>
+        <div class="scholar-info">
+          <h3>G.S. Ghurye (1893-1965)</h3>
+          <p><strong>Field:</strong> Early Indian anthropology; tribal studies</p>
+          <p><strong>Key Work:</strong> "The Scheduled Tribes" (1943)</p>
+          <p><strong>Perspective:</strong> Assimilationist view — tribes as "backward Hindus." CONTRASTS with Elwin's approach. Represents assimilationist school India rejected post-Panch Sheel.</p>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background: linear-gradient(135deg, #1a4d4d, #2d8080); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.5rem;">JN</div>
+        <div class="scholar-info">
+          <h3>Jawaharlal Nehru (1889-1964)</h3>
+          <p><strong>Role:</strong> First Prime Minister; tribal policy visionary</p>
+          <p><strong>Contribution:</strong> Panch Sheel (1959) — foundation of non-assimilationist tribal philosophy. Respected tribal autonomy. Set tone for constitutional protection.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRACTICE QUIZ -->
+    <section id="quiz" style="margin:2rem 0;">
+      <h2 style="border-bottom:3px solid #d4a574;padding-bottom:0.5rem;">Practice Quiz: Test Your Knowledge</h2>
+      <div id="quiz-container" style="background:#f9f5f0;padding:1.5rem;border-radius:0.5rem;">
+        <div id="quiz-display"></div>
+        <div id="quiz-nav" style="margin-top:1rem;display:flex;gap:1rem;justify-content:center;">
+          <button style="padding:0.5rem 1rem;background:#8B4513;color:white;border:none;border-radius:0.25rem;cursor:pointer;" onclick="showQ()">Start Quiz</button>
+        </div>
+      </div>
+    </section>
+
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-8-2-tribe-nation-state.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Tribe and the Nation-State</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-9-2-anthropology-tribal-rural-development.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Applied Anthropology: Tribal & Rural</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+
+var QUIZ=[
+  {q:"How many PVTGs are officially recognized in India?",o:["50","75","100","60"],a:1},
+  {q:"Panch Sheel for tribal policy was enunciated by whom?",o:["Verrier Elwin","Jawaharlal Nehru","G.S. Ghurye","K.S. Singh"],a:1},
+  {q:"Criminal Tribes Act was repealed and replaced in which year?",o:["1947","1952","1960","1965"],a:1},
+  {q:"AnSI's 'People of India' project documented how many communities?",o:["2,500","3,500","4,635","5,000"],a:2},
+  {q:"PM-JANMAN (2023) allocates how much for PVTG development?",o:["Rs 10,000 crore","Rs 15,000 crore","Rs 20,000 crore","Rs 24,000 crore"],a:3}
+];
+var qi=0;
+function showQ(){
+  if(qi>=QUIZ.length){qi=0;}
+  let q=QUIZ[qi];
+  let html=`<div style="margin:1rem 0;"><p style="font-weight:bold;color:#333;">Question ${qi+1}/${QUIZ.length}</p><p style="font-size:1.1rem;margin:1rem 0;">${q.q}</p>`;
+  q.o.forEach((opt,idx)=>{html+=`<button style="display:block;width:100%;text-align:left;padding:0.75rem;margin:0.5rem 0;background:white;border:2px solid #ccc;border-radius:0.25rem;cursor:pointer;transition:all 0.2s;" onmouseover="this.style.borderColor='#8B4513'" onmouseout="this.style.borderColor='#ccc'" onclick="checkAns(${idx})">${opt}</button>`;});
+  html+=`</div>`;
+  document.getElementById('quiz-display').innerHTML=html;
+}
+function checkAns(idx){
+  let isCorrect=idx===QUIZ[qi].a;
+  let feedback=`<div style="padding:1rem;border-radius:0.25rem;margin:1rem 0;background:${isCorrect?'#d4edda':'#f8d7da'};color:${isCorrect?'#155724':'#721c24'};"><strong>${isCorrect?'✓ Correct!':'✗ Incorrect'}</strong><p style="margin:0.5rem 0;font-size:0.9rem;">${isCorrect?'Well done! ':'The correct answer is: '+QUIZ[QUIZ[qi].a].o[QUIZ[qi].a]}</p></div>`;
+  document.getElementById('quiz-display').innerHTML+=feedback;
+  setTimeout(()=>{qi++;if(qi<QUIZ.length){showQ();}else{document.getElementById('quiz-display').innerHTML+='<p style="text-align:center;font-weight:bold;color:#8B4513;">Quiz Complete! Review the content above to strengthen weak areas.</p>';}},2000);
+}
+</script>
+</body>
+</html>

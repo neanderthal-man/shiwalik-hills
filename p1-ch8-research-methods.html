@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Methods in Anthropology · Paper 1 Ch.8 · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ═══ TOKENS ═══ */
+:root {
+  --bg:#faf8f3; --white:#fff; --border:#e2ddd4; --border2:#cdc8bc;
+  --text:#1e1c18; --text2:#4a4640; --text3:#8a8478;
+  --fh:'Lora',Georgia,serif; --fb:'Plus Jakarta Sans',system-ui,sans-serif;
+
+  /* chapter accent — deep teal/fieldwork feel */
+  --a:    #0f766e; --a-bg: #ccfbf1; --a-bdr:#5eead4; --a-mid:#14b8a6;
+  --b:    #1d4ed8; --b-bg: #dbeafe; --b-bdr:#93c3f0;
+  --g:    #15803d; --g-bg: #dcfce7; --g-bdr:#86efac;
+  --o:    #b45309; --o-bg: #fef3c7; --o-bdr:#fcd34d;
+  --r:    #be123c; --r-bg: #ffe4e6; --r-bdr:#fca5a5;
+  --p:    #7c3aed; --p-bg: #ede9fe; --p-bdr:#c4b5fd;
+  --pi:   #be185d; --pi-bg:#fce7f3; --pi-bdr:#f9a8d4;
+  --sl:   #334155; --sl-bg:#f1f5f9; --sl-bdr:#cbd5e1;
+
+  --radius:10px; --rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;font-size:15px;line-height:1.75}
+
+/* ── RAINBOW BAR ── */
+.rainbow{height:4px;background:linear-gradient(90deg,#0f766e,#0284c7,#7c3aed,#be185d,#b45309,#15803d,#0f766e);background-size:300% 100%;animation:shift 8s linear infinite}
+@keyframes shift{0%{background-position:0% 0%}100%{background-position:300% 0%}}
+
+/* ── LAYOUT ── */
+.app{display:flex;min-height:100vh}
+
+/* ── SIDEBAR ── */
+.sidebar{
+  width:252px;background:var(--white);border-right:1px solid var(--border);
+  position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;
+  scrollbar-width:thin;scrollbar-color:var(--border2) transparent;
+  display:flex;flex-direction:column;
+}
+.sidebar::-webkit-scrollbar{width:4px}
+.sidebar::-webkit-scrollbar-thumb{background:var(--border2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--border);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--a)}
+.sb-sub{font-size:11px;color:var(--text3);margin-top:1px}
+.sb-nav{flex:1;padding:6px 0 16px;overflow-y:auto}
+.sb-sec{font-size:10px;font-weight:700;color:var(--text3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tree-row{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tree-row:hover{background:var(--bg)}
+.tree-row.active{background:var(--a-bg);border-left-color:var(--a)}
+.tree-row a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--text2);text-decoration:none;display:block}
+.tree-row.active a{color:var(--a)}
+.tree-toggle{padding:8px 12px 8px 2px;font-size:10px;color:var(--text3);cursor:pointer;transition:transform .2s}
+.tree-toggle.open{transform:rotate(90deg)}
+.tree-children{display:none;border-left:1px dashed var(--border2);margin-left:22px}
+.tree-children.open{display:block}
+.tree-child{display:flex;align-items:center;gap:7px;padding:5px 10px;font-size:12px;color:var(--text3);text-decoration:none;transition:all .12s;cursor:pointer}
+.tree-child:hover{color:var(--text2);background:var(--bg)}
+.tree-child.active{color:var(--a);font-weight:500}
+.tc-dot{width:4px;height:4px;border-radius:50%;background:var(--border2);flex-shrink:0}
+.tree-child.active .tc-dot{background:var(--a)}
+.sb-footer{padding:12px 16px;border-top:1px solid var(--border);font-size:11px;color:var(--text3);line-height:1.5}
+
+/* ── MAIN ── */
+.main{margin-left:252px;flex:1;min-width:0;padding:40px 52px 100px;max-width:calc(252px + 800px)}
+
+/* ── ACCENT BAR ── */
+.chapter-bar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--a),var(--b),var(--p),var(--pi),var(--o));margin-bottom:28px}
+
+/* ── BREADCRUMB ── */
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--text3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--a);text-decoration:none}
+.bc a:hover{text-decoration:underline}
+
+/* ── CHAPTER HEADER ── */
+.ch-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--a);background:var(--a-bg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--a-bdr)}
+h1.ch-title{font-family:var(--fh);font-size:clamp(24px,4vw,36px);font-weight:600;color:var(--text);line-height:1.2;margin-bottom:12px}
+h1.ch-title em{color:var(--a);font-style:italic}
+.ch-intro{font-size:15px;color:var(--text2);line-height:1.85;max-width:640px;margin-bottom:28px;padding-bottom:28px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--a-bdr),var(--b-bdr),transparent) 1}
+.tag-row{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.chip-tl{background:var(--a-bg);color:var(--a);border:1px solid var(--a-bdr)}
+.chip-b{background:var(--b-bg);color:var(--b);border:1px solid var(--b-bdr)}
+.chip-g{background:var(--g-bg);color:var(--g);border:1px solid var(--g-bdr)}
+.chip-o{background:var(--o-bg);color:var(--o);border:1px solid var(--o-bdr)}
+.chip-p{background:var(--p-bg);color:var(--p);border:1px solid var(--p-bdr)}
+.chip-r{background:var(--r-bg);color:var(--r);border:1px solid var(--r-bdr)}
+
+/* ── DIVIDERS ── */
+.divider{height:2px;background:linear-gradient(90deg,var(--a-bg),var(--b-bg),var(--p-bg),transparent);border-radius:1px;margin:40px 0}
+
+/* ── PILLAR DIVIDER ── */
+.pillar-div{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.pillar-badge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.pillar-line{flex:1;height:1px;background:var(--border)}
+h2.pillar-title{font-family:var(--fh);font-size:21px;font-weight:600;color:var(--text);margin-bottom:4px}
+.pillar-sub{font-size:13px;color:var(--text3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;color:var(--text);margin:28px 0 10px}
+h4.sub2{font-size:14px;font-weight:600;color:var(--text);margin:18px 0 8px}
+
+/* ── PROSE ── */
+p.prose{font-size:15px;color:var(--text2);line-height:1.85;margin-bottom:14px}
+p.prose strong{color:var(--text)}
+
+/* ── CALLOUTS ── */
+.callout{border-radius:var(--radius);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left-width:4px;border-left-style:solid}
+.callout-label{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.tl{background:var(--a-bg);border-color:var(--a);color:#134e4a}.tl .callout-label{color:var(--a)}
+.bl{background:var(--b-bg);border-color:var(--b);color:#1e3a8a}.bl .callout-label{color:var(--b)}
+.gl{background:var(--g-bg);border-color:var(--g);color:#14532d}.gl .callout-label{color:var(--g)}
+.ol{background:var(--o-bg);border-color:var(--o);color:#78350f}.ol .callout-label{color:var(--o)}
+.pl{background:var(--p-bg);border-color:var(--p);color:#4c1d95}.pl .callout-label{color:var(--p)}
+.rl{background:var(--r-bg);border-color:var(--r);color:#881337}.rl .callout-label{color:var(--r)}
+.sl{background:var(--sl-bg);border-color:var(--sl-bdr);color:var(--sl)}.sl .callout-label{color:var(--sl)}
+
+/* ── QUOTE ── */
+blockquote.sq{border-left:3px solid var(--a);margin:20px 0;padding:12px 20px;background:var(--white);border-radius:0 var(--radius) var(--radius) 0}
+blockquote.sq .qt{font-family:var(--fh);font-style:italic;font-size:16px;color:var(--text);line-height:1.6;margin-bottom:5px}
+blockquote.sq .qa{font-size:12px;color:var(--text3)}
+
+/* ── COMPARE TABLE ── */
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--text3);border-bottom:1px solid var(--border)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--border);color:var(--text2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.th-a{color:var(--a)!important} .th-b{color:var(--b)!important} .th-o{color:var(--o)!important}
+
+/* ── ACCORDION ── */
+.acc-list{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.acc-item{border:1px solid var(--border);border-radius:var(--radius);background:var(--white);overflow:hidden;transition:border-color .15s}
+.acc-item:hover{border-color:var(--border2)}
+.acc-head{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acc-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acc-name{font-size:14px;font-weight:600;color:var(--text);flex:1}
+.acc-sub{font-size:12px;color:var(--text3)}
+.acc-chev{font-size:11px;color:var(--text3);transition:transform .2s;flex-shrink:0}
+.acc-item.open .acc-chev{transform:rotate(180deg)}
+.acc-body{display:none;padding:12px 15px 14px;font-size:14px;color:var(--text2);line-height:1.75;border-top:1px solid var(--border)}
+.acc-item.open .acc-body{display:block}
+.acc-eg{margin-top:9px;padding:9px 12px;border-radius:8px;font-size:13px;line-height:1.55;font-style:italic}
+
+/* ── SCHOLARS ── */
+.scholar{display:flex;gap:13px;align-items:flex-start;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:13px 15px;margin-bottom:9px;transition:border-color .15s}
+.scholar:hover{border-color:var(--border2)}
+.sav{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sav-a{background:var(--a-bg);color:var(--a)} .sav-b{background:var(--b-bg);color:var(--b)} .sav-g{background:var(--g-bg);color:var(--g)} .sav-o{background:var(--o-bg);color:var(--o)} .sav-p{background:var(--p-bg);color:var(--p)} .sav-r{background:var(--r-bg);color:var(--r)}
+.s-name{font-size:14px;font-weight:600;color:var(--text)}
+.s-tag{font-size:11px;color:var(--text3);margin-bottom:3px}
+.s-text{font-size:13px;color:var(--text2);line-height:1.6}
+.s-use{font-size:12px;color:var(--a);margin-top:3px;font-style:italic}
+
+/* ── METHODS GRID ── */
+.method-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+@media(max-width:600px){.method-grid{grid-template-columns:1fr}}
+.method-card{border-radius:var(--radius);border:1px solid var(--border);background:var(--white);overflow:hidden;transition:all .2s;cursor:pointer}
+.method-card:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,.07)}
+.mc-top{padding:12px 14px 8px}
+.mc-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;padding:2px 8px;border-radius:20px;display:inline-block;margin-bottom:6px}
+.mc-name{font-size:14px;font-weight:600;color:var(--text);margin-bottom:3px}
+.mc-tagline{font-size:12px;color:var(--text3)}
+.mc-chev{float:right;font-size:10px;color:var(--text3);transition:transform .2s;margin-top:2px}
+.method-card.open .mc-chev{transform:rotate(180deg)}
+.mc-body{display:none;padding:10px 14px 13px;font-size:13px;color:var(--text2);line-height:1.7;border-top:1px solid var(--border);background:var(--bg)}
+.method-card.open .mc-body{display:block}
+.mc-eg{margin-top:8px;padding:8px 11px;border-radius:7px;font-size:12px;line-height:1.55;font-style:italic}
+
+/* ── TIMELINE ── */
+.tl-wrap{padding-left:20px;border-left:2px solid var(--border);margin:18px 0}
+.tl-item{position:relative;margin-bottom:22px;padding-left:18px}
+.tl-item::before{content:'';position:absolute;left:-23px;top:7px;width:9px;height:9px;border-radius:50%;border:2px solid var(--bg);background:var(--border2)}
+.tl-item.hi::before{background:var(--a)}
+.tl-item.hi2::before{background:var(--b)}
+.tl-item.hi3::before{background:var(--p)}
+.tl-year{font-size:11px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.7px;margin-bottom:2px}
+.tl-title{font-size:15px;font-weight:600;color:var(--text);margin-bottom:3px}
+.tl-desc{font-size:13px;color:var(--text2);line-height:1.65}
+
+/* ── PYQ ── */
+.pyq-section{margin:28px 0 0;border:1.5px solid var(--o-bdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--o-bg);border-bottom:1px solid var(--o-bdr);cursor:pointer;user-select:none}
+.pyq-hdr-icon{font-size:14px}
+.pyq-hdr-title{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-count{font-size:11px;color:var(--text3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-arrow{font-size:10px;color:var(--text3);transition:transform .2s}
+.pyq-section.open .pyq-hdr-arrow{transform:rotate(180deg)}
+.pyq-body{display:none}
+.pyq-section.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--border)}
+.pyq-card:last-child{border-bottom:none}
+.pyq-card-hdr{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-card-hdr:hover{background:var(--bg)}
+.pyq-yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.yr-2023{background:#1e3a5f;color:#bfdbfe} .yr-2022{background:#14532d;color:#dcfce7} .yr-2021{background:#3b0764;color:#ede9fe} .yr-2020{background:#78350f;color:#fef3c7} .yr-2019{background:#7c2d12;color:#ffedd5} .yr-2018{background:#7f1d1d;color:#fee2e2} .yr-2017{background:#134e4a;color:#ccfbf1} .yr-2016{background:#1e3a8a;color:#dbeafe} .yr-old{background:#374151;color:#f3f4f6}
+.pyq-marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--r-bg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;color:var(--text);line-height:1.5;flex:1}
+.pyq-chev{font-size:10px;color:var(--text3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-chev{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--border);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.examiner-note{margin:10px 0 12px;padding:10px 13px;background:var(--p-bg);border:1px solid var(--p-bdr);border-radius:8px;font-size:13px;color:var(--p);line-height:1.6}
+.en-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--p);margin-bottom:4px;display:block}
+.pyq-steps{margin:10px 0}
+.pyq-step{display:flex;gap:10px;margin-bottom:12px}
+.ps-num{width:22px;height:22px;border-radius:50%;background:var(--o);color:#3d1a00;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.ps-title{font-size:13px;font-weight:600;color:var(--text);margin-bottom:2px}
+.ps-body{font-size:13px;color:var(--text2);line-height:1.65}
+.ps-eg{margin-top:6px;padding:7px 11px;background:var(--g-bg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;line-height:1.5;border:1px solid var(--g-bdr)}
+.pyq-kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--border)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--b-bg);color:var(--b);border:1px solid var(--b-bdr);font-weight:500}
+.score-tip{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+.pyq-sec-tag{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--o-bg);color:var(--o);border:1px solid var(--o-bdr);vertical-align:middle;margin-left:8px;text-transform:uppercase;letter-spacing:.5px}
+
+/* ── ANSWER FRAMEWORK ── */
+.af{background:var(--white);border:1px solid var(--border);border-radius:var(--rl);overflow:hidden;margin:18px 0}
+.af-hdr{background:var(--o-bg);border-bottom:1px solid var(--o-bdr);padding:13px 19px}
+.af-q{font-size:14px;font-weight:600;color:var(--o);line-height:1.5}
+.af-meta{font-size:12px;color:var(--text3);margin-top:3px}
+.af-steps{padding:16px 19px}
+.af-step{display:flex;gap:11px;margin-bottom:14px}
+.af-num{width:23px;height:23px;border-radius:50%;background:var(--a);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.af-t{font-size:14px;font-weight:600;color:var(--text);margin-bottom:3px}
+.af-d{font-size:13px;color:var(--text2);line-height:1.65}
+.af-eg{margin-top:6px;padding:7px 11px;background:var(--p-bg);border-radius:7px;font-size:12px;color:var(--p);font-style:italic;line-height:1.5;border:1px solid var(--p-bdr)}
+.af-tip{padding:11px 19px;background:var(--a-bg);border-top:1px solid var(--a-bdr)}
+.af-tip-h{font-size:10px;font-weight:700;color:var(--a);text-transform:uppercase;letter-spacing:.8px;margin-bottom:3px}
+.af-tip-b{font-size:13px;color:#134e4a;line-height:1.6}
+
+/* ── QUIZ ── */
+.quiz-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--rl);padding:22px;margin:22px 0}
+.quiz-q{font-size:15px;font-weight:600;color:var(--text);line-height:1.5;margin-bottom:14px}
+.quiz-opts{display:flex;flex-direction:column;gap:7px}
+.quiz-opt{padding:10px 15px;border-radius:var(--radius);border:1px solid var(--border);background:var(--bg);font-size:14px;color:var(--text);cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb)}
+.quiz-opt:hover{border-color:var(--a-mid);background:var(--a-bg);color:var(--a)}
+.quiz-opt.correct{background:#dcfce7;border-color:var(--g-bdr);color:var(--g);font-weight:500}
+.quiz-opt.wrong{background:var(--r-bg);border-color:var(--r-bdr);color:var(--r)}
+.quiz-fb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--radius);font-size:14px;line-height:1.65}
+.quiz-fb.show{display:block}
+.quiz-fb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--g-bdr)}
+.quiz-fb.no{background:var(--r-bg);color:#881337;border:1px solid var(--r-bdr)}
+.quiz-next{display:none;margin-top:11px;padding:9px 20px;background:var(--a);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb);transition:background .15s}
+.quiz-next:hover{background:var(--a-mid)}
+.quiz-next.show{display:inline-block}
+.qs-wrap{text-align:center;padding:22px}
+.qs-big{font-family:var(--fh);font-size:52px;font-weight:600;color:var(--a)}
+.qs-lbl{font-size:15px;color:var(--text2);margin-top:5px}
+.qs-msg{font-size:13px;color:var(--text3);margin-top:3px}
+.progress{height:3px;background:var(--border);border-radius:2px;margin:10px 0 16px}
+.progress-fill{height:100%;background:var(--a);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--radius);font-size:13px;font-weight:600;text-decoration:none;background:var(--a);color:#fff;transition:background .15s;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn:hover{background:var(--a-mid)}
+a.btn.ghost{background:transparent;border:1px solid var(--border2);color:var(--text2)}
+a.btn.ghost:hover{border-color:var(--a);color:var(--a);background:var(--a-bg)}
+
+/* ── MOBILE ── */
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--border);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.overlay.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}
+  .sidebar{transform:translateX(-100%);transition:transform .3s}
+  .sidebar.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+  .method-grid{grid-template-columns:1fr}
+}
+
+/* ── ANIMATIONS ── */
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.u1{animation:up .4s ease both}.u2{animation:up .4s .07s ease both}.u3{animation:up .4s .14s ease both}
+
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+
+</style>
+</head>
+<body>
+
+<div class="rainbow"></div>
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<div class="app">
+
+<!-- ════════════ SIDEBAR ════════════ -->
+<nav class="sidebar" id="sidebar">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Research Methods in Anthropology Ch.8</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-sec">Paper 1 · Chapter 8</div>
+    <div class="tree-row active"><a href="#overview">Research Methods in Anthropology</a></div>
+
+    <div class="sb-sec" style="margin-top:6px">Sections</div>
+
+    <div class="tree-row" id="tr-s1"><a href="#s1">① Fieldwork Tradition</a><span class="tree-toggle" onclick="toggleTree('s1-ch')">▶</span></div>
+    <div class="tree-children" id="s1-ch">
+      <a class="tree-child" href="#s1-genesis"><span class="tc-dot"></span>Genesis of fieldwork</a>
+      <a class="tree-child" href="#s1-stages"><span class="tc-dot"></span>Stages of fieldwork</a>
+      <a class="tree-child" href="#s1-ethnography"><span class="tc-dot"></span>Ethnography tradition</a>
+      <a class="tree-child" href="#s1-ethics"><span class="tc-dot"></span>Ethics in fieldwork</a>
+      <a class="tree-child" href="#s1-pyq"><span class="tc-dot" style="background:var(--o)"></span>PYQs (2024, 1996, 1994...)</a>
+    </div>
+
+    <div class="tree-row" id="tr-s2"><a href="#s2">② Technique / Method / Methodology</a><span class="tree-toggle" onclick="toggleTree('s2-ch')">▶</span></div>
+    <div class="tree-children" id="s2-ch">
+      <a class="tree-child" href="#s2-concept"><span class="tc-dot"></span>The critical distinction</a>
+      <a class="tree-child" href="#s2-pyq"><span class="tc-dot" style="background:var(--o)"></span>PYQs (2023, 2013...)</a>
+    </div>
+
+    <div class="tree-row" id="tr-s3"><a href="#s3">③ Tools of Data Collection</a><span class="tree-toggle" onclick="toggleTree('s3-ch')">▶</span></div>
+    <div class="tree-children" id="s3-ch">
+      <a class="tree-child" href="#s3-obs"><span class="tc-dot"></span>Observation</a>
+      <a class="tree-child" href="#s3-int"><span class="tc-dot"></span>Interview</a>
+      <a class="tree-child" href="#s3-sch"><span class="tc-dot"></span>Schedule & Questionnaire</a>
+      <a class="tree-child" href="#s3-case"><span class="tc-dot"></span>Case study</a>
+      <a class="tree-child" href="#s3-gen"><span class="tc-dot"></span>Genealogical method</a>
+      <a class="tree-child" href="#s3-life"><span class="tc-dot"></span>Life history & Oral history</a>
+      <a class="tree-child" href="#s3-par"><span class="tc-dot"></span>Participatory methods</a>
+      <a class="tree-child" href="#s3-pheno"><span class="tc-dot"></span>Phenomenology</a>
+      <a class="tree-child" href="#s3-pyq"><span class="tc-dot" style="background:var(--o)"></span>PYQs (2023, 2019, 2018...)</a>
+    </div>
+
+    <div class="tree-row" id="tr-s4"><a href="#s4">④ Analysis, Interpretation & Presentation</a><span class="tree-toggle" onclick="toggleTree('s4-ch')">▶</span></div>
+    <div class="tree-children" id="s4-ch">
+      <a class="tree-child" href="#s4-qual"><span class="tc-dot"></span>Qualitative analysis</a>
+      <a class="tree-child" href="#s4-quant"><span class="tc-dot"></span>Quantitative analysis</a>
+      <a class="tree-child" href="#s4-present"><span class="tc-dot"></span>Presentation</a>
+      <a class="tree-child" href="#s4-pyq"><span class="tc-dot" style="background:var(--o)"></span>PYQs (2023, 2020...)</a>
+    </div>
+
+    <div class="tree-row"><a href="#scholars">Key Scholars</a></div>
+    <div class="tree-row"><a href="#quiz">Quiz</a></div>
+
+    <div class="sb-sec" style="margin-top:6px">Navigation</div>
+    <div class="tree-row"><a href="dashboard.html">← All chapters</a></div>
+  </div>
+  <div class="sb-footer">Paper 1 · Ch.8 · Research Methods<br>4 sections · All PYQs mapped</div>
+</nav>
+
+<!-- ════════════ MAIN ════════════ -->
+<main class="main">
+
+<div class="chapter-bar u1"></div>
+<div class="bc u1"><a href="dashboard.html">Neanderthals</a><span>/</span><span>Paper 1</span><span>/</span><span>Chapter 8</span></div>
+
+<!-- HEADER -->
+<section id="overview" style="scroll-margin-top:20px">
+  <span class="ch-tag u1">Paper 1 · Chapter 8</span>
+  <h1 class="ch-title u2">Research Methods<br><em>in Anthropology</em></h1>
+  <p class="ch-intro u3">Anthropology's power comes not just from what it studies, but <em>how</em> it studies. Fieldwork is the heartbeat of the discipline — the long, immersive, often uncomfortable process of living among people to understand them from the inside. This chapter is both a philosophy of knowledge and a practical toolkit.</p>
+  <div class="tag-row u3">
+    <span class="chip chip-tl">4 Sections</span>
+    <span class="chip chip-o">14 PYQs mapped</span>
+    <span class="chip chip-b">10–20 mark questions</span>
+    <span class="chip chip-g">1988–2023</span>
+    <span class="chip chip-p">Highly repeating</span>
+  </div>
+
+  <div class="callout tl" style="margin-top:20px">
+    <span class="callout-label">Why this chapter is important</span>
+    Research Methods is asked <strong>every single year</strong> — often 2–3 questions. The examiner rewards candidates who can connect method to epistemology (why we use this method, what kind of knowledge it produces). Don't just describe methods — explain their <em>logic</em>.
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════
+     SECTION 1: FIELDWORK
+═══════════════════════════ -->
+<section id="s1" style="scroll-margin-top:20px">
+  <div class="pillar-div">
+    <div class="pillar-badge" style="background:linear-gradient(135deg,var(--a-bg),#99f6e4);color:var(--a)">1</div>
+    <div style="flex:1">
+      <h2 class="pillar-title">Fieldwork Tradition <span class="pyq-sec-tag">📋 2024 · 1996 · 1994 · 1993 · 1991 · 1989 · 1988</span></h2>
+      <p class="pillar-sub">The cornerstone of anthropological inquiry — the most frequently asked topic in this chapter</p>
+    </div>
+    <div class="pillar-line"></div>
+  </div>
+</section>
+
+<section id="s1-genesis" style="scroll-margin-top:20px">
+  <h3 class="sub">Genesis and historical development of fieldwork</h3>
+  <p class="prose">Fieldwork — the systematic, long-term, first-hand study of a community in its own setting — is what distinguishes anthropology from armchair scholarship. But this tradition did not emerge fully formed. It was built through a series of intellectual revolutions over nearly two centuries.</p>
+
+  <div class="tl-wrap">
+    <div class="tl-item hi"><div class="tl-year">Pre-1880s — Armchair Anthropology</div><div class="tl-title">The era of secondhand data</div><div class="tl-desc">Tylor, Morgan, Frazer — brilliant theorists who never did fieldwork themselves. They relied on reports from missionaries, traders, and colonial administrators. Their data was decontextualised and riddled with ethnocentric bias. Frazer famously said he had no desire to meet the "savages" he wrote about.</div></div>
+    <div class="tl-item hi"><div class="tl-year">1880s–1900s — Expedition Anthropology</div><div class="tl-title">Haddon's Torres Strait Expedition (1898)</div><div class="tl-desc">A.C. Haddon led a team to the Torres Strait islands — the first systematic, multi-person field expedition in anthropology. Collected data on kinship, material culture, religion. But it was still extractive: short visits, team approach, not immersive.</div></div>
+    <div class="tl-item hi"><div class="tl-year">1914–1918 — The Malinowski Revolution</div><div class="tl-title">Participant observation is born</div><div class="tl-desc"><strong>Bronisław Malinowski</strong>, stranded in the Trobriand Islands during WWI, transformed methodology forever. He lived among the Trobrianders for 2+ years, learned their language, participated in daily life. His <em>Argonauts of the Western Pacific</em> (1922) demonstrated that only deep immersion yields true cultural understanding. This became the "gold standard" of anthropological fieldwork.</div></div>
+    <div class="tl-item hi2"><div class="tl-year">1920s–1940s — Expansion and Critique</div><div class="tl-title">Radcliffe-Brown, Boas, and Benedict</div><div class="tl-desc">Radcliffe-Brown added systematic structural-functional analysis to fieldwork. Boas and his students (Benedict, Mead) brought culture-and-personality perspectives. Margaret Mead's work in Samoa (1928) showed fieldwork could generate cross-cultural comparisons.</div></div>
+    <div class="tl-item hi2"><div class="tl-year">1950s–1970s — Reflexivity enters</div><div class="tl-title">The fieldworker questioned</div><div class="tl-desc">Evans-Pritchard argued the anthropologist's own presence changes the field. Laura Nader called for "studying up" — studying power elites, not just marginalised groups. The fieldworker's identity (race, gender, class) became methodologically significant.</div></div>
+    <div class="tl-item hi3"><div class="tl-year">1980s–present — Postmodern turn</div><div class="tl-title">Writing Culture (1986) and beyond</div><div class="tl-desc">Clifford and Marcus's <em>Writing Culture</em> (1986) attacked the "god's eye" view of ethnography — argued all fieldwork accounts are partial, positioned, and political. Led to reflexive ethnography, collaborative research, and multi-sited fieldwork (Marcus, 1995).</div></div>
+  </div>
+</section>
+
+<section id="s1-stages" style="scroll-margin-top:20px">
+  <h3 class="sub">Stages of fieldwork — the complete process</h3>
+
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--a)"></span><span class="acc-name">Stage 1 — Pre-field preparation</span><span class="acc-sub">Before entering the field</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <strong>Literature review:</strong> Existing ethnographies, census data, administrative records on the community.<br>
+        <strong>Research design:</strong> Formulating research questions, selecting methods (qualitative/quantitative), identifying key informants.<br>
+        <strong>Gatekeeping:</strong> Obtaining permissions — community leaders, local governments, institutional ethics boards.<br>
+        <strong>Language preparation:</strong> Learning the local language or hiring an interpreter (though interpreters create layers of translation bias).<br>
+        <strong>Funding and logistics:</strong> IRB approval (Institutional Review Board), housing, equipment.
+        <div class="acc-eg" style="background:var(--a-bg);color:#134e4a;border:1px solid var(--a-bdr)">UPSC angle: The question "How does a fieldworker balance theoretical requirements with real field situations?" (1989) is answered here — theory guides what you look for, but field realities force constant adaptation.</div>
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--a)"></span><span class="acc-name">Stage 2 — Entry and rapport-building</span><span class="acc-sub">The most difficult phase</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        Entry is rarely smooth. The anthropologist is a stranger, often associated with colonialism or government surveillance. Building rapport — trust, familiarity, acceptance — takes weeks or months.<br><br>
+        <strong>Strategies:</strong> Participating in communal activities, showing genuine curiosity, respecting local norms, finding key informants who act as cultural mediators.<br><br>
+        <strong>Informant types:</strong> Key informants (deeply knowledgeable), secondary informants, community gatekeepers, marginalised voices (who are often excluded from official accounts).<br><br>
+        <strong>Classic example:</strong> Malinowski sitting around Trobriand campfires late into the night, Radcliffe-Brown among the Andamanese, Evans-Pritchard living with the Nuer during their migrations.
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--a)"></span><span class="acc-name">Stage 3 — Data collection (intensive fieldwork)</span><span class="acc-sub">The core phase — typically 12–24 months</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        Intensive, multi-method data collection. Participant observation, formal and informal interviews, genealogies, life histories, surveys, mapping, photography.<br><br>
+        <strong>Field notes:</strong> The primary record. Jottings (made in the moment), then full field notes (written up at the end of the day), then reflective diary entries (personal responses, observations about own reactions).<br><br>
+        <strong>Verstehen (Weber):</strong> Empathetic understanding — the goal is to comprehend the meaning of actions from the actor's own perspective (<em>emic</em> view), not impose external categories (<em>etic</em> view).<br><br>
+        <strong>Triangulation:</strong> Using multiple methods to verify data — if observation, interview, and document all say the same thing, confidence is higher.
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--a)"></span><span class="acc-name">Stage 4 — Withdrawal and writing up</span><span class="acc-sub">The analytical phase</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        Leaving the field is itself methodologically complex — the community has formed attachments and has expectations. Ethical obligations to share findings, protect informants' identities, return something of value.<br><br>
+        <strong>Writing the ethnography:</strong> Moving from raw data to theoretical analysis. Clifford Geertz: "thick description" — ethnography must capture not just behaviour but the web of meanings within which behaviour occurs.<br><br>
+        <strong>Reflexivity:</strong> The written account must acknowledge the anthropologist's own position — how their identity shaped what they saw, heard, and interpreted. This is a post-modern requirement that earlier ethnographies ignored.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s1-ethnography" style="scroll-margin-top:20px">
+  <h3 class="sub">Participant observation — the signature method</h3>
+  <p class="prose">Participant observation (PO) is the hallmark of anthropological fieldwork — the simultaneous combination of participation in community life AND systematic observation of it. It generates insider knowledge while maintaining analytical distance.</p>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Type</th><th class="th-a">Definition</th><th class="th-a">Advantage</th><th class="th-o">Limitation</th></tr>
+      <tr><td><strong>Participant observation</strong></td><td>Researcher actively participates in community activities while observing</td><td>Deep insider access; rich contextual data; captures unstated norms</td><td>Observer effect; loss of objectivity; researcher goes "native"</td></tr>
+      <tr><td><strong>Non-participant observation</strong></td><td>Researcher observes without participating; remains external</td><td>More "objective"; less risk of bias from involvement</td><td>Superficial access; community may perform for the observer</td></tr>
+      <tr><td><strong>Complete participation</strong></td><td>Full immersion — identity as researcher concealed</td><td>Most natural behaviour observed</td><td>Serious ethical issues around informed consent</td></tr>
+      <tr><td><strong>Observer as participant</strong></td><td>Primarily observing with some participation; role as researcher known</td><td>Balance of access and objectivity</td><td>Still some observer effect</td></tr>
+    </table>
+  </div>
+
+  <div class="callout ol">
+    <span class="callout-label">The problem of objectivity — examiner's favourite</span>
+    Participant observation creates a <strong>fundamental tension</strong>: the more you participate (and thus understand), the more you risk losing analytical distance. The solution is reflexivity — constantly examining how your own position shapes your data. Evans-Pritchard: "We see ourselves as others see us." Malinowski's own diary (published posthumously) showed he was often frustrated, lonely, and condescending — very different from his polished ethnographies.
+  </div>
+</section>
+
+<section id="s1-ethics" style="scroll-margin-top:20px">
+  <h3 class="sub">Ethics in fieldwork — a growing concern</h3>
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--r)"></span><span class="acc-name">Core ethical principles in anthropological research</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <strong>Informed consent:</strong> Participants must understand the research and voluntarily agree to participate. Complicated in communities where literacy is low or power differentials make "voluntary" consent questionable.<br><br>
+        <strong>Do no harm:</strong> Research must not endanger or exploit the community studied. This was violated systematically in colonial-era anthropology.<br><br>
+        <strong>Confidentiality and anonymity:</strong> Protect informants' identities, especially when data could be used against them.<br><br>
+        <strong>Reciprocity:</strong> The community has given time, knowledge, and access. What does the anthropologist give back? Publishing in languages the community can read, advocacy, practical assistance.<br><br>
+        <strong>AAA Code of Ethics (American Anthropological Association, 1971, revised 2012):</strong> Researchers' primary obligation is to the people they study, not to sponsors, employers, or government agencies. The Camelot Project (1960s, US military-funded social science in Latin America) violated this.<br><br>
+        <strong>Indigenous rights:</strong> UNDRIP (2007) — UN Declaration on Rights of Indigenous Peoples — requires Free, Prior, and Informed Consent (FPIC) for research on indigenous communities.
+        <div class="acc-eg" style="background:var(--r-bg);color:#881337;border:1px solid var(--r-bdr)">Contemporary issue: Digital ethnography raises new ethics — are online communities "public"? Can researchers observe Facebook groups or WhatsApp discussions without consent?</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PYQ SECTION 1 -->
+<section id="s1-pyq" style="scroll-margin-top:20px">
+  <div class="pyq-section open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span class="pyq-hdr-icon">📋</span>
+      <span class="pyq-hdr-title">PYQs — Fieldwork Tradition</span>
+      <span class="pyq-hdr-count">8 questions · 1988–2024</span>
+      <span class="pyq-hdr-arrow">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <div class="pyq-card open">
+        <div class="pyq-card-hdr" onclick="togglePyqCard(this)">
+          <span class="pyq-yr yr-2023">2024</span><span class="pyq-marks">15M</span>
+          <div class="pyq-q">Write the historical development of fieldwork tradition in anthropology till recent times.</div>
+          <span class="pyq-chev">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="examiner-note"><span class="en-label">What the examiner wants</span>Chronological narrative: armchair → expedition → participant observation → reflexive/postmodern. Each phase must have a specific scholar + work. Conclude with multi-sited and digital ethnography as current trends. "Recent times" = post-1980 developments must be included.</div>
+          <div class="pyq-steps">
+            <div class="pyq-step"><div class="ps-num">1</div><div><div class="ps-title">Introduction — fieldwork as anthropology's identity</div><div class="ps-body">Fieldwork is to anthropology what the laboratory is to natural sciences. It transformed the discipline from armchair speculation to empirical science grounded in human reality.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">2</div><div><div class="ps-title">Phase 1: Armchair anthropology (pre-1880s)</div><div class="ps-body">Tylor, Morgan, Frazer — secondhand accounts from missionaries/traders. Decontextualised, ethnocentric. Frazer never did fieldwork despite writing The Golden Bough (12 volumes).</div></div></div>
+            <div class="pyq-step"><div class="ps-num">3</div><div><div class="ps-title">Phase 2: Expedition fieldwork (1880s–1910s)</div><div class="ps-body">Haddon's Torres Strait Expedition (1898) — first systematic field expedition. Still extractive and brief. Cushing's early immersion among Zuni (1879) was exceptional for its time.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">4</div><div><div class="ps-title">Phase 3: Malinowski revolution (1914–1922)</div><div class="ps-body">Participant observation born. 2+ years in Trobriand Islands. Argonauts of the Western Pacific (1922). "Grasp the native's point of view." Became the gold standard.</div><div class="ps-eg">"Malinowski's Trobriand fieldwork transformed anthropology from a desk science to a field science — replacing secondhand reports with immersive, contextual data."</div></div></div>
+            <div class="pyq-step"><div class="ps-num">5</div><div><div class="ps-title">Phase 4: Consolidation and critique (1930s–1970s)</div><div class="ps-body">Radcliffe-Brown (structural-functional precision), Evans-Pritchard (reflexivity, Nuer fieldwork in difficult conditions), Margaret Mead (cross-cultural comparative fieldwork). Nader's "studying up" (1972) — power should also be studied.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">6</div><div><div class="ps-title">Phase 5: Postmodern turn (1980s–present)</div><div class="ps-body">Writing Culture (Clifford & Marcus, 1986) — all ethnography is partial and positioned. Multi-sited ethnography (Marcus, 1995) — follow the object/person across sites. Digital ethnography — online communities as field. Collaborative/decolonial ethnography — community as co-researcher.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">7</div><div><div class="ps-title">Conclusion</div><div class="ps-body">Fieldwork has evolved from extractive observation to reflexive, collaborative, ethical engagement. Its core remains unchanged: understanding human life from within, not from outside.</div></div></div>
+          </div>
+          <div class="pyq-kws"><span class="kw">Malinowski</span><span class="kw">Torres Strait</span><span class="kw">Participant observation</span><span class="kw">Writing Culture</span><span class="kw">Multi-sited</span><span class="kw">Reflexivity</span><span class="kw">Evans-Pritchard</span></div>
+          <span class="score-tip">✓ Full marks if: all 5 phases + named scholars + "Writing Culture" (1986) + multi-sited + digital ethnography</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-card-hdr" onclick="togglePyqCard(this)">
+          <span class="pyq-yr yr-old">1996</span><span class="pyq-marks">20M</span>
+          <div class="pyq-q">Examine the importance of observation as a fieldwork technique. Differentiate between participant and non-participant observation and analyse the problem of objectivity in participant observation.</div>
+          <span class="pyq-chev">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="examiner-note"><span class="en-label">What the examiner wants</span>Three-part answer: (1) importance of observation, (2) PO vs NPO comparison with examples, (3) DEEP treatment of objectivity problem — this is the analytical core. The examiner wants epistemological analysis, not just description.</div>
+          <div class="pyq-steps">
+            <div class="pyq-step"><div class="ps-num">1</div><div><div class="ps-title">Importance of observation</div><div class="ps-body">Observation captures what people DO, not just what they SAY. Self-reports are often idealised or misleading. Observation reveals unstated norms, contradictions between stated values and actual behaviour, and contextual meanings that no questionnaire can capture.<br>Example: Malinowski observed that Trobrianders stated one kinship norm but practised another — only observation revealed the gap.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">2</div><div><div class="ps-title">PO vs NPO — comparison</div><div class="ps-body">PO: researcher participates + observes. Deep insider access. Rich, thick data. Risk: going "native," losing analytical distance, observer effect decreases as trust builds.<br>NPO: researcher watches without participating. More "scientific" distance. But community may perform for the observer; shallower understanding of meaning.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">3</div><div><div class="ps-title">The problem of objectivity in PO</div><div class="ps-body">This is the central methodological tension. PO requires the researcher to simultaneously be inside AND outside the community. The more you participate, the more you understand — but the more you risk losing your external analytical frame.<br><br>Problems: (a) Selective perception — you notice what your training prepares you to notice. (b) Positionality — your race, gender, class determine what you're allowed to see. (c) Reactivity — your presence changes behaviour. (d) Going native — you lose the outsider's analytical distance.<br><br>Solutions: Reflexivity (constantly examine your own position); triangulation; member-checking (asking informants to verify your interpretations); peer debriefing.</div><div class="ps-eg">"The classic positivist ideal of value-free observation is a fiction in fieldwork — what we see is always filtered through who we are. The methodological response is not to pretend otherwise, but to make positionality explicit." — consistent with Evans-Pritchard's reflexive approach.</div></div></div>
+          </div>
+          <div class="pyq-kws"><span class="kw">Participant observation</span><span class="kw">Observer effect</span><span class="kw">Going native</span><span class="kw">Reflexivity</span><span class="kw">Positionality</span><span class="kw">Triangulation</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-card-hdr" onclick="togglePyqCard(this)">
+          <span class="pyq-yr yr-old">1994</span><span class="pyq-marks">20M</span>
+          <div class="pyq-q">Discuss the nature and logic of anthropological fieldwork methods. Do these differ from those of other social sciences?</div>
+          <span class="pyq-chev">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="examiner-note"><span class="en-label">What the examiner wants</span>Two parts: (1) nature and logic of anthropological fieldwork — why long-term immersion, why participant observation, why holism; (2) comparison with sociology, psychology, political science — what makes anthropology's approach distinctive. The key answer: emic approach, holism, long duration, single community depth vs breadth.</div>
+          <div class="pyq-steps">
+            <div class="pyq-step"><div class="ps-num">1</div><div><div class="ps-title">Nature of anthropological fieldwork</div><div class="ps-body">Long duration (typically 12–24 months minimum). Single community, intensive study. Multi-method approach. Emphasis on emic (insider's perspective) over etic (outsider's categories). Holistic — studies all aspects of life together, not in isolation. Malinowski: "the final goal is to grasp the native's point of view, his relation to life, to realise his vision of his world."</div></div></div>
+            <div class="pyq-step"><div class="ps-num">2</div><div><div class="ps-title">The logic: why this method for this discipline</div><div class="ps-body">Culture cannot be understood from the outside through questionnaires or brief surveys. It is lived experience — habitual, implicit, often unconscious. Only long-term immersion reveals the unstated, taken-for-granted rules by which people actually live. This is why anthropology chose fieldwork when other social sciences chose surveys and statistics.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">3</div><div><div class="ps-title">How it differs from other social sciences</div><div class="ps-body">Sociology: Surveys, structured interviews, statistical samples — breadth over depth. Can study its own society objectively. | Psychology: Laboratory experiments, controlled conditions, individual focus. | Economics: Formal models, quantitative data, rational actor assumptions. | Political Science: Institutional analysis, policy documents, electoral data.<br>Anthropology: Single community, participant observation, emic focus, holism, cross-cultural comparison, small-n depth over large-n breadth. Malinowski vs Durkheim's suicide study — both study social life but through completely different epistemologies.</div></div></div>
+          </div>
+          <div class="pyq-kws"><span class="kw">Emic vs Etic</span><span class="kw">Holism</span><span class="kw">Malinowski</span><span class="kw">Long duration</span><span class="kw">Single community</span><span class="kw">Verstehen</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════
+     SECTION 2: TECHNIQUE/METHOD/METHODOLOGY
+═══════════════════════════ -->
+<section id="s2" style="scroll-margin-top:20px">
+  <div class="pillar-div">
+    <div class="pillar-badge" style="background:linear-gradient(135deg,var(--b-bg),#bfdbfe);color:var(--b)">2</div>
+    <div style="flex:1">
+      <h2 class="pillar-title">Technique · Method · Methodology <span class="pyq-sec-tag">📋 2023 · 2013</span></h2>
+      <p class="pillar-sub">The conceptual hierarchy — most students confuse these three. Examiners reward clarity here.</p>
+    </div>
+    <div class="pillar-line"></div>
+  </div>
+</section>
+
+<section id="s2-concept" style="scroll-margin-top:20px">
+  <p class="prose">These three terms form a hierarchy of abstraction in research. Confusing them is a common exam error. Understand the logic: methodology justifies method; method directs technique.</p>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Level</th><th class="th-a">Concept</th><th class="th-a">Definition</th><th class="th-a">Example</th><th class="th-o">Analogy</th></tr>
+      <tr><td><strong style="color:var(--p)">Highest</strong></td><td><strong>Methodology</strong></td><td>The philosophical framework and theoretical assumptions underlying how research is designed and why particular methods are chosen. It justifies the entire approach — epistemological and ontological foundations.</td><td>Interpretivist methodology (reality is socially constructed, meaning must be understood not measured) → justifies qualitative research</td><td>The legal framework that governs how a case is tried</td></tr>
+      <tr><td><strong style="color:var(--b)">Middle</strong></td><td><strong>Method</strong></td><td>A systematic, organised way of collecting or analysing data. A broader strategy that encompasses multiple techniques. Derived from the methodology.</td><td>Ethnographic method, survey method, comparative method, historical method</td><td>The legal procedure used in a particular type of case</td></tr>
+      <tr><td><strong style="color:var(--a)">Ground level</strong></td><td><strong>Technique</strong></td><td>A specific, practical tool or procedure used to collect data. A concrete operation. Multiple techniques can be used within one method.</td><td>Interview guide, tape recorder, field notes, questionnaire schedule, genealogy chart</td><td>The specific question a lawyer asks in court</td></tr>
+    </table>
+  </div>
+
+  <div class="callout bl">
+    <span class="callout-label">Concrete anthropological example — use this in answers</span>
+    <strong>Methodology:</strong> Interpretivism — cultures must be understood from within (emic perspective); meaning cannot be reduced to numbers.<br>
+    <strong>Method:</strong> Ethnographic method — long-term participant observation in a community.<br>
+    <strong>Technique:</strong> Unstructured interview + field notes + genealogical recording + photography.<br><br>
+    All three must be coherent — you cannot use interpretivist methodology and then try to measure culture with a rigid questionnaire.
+  </div>
+
+  <blockquote class="sq">
+    <div class="qt">"Technique is a way of doing; method is a way of knowing; methodology is a way of justifying what we know."</div>
+    <div class="qa">— Conceptual distinction central to UPSC Anthropology Ch.8</div>
+  </blockquote>
+
+  <h3 class="sub">Qualitative vs Quantitative — the methodological divide</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Dimension</th><th class="th-a">Qualitative</th><th class="th-b">Quantitative</th></tr>
+      <tr><td>Ontology</td><td>Reality is constructed, contextual, multiple</td><td>Reality is objective, singular, measurable</td></tr>
+      <tr><td>Epistemology</td><td>Interpretivism — understanding meaning</td><td>Positivism — measuring facts</td></tr>
+      <tr><td>Data type</td><td>Words, narratives, observations, images</td><td>Numbers, statistics, frequencies</td></tr>
+      <tr><td>Sample</td><td>Small, purposive (chosen for relevance)</td><td>Large, random (chosen for representativeness)</td></tr>
+      <tr><td>Goal</td><td>In-depth understanding (verstehen)</td><td>Generalisation, prediction</td></tr>
+      <tr><td>Tools</td><td>Interview, observation, case study, life history</td><td>Questionnaire, census, structured survey</td></tr>
+      <tr><td>Validity test</td><td>Credibility, transferability, confirmability</td><td>Reliability, validity, replicability</td></tr>
+      <tr><td>Anthropology's preference</td><td>Primarily qualitative — fieldwork, ethnography</td><td>Used for census, genealogy mapping, population genetics</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- PYQ SECTION 2 -->
+<section id="s2-pyq" style="scroll-margin-top:20px">
+  <div class="pyq-section">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span class="pyq-hdr-icon">📋</span>
+      <span class="pyq-hdr-title">PYQs — Technique / Method / Methodology</span>
+      <span class="pyq-hdr-count">2 questions · 2013, 2023</span>
+      <span class="pyq-hdr-arrow">▼</span>
+    </div>
+    <div class="pyq-body">
+      <div class="pyq-card">
+        <div class="pyq-card-hdr" onclick="togglePyqCard(this)">
+          <span class="pyq-yr yr-2023">2023</span><span class="pyq-marks">20M</span>
+          <div class="pyq-q">Describe various methods of qualitative data analysis. Highlight some popular computer softwares used in qualitative analysis.</div>
+          <span class="pyq-chev">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="examiner-note"><span class="en-label">What the examiner wants</span>This is a recent, contemporary question — rewards candidates who know software (NVivo, ATLAS.ti, MAXQDA). Two parts: methods + software. Methods include thematic analysis, grounded theory, content analysis, narrative analysis, discourse analysis. Don't miss the software — it's explicitly asked and differentiates answers.</div>
+          <div class="pyq-steps">
+            <div class="pyq-step"><div class="ps-num">1</div><div><div class="ps-title">Intro — nature of qualitative data</div><div class="ps-body">Qualitative data = words, narratives, observations, images, audio. It captures meaning, context, and process. Analysis is interpretive — the researcher seeks patterns, themes, and meanings rather than frequencies.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">2</div><div><div class="ps-title">Thematic analysis</div><div class="ps-body">Most common method. Identify recurring themes across data. Steps: familiarisation → initial codes → search for themes → review themes → define/name → write up. Braun & Clarke (2006). Used for interview data, field notes, documents.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">3</div><div><div class="ps-title">Grounded theory (Glaser & Strauss, 1967)</div><div class="ps-body">Theory is generated from data inductively — you don't start with a hypothesis. Constant comparative method: each new piece of data compared to previous to build categories. Results in a substantive theory grounded in the data, not imposed from outside. Used in community health studies, development anthropology.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">4</div><div><div class="ps-title">Content analysis</div><div class="ps-body">Systematic analysis of communication content — texts, speeches, media. Can be qualitative (interpreting meaning) or quantitative (counting frequencies). Used in ethnographic document analysis, ritual text study.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">5</div><div><div class="ps-title">Narrative analysis & discourse analysis</div><div class="ps-body">Narrative: how people construct stories about their own lives — life history method generates narratives. Discourse analysis: how language constructs social reality — power, identity, ideology embedded in speech acts. Foucauldian discourse analysis widely used in applied anthropology.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">6</div><div><div class="ps-title">Computer software — SCORE DIFFERENTIATOR</div><div class="ps-body">
+              <strong>NVivo (QSR International):</strong> Most widely used. Codes, themes, nodes from text/audio/video. Used by anthropologists for large interview datasets. Query functions for pattern analysis.<br>
+              <strong>ATLAS.ti:</strong> Hermeneutic approach. Creates conceptual networks. Strong for theory-building. Used in grounded theory research.<br>
+              <strong>MAXQDA:</strong> Mixed methods — can handle both qualitative and quantitative data. Strong for social science research.<br>
+              <strong>Dedoose:</strong> Web-based, collaborative. Used in multi-researcher projects.<br>
+              <strong>Ethnograph:</strong> Early QDA software. Still used for text-based fieldnote analysis.
+            </div><div class="ps-eg">Limitation of software: Computers can organise and code, but interpretation remains human. Software cannot replace the anthropologist's theoretical judgment and contextual understanding.</div></div></div>
+          </div>
+          <div class="pyq-kws"><span class="kw">Thematic analysis</span><span class="kw">Grounded theory</span><span class="kw">NVivo</span><span class="kw">ATLAS.ti</span><span class="kw">Discourse analysis</span><span class="kw">Narrative analysis</span><span class="kw">Braun & Clarke</span><span class="kw">Glaser & Strauss</span></div>
+          <span class="score-tip">✓ Must include: at least 4 methods + at least 3 software names to score 16+/20</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-card-hdr" onclick="togglePyqCard(this)">
+          <span class="pyq-yr yr-old">2013</span><span class="pyq-marks">10M</span>
+          <div class="pyq-q">Distinguish between technique, method and methodology.</div>
+          <span class="pyq-chev">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="examiner-note"><span class="en-label">What the examiner wants</span>A crisp, clear three-level distinction with one concrete example threading through all three levels. The table format works well here — but must be followed by a paragraph showing the relationship between the three.</div>
+          <div class="pyq-steps">
+            <div class="pyq-step"><div class="ps-num">1</div><div><div class="ps-title">Define all three clearly, in hierarchy</div><div class="ps-body">Methodology (most abstract) → governs → Method (strategic) → employs → Technique (most concrete). Present as a linked hierarchy, not as isolated definitions.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">2</div><div><div class="ps-title">Threaded example through all three</div><div class="ps-body">Methodology: Interpretivism — understanding cultural meaning requires entering actors' perspectives (emic). Method: Ethnographic method — participant observation over 12+ months in a community. Technique: Unstructured interview + field diary + genealogy charts + key-informant conversations.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">3</div><div><div class="ps-title">Conclusion — coherence requirement</div><div class="ps-body">All three must be epistemologically coherent. A positivist methodology demanding objectivity cannot use participant observation as its method — the foundational assumptions conflict.</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════
+     SECTION 3: TOOLS
+═══════════════════════════ -->
+<section id="s3" style="scroll-margin-top:20px">
+  <div class="pillar-div">
+    <div class="pillar-badge" style="background:linear-gradient(135deg,var(--g-bg),#bbf7d0);color:var(--g)">3</div>
+    <div style="flex:1">
+      <h2 class="pillar-title">Tools of Data Collection <span class="pyq-sec-tag">📋 2023 · 2019 · 2018 · 2017 · 2014 · 2013</span></h2>
+      <p class="pillar-sub">Every tool generates different kinds of knowledge — understand the epistemology behind each one</p>
+    </div>
+    <div class="pillar-line"></div>
+  </div>
+  <div class="callout gl">
+    <span class="callout-label">Memory framework</span>
+    Think of tools in three categories: <strong>Observational</strong> (what you see — observation) · <strong>Verbal</strong> (what people say — interview, schedule, questionnaire, oral history) · <strong>Documentary</strong> (what people have recorded — life history, secondary sources) · <strong>Relational</strong> (how people connect — genealogy, sociogram) · <strong>Participatory</strong> (what you do together — PRA, PAR)
+  </div>
+</section>
+
+<section id="s3-obs" style="scroll-margin-top:20px">
+  <h3 class="sub">Observation</h3>
+  <div class="method-grid">
+    <div class="method-card" onclick="this.classList.toggle('open')">
+      <div class="mc-top">
+        <span class="mc-label" style="background:var(--a-bg);color:var(--a);border:1px solid var(--a-bdr)">Primary Tool</span>
+        <span class="mc-chev">▼</span>
+        <div class="mc-name">Participant Observation (PO)</div>
+        <div class="mc-tagline">The anthropologist's signature</div>
+      </div>
+      <div class="mc-body">
+        Simultaneous participation in + systematic observation of community life. Generates emic data — insider knowledge. Requires long duration (typically 1–2 years), language learning, rapport building.<br><br>
+        <strong>What it captures:</strong> Unstated norms, contradictions between stated and actual behaviour, embodied knowledge, contextual meaning.<br><br>
+        <strong>Malinowski's rules:</strong> (1) Live in the community; (2) apply rigorous methods; (3) be guided by an overview of the whole; (4) focus on the imponderabilia of actual life.<br><br>
+        <strong>Limitation:</strong> Observer effect; going native; selection bias; researcher's identity restricts access.
+        <div class="mc-eg" style="background:var(--a-bg);color:#134e4a;border:1px solid var(--a-bdr)">Classic: Evans-Pritchard living with the Nuer during their cattle migrations — moving with them was the only way to understand their pastoral economy and social structure.</div>
+      </div>
+    </div>
+
+    <div class="method-card" onclick="this.classList.toggle('open')">
+      <div class="mc-top">
+        <span class="mc-label" style="background:var(--b-bg);color:var(--b);border:1px solid var(--b-bdr)">Variant</span>
+        <span class="mc-chev">▼</span>
+        <div class="mc-name">Non-Participant Observation</div>
+        <div class="mc-tagline">The external observer</div>
+      </div>
+      <div class="mc-body">
+        Researcher observes without actively participating. More "objective" in the positivist sense. Used in structured settings — markets, rituals, court proceedings — where participation would be intrusive or impossible.<br><br>
+        <strong>Tools used alongside:</strong> Structured observation schedules, time-activity studies, systematic coding of behaviour.<br><br>
+        <strong>Limitation:</strong> Observer effect remains (Hawthorne effect); shallow understanding of meaning; community may perform for the observer.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s3-int" style="scroll-margin-top:20px">
+  <h3 class="sub">Interview</h3>
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--b)"></span><span class="acc-name">Types of interviews in anthropological fieldwork</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <strong>Unstructured interview:</strong> Conversational, no fixed questions. Allows informant to determine what is relevant. Generates rich, unexpected data. Most appropriate for exploratory fieldwork. Limitation: hard to compare across informants; dependent on researcher's skill.<br><br>
+        <strong>Semi-structured interview:</strong> Interview guide with open-ended questions, but allows for digressions and probing. Most common in anthropological research — combines flexibility with some structure. Allows comparison while respecting informant's framing.<br><br>
+        <strong>Structured interview:</strong> Fixed questions, fixed order. Closer to a verbal questionnaire. Allows cross-informant comparison. Better for large samples. But loses the ethnographic richness of open-ended conversation.<br><br>
+        <strong>Focus group discussion (FGD):</strong> Group interview. Good for understanding shared norms, debates, community consensus. Risk: dominant voices suppress minority views; social desirability bias in group settings.<br><br>
+        <strong>Key informant interview:</strong> In-depth, repeated interviews with particularly knowledgeable community members. Malinowski's "best informants" strategy. Risk: over-reliance on one perspective.
+        <div class="acc-eg" style="background:var(--b-bg);color:#1e3a8a;border:1px solid var(--b-bdr)">UPSC note: In any interview answer, always discuss the type, what knowledge it generates, and its limitations. Examiners dock marks for pure description without critical evaluation.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s3-sch" style="scroll-margin-top:20px">
+  <h3 class="sub">Schedule vs Questionnaire — a frequently confused pair</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Dimension</th><th class="th-a">Schedule</th><th class="th-b">Questionnaire</th></tr>
+      <tr><td>Who fills it</td><td>Researcher fills it based on informant's verbal responses</td><td>Informant fills it themselves (self-administered)</td></tr>
+      <tr><td>Requires literacy</td><td>No — researcher records; illiterate respondents possible</td><td>Yes — respondent must be literate</td></tr>
+      <tr><td>Response rate</td><td>100% (researcher is present)</td><td>Lower — many remain unfilled/returned</td></tr>
+      <tr><td>Flexibility</td><td>Researcher can probe, clarify, rephrase</td><td>Fixed — no clarification possible</td></tr>
+      <tr><td>Expense</td><td>More expensive — requires trained interviewers</td><td>Cheaper — can be mailed or distributed</td></tr>
+      <tr><td>Use in anthropology</td><td>Primary tool in tribal and rural fieldwork (low literacy)</td><td>Urban surveys; literate populations</td></tr>
+      <tr><td>Key thinker</td><td>Malinowski-style structured schedule</td><td>Weberian sociology tradition</td></tr>
+    </table>
+  </div>
+  <div class="callout ol">
+    <span class="callout-label">Why this distinction matters for tribal anthropology</span>
+    In India, fieldwork among tribal communities uses <strong>schedules</strong> almost exclusively — most tribal populations have limited formal literacy, and schedules allow the researcher to be present, probe, and record accurately. This is also why anthropological census work in tribal India (Risley's work, Thurston's work) used trained enumerators with schedules rather than self-administered questionnaires.
+  </div>
+</section>
+
+<section id="s3-case" style="scroll-margin-top:20px">
+  <h3 class="sub">Case study method</h3>
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--p)"></span><span class="acc-name">Case study — the method of depth over breadth</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <strong>Definition:</strong> An in-depth, intensive investigation of a single unit — a person, event, community, institution, or process — over time. The case is studied in its full, natural complexity.<br><br>
+        <strong>Types:</strong><br>
+        • <em>Intrinsic case study</em> (Stake) — the case itself is of interest<br>
+        • <em>Instrumental case study</em> — the case illuminates a broader issue<br>
+        • <em>Collective case study</em> — multiple cases compared<br><br>
+        <strong>Extended case method (Gluckman, 1940; Burawoy, 1998):</strong> Follow a case over time, track how social forces play out in specific situations. Reveals structural dynamics invisible in static snapshots. Gluckman's "The Bridge" — a single event (bridge opening in Zululand) revealing the entire colonial social structure.<br><br>
+        <strong>Vignettes:</strong> Short case-within-case; used to illustrate a point without a full case study.<br><br>
+        <strong>Advantages:</strong> Deep understanding; captures process not just state; reveals causation not just correlation; suitable for unique/rare phenomena.<br><br>
+        <strong>Limitations:</strong> Not generalisable statistically; researcher bias in case selection; time-intensive.
+        <div class="acc-eg" style="background:var(--p-bg);color:#4c1d95;border:1px solid var(--p-bdr)">UPSC 2018 (20M) and 2013 (15M) both asked about case study. Key: always mention the extended case method (Gluckman/Burawoy), types of cases, and use concrete anthropological examples — not generic "case studies in business."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s3-gen" style="scroll-margin-top:20px">
+  <h3 class="sub">Genealogical method</h3>
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--o)"></span><span class="acc-name">Genealogical method — W.H.R. Rivers (1900) — a uniquely anthropological tool</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <strong>Originator:</strong> W.H.R. Rivers developed it during the Torres Strait Expedition (1898–1900). Published as "A Genealogical Method of Collecting Social and Vital Statistics" (1900).<br><br>
+        <strong>What it does:</strong> Systematically records descent relationships, marriage patterns, and residence rules by constructing family trees. Uses standardised symbols: △ = male, ○ = female, = = marriage, | = descent, ≠ = divorce, + = deceased.<br><br>
+        <strong>What it reveals:</strong><br>
+        • Kinship structure (unilineal, bilateral, ambilineal descent)<br>
+        • Marriage rules (endogamy, exogamy, preferred cross-cousin marriage)<br>
+        • Inheritance patterns (who inherits property from whom)<br>
+        • Residence patterns (who lives where after marriage — patrilocal, matrilocal, neolocal)<br>
+        • Population data (fertility, mortality, migration across generations)<br>
+        • Social structure (clans, lineages, moieties)<br><br>
+        <strong>Procedure:</strong> Begin with one person (ego). Work outward through their relatives. Record relationships, marriage alliances, residence, occupations. Build the chart systematically across generations.<br><br>
+        <strong>Morgan's contribution:</strong> Lewis Henry Morgan's <em>Systems of Consanguinity and Affinity</em> (1871) used genealogical data to build the first comparative study of kinship systems — across 139 peoples. Showed kinship terminologies reflected underlying social structures.<br><br>
+        <strong>Modern use:</strong> Still used in population genetics (calculating inbreeding coefficients), forensics (paternity disputes), and kinship studies. GIS mapping can now overlay genealogical data on geographic distribution.
+        <div class="acc-eg" style="background:var(--o-bg);color:#78350f;border:1px solid var(--o-bdr)">UPSC 2014 (10M) asked about genealogical method. Answer must include: Rivers (originator), what it records, standard symbols, and what it reveals about social structure. Don't just define — explain what it unlocks analytically.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s3-life" style="scroll-margin-top:20px">
+  <h3 class="sub">Life history & Oral history</h3>
+  <div class="method-grid">
+    <div class="method-card" onclick="this.classList.toggle('open')">
+      <div class="mc-top">
+        <span class="mc-label" style="background:var(--pi-bg);color:var(--pi);border:1px solid var(--pi-bdr)">Biographical</span>
+        <span class="mc-chev">▼</span>
+        <div class="mc-name">Life History Method</div>
+        <div class="mc-tagline">One life as a window to a culture</div>
+      </div>
+      <div class="mc-body">
+        An in-depth account of an individual's entire life, as narrated by themselves to the researcher. Combines autobiography with anthropological analysis.<br><br>
+        <strong>Classic examples:</strong><br>
+        • <em>Sun Chief</em> (Don Talayesva, Hopi Indian) — edited by Leo Simmons (1942)<br>
+        • <em>Crashing Thunder</em> (Paul Radin, 1926) — Winnebago Indian autobiography<br>
+        • <em>Nisa: The Life and Words of a !Kung Woman</em> (Shostak, 1981)<br>
+        • Oscar Lewis's <em>Children of Sanchez</em> (1961) — multiple life histories from one Mexican family revealing culture of poverty<br><br>
+        <strong>Theoretical value:</strong> Shows how culture is lived, not just described. Reveals the interplay of individual agency and structural constraint. Good for understanding social change — one person's life spans multiple historical periods.<br><br>
+        <strong>Limitation:</strong> Not representative; memory is selective and reconstructive; narrator may tell a "good story" rather than an accurate one.
+      </div>
+    </div>
+
+    <div class="method-card" onclick="this.classList.toggle('open')">
+      <div class="mc-top">
+        <span class="mc-label" style="background:var(--g-bg);color:var(--g);border:1px solid var(--g-bdr)">Historical</span>
+        <span class="mc-chev">▼</span>
+        <div class="mc-name">Oral History Method</div>
+        <div class="mc-tagline">Recovering voice from the voiceless</div>
+      </div>
+      <div class="mc-body">
+        Systematic collection of personal testimonies about the past, especially from communities without written records. Gives historical voice to people excluded from official archives.<br><br>
+        <strong>Key figures:</strong> Paul Thompson (<em>The Voice of the Past</em>, 1978) — argued oral history democratises history by including marginalised voices.<br><br>
+        <strong>In India:</strong> Oral histories of tribal communities, partition survivors, Dalit communities, women — recovering perspectives invisible in colonial archives. The People's Archive of Rural India (PARI) — ongoing oral history project.<br><br>
+        <strong>vs Life history:</strong> Life history = one person's full life; Oral history = testimonies about specific historical events/periods, usually from multiple people.<br><br>
+        <strong>Limitation:</strong> Memory distortion, telescoping of events, retrospective rationalisation, community pressure to tell the "official" story.
+        <div class="mc-eg" style="background:var(--g-bg);color:#14532d;border:1px solid var(--g-bdr)">UPSC angle: Oral history is especially important for tribal anthropology in India — the only way to document pre-colonial social structures, land rights, and cultural practices of communities with no written records.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s3-par" style="scroll-margin-top:20px">
+  <h3 class="sub">Participatory methods — PRA, PAR, and the applied turn</h3>
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--g)"></span><span class="acc-name">Participatory Rural Appraisal (PRA) — Robert Chambers</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <strong>Origin:</strong> Developed by Robert Chambers at IDS Sussex in the 1980s–90s. Emerged as a critique of top-down development research. Radical Epistemology of the Poor — knowledge lies WITH the community, not with outside experts.<br><br>
+        <strong>What it is:</strong> A family of methods that enables communities to analyse their own situation and plan action. The researcher facilitates, not directs. Community as agent of their own knowledge.<br><br>
+        <strong>Core PRA tools:</strong><br>
+        • <em>Social mapping:</em> Community draws their own village map — who lives where, who has what resources<br>
+        • <em>Seasonal calendar:</em> Community plots seasonal variation in food, income, health, workload<br>
+        • <em>Venn diagram (Chapati diagram):</em> Shows relationships between institutions and community<br>
+        • <em>Wealth ranking:</em> Community categorises households by wealth (emic wealth categories, not imposed criteria)<br>
+        • <em>Transect walk:</em> Community-guided walk through different zones to explain resources, problems<br>
+        • <em>Problem tree / Solution tree:</em> Visual causal analysis<br><br>
+        <strong>Application in India:</strong> Used extensively in tribal development, watershed management, forest rights, JFM (Joint Forest Management), MGNREGA planning.
+        <div class="acc-eg" style="background:var(--g-bg);color:#14532d;border:1px solid var(--g-bdr)">Robert Chambers: "The poor can do it" — communities have capacities, knowledge, and analytical abilities that outsiders systematically underestimate. PRA operationalises this principle.</div>
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--g)"></span><span class="acc-name">Participatory Action Research (PAR)</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <strong>Origin:</strong> Orlando Fals Borda (Colombia), Paulo Freire (Brazil, <em>Pedagogy of the Oppressed</em>, 1968). Marxist-influenced — research as a tool for social liberation, not just knowledge production.<br><br>
+        <strong>Core principle:</strong> Research, education, and action are inseparable. The community is not the "subject" of research — they are co-researchers. Knowledge is generated collaboratively and used for community-directed change.<br><br>
+        <strong>PAR vs PRA:</strong> PAR has an explicit political/transformative agenda; PRA is more methodological and neutral. PAR seeks to change power relations; PRA seeks better development planning.<br><br>
+        <strong>Use in tribal India:</strong> Tribal rights movements (forest rights), Adivasi self-governance, women's SHG (Self Help Groups), health campaigns.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s3-pheno" style="scroll-margin-top:20px">
+  <h3 class="sub">Phenomenology as a research method</h3>
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--p)"></span><span class="acc-name">Phenomenology — 2019 UPSC 15M question</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <strong>Philosophical roots:</strong> Edmund Husserl (father of phenomenology), Martin Heidegger, Maurice Merleau-Ponty. The fundamental question: what is the structure of conscious experience? How do phenomena appear to consciousness?<br><br>
+        <strong>In anthropology:</strong> Studies how people experience their social world — not just what they do or say, but how they <em>live</em> and <em>feel</em> their cultural reality. Bodily experience, perception, time, space, emotion as anthropological data.<br><br>
+        <strong>Key concepts:</strong><br>
+        • <em>Lived experience (Erlebnis):</em> Experience as it is lived from the inside, not as observed from the outside<br>
+        • <em>Bracketing (epoché):</em> Suspending your own assumptions to approach the phenomenon freshly<br>
+        • <em>Intersubjectivity:</em> How shared meanings are constituted between people<br>
+        • <em>Being-in-the-world (Heidegger):</em> Humans are always already embedded in a social world<br>
+        • <em>Embodiment (Merleau-Ponty):</em> Knowledge is not just cognitive — it is bodily. The body is the primary site of experience.<br><br>
+        <strong>Phenomenological anthropology — key figures:</strong><br>
+        • Michael Jackson (radical empiricism) — bodily experience in fieldwork<br>
+        • Thomas Csordas (cultural phenomenology, embodiment) — healing practices, religious experience<br>
+        • Victor Turner (experience and performance) — rituals as lived transformations<br><br>
+        <strong>Method in practice:</strong> In-depth, conversational interviews focused on lived experience. Researcher brackets their own assumptions. Identifies essential structures of the experience. Bracketing + eidetic reduction (identifying essences).<br><br>
+        <strong>Application:</strong> Health anthropology (illness experience), religious anthropology (mystical states), emotion and affect studies, disability studies.
+        <div class="acc-eg" style="background:var(--p-bg);color:#4c1d95;border:1px solid var(--p-bdr)">UPSC 2019 (15M): "Discuss phenomenology as a research method in anthropological studies." Answer must include Husserl (founder), key concepts (bracketing, lived experience, embodiment), and anthropological applications (Csordas, Jackson). Distinguish it clearly from positivist methods.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PYQ SECTION 3 -->
+<section id="s3-pyq" style="scroll-margin-top:20px">
+  <div class="pyq-section">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span class="pyq-hdr-icon">📋</span>
+      <span class="pyq-hdr-title">PYQs — Tools of Data Collection</span>
+      <span class="pyq-hdr-count">6 questions · 2013–2019</span>
+      <span class="pyq-hdr-arrow">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <div class="pyq-card">
+        <div class="pyq-card-hdr" onclick="togglePyqCard(this)">
+          <span class="pyq-yr yr-2019">2019</span><span class="pyq-marks">15M</span>
+          <div class="pyq-q">Discuss phenomenology as a research method in anthropological studies.</div>
+          <span class="pyq-chev">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="examiner-note"><span class="en-label">What the examiner wants</span>Philosophical grounding (Husserl) → key concepts (bracketing, lived experience, embodiment) → how it's applied in anthropological fieldwork → key anthropologists (Csordas, Jackson) → limitations vs positivist methods. This is a philosophical-methodological question — don't just describe phenomenology abstractly, show how it changes fieldwork practice.</div>
+          <div class="pyq-steps">
+            <div class="pyq-step"><div class="ps-num">1</div><div><div class="ps-title">Philosophical roots</div><div class="ps-body">Husserl's phenomenology: return to "things themselves" — the structure of conscious experience. Heidegger: Being-in-the-world. Merleau-Ponty: embodied consciousness — knowledge is bodily, not just cerebral.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">2</div><div><div class="ps-title">Core concepts for anthropology</div><div class="ps-body">Lived experience (Erlebnis), bracketing (epoché — suspend your assumptions), intersubjectivity (shared meanings), embodiment (bodily knowledge as cultural knowledge).</div></div></div>
+            <div class="pyq-step"><div class="ps-num">3</div><div><div class="ps-title">How it transforms fieldwork</div><div class="ps-body">Researcher focuses on HOW people experience their world — illness, ritual, landscape, kinship — not just what they do. Conversational, open-ended interviews focused on lived experience. Brackets own categories to receive the other's experience freshly.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">4</div><div><div class="ps-title">Anthropological applications + key scholars</div><div class="ps-body">Thomas Csordas — embodiment and healing among Charismatic Catholics. Michael Jackson — radical empiricism, bodily fieldwork in West Africa. Victor Turner — ritual as lived experience. Health anthropology — understanding illness from the patient's perspective, not the biomedical one.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">5</div><div><div class="ps-title">Strengths and limitations</div><div class="ps-body">Strength: Captures aspects of culture inaccessible to survey or structured observation — emotion, embodiment, liminality. | Limitation: Highly subjective; difficult to systematise; challenged on grounds of scientific rigour by positivists.</div><div class="ps-eg">"Phenomenology offers anthropology its deepest access to lived cultural reality — but requires the researcher to risk their own certainties in the process."</div></div></div>
+          </div>
+          <div class="pyq-kws"><span class="kw">Husserl</span><span class="kw">Merleau-Ponty</span><span class="kw">Embodiment</span><span class="kw">Bracketing</span><span class="kw">Csordas</span><span class="kw">Lived experience</span><span class="kw">Radical empiricism</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-card-hdr" onclick="togglePyqCard(this)">
+          <span class="pyq-yr yr-2018">2018</span><span class="pyq-marks">20M</span>
+          <div class="pyq-q">How is case study method helpful in understanding social phenomena? Explain with suitable examples.</div>
+          <span class="pyq-chev">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="examiner-note"><span class="en-label">What the examiner wants</span>Definition → types → what case study uniquely contributes (process, causation, depth) → extended case method (Gluckman) → concrete anthropological examples → limitations. "Social phenomena" means go beyond description — show how case study reveals social structures and processes.</div>
+          <div class="pyq-steps">
+            <div class="pyq-step"><div class="ps-num">1</div><div><div class="ps-title">Definition and rationale</div><div class="ps-body">In-depth study of a single unit in its natural context. Studies phenomena as they occur, not under controlled conditions. Rationale: complex social phenomena cannot be reduced to variables — they must be understood in their full contextual complexity.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">2</div><div><div class="ps-title">What case study contributes</div><div class="ps-body">(a) Process understanding — tracks how things unfold over time, not just end states. (b) Causation — reveals mechanisms, not just correlations. (c) Deviant cases — cases that don't fit the pattern reveal the rule. (d) Thick description — Geertz: capture the web of meaning.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">3</div><div><div class="ps-title">Extended case method — Gluckman's contribution</div><div class="ps-body">Gluckman's "Analysis of a Social Situation in Modern Zululand" (1940) — a single bridge-opening event revealing the entire structure of colonial social relations. Follow a case over time and across social situations. Burawoy (1998) extended this: connect micro-situations to macro-structures.</div><div class="ps-eg">"Gluckman's bridge event — a single day, a single ceremony, a single gathering — became a microscope through which the entire colonial social order became visible."</div></div></div>
+            <div class="pyq-step"><div class="ps-num">4</div><div><div class="ps-title">Other classic examples</div><div class="ps-body">Oscar Lewis, Children of Sanchez (1961) — multiple case histories from one family reveal culture of poverty. Marriott's village studies in India (Kishan Garhi) — a single village as entry into Indian civilisation. Verrier Elwin's case studies of Gond communities — individual cases revealing cultural transformation under colonial pressure.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">5</div><div><div class="ps-title">Limitations + conclusion</div><div class="ps-body">Not statistically generalisable. Researcher selection bias. But as Robert Yin argues: analytical generalisation is possible — generalising to theory, not to populations.</div></div></div>
+          </div>
+          <div class="pyq-kws"><span class="kw">Extended case method</span><span class="kw">Gluckman</span><span class="kw">Burawoy</span><span class="kw">Oscar Lewis</span><span class="kw">Thick description</span><span class="kw">Analytical generalisation</span></div>
+          <span class="score-tip">✓ Gluckman's extended case method is the scoring differentiator — most students miss it</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-card-hdr" onclick="togglePyqCard(this)">
+          <span class="pyq-yr yr-2017">2017</span><span class="pyq-marks">10M</span>
+          <div class="pyq-q">Questionnaire.</div>
+          <span class="pyq-chev">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="examiner-note"><span class="en-label">What the examiner wants</span>A 10M short note. Cover: definition, types (open/closed/mixed), advantages, limitations, comparison with schedule, and its place in anthropological research. Critical note: questionnaires are less central than participant observation in anthropology — always acknowledge this.</div>
+          <div class="pyq-steps">
+            <div class="pyq-step"><div class="ps-num">1</div><div><div class="ps-title">Definition and types</div><div class="ps-body">Self-administered set of written questions. Closed-ended (forced choice, statistical), open-ended (qualitative, narrative), and mixed. Closed → quantitative analysis; open → qualitative analysis.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">2</div><div><div class="ps-title">Advantages</div><div class="ps-body">Large sample, low cost, geographical reach, anonymity encourages honest answers on sensitive topics, standardisation allows comparison.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">3</div><div><div class="ps-title">Limitations in anthropological context</div><div class="ps-body">Requires literacy (limits use in tribal/rural India). Fixed questions miss unanticipated responses. No rapport — answers may be superficial. Cannot probe or clarify. Decontextualised — the "same" question may mean different things in different cultural contexts.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">4</div><div><div class="ps-title">vs Schedule + anthropological use</div><div class="ps-body">Questionnaire: self-administered, literate populations, large scale. Schedule: researcher-administered, works with all literacy levels, higher rapport, more appropriate for intensive fieldwork. In tribal anthropology, schedule is preferred; questionnaire more common in urban or demographic surveys.</div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-card-hdr" onclick="togglePyqCard(this)">
+          <span class="pyq-yr yr-old">2014</span><span class="pyq-marks">10M</span>
+          <div class="pyq-q">Genealogical Method.</div>
+          <span class="pyq-chev">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="examiner-note"><span class="en-label">What the examiner wants</span>Origin (Rivers, Torres Strait), symbols, what it reveals (kinship, marriage, residence, inheritance, population data), Morgan's use, modern applications. Short note — be comprehensive but crisp.</div>
+          <div class="pyq-steps">
+            <div class="pyq-step"><div class="ps-num">1</div><div><div class="ps-title">Origin — W.H.R. Rivers (1900)</div><div class="ps-body">Developed during Torres Strait Expedition. Published as "A Genealogical Method of Collecting Social and Vital Statistics." Made kinship study systematic and reproducible.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">2</div><div><div class="ps-title">Procedure and symbols</div><div class="ps-body">Begin with ego. Record kin relationships outward. Standard symbols: △ male, ○ female, = marriage, | descent. Builds kinship chart across generations.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">3</div><div><div class="ps-title">What it reveals</div><div class="ps-body">Descent rules (unilineal/bilateral), marriage patterns (endogamy/exogamy, cross-cousin preference), residence rules (patrilocal/matrilocal), inheritance, population data (fertility/mortality), clan and lineage structures.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">4</div><div><div class="ps-title">Morgan + modern applications</div><div class="ps-body">Morgan used genealogies across 139 peoples for first comparative kinship study (1871). Modern: population genetics (inbreeding coefficients), forensics, GIS-mapped genealogies for tribal territory claims.</div></div></div>
+          </div>
+          <div class="pyq-kws"><span class="kw">Rivers</span><span class="kw">Torres Strait</span><span class="kw">Ego</span><span class="kw">Morgan</span><span class="kw">Kinship symbols</span><span class="kw">Inbreeding coefficient</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════
+     SECTION 4: ANALYSIS & PRESENTATION
+═══════════════════════════ -->
+<section id="s4" style="scroll-margin-top:20px">
+  <div class="pillar-div">
+    <div class="pillar-badge" style="background:linear-gradient(135deg,var(--o-bg),#fde68a);color:var(--o)">4</div>
+    <div style="flex:1">
+      <h2 class="pillar-title">Analysis, Interpretation &amp; Presentation <span class="pyq-sec-tag">📋 2023 · 2020</span></h2>
+      <p class="pillar-sub">How raw fieldwork becomes anthropological knowledge — the transformation from data to understanding</p>
+    </div>
+    <div class="pillar-line"></div>
+  </div>
+</section>
+
+<section id="s4-qual" style="scroll-margin-top:20px">
+  <h3 class="sub">Qualitative data analysis</h3>
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--o)"></span><span class="acc-name">From raw data to theory — the coding process</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        The fundamental challenge of qualitative analysis: you have thousands of pages of field notes, interview transcripts, and documents. How do you make sense of them systematically without losing the richness?<br><br>
+        <strong>The coding process:</strong><br>
+        1. <em>Open coding:</em> Read data, assign labels to segments — what is this about? Stay close to the data.<br>
+        2. <em>Axial coding:</em> Relate codes to each other — which codes cluster? What are the categories?<br>
+        3. <em>Selective coding:</em> Identify the core category that integrates all others into a coherent theory.<br><br>
+        <strong>Grounded theory (Glaser & Strauss):</strong> Theory emerges from the data through constant comparative method. You sample theoretically — not randomly — choosing cases that will test emerging theory.<br><br>
+        <strong>Geertz's "thick description":</strong> Interpretation must go beyond the surface behaviour ("a wink") to the layered meanings it carries in context (mockery? signal? reflex?). Ethnography is not transcription — it is interpretation.
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--o)"></span><span class="acc-name">Ensuring rigour in qualitative research — Lincoln & Guba (1985)</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        Qualitative research cannot use positivist criteria (validity, reliability) — these assume a single objective reality. Lincoln and Guba proposed parallel criteria:<br><br>
+        • <strong>Credibility</strong> (≈ internal validity): Does the account ring true to the community? — verified through member-checking (showing findings to informants for feedback) and prolonged engagement<br>
+        • <strong>Transferability</strong> (≈ external validity): Can findings be applied to other contexts? — achieved through thick description that enables readers to judge applicability themselves<br>
+        • <strong>Dependability</strong> (≈ reliability): Would another researcher get similar results? — achieved through audit trail, documenting all research decisions<br>
+        • <strong>Confirmability</strong> (≈ objectivity): Are findings shaped by data, not researcher's biases? — achieved through reflexive journaling
+        <div class="acc-eg" style="background:var(--o-bg);color:#78350f;border:1px solid var(--o-bdr)">In any answer about qualitative rigour, cite Lincoln & Guba (1985) and their four criteria. This shows methodological sophistication that examiners reward.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s4-quant" style="scroll-margin-top:20px">
+  <h3 class="sub">Quantitative analysis in anthropology</h3>
+  <p class="prose">While qualitative fieldwork dominates anthropology, quantitative methods are used for census data, demographic analysis, population genetics, and cross-cultural comparative studies.</p>
+
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--b)"></span><span class="acc-name">Sampling — the foundation of quantitative research</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <strong>Probability sampling (for generalisation):</strong><br>
+        • Simple random sampling — every member of population has equal chance<br>
+        • Stratified sampling — divide into strata (caste, age, gender), sample from each — ensures representativeness<br>
+        • Systematic sampling — every nth person from a list<br>
+        • Cluster sampling — randomly select geographic clusters, survey all within — used for large-scale tribal surveys<br><br>
+        <strong>Non-probability sampling (for qualitative/exploratory work):</strong><br>
+        • Purposive sampling — select cases that best illuminate the research question (most common in anthropology)<br>
+        • Snowball sampling — one informant leads to another — used for studying hidden/stigmatised populations<br>
+        • Convenience sampling — whoever is available — least rigorous<br>
+        • Theoretical sampling (Grounded theory) — choose cases that test emerging theory<br><br>
+        <strong>UPSC 2023 question (recent):</strong> "Discuss the applicability of various sampling techniques in selecting the study group." Answer must cover both probability and non-probability, with anthropological examples for each.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s4-present" style="scroll-margin-top:20px">
+  <h3 class="sub">Interpretation and presentation — how ethnography changed from classical to contemporary</h3>
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--p)"></span><span class="acc-name">Classical vs contemporary ethnographic writing — 2020 UPSC 15M</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <strong>Classical ethnography (Malinowski, Radcliffe-Brown):</strong> The anthropologist as authoritative narrator. "Realist ethnography" — presents culture as a coherent, integrated whole. The pronoun "they" — the studied community is objectified. Author's presence invisible. Illusion of objectivity and completeness. Examples: Argonauts of the Western Pacific, The Nuer, Naven.<br><br>
+        <strong>Confessional ethnography (1970s–80s):</strong> Author's presence and difficulties acknowledged. Fieldwork experience recounted. Van Maanen: Tales of the Field (1988). Malinowski's diary — posthumously published — revealed the gap between polished ethnography and messy fieldwork reality.<br><br>
+        <strong>Postmodern turn — Writing Culture (1986):</strong> Clifford & Marcus argue all ethnographies are: partial (the anthropologist can't be everywhere), positioned (the anthropologist's identity shapes what they see), constructed (the ethnography is a text with rhetorical choices). The "god trick" of omniscient narration is impossible and dishonest.<br><br>
+        <strong>Contemporary forms:</strong><br>
+        • <em>Collaborative ethnography</em> (Lassiter) — community members as co-authors<br>
+        • <em>Auto-ethnography</em> — researcher's own experience as data; bridges personal and cultural<br>
+        • <em>Multi-sited ethnography</em> (Marcus, 1995) — follow the object/commodity/narrative across sites; captures globalisation<br>
+        • <em>Digital ethnography / Netnography</em> (Kozinets) — online communities as ethnographic field<br>
+        • <em>Visual ethnography</em> — film, photography as ethnographic representation (Sarah Pink)
+        <div class="acc-eg" style="background:var(--p-bg);color:#4c1d95;border:1px solid var(--p-bdr)">UPSC 2020: "How have interpretation and presentation of data changed from classical to contemporary writings in anthropological texts?" — The answer is exactly this trajectory: realist → confessional → postmodern/collaborative/multi-sited.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PYQ SECTION 4 -->
+<section id="s4-pyq" style="scroll-margin-top:20px">
+  <div class="pyq-section">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span class="pyq-hdr-icon">📋</span>
+      <span class="pyq-hdr-title">PYQs — Analysis, Interpretation &amp; Presentation</span>
+      <span class="pyq-hdr-count">2 questions · 2020, 2023</span>
+      <span class="pyq-hdr-arrow">▼</span>
+    </div>
+    <div class="pyq-body">
+      <div class="pyq-card">
+        <div class="pyq-card-hdr" onclick="togglePyqCard(this)">
+          <span class="pyq-yr yr-2020">2020</span><span class="pyq-marks">15M</span>
+          <div class="pyq-q">How have interpretation and presentation of data changed from classical to contemporary writings in anthropological texts?</div>
+          <span class="pyq-chev">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="examiner-note"><span class="en-label">What the examiner wants</span>A narrative of epistemological evolution in anthropological writing. Classical (realism, authority, objectivity) → reflexive/confessional → postmodern critique (Writing Culture) → contemporary (collaborative, multi-sited, digital, auto-ethnographic). Cite specific works and authors at each stage.</div>
+          <div class="pyq-steps">
+            <div class="pyq-step"><div class="ps-num">1</div><div><div class="ps-title">Classical period — the authoritative ethnographer</div><div class="ps-body">Malinowski (1922), Radcliffe-Brown, Evans-Pritchard. Realist narrative: community presented as coherent whole. Researcher invisible. Third-person, omniscient voice. "The Nuer believe..." — authority claims without acknowledgment of partiality.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">2</div><div><div class="ps-title">Reflexive/confessional turn (1970s–80s)</div><div class="ps-body">Geertz's thick description (1973) — ethnography as interpretive, not scientific. Van Maanen's Tales of the Field (1988) — named three genres: realist, confessional, impressionist. Malinowski's diary controversy (1967) — polished text vs. racist private diary.</div></div></div>
+            <div class="pyq-step"><div class="ps-num">3</div><div><div class="ps-title">Postmodern critique — Writing Culture (1986)</div><div class="ps-body">Clifford & Marcus: all ethnography is partial, positioned, and constructed. The text is a representation, not a mirror. Ethnography as literary genre — with rhetorical conventions that create authority. Called for experimental forms: polyphonic texts (multiple voices), dialogue, poetry.</div><div class="ps-eg">"Writing Culture exposed the fundamental fiction of ethnographic authority — the assumption that one person, spending 12 months in a community, could represent the totality of that culture."</div></div></div>
+            <div class="pyq-step"><div class="ps-num">4</div><div><div class="ps-title">Contemporary forms</div><div class="ps-body">Collaborative ethnography (Lassiter) — community as co-author. Auto-ethnography (Ellis, Bochner) — self as site of cultural analysis. Multi-sited (Marcus, 1995). Digital/netnography (Kozinets). Visual ethnography (Sarah Pink).</div></div></div>
+            <div class="pyq-step"><div class="ps-num">5</div><div><div class="ps-title">Conclusion</div><div class="ps-body">The shift is from monological authority to dialogical humility — from claiming to represent a culture to acknowledging a partial, positioned encounter with it.</div></div></div>
+          </div>
+          <div class="pyq-kws"><span class="kw">Writing Culture</span><span class="kw">Clifford & Marcus</span><span class="kw">Thick description</span><span class="kw">Auto-ethnography</span><span class="kw">Multi-sited ethnography</span><span class="kw">Realist ethnography</span><span class="kw">Van Maanen</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ════════════ SCHOLARS ════════════ -->
+<section id="scholars" style="scroll-margin-top:20px">
+  <div class="pillar-div">
+    <div class="pillar-badge" style="background:linear-gradient(135deg,var(--p-bg),#ddd6fe);color:var(--p)">★</div>
+    <div style="flex:1"><h2 class="pillar-title">Key Scholars — who to cite and when</h2></div>
+    <div class="pillar-line"></div>
+  </div>
+
+  <div class="scholar"><div class="sav sav-a">M</div><div><div class="s-name">Bronisław Malinowski ⭐</div><div class="s-tag">Argonauts of the Western Pacific (1922) · Coral Gardens and Their Magic (1935)</div><div class="s-text">Father of participant observation. Established long-term immersive fieldwork as the methodological standard. Coined "the ethnographer's magic." Key phrases: "grasp the native's point of view," "imponderabilia of actual life."</div><div class="s-use">Use for: any question on fieldwork tradition, participant observation, holism, emic approach.</div></div></div>
+
+  <div class="scholar"><div class="sav sav-b">ER</div><div><div class="s-name">E.E. Evans-Pritchard</div><div class="s-tag">The Nuer (1940) · Witchcraft, Oracles and Magic among the Azande (1937)</div><div class="s-text">Fieldwork under difficult conditions (Nuer during British pacification campaigns). Showed that reflexivity is unavoidable — the fieldworker's political situation shapes the field. Argued anthropology is closer to humanities than sciences.</div><div class="s-use">Use for: reflexivity, observer's role, fieldwork challenges, ethnography in colonial/conflict contexts.</div></div></div>
+
+  <div class="scholar"><div class="sav sav-o">CG</div><div><div class="s-name">Clifford Geertz ⭐</div><div class="s-tag">The Interpretation of Cultures (1973) · Works and Lives (1988)</div><div class="s-text">Symbolic anthropology. "Thick description" — ethnography must capture the web of meanings, not just behaviour. "Man is an animal suspended in webs of significance he himself has spun." Ethnography as interpretation, not science.</div><div class="s-use">Use for: interpretation of data, ethnography as text, meaning-centred analysis, culture as symbol system.</div></div></div>
+
+  <div class="scholar"><div class="sav sav-p">JC</div><div><div class="s-name">James Clifford &amp; George Marcus</div><div class="s-tag">Writing Culture (1986)</div><div class="s-text">Postmodern critique of ethnographic authority. All ethnographies are partial, positioned, and constructed. Opened space for experimental, collaborative, and polyphonic ethnographic forms. Controversial — accused of paralysing anthropological fieldwork with self-doubt.</div><div class="s-use">Use for: any question on presentation of data, classical vs contemporary ethnography, postmodern critique of fieldwork.</div></div></div>
+
+  <div class="scholar"><div class="sav sav-b">WHR</div><div><div class="s-name">W.H.R. Rivers</div><div class="s-tag">Torres Strait (1898) · Genealogical Method (1900)</div><div class="s-text">Developed the genealogical method. First systematic expedition fieldwork. Showed kinship structures could be mapped systematically. Bridge between armchair and immersive traditions.</div><div class="s-use">Use for: genealogical method, history of fieldwork, kinship data collection.</div></div></div>
+
+  <div class="scholar"><div class="sav sav-g">RC</div><div><div class="s-name">Robert Chambers</div><div class="s-tag">Whose Reality Counts? (1997) · PRA methodology</div><div class="s-text">Developed Participatory Rural Appraisal (PRA). Challenged expert-centred development research. "The poor can do it" — communities have knowledge and analytical capacities. Applied anthropology's most influential methodologist for development contexts.</div><div class="s-use">Use for: participatory methods, PRA tools, development anthropology, tribal fieldwork in India.</div></div></div>
+
+  <div class="scholar"><div class="sav sav-r">MG</div><div><div class="s-name">Max Gluckman</div><div class="s-tag">Analysis of a Social Situation in Modern Zululand (1940)</div><div class="s-text">Extended case method — a single social situation followed over time reveals structural dynamics. The bridge event: one day, one ceremony, reveals the entire colonial social order. Later extended by Michael Burawoy (1998) to connect micro-situations to global macro-structures.</div><div class="s-use">Use for: case study method, extended case method, structural analysis of fieldwork situations.</div></div></div>
+
+  <div class="scholar"><div class="sav sav-p">EH</div><div><div class="s-name">Edmund Husserl + Merleau-Ponty</div><div class="s-tag">Ideas I (1913) · Phenomenology of Perception (1945)</div><div class="s-text">Philosophical founders of phenomenology. Husserl: return to "things themselves" — the structure of conscious experience. Merleau-Ponty: embodied consciousness — we know the world through our bodies first. Foundation for phenomenological anthropology.</div><div class="s-use">Use for: phenomenology as method, lived experience, embodiment in fieldwork.</div></div></div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ════════════ QUIZ ════════════ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="pillar-div">
+    <div class="pillar-badge" style="background:linear-gradient(135deg,var(--a-bg),#99f6e4);color:var(--a)">✓</div>
+    <div style="flex:1"><h2 class="pillar-title">Final Quiz · 10 questions · PYQ-style</h2></div>
+    <div class="pillar-line"></div>
+  </div>
+
+  <div class="quiz-wrap">
+    <div id="qa">
+      <div class="progress"><div class="progress-fill" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--text3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="quiz-q" id="qt"></div>
+      <div class="quiz-opts" id="qo"></div>
+      <div class="quiz-fb" id="qf"></div>
+      <button class="quiz-next" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div class="qs-wrap">
+        <div class="qs-big" id="qfin"></div>
+        <div class="qs-lbl" id="qpct"></div>
+        <div class="qs-msg" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px">
+        <button class="quiz-next show" onclick="rst()" style="background:var(--a)">Retake</button>
+        <a href="dashboard.html" class="btn">All chapters →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    
+<section id="s-contemporary-challenges" style="scroll-margin-top:20px">
+  <h3 class="sub">Contemporary Challenges in Fieldwork <span style="font-size:11px;background:#f0fdf4;color:#166534;border:1px solid #bbf7d0;padding:2px 8px;border-radius:4px;margin-left:6px">UPSC 2024 15M</span></h3>
+  <div class="acc-list">
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--r)"></span><span class="acc-name">Contemporary challenges in fieldwork — UPSC 2024 (15 Marks)</span><span class="acc-chev">▼</span></div>
+      <div class="acc-body">
+        <p>Traditional fieldwork — long-term immersive participant observation in a bounded community — faces fundamental new challenges in a globalised, digitally connected, ethically aware world. These challenges are not merely practical but theoretical: they redefine what "the field" is, who has the right to study whom, and what counts as valid anthropological knowledge.</p>
+
+        <table style="width:100%;border-collapse:collapse;font-size:13px;margin:14px 0">
+          <thead>
+            <tr style="background:#f8fafc;border-bottom:2px solid #e2e8f0">
+              <th style="padding:8px 10px;text-align:left;color:#374151;font-weight:600">Challenge</th>
+              <th style="padding:8px 10px;text-align:left;color:#374151;font-weight:600">Nature of Problem</th>
+              <th style="padding:8px 10px;text-align:left;color:#374151;font-weight:600">Methodological Response</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #f1f5f9">
+              <td style="padding:8px 10px;font-weight:600;color:#dc2626">1. Defining "the field"</td>
+              <td style="padding:8px 10px">Globalisation disperses communities across multiple sites. There is no bounded village to live in. Migrants, diasporas, and transnational networks cannot be studied in one place.</td>
+              <td style="padding:8px 10px"><strong>Multi-sited ethnography</strong> (George Marcus, 1995): "follow the people, follow the object, follow the metaphor." Study the same phenomenon across multiple locations simultaneously.</td>
+            </tr>
+            <tr style="border-bottom:1px solid #f1f5f9">
+              <td style="padding:8px 10px;font-weight:600;color:#dc2626">2. Virtual/Digital field</td>
+              <td style="padding:8px 10px">Online communities, social media, and digital spaces are legitimate social spaces requiring ethnographic study — but physical presence and observation are impossible. COVID-19 accelerated this: fieldwork moved online globally.</td>
+              <td style="padding:8px 10px"><strong>Digital ethnography / virtual ethnography</strong> (Christine Hine, 2000): participant observation in online communities (Reddit, WhatsApp groups, gaming communities). New ethical questions: anonymity, lurking, screen capture as fieldnotes.</td>
+            </tr>
+            <tr style="border-bottom:1px solid #f1f5f9">
+              <td style="padding:8px 10px;font-weight:600;color:#dc2626">3. Positionality & Reflexivity</td>
+              <td style="padding:8px 10px">The researcher's race, gender, nationality, class, and caste fundamentally shape what they can access, observe, and be told. "Neutral" fieldwork is impossible — researcher always brings their own cultural baggage.</td>
+              <td style="padding:8px 10px"><strong>Radical reflexivity</strong>: explicit acknowledgement of the researcher's position in all publications. <strong>Auto-ethnography</strong>: the researcher's own experience becomes data. Haraway's "situated knowledge" — all knowledge is from a specific standpoint.</td>
+            </tr>
+            <tr style="border-bottom:1px solid #f1f5f9">
+              <td style="padding:8px 10px;font-weight:600;color:#dc2626">4. Decolonisation of Research</td>
+              <td style="padding:8px 10px">Traditional anthropology extracted knowledge from communities for Western academic audiences without benefit to the community. Linda Tuhiwai Smith: <em>Decolonising Methodologies</em> (1999) — Western research methods were tools of colonialism; indigenous communities have the right to control research about themselves.</td>
+              <td style="padding:8px 10px"><strong>Collaborative / community-based participatory research</strong>: communities co-design research, co-analyse data, and co-own results. FPIC (Free Prior Informed Consent): mandatory consultation with communities before research begins. Indigenous research methods: oral history, community mapping, photovoice.</td>
+            </tr>
+            <tr style="border-bottom:1px solid #f1f5f9">
+              <td style="padding:8px 10px;font-weight:600;color:#dc2626">5. Research Ethics Complexities</td>
+              <td style="padding:8px 10px">AAA Code of Ethics (1971, revised 2012): "do no harm" is the primary obligation. But harm is not always predictable. Human Terrain System (HTS) controversy: US military employed anthropologists in Iraq/Afghanistan — created deep ethical conflicts between community protection and state service. Confidentiality in small communities is difficult to maintain.</td>
+              <td style="padding:8px 10px">Institutional Review Boards (IRBs) now mandatory. Informed consent documents. Anonymisation. Avoiding dual-use research. Refusing research that could harm communities even if academically valuable. AAA statement opposing covert research and military-embedded anthropology.</td>
+            </tr>
+            <tr style="border-bottom:1px solid #f1f5f9">
+              <td style="padding:8px 10px;font-weight:600;color:#dc2626">6. "Studying Up" — Power &amp; Access</td>
+              <td style="padding:8px 10px">Laura Nader (1972): Traditional anthropology always studied "down" — powerless communities, tribal peoples, the poor. Elites, corporations, governments — those who actually shape the world — are rarely studied. They are also much harder to access and can retaliate.</td>
+              <td style="padding:8px 10px">Ethnographies of corporations (e.g. Goldman Sachs), state bureaucracies, military institutions, elite schools. Requires different access strategies — freedom of information, whistleblowers, official records. Methodological challenges: protecting sources, legal risks.</td>
+            </tr>
+            <tr style="border-bottom:1px solid #f1f5f9">
+              <td style="padding:8px 10px;font-weight:600;color:#dc2626">7. Short-term and "Rapid" Fieldwork</td>
+              <td style="padding:8px 10px">Traditional anthropology required 12-24 months minimum. Modern academic pressures (funding cycles, PhD timelines) push toward shorter fieldwork periods — sometimes 3-6 months. This risks superficiality and loss of the depth that makes ethnography distinctive.</td>
+              <td style="padding:8px 10px">Mixed methods: combine short-term intensive fieldwork with survey data. Return visits over multiple years. Collaborative fieldwork: multiple researchers in one community simultaneously. PRA/PAR as rapid but community-validated methods.</td>
+            </tr>
+            <tr>
+              <td style="padding:8px 10px;font-weight:600;color:#dc2626">8. Native/Insider Anthropologist</td>
+              <td style="padding:8px 10px">Increasing number of anthropologists study their own societies. Advantages (linguistic competence, cultural knowledge, access) vs disadvantages (difficulty maintaining analytical distance, risk of "going native," community pressure on findings). Who has authority to represent a community — outsider or insider?</td>
+              <td style="padding:8px 10px">Neither pure insider nor pure outsider is epistemologically privileged. Both have distinct access and blind spots. Hybrid positioning — the "halfie" (Abu-Lughod): researchers with dual cultural identity occupy uniquely productive vantage points. Transparency about positionality resolves many issues.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:6px;padding:12px 14px;margin:10px 0;font-size:13px">
+          <strong>📚 Key Scholars &amp; Works:</strong><br>
+          • <strong>George Marcus</strong> — Multi-sited ethnography (1995)<br>
+          • <strong>Christine Hine</strong> — Virtual Ethnography (2000)<br>
+          • <strong>Linda Tuhiwai Smith</strong> — Decolonising Methodologies (1999)<br>
+          • <strong>Laura Nader</strong> — "Up the Anthropologist" (1972) — studying up<br>
+          • <strong>Donna Haraway</strong> — Situated knowledges (1988)<br>
+          • <strong>Lila Abu-Lughod</strong> — "halfie" anthropologist; Writing Women's Worlds (1993)<br>
+          • <strong>AAA</strong> — Code of Ethics (1971, revised 2012); HTS controversy (2007)
+        </div>
+
+        <div class="acc-eg" style="background:#f0fdf4;color:#166534;border:1px solid #bbf7d0">🎯 <strong>Examiner Tip (UPSC 2024, 15M — "Discuss the contemporary challenges in fieldwork method in anthropological research"):</strong> "Eight challenges framework: (1) Defining the field — multi-sited ethnography; (2) Digital/virtual field — Christine Hine; (3) Positionality and reflexivity — Haraway situated knowledge; (4) Decolonisation — Linda Tuhiwai Smith, FPIC, collaborative research; (5) Ethics complexities — HTS controversy, AAA code; (6) Studying up — Laura Nader; (7) Short-term fieldwork pressures; (8) Native/insider anthropologist — Abu-Lughod's halfie. This is a CONTEMPORARY question — rewards candidates who know post-2000 developments. HTS controversy is a strong differentiator. Decolonisation of research is the most prominent contemporary theme."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-7-culture-language-communication.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Culture, Language & Communication</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-9-1-hub.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Human Genetics Methods</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+// SIDEBAR
+function toggleTree(id){document.getElementById(id).classList.toggle('open');}
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+
+// SCROLL SPY
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');
+  let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id;});
+  document.querySelectorAll('.tree-child,.tree-row a').forEach(l=>{
+    const h=l.getAttribute('href');
+    if(h)l.classList.toggle('active',h==='#'+cur);
+  });
+},{passive:true});
+
+// ACCORDION
+function acc(head){head.parentElement.classList.toggle('open');}
+
+// PYQ
+function togglePyq(hdr){hdr.parentElement.classList.toggle('open');}
+function togglePyqCard(hdr){hdr.parentElement.classList.toggle('open');}
+
+// QUIZ DATA
+const QS=[
+  {q:"Which scholar is credited with establishing participant observation as the gold standard of anthropological fieldwork through his work in the Trobriand Islands?",o:["A.C. Haddon","Bronisław Malinowski","E.E. Evans-Pritchard","Radcliffe-Brown"],a:1,e:"Malinowski spent 2+ years in the Trobriand Islands during WWI and published Argonauts of the Western Pacific (1922) — establishing that long-term, language-competent immersion is the only valid approach to cultural understanding. This is the Malinowski Revolution in methodology."},
+  {q:"In the technique/method/methodology hierarchy, which correctly describes 'methodology'?",o:["A specific tool like an interview guide","A strategy like ethnographic fieldwork","The philosophical framework justifying why particular research approaches are used","Any quantitative technique"],a:2,e:"Methodology is the most abstract level — it's the epistemological and ontological foundation (e.g., interpretivism assumes reality is socially constructed) that justifies choosing certain methods over others. Method is the strategy; technique is the concrete tool."},
+  {q:"What did Writing Culture (1986) by Clifford and Marcus argue about ethnographic texts?",o:["Ethnography should be more scientific and quantitative","All ethnographies are partial, positioned, and constructed — the god's eye view is impossible","Fieldwork should be shorter and more focused","Anthropologists should study only exotic cultures"],a:1,e:"Writing Culture was the postmodern critique of ethnographic authority — arguing that all ethnographic accounts reflect the researcher's partial position, cultural background, and rhetorical choices. It opened space for collaborative, reflexive, and experimental ethnographic forms."},
+  {q:"W.H.R. Rivers' genealogical method was first developed during which expedition?",o:["Malinowski's Trobriand fieldwork","Radcliffe-Brown's Andaman Islands fieldwork","The Torres Strait Expedition (1898)","Boas's Northwest Coast fieldwork"],a:2,e:"Rivers developed the genealogical method during the Torres Strait Expedition (1898) as 'A Genealogical Method of Collecting Social and Vital Statistics' — the first systematic, reproducible approach to recording kinship structures. It records descent, marriage, residence patterns across generations."},
+  {q:"In 2019 UPSC asked about phenomenology as a research method. Which concept is CENTRAL to Merleau-Ponty's contribution to phenomenological anthropology?",o:["Statistical sampling","Embodiment — knowledge is bodily, not just cognitive","Structured questionnaire design","The extended case method"],a:1,e:"Merleau-Ponty's Phenomenology of Perception (1945) argued that we know the world primarily through our bodies — embodied consciousness, not abstract reasoning. This became foundational for phenomenological anthropology through scholars like Thomas Csordas (cultural phenomenology, embodiment and healing)."},
+  {q:"The key difference between Schedule and Questionnaire relevant for tribal fieldwork in India is:",o:["Questionnaires are longer; schedules are shorter","Schedule is researcher-administered (works with illiterate populations); questionnaire is self-administered (requires literacy)","Schedules are quantitative; questionnaires are qualitative","There is no significant difference"],a:1,e:"Schedule: researcher fills based on verbal response — can be used with illiterate populations, common in tribal/rural India. Questionnaire: respondent fills themselves — requires literacy. This is why anthropological fieldwork in tribal communities uses schedules almost exclusively."},
+  {q:"Gluckman's 'extended case method' is best illustrated by which example?",o:["Malinowski's kula exchange study","Gluckman's bridge opening ceremony in Zululand revealing the entire colonial social structure","Geertz's cockfight study in Bali","Evans-Pritchard's Nuer cattle economy"],a:1,e:"Gluckman's 'Analysis of a Social Situation in Modern Zululand' (1940) — a single bridge-opening ceremony became a window into the entire colonial social order: how white officials, Black chiefs, and different community members interacted. Follow one situation over time and across contexts to reveal structural dynamics."},
+  {q:"Robert Chambers developed PRA (Participatory Rural Appraisal) based on which core epistemological principle?",o:["Researchers are the only legitimate knowledge producers","Quantitative methods are superior to qualitative","The poor/communities have their own knowledge and analytical capacities — 'the poor can do it'","Development should be top-down"],a:2,e:"Chambers' radical epistemology reversed the development research paradigm: knowledge lies WITH communities, not with outside experts. PRA tools (social mapping, seasonal calendars, wealth ranking, Venn diagrams) enable communities to analyse their own situation. Published in Whose Reality Counts? (1997)."},
+  {q:"Which qualitative data analysis software is most widely used by anthropologists for coding large interview datasets and building thematic networks?",o:["SPSS","Excel","NVivo (QSR International)","R Studio"],a:2,e:"NVivo is the most widely used QDA (Qualitative Data Analysis) software in anthropology and social sciences. It allows coding, theme identification, query analysis of text/audio/video data. ATLAS.ti is the main alternative (hermeneutic, theory-building focus). SPSS and R are for quantitative analysis."},
+  {q:"Lincoln & Guba (1985) proposed 'transferability' as the qualitative equivalent of which positivist criterion?",o:["Reliability","Internal validity","External validity — can findings apply to other contexts?","Objectivity"],a:2,e:"Lincoln & Guba replaced positivist criteria with: Credibility (≈ internal validity), Transferability (≈ external validity — achieved through thick description that enables readers to judge applicability), Dependability (≈ reliability), Confirmability (≈ objectivity). These are the rigour criteria for qualitative anthropological research."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw();}
+function draw(){
+  if(qi>=QS.length){done();return;}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='quiz-opt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b);});
+  document.getElementById('qf').className='quiz-fb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='quiz-next';
+}
+function ans(i,btn){
+  document.querySelectorAll('.quiz-opt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='quiz-fb show ok';fb.textContent='✓ '+q.e;sc++;}
+  else{btn.classList.add('wrong');document.querySelectorAll('.quiz-opt')[q.a].classList.add('correct');fb.className='quiz-fb show no';fb.textContent='✗ '+q.e;}
+  document.getElementById('qn').className='quiz-next show';
+}
+function nxt(){qi++;draw();}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% · '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review sections 1–4 carefully.','Revisit weak areas.','Good — core grasp solid.','Strong — almost exam-ready!','Excellent — ready for any fieldwork question.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init();}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

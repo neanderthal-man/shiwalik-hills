@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.5 Race &amp; Racism · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;--omid:#d97706;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;
+  --pi:#be185d;--pibg:#fce7f3;--pibdr:#f9a8d4;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#b45309,#1d4ed8,#6d28d9,#be185d,#0f766e,#b45309);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--o)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--obg);border-left-color:var(--o)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--o)}
+.tt{padding:8px 10px 8px 2px;font-size:10px;color:var(--tx3);cursor:pointer;transition:transform .2s;user-select:none}
+.tt.open{transform:rotate(90deg)}
+.tc{display:none;border-left:1px dashed var(--bdr2);margin-left:22px}
+.tc.open{display:block}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px;font-size:12px;color:var(--tx3);text-decoration:none}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--o);font-weight:500}
+.tcd{width:4px;height:4px;border-radius:50%;background:var(--bdr2);flex-shrink:0}
+.tch.active .tcd{background:var(--o)}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--o),var(--b),var(--p),var(--r),var(--t));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--o);text-decoration:none}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--o);background:var(--obg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--obdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(24px,4vw,36px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{color:var(--o);font-style:italic}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:640px;margin-bottom:24px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--obdr),var(--bbdr),transparent) 1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.co{background:var(--obg);color:var(--o);border:1px solid var(--obdr)}
+.cb{background:var(--bbg);color:var(--b);border:1px solid var(--bbdr)}
+.cg{background:var(--gbg);color:var(--g);border:1px solid var(--gbdr)}
+.cr{background:var(--rbg);color:var(--r);border:1px solid var(--rbdr)}
+.cp{background:var(--pbg);color:var(--p);border:1px solid var(--pbdr)}
+.ct{background:var(--tbg);color:var(--t);border:1px solid var(--tbdr)}
+.cpi{background:var(--pibg);color:var(--pi);border:1px solid var(--pibdr)}
+.div{height:2px;background:linear-gradient(90deg,var(--obg),var(--bbg),var(--gbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+.piv{background:var(--pibg);border-color:var(--pi);color:#831843}.piv .call-lbl{color:var(--pi)}
+blockquote.sq{border-left:3px solid var(--o);margin:20px 0;padding:12px 20px;background:var(--white);border-radius:0 var(--rr) var(--rr) 0}
+blockquote.sq .qt{font-family:var(--fh);font-style:italic;font-size:16px;line-height:1.6;margin-bottom:5px}
+blockquote.sq .qa{font-size:12px;color:var(--tx3)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.aci:hover{border-color:var(--bdr2)}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:14px}
+/* race classification timeline */
+.tl{padding-left:20px;border-left:2px solid var(--bdr);margin:18px 0}
+.tl-item{position:relative;margin-bottom:22px;padding-left:16px}
+.tl-item::before{content:'';position:absolute;left:-23px;top:7px;width:9px;height:9px;border-radius:50%;border:2px solid var(--bg);background:var(--bdr2)}
+.tl-item.hi::before{background:var(--o)}
+.tl-item.hi2::before{background:var(--b)}
+.tl-item.hi3::before{background:var(--r)}
+.tl-item.hi4::before{background:var(--g)}
+.tl-yr{font-size:11px;font-weight:600;color:var(--tx3);letter-spacing:.7px;margin-bottom:2px}
+.tl-title{font-size:15px;font-weight:600;margin-bottom:3px}
+.tl-desc{font-size:13px;color:var(--tx2);line-height:1.65}
+/* index calculator */
+.calc-wrap{background:var(--white);border:1.5px solid var(--obdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.calc-title{font-size:14px;font-weight:600;color:var(--o);margin-bottom:14px}
+.calc-row{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.calc-lbl{font-size:13px;color:var(--tx2);min-width:180px}
+.calc-inp{padding:7px 12px;border:1px solid var(--bdr);border-radius:8px;font-size:14px;font-family:var(--fb);width:100px;background:var(--bg)}
+.calc-inp:focus{outline:none;border-color:var(--o)}
+.calc-btn{padding:8px 20px;background:var(--o);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.calc-btn:hover{background:var(--omid)}
+.calc-result{margin-top:12px;padding:14px;background:var(--obg);border:1px solid var(--obdr);border-radius:var(--rr);font-size:14px;color:#78350f;line-height:1.9;display:none}
+.calc-result.show{display:block}
+/* pyq */
+.pyq{margin:28px 0 0;border:1.5px solid var(--obdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--obg);border-bottom:1px solid var(--obdr);cursor:pointer;user-select:none}
+.pyq-hdr-t{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-c{font-size:11px;color:var(--tx3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-a{font-size:10px;color:var(--tx3);transition:transform .2s}
+.pyq.open .pyq-hdr-a{transform:rotate(180deg)}
+.pyq-body{display:none}.pyq.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--bdr)}.pyq-card:last-child{border-bottom:none}
+.pyq-ch{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-ch:hover{background:var(--bg)}
+.yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.y21{background:#3b0764;color:#ede9fe}.y20{background:#14532d;color:#dcfce7}.y19{background:#7f1d1d;color:#fee2e2}.y18{background:#1e3a8a;color:#dbeafe}.y17{background:#78350f;color:#fef3c7}.y16{background:#134e4a;color:#ccfbf1}.y13{background:#1e3a5f;color:#bfdbfe}.y12{background:#374151;color:#f3f4f6}
+.marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--rbg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;line-height:1.5;flex:1}
+.pyq-cv{font-size:10px;color:var(--tx3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-cv{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--bdr);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.en{margin:10px 0 12px;padding:10px 13px;background:var(--obg);border:1px solid var(--obdr);border-radius:8px;font-size:13px;color:#78350f;line-height:1.6}
+.en-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--o);margin-bottom:4px;display:block}
+.pstep{display:flex;gap:10px;margin-bottom:12px}
+.psn{width:22px;height:22px;border-radius:50%;background:var(--o);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.pst{font-size:13px;font-weight:600;margin-bottom:2px}
+.psd{font-size:13px;color:var(--tx2);line-height:1.65}
+.pse{margin-top:6px;padding:7px 11px;background:var(--gbg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;border:1px solid var(--gbdr)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--bbg);color:var(--b);border:1px solid var(--bbdr);font-weight:500}
+.stip{display:inline-flex;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+.sec-pt{display:inline-flex;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase}
+.qwrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin:22px 0}
+.qq{font-size:15px;font-weight:600;line-height:1.5;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{padding:10px 15px;border-radius:var(--rr);border:1px solid var(--bdr);background:var(--bg);font-size:14px;cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb);color:var(--tx)}
+.qopt:hover{border-color:var(--omid);background:var(--obg);color:var(--o)}
+.qopt.correct{background:#dcfce7;border-color:var(--gbdr);color:var(--g);font-weight:500}
+.qopt.wrong{background:var(--rbg);border-color:var(--rbdr);color:var(--r)}
+.qfb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--rr);font-size:14px;line-height:1.65}
+.qfb.show{display:block}
+.qfb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--gbdr)}
+.qfb.no{background:var(--rbg);color:#881337;border:1px solid var(--rbdr)}
+.qnxt{display:none;margin-top:11px;padding:9px 20px;background:var(--o);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.qnxt:hover{background:var(--omid)}.qnxt.show{display:inline-block}
+.qsbig{font-family:var(--fh);font-size:52px;font-weight:600;color:var(--o)}
+.prog{height:3px;background:var(--bdr);border-radius:2px;margin:10px 0 16px;overflow:hidden}
+.prog-f{height:100%;background:var(--o);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--rr);font-size:13px;font-weight:600;text-decoration:none;background:var(--o);color:#fff;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn.ghost{background:transparent;border:1px solid var(--bdr2);color:var(--tx2)}
+a.btn.ghost:hover{border-color:var(--o);color:var(--o);background:var(--obg)}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}.sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.u1{animation:up .4s ease both}.u2{animation:up .4s .07s ease both}.u3{animation:up .4s .14s ease both}
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="toggleSb()">☰</button>
+<div class="ovl" id="ovl" onclick="toggleSb()"></div>
+<div class="shell">
+
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">9.5 Race & Racism</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Paper 1 · Topic 9.5</div>
+    <div class="tr active"><a href="#top">Race &amp; Racism</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Sections</div>
+    <div class="tr"><a href="#race-concept">① Race concept &amp; history</a><span class="tt" onclick="toggleTree('tc1')">▶</span></div>
+    <div class="tc" id="tc1">
+      <a class="tch" href="#typological"><span class="tcd"></span>Typological vs population thinking</a>
+      <a class="tch" href="#race-def"><span class="tcd"></span>Definitions of race</a>
+      <a class="tch" href="#history-race"><span class="tcd"></span>History of racial classification</a>
+    </div>
+    <div class="tr"><a href="#metric">② Metric (morphometric) criteria</a><span class="tt" onclick="toggleTree('tc2')">▶</span></div>
+    <div class="tc" id="tc2">
+      <a class="tch" href="#cephalic"><span class="tcd"></span>Cephalic index</a>
+      <a class="tch" href="#nasal"><span class="tcd"></span>Nasal index</a>
+      <a class="tch" href="#stature"><span class="tcd"></span>Stature &amp; other indices</a>
+    </div>
+    <div class="tr"><a href="#nonmetric">③ Non-metric (somatoscopic) criteria</a><span class="tt" onclick="toggleTree('tc3')">▶</span></div>
+    <div class="tc" id="tc3">
+      <a class="tch" href="#skin"><span class="tcd"></span>Skin colour</a>
+      <a class="tch" href="#hair"><span class="tcd"></span>Hair form &amp; colour</a>
+      <a class="tch" href="#eye"><span class="tcd"></span>Eye colour &amp; form</a>
+    </div>
+    <div class="tr"><a href="#classification">④ Racial classification schemes</a></div>
+    <div class="tr"><a href="#heredity-env">⑤ Heredity vs environment in racial traits</a></div>
+    <div class="tr"><a href="#race-crossing">⑥ Race crossing</a></div>
+    <div class="tr"><a href="#racism">⑦ Racism — history &amp; refutation</a></div>
+    <div class="tr"><a href="#pyqs">All PYQs</a></div>
+    <div class="tr"><a href="#quiz">Quiz</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-4-partA-numerical-sex.html">← Topic 9.4</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">P1 · Topic 9.5<br>7 sections · PYQs 2012–2021</div>
+</nav>
+
+<main class="main" id="top">
+<div class="cbar u1"></div>
+<div class="bc u1"><a href="dashboard.html">Neanderthals</a><span>/</span><span>Paper 1</span><span>/</span><span>Topic 9.5</span></div>
+
+<section id="overview" style="scroll-margin-top:20px">
+  <span class="ctag u1">Paper 1 · Topic 9.5</span>
+  <h1 class="cht u2">Race &amp; Racism —<br><em>Biology, Classification &amp; Critique</em></h1>
+  <p class="ch-intro u3">Few concepts in anthropology carry more intellectual, moral, and political weight than race. This topic requires mastering both the technical content (racial criteria, classification schemes, morphometric indices) AND the critical framework (race as social construct, racism, eugenics). UPSC examiners consistently reward answers that combine scientific precision with analytical critique.</p>
+  <div class="tags u3">
+    <span class="chip co">7 sections</span>
+    <span class="chip cb">Metric + non-metric criteria</span>
+    <span class="chip cg">Race crossing</span>
+    <span class="chip cr">Racism &amp; eugenics link</span>
+    <span class="chip cp">UNESCO statements</span>
+    <span class="chip co">PYQs: 2012–2021</span>
+  </div>
+  <div class="call rv" style="margin-top:20px">
+    <span class="call-lbl">The examiner's expectation — balance is everything</span>
+    UPSC anthropology questions on race require two registers simultaneously: (1) The <strong>technical</strong> register — define racial criteria, explain indices, name classification schemes, describe morphological variation. (2) The <strong>critical</strong> register — explain why race as a biological category is scientifically unsound, how racism weaponised racial science, what the UNESCO statements concluded. A purely technical answer misses marks. A purely political answer misses marks. Only the integrated answer gets full credit.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 1: RACE CONCEPT ═══ -->
+<section id="race-concept" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--obg),#fde68a);color:#633806">①</div>
+    <div style="flex:1"><h2 class="stitle">The Race Concept — History &amp; Definitions <span class="sec-pt">📋 2021 · 2017</span></h2>
+    <p class="ssub">How anthropology built, used, and ultimately dismantled the concept of biological race</p></div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<section id="typological" style="scroll-margin-top:20px">
+  <h3 class="sub">Typological vs population thinking — the fundamental shift</h3>
+  <div class="viz-wrap">
+    <div class="viz-title">Two ways of thinking about human variation</div>
+    <svg width="100%" viewBox="0 0 680 200" style="display:block">
+      <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Typological thinking -->
+      <rect x="10" y="10" width="300" height="180" rx="10" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="160" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#be123c">Typological (Essentialist) Thinking</text>
+      <text x="160" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Pre-20th century · Classical race science</text>
+      <!-- Type icons -->
+      <circle cx="100" cy="100" r="28" fill="#fca5a5" stroke="#be123c" stroke-width="1.5"/>
+      <text x="100" y="104" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#7f1d1d">TYPE A</text>
+      <circle cx="220" cy="100" r="28" fill="#93c3f0" stroke="#1d4ed8" stroke-width="1.5"/>
+      <text x="220" y="104" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1e3a8a">TYPE B</text>
+      <line x1="128" y1="100" x2="188" y2="100" stroke="#374151" stroke-width="1.5" stroke-dasharray="6 3"/>
+      <text x="160" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Discrete types with fixed essences</text>
+      <text x="160" y="164" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Sharp boundaries between races</text>
+      <text x="160" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Variation within type = error/noise</text>
+
+      <!-- Arrow to shift -->
+      <text x="340" y="105" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="18" fill="#8a8478">→</text>
+
+      <!-- Population thinking -->
+      <rect x="370" y="10" width="300" height="180" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="520" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#15803d">Population Thinking</text>
+      <text x="520" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Modern synthesis · Theodosius Dobzhansky</text>
+      <!-- Overlapping distributions -->
+      <path d="M 390,145 Q 430,80 470,65 Q 510,50 530,60 Q 560,75 600,145 Z" fill="#15803d" opacity="0.3"/>
+      <path d="M 430,145 Q 470,70 510,55 Q 550,40 580,55 Q 610,70 640,145 Z" fill="#1d4ed8" opacity="0.3"/>
+      <text x="450" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#15803d">Pop. A</text>
+      <text x="580" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1d4ed8">Pop. B</text>
+      <text x="520" y="165" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Overlapping distributions of traits</text>
+      <text x="520" y="181" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Variation within population is real</text>
+    </svg>
+  </div>
+
+  <div class="call ov">
+    <span class="call-lbl">The paradigm shift — from type to population</span>
+    <strong>Typological thinking</strong> (Linnaeus, Blumenbach, Morton): Humans fall into a small number of fixed, discrete types (races) with characteristic features. Within-race variation is noise; between-race variation is the reality.<br><br>
+    <strong>Population thinking</strong> (Dobzhansky 1937, Mayr 1942): Natural populations vary continuously. There are no discrete types — only populations that differ statistically in the frequencies of alleles and traits. "Race" at best describes a population with certain statistically elevated frequencies of some traits — not a fixed type.<br><br>
+    <strong>The key insight:</strong> Variation WITHIN human populations far exceeds variation BETWEEN them. Lewontin (1972): 85% of human genetic variation is within populations; only 15% is between them. Race categories capture the 15% while ignoring the 85%.
+  </div>
+</section>
+
+<section id="race-def" style="scroll-margin-top:20px">
+  <h3 class="sub">Definitions of race — biological and social</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Scholar / Body</th><th>Definition</th><th>Significance</th></tr>
+      <tr><td><strong>A.L. Kroeber (1948)</strong></td><td>"A race is a group of human beings whose members have in common certain physical or hereditary characteristics which distinguish them from other groups"</td><td>Classical anthropological definition — focuses on shared hereditary physical traits</td></tr>
+      <tr><td><strong>Ernst Mayr (1963)</strong></td><td>"A subspecies is an aggregate of phenotypically similar populations of a species inhabiting a geographic subdivision of the range of that species"</td><td>Attempts to apply subspecies concept — most anthropologists reject this as inapplicable to humans given low genetic divergence</td></tr>
+      <tr><td><strong>Theodosius Dobzhansky (1944)</strong></td><td>"Races may be defined as populations which differ in the frequencies of some gene or genes. Every population that is reproductively isolated for any length of time becomes a race"</td><td>Population genetics definition — most scientifically defensible; avoids essentialism</td></tr>
+      <tr><td><strong>UNESCO Statement on Race (1950, revised 1951)</strong></td><td>"For all practical social purposes 'race' is not so much a biological phenomenon as a social myth. The myth of 'race' has created an enormous amount of human and social damage"</td><td>First major international scientific body to formally declare race primarily a social construct and denounce racism scientifically</td></tr>
+      <tr><td><strong>American Anthropological Association (1998)</strong></td><td>"Race is a powerful idea and an enduring concept... not reflect[ing] a biological reality, but a social reality through which we perceive, experience, and interpret our lives"</td><td>Current mainstream anthropological position — race is real as a social category but not a valid biological taxonomy</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="history-race" style="scroll-margin-top:20px">
+  <h3 class="sub">History of racial classification — a timeline of ideas</h3>
+  <div class="tl">
+    <div class="tl-item hi"><div class="tl-yr">1758</div><div class="tl-title">Carl Linnaeus — first formal racial classification</div><div class="tl-desc">In <em>Systema Naturae</em> (10th ed.), Linnaeus divided <em>Homo sapiens</em> into 4 varieties: europaeus (white, sanguine, inventive), americanus (red, choleric, regulated by custom), asiaticus (yellow, melancholic, ruled by opinion), afer (black, phlegmatic, governed by caprice). The linkage of skin colour with personality and mental capacity established the racial hierarchy that would poison science for 200 years.</div></div>
+    <div class="tl-item hi2"><div class="tl-yr">1775</div><div class="tl-title">Johann Friedrich Blumenbach — 5-race classification</div><div class="tl-desc">Coined the term "Caucasian" for Europeans (from a Caucasian skull he considered the most beautiful). Classified humanity into: Caucasian, Mongolian, Ethiopian, American, Malay. Considered the most influential early racial classification — still referenced in UPSC questions. Blumenbach himself opposed slavery and argued all races are equally capable.</div></div>
+    <div class="tl-item hi"><div class="tl-yr">1850s–1920s</div><div class="tl-title">Scientific racism — craniometry and measurement</div><div class="tl-desc">Samuel Morton (skull measurements — proved fraudulent by Gould), Paul Broca (brainometry), Francis Galton (eugenics). This era used biometric measurements to "prove" racial hierarchies — a pseudoscientific project that served colonial and slave-trade ideologies. Stephen Jay Gould's <em>The Mismeasure of Man</em> (1981) definitively exposed how racial scientists unconsciously manipulated data to confirm pre-existing hierarchies.</div></div>
+    <div class="tl-item hi3"><div class="tl-yr">1950</div><div class="tl-title">UNESCO Statement on Race — scientific turning point</div><div class="tl-desc">Convened by UNESCO after the Holocaust. Drafted by physical anthropologists and geneticists. Declared: (1) race is primarily a social myth, not biological reality; (2) no scientific basis for racial hierarchies; (3) racism causes human harm. Revised in 1951, 1964, 1967. The 1967 statement is the definitive version.</div></div>
+    <div class="tl-item hi4"><div class="tl-yr">1972</div><div class="tl-title">Lewontin — 85% within-group variation</div><div class="tl-desc">Richard Lewontin's analysis of allozyme frequencies across 17 loci in 7 racial groups: 85.4% of human genetic variation is within groups, 8.3% between major races, 6.3% between groups within races. The genetic data fundamentally undermined the concept of discrete biological races. DNA studies since have broadly confirmed this.</div></div>
+    <div class="tl-item hi2"><div class="tl-yr">2003</div><div class="tl-title">Human Genome Project — the molecular verdict</div><div class="tl-desc">Completion of the HGP confirmed: (1) Any two humans share ~99.9% of DNA. (2) The genetic variation that does exist is mostly continuous, not corresponding to racial categories. (3) More genetic diversity exists within Africa than between Africa and all other continents combined — proving Africa is the ancestral homeland and all other "races" are recent derivatives.</div></div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 2: METRIC CRITERIA ═══ -->
+<section id="metric" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--bbg),#bfdbfe);color:#0C447C">②</div>
+    <div style="flex:1"><h2 class="stitle">Metric (Morphometric) Racial Criteria <span class="sec-pt">📋 2019 · 2013</span></h2>
+    <p class="ssub">Measurable anatomical dimensions — cephalic index, nasal index, stature, orbital index</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">Metric (morphometric or anthropometric) criteria use standardised measurements of the human body — particularly the skull — to characterise populations. These were the primary tools of 19th–20th century physical anthropology. While measurement itself is objective, the racial interpretation of measurements has been profoundly problematic.</p>
+</section>
+
+<section id="cephalic" style="scroll-margin-top:20px">
+  <h3 class="sub">Cephalic Index (CI) — the most-used skull measurement</h3>
+  <div class="viz-wrap">
+    <div class="viz-title">Cephalic Index — formula, categories, and variation</div>
+    <svg width="100%" viewBox="0 0 680 220" style="display:block">
+      <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Formula box -->
+      <rect x="10" y="10" width="280" height="80" rx="10" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="150" y="32" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#0C447C">Cephalic Index formula</text>
+      <text x="150" y="55" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#1d4ed8">CI = (B / L) × 100</text>
+      <text x="150" y="75" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">B = maximum breadth of skull · L = maximum length</text>
+      <text x="150" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Invented by Anders Retzius (1842, Sweden) · measured on living persons or skulls</text>
+
+      <!-- Categories table -->
+      <text x="150" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#0C447C">Classification categories</text>
+      <rect x="10" y="126" width="130" height="26" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="75" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#14532d">Dolichocephalic (long): &lt;75</text>
+      <rect x="150" y="126" width="130" height="26" rx="4" fill="#obg" fill="#fef3c7" stroke="#fcd34d" stroke-width="0.5"/>
+      <text x="215" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#78350f">Mesocephalic (medium): 75–80</text>
+      <rect x="10" y="160" width="130" height="26" rx="4" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="75" y="177" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Brachycephalic (round): &gt;80</text>
+      <rect x="150" y="160" width="130" height="26" rx="4" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="215" y="177" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">Hyperbrachycephalic: &gt;85</text>
+
+      <!-- Population associations -->
+      <rect x="320" y="10" width="350" height="200" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="0.5"/>
+      <text x="495" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#78350f">Population tendencies (averages)</text>
+      <text x="340" y="52" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Dolichocephalic (&lt;75):</text>
+      <text x="340" y="66" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#78350f">Sub-Saharan Africans, Australoids, Nordics</text>
+      <text x="340" y="88" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Mesocephalic (75–80):</text>
+      <text x="340" y="102" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#78350f">Many European populations, some South Asians</text>
+      <text x="340" y="124" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Brachycephalic (&gt;80):</text>
+      <text x="340" y="138" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#78350f">Mongoloids, Alpine Europeans, some South Asians</text>
+      <text x="340" y="165" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#be123c">⚠ Critical limitation:</text>
+      <text x="340" y="181" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Franz Boas (1912): children of immigrants</text>
+      <text x="340" y="197" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">develop different CI from their parents in USA!</text>
+    </svg>
+  </div>
+
+  <div class="call rv">
+    <span class="call-lbl">Franz Boas (1912) — the study that demolished cephalic index as a racial marker</span>
+    Franz Boas studied 17,821 immigrants and their US-born children. Finding: children born in the USA had significantly different cephalic indices than their parents — long-headed Southern Italians became more round-headed; round-headed Eastern Europeans became more long-headed. The direction of change depended on the age of the mother at childbirth and length of time in the US.<br><br>
+    <strong>Implication:</strong> The cephalic index changes within a single generation in response to environmental factors (nutrition, childhood health conditions, uterine environment). It cannot be a fixed racial marker if it changes so rapidly. This single study fatally undermined the craniometric tradition of racial classification.
+  </div>
+
+  <!-- INTERACTIVE CALCULATOR -->
+  <div class="calc-wrap">
+    <div class="calc-title">Cephalic Index Calculator</div>
+    <div class="calc-row">
+      <label class="calc-lbl">Maximum skull length (L) in mm</label>
+      <input class="calc-inp" id="ci-l" type="number" placeholder="185">
+    </div>
+    <div class="calc-row">
+      <label class="calc-lbl">Maximum skull breadth (B) in mm</label>
+      <input class="calc-inp" id="ci-b" type="number" placeholder="145">
+    </div>
+    <button class="calc-btn" onclick="calcCI()">Calculate CI</button>
+    <div class="calc-result" id="ci-result"></div>
+  </div>
+</section>
+
+<section id="nasal" style="scroll-margin-top:20px">
+  <h3 class="sub">Nasal Index (NI) — nose form as a racial criterion</h3>
+  <div class="call bv">
+    <span class="call-lbl">Nasal Index formula and categories</span>
+    <strong>NI = (Nasal breadth / Nasal height) × 100</strong><br><br>
+    <strong>Leptorrhine (narrow nose):</strong> NI &lt;70 — Common in Europeans, East Asians<br>
+    <strong>Mesorrhine (medium nose):</strong> NI 70–85 — Mixed populations<br>
+    <strong>Platyrrhine (broad/flat nose):</strong> NI &gt;85 — Common in Sub-Saharan Africans, some Australoids<br><br>
+    <strong>Adaptive interpretation:</strong> Nasal breadth correlates with climate. Broad noses (platyrrhine) are more common in hot, humid climates — the wide nasal passages allow air warming and humidification over a larger surface before reaching the lungs. Narrow noses (leptorrhine) in cold, dry climates warm the incoming air more efficiently over a longer nasal passage. This is an <em>adaptive</em> pattern — shaped by climate selection — not a racial essence.<br><br>
+    <strong>Thomsen's Rule / Allen's Rule:</strong> Body proportions (including nasal form) adapt to temperature regulation. This rule of physiology, not racial essence, explains nasal variation across populations.
+  </div>
+</section>
+
+<section id="stature" style="scroll-margin-top:20px">
+  <h3 class="sub">Other metric criteria — stature, orbital index, gnathic index</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Index</th><th>Formula</th><th>Categories</th><th>Population tendency</th><th>Environmental caveat</th></tr>
+      <tr>
+        <td><strong>Stature</strong></td>
+        <td>Standing height in cm</td>
+        <td>Pygmy (&lt;150cm), Short (150–160cm), Medium (160–170cm), Tall (170–180cm), Very tall (&gt;180cm)</td>
+        <td>Tall: Maasai, Nilotic Africans, Northern Europeans. Short: Andamanese, Pygmies (Africa, SE Asia). Medium: most South Asians</td>
+        <td>Bergmann's Rule: body size increases with latitude. Also strongly affected by nutrition — secular trend of increasing height globally. Not a fixed racial marker.</td>
+      </tr>
+      <tr>
+        <td><strong>Orbital Index</strong></td>
+        <td>(Orbital height / Orbital breadth) × 100</td>
+        <td>Microseme (&lt;83, wide eye): Africans. Mesoseme (83–89): most populations. Megaseme (&gt;89, tall eye): Mongoloids</td>
+        <td>Mongoloid populations tend toward rounder, taller eye sockets. African populations often have wider, lower orbits. Europeans intermediate.</td>
+        <td>Epicanthal fold (skin fold over inner eye corner) affects apparent eye shape — common in East Asian and some other populations. Adaptive protection against cold, glare, and dust.</td>
+      </tr>
+      <tr>
+        <td><strong>Gnathic (alveolar) Index</strong></td>
+        <td>(Basion-alveolar / Basion-nasion) × 100</td>
+        <td>Orthognathous (&lt;98, flat face): Europeans. Mesognathous (98–103): East Asians. Prognathous (&gt;103, projecting jaw): Africans, Australoids</td>
+        <td>Prognathism (projecting jaw) more common in Negroid populations; orthognathism more in Caucasoids. Used extensively (and controversially) in 19th-century racial hierarchy claims.</td>
+        <td>Diet affects jaw development — soft processed diets reduce jaw muscle use → smaller jaws. Prognathism in traditional societies partly reflects lifelong use of jaws as tools.</td>
+      </tr>
+      <tr>
+        <td><strong>Facial Index</strong></td>
+        <td>(Facial height / Bizygomatic breadth) × 100</td>
+        <td>Euryprosopic (broad, &lt;85): Mongoloids. Mesoprosopic (85–90). Leptoprosopic (narrow, &gt;90): Nordics</td>
+        <td>Broad, flat faces with prominent cheekbones (zygomatic arches): Mongoloid populations. Narrow, elongated faces: Nordics, East Africans.</td>
+        <td>Cold-climate adaptation: broad faces with prominent cheekbones protect the sinuses and vascular tissues in freezing temperatures. Bergmann/Allen rules apply to facial morphology.</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 3: NON-METRIC ═══ -->
+<section id="nonmetric" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--pibg),#f5b8d4);color:#831843">③</div>
+    <div style="flex:1"><h2 class="stitle">Non-metric (Somatoscopic) Criteria <span class="sec-pt">📋 2019 · 2013</span></h2>
+    <p class="ssub">Observable but non-measurable traits — skin colour, hair form, eye colour, epicanthal fold</p></div>
+    <div class="sline"></div>
+  </div>
+  <p class="pr">Non-metric (somatoscopic — "body-observing") criteria are traits assessed by visual observation rather than measurement. They include skin colour, hair form, hair colour, eye colour, and other surface features. These are the most visually salient racial markers — the ones ordinary people notice — but paradoxically among the weakest evidence for discrete racial categories.</p>
+</section>
+
+<section id="skin" style="scroll-margin-top:20px">
+  <h3 class="sub">Skin colour — the most visible, most misused racial trait</h3>
+  <div class="call ov">
+    <span class="call-lbl">Skin colour — polygenic, adaptive, clinal — not racial</span>
+    Skin colour is controlled by at least 6 major gene loci (SLC24A5, SLC45A2, TYRP1, OCA2, MC1R, KITLG) and 100+ additional loci with smaller effects. The trait is:<br><br>
+    <strong>Polygenic:</strong> Many genes, each contributing an increment of pigmentation. Produces a continuous spectrum, not discrete categories.<br>
+    <strong>Adaptive:</strong> Dark skin evolved in high-UV equatorial regions to protect against UV-induced folate degradation (folate is essential for neural tube development). Light skin evolved at high latitudes to allow UV penetration for Vitamin D synthesis. The selection pressure is UV radiation, not race.<br>
+    <strong>Clinal:</strong> Skin colour varies continuously with latitude — a gradient (cline), not discrete racial types. The darkest populations are near the equator in Africa, South Asia, Melanesia, and Australia — not in one "racial" category.<br>
+    <strong>Measured by:</strong> Reflectance spectrophotometry (objective) or Von Luschan's chromatic scale (ordinal scale of 36 skin colour tiles, semi-subjective).<br><br>
+    <strong>The key paradox for racial classification:</strong> Two populations with identical skin colour (e.g., dark-skinned South Indians and West Africans) may be as genetically distant as any two populations on earth — they achieved the same pigmentation through partially different genetic routes under similar UV selection pressures. Skin colour is a terrible proxy for genetic ancestry.
+  </div>
+</section>
+
+<section id="hair" style="scroll-margin-top:20px">
+  <h3 class="sub">Hair form and colour</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Hair form</th><th>Description</th><th>Population tendency</th><th>Genetic basis</th></tr>
+      <tr><td><strong>Leiotrichous (straight)</strong></td><td>Circular cross-section; lies flat against scalp</td><td>Mongoloid populations (East Asians, Indigenous Americans)</td><td>EDAR gene (Ectodysplasin A receptor) — a variant common in East Asians (EDAR V370A) causes straight hair, more sweat glands, shovel-shaped incisors, and altered breast tissue. Positive selection in East Asia ~30,000 years ago.</td></tr>
+      <tr><td><strong>Cymotrichous (wavy/curly)</strong></td><td>Elliptical cross-section; waves or curls</td><td>Caucasoid populations, many South Asians</td><td>Multiple genes; LPAR6, TCHH involved in hair curliness</td></tr>
+      <tr><td><strong>Ulotrichous (woolly/kinky)</strong></td><td>Extremely elliptical/flattened cross-section; tight coils</td><td>Negroid (Sub-Saharan African), Melanesian, Andamanese populations</td><td>Woolly hair is thought to be advantageous in hot climates — it creates a natural insulating air layer and reduces solar radiation absorption at the scalp (despite dark colour). The curly structure reduces contact with the scalp.</td></tr>
+    </table>
+  </div>
+  <div class="call gv">
+    <span class="call-lbl">Hair colour genetics — melanin type determines colour</span>
+    Hair colour is determined by the ratio of eumelanin (dark brown/black pigment) to phaeomelanin (red/yellow pigment). The MC1R gene (Melanocortin 1 Receptor) is the key switch: variants that reduce MC1R activity → less eumelanin, more phaeomelanin → red/blonde hair. Red hair is almost exclusively associated with European (especially Celtic/Nordic) populations. Black hair is universal. Blonde hair is found in Northern Europeans and surprisingly in some Melanesian populations — through an independent mutation in the TYRP1 gene (not the same mutation as in Europeans — convergent evolution).
+  </div>
+</section>
+
+<section id="eye" style="scroll-margin-top:20px">
+  <h3 class="sub">Eye colour, form, and the epicanthal fold</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--pi)"></span><span class="acn">Eye colour — OCA2 and HERC2 genes</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Eye colour is primarily determined by the amount and type of melanin in the iris stroma. The OCA2 gene (chromosome 15) encodes a melanin-transporting protein — its variants strongly determine eye colour. The HERC2 gene regulates OCA2 expression — a single SNP in HERC2 (rs12913832) explains ~74% of blue/brown eye colour variation in Europeans. Blue eyes have less melanin (OCA2 less active); brown eyes have more.<br><br>
+        <strong>Distribution:</strong> Blue eyes are almost exclusively European (highest in Baltic/Scandinavian populations — ~80% blue). Brown eyes are universal globally. Green eyes are intermediate — more common in Ireland, Scotland. All East Asians, South Asians, Africans, and Indigenous Americans have brown/dark eyes.<br><br>
+        <strong>Blue eye evolution:</strong> A single common ancestor for all blue-eyed people lived approximately 6,000–10,000 years ago in the area around the Black Sea — all blue eyes trace to a single mutation event. Selection pressure: possibly related to UV absorption in low-light northern environments, or possibly sexual selection (no conclusive evidence for adaptive advantage).
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--pi)"></span><span class="acn">Epicanthal fold — Mongoloid eye form</span><span class="acv">▼</span></div>
+      <div class="acb">
+        The epicanthal fold (epicanthus) is a skin fold of the upper eyelid that partially covers the inner corner (medial canthus) of the eye. Very common in East Asian populations (Mongoloid), also found in some other populations including some Khoisan (South African), some American Indigenous, and as a normal variant in other populations.<br><br>
+        <strong>Adaptive explanation:</strong> Possibly protects against harsh sunlight, blowing snow/sand (in cold/dry steppe environments), and reduces glare from snow. However, the adaptive explanation is debated — the fold is also common in equatorial Mongoloid groups where UV exposure is high but snow is absent.<br><br>
+        <strong>Classification use:</strong> Presence/absence of epicanthal fold has been used as a Mongoloid racial marker. However, it is a continuous trait (degree of fold varies) and appears in individuals of non-Mongoloid ancestry — making it an unreliable exclusive racial marker.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--pi)"></span><span class="acn">Blood group frequencies as racial markers</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Blood group frequencies (ABO, MN, Rh systems) are among the most objective racial criteria because they are (1) genetically determined, (2) objectively measurable (not subject to observer bias), (3) not under strong natural selection (mostly neutral), (4) clearly inherited.<br><br>
+        <strong>Pattern:</strong> Different populations have statistically different blood group frequencies. Group B is highest in Central Asian and Indian populations; Group O is near-universal in Indigenous American populations; Group A is higher in European populations. The Rh-negative allele is rare outside European populations.<br><br>
+        <strong>Why blood groups still don't validate discrete races:</strong> Blood group frequencies form gradients across geography — they don't cluster into discrete racial groups. A person's blood group does not reliably predict their racial classification in any other system. The frequencies overlap enormously between populations.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 4: CLASSIFICATION SCHEMES ═══ -->
+<section id="classification" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--gbg),#bbf7d0);color:#27500A">④</div>
+    <div style="flex:1"><h2 class="stitle">Racial Classification Schemes <span class="sec-pt">📋 2013 · 2017</span></h2>
+    <p class="ssub">From Blumenbach's five races to Coon-Garn-Birdsell's 30 — a century of classification attempts</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Scholar(s)</th><th>Year</th><th>Classification</th><th>Criteria used</th><th>Critique</th></tr>
+      <tr>
+        <td><strong>Blumenbach</strong></td>
+        <td>1775</td>
+        <td>5 races: Caucasian, Mongolian, Ethiopian, American, Malay</td>
+        <td>Skull form, skin colour, geography</td>
+        <td>First systematic classification; Caucasian myth (named after skull he found "most beautiful"); still echoed in informal language today</td>
+      </tr>
+      <tr>
+        <td><strong>Cuvier</strong></td>
+        <td>1817</td>
+        <td>3 races: Caucasian, Mongolian, Ethiopian (Negro)</td>
+        <td>Cranial features, skin colour</td>
+        <td>Simplest scheme; directly linked to racial hierarchy (Caucasian at top)</td>
+      </tr>
+      <tr>
+        <td><strong>Deniker</strong></td>
+        <td>1900</td>
+        <td>29 races in 6 groups</td>
+        <td>Hair form, skin colour, stature, nasal index, cephalic index</td>
+        <td>Most systematic pre-modern attempt; used multiple criteria; still essentialist</td>
+      </tr>
+      <tr>
+        <td><strong>Hooton (E.A.)</strong></td>
+        <td>1946</td>
+        <td>3 primary races: White (Caucasoid), Negroid, Mongoloid — plus composites and residuals</td>
+        <td>Multiple metric and non-metric features; composite racial types</td>
+        <td>Influential US physical anthropologist; introduced "composite races" (mixed types) and "residuals" (doesn't fit) — revealing the failure of discrete classification</td>
+      </tr>
+      <tr>
+        <td><strong>Coon, Garn &amp; Birdsell</strong></td>
+        <td>1950</td>
+        <td>30 races ("stocks")</td>
+        <td>Geographic populations with shared traits; blood group data added</td>
+        <td>Most subdivided classification. Coon's later work (<em>The Origin of Races</em>, 1962) claimed races reached modern <em>Homo sapiens</em> status at different times — widely condemned as racist pseudoscience; Dobzhansky publicly refuted it.</td>
+      </tr>
+      <tr>
+        <td><strong>Boyd</strong></td>
+        <td>1950</td>
+        <td>6 races based primarily on blood groups</td>
+        <td>ABO, MN, Rh blood group gene frequencies — first purely molecular classification</td>
+        <td>First attempt at objective genetic classification; acknowledged overlap between groups; still couldn't produce discrete categories</td>
+      </tr>
+      <tr>
+        <td><strong>Garn</strong></td>
+        <td>1961</td>
+        <td>9 geographical races + 32 local races</td>
+        <td>Geographic isolation + morphological features</td>
+        <td>Geographic rather than typological — more defensible scientifically; still produced arbitrarily drawn lines</td>
+      </tr>
+      <tr>
+        <td><strong>UNESCO (1950, 1951, 1964, 1967)</strong></td>
+        <td>1950–1967</td>
+        <td>"Race is primarily a social myth" — 3 major groups (geographical races) acknowledged as a practical reality while denying racial hierarchy</td>
+        <td>None prescribed for racial hierarchy; acknowledges genetic variation as a population phenomenon</td>
+        <td>The definitive scientific-ethical position; not a classification scheme but a rejection of essentialist racial classification as scientifically unsupported</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="call tv">
+    <span class="call-lbl">The three primary racial groups (Caucasoid, Mongoloid, Negroid) — the standard UPSC framework</span>
+    Despite all the critiques above, UPSC questions still use the classical tri-racial framework as a descriptive device. For exam purposes, know the following characteristics:<br><br>
+    <strong>Caucasoid (Europoid):</strong> Leptorrhine (narrow nose), orthognathous (flat face), leptoprosopic (narrow face), wavy hair (cymotrichous), skin from fair to brown, blue/grey/brown eyes, light body hair. Includes European, Middle Eastern, North African, and South Asian populations.<br>
+    <strong>Mongoloid:</strong> Mesorrhine to platyrrhine nose, brachycephalic, broad flat face (euryprosopic), straight hair (leiotrichous), epicanthal fold, shovel-shaped incisors, brown eyes. Includes East Asians, Central Asians, Indigenous Americans, Eskimos, and some Southeast Asians.<br>
+    <strong>Negroid (Africoid):</strong> Platyrrhine (broad nose), prognathous, dolichocephalic, woolly hair (ulotrichous), dark skin, brown/dark eyes. Includes most Sub-Saharan African populations, Melanesians, and some Australoid groups.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 5: HEREDITY VS ENVIRONMENT ═══ -->
+<section id="heredity-env" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--tbg),#99f6e4);color:#085041">⑤</div>
+    <div style="flex:1"><h2 class="stitle">Heredity &amp; Environment in Racial Traits <span class="sec-pt">📋 2016</span></h2>
+    <p class="ssub">Why racial characteristics are not fixed biological essences — the interaction of genes and environment</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">The relationship between genes (heredity) and environment in determining racial traits is central to understanding why racial classification is biologically unstable. No racial trait is entirely determined by genes — all are modified by environmental factors to varying degrees.</p>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Racial trait</th><th>Genetic component</th><th>Environmental component</th><th>Evidence of plasticity</th></tr>
+      <tr>
+        <td><strong>Skin colour</strong></td>
+        <td>Very high (H² ≈ 0.97) — 6+ major loci</td>
+        <td>UV exposure → tanning (eumelanin induction). Vitamin D status. Nutrition (Vitamin A affects melanin). Pregnancy (melasma).</td>
+        <td>The same person can have significantly different skin colour at different latitudes and seasons. Melanesian and African dark skin achieved through partially different gene variants — same phenotype, different genotype.</td>
+      </tr>
+      <tr>
+        <td><strong>Cephalic Index (skull form)</strong></td>
+        <td>Moderate — partly heritable</td>
+        <td>Franz Boas (1912): CI changes in immigrant children within ONE generation. Head shape responds to childhood nutrition, head-binding practices, sleeping position in infants.</td>
+        <td>Boas study on 17,821 immigrants — definitive proof of environmental plasticity. Head-binding traditions (e.g., Andean cultures) produce extreme artificial deformation.</td>
+      </tr>
+      <tr>
+        <td><strong>Stature</strong></td>
+        <td>High (H² ≈ 0.80)</td>
+        <td>Nutrition (protein, calcium, Vitamin D in childhood). Childhood illness (repeated infections stunt growth). Secular trend: heights have increased ~10cm in many countries over 100 years — entirely environmental.</td>
+        <td>North and South Korean males: same genetic stock, drastically different average heights (~8–10 cm difference) due to nutrition differences since partition. Japanese stature increased dramatically post-WWII with dietary changes.</td>
+      </tr>
+      <tr>
+        <td><strong>Nasal form</strong></td>
+        <td>Moderate heritability</td>
+        <td>Climate adaptation — Thomson's Rule: narrow noses in cold, dry climates; broad noses in hot, humid climates. Diet: soft diets reduce jaw development; nasal cartilage can also be influenced by nasal air currents during development.</td>
+        <td>Native Americans (cold-climate populations) have narrower noses than tropical Africans — despite both being "non-Caucasoid" in traditional classification. Cold climate adaptation, not race, explains nasal form.</td>
+      </tr>
+      <tr>
+        <td><strong>Hair form</strong></td>
+        <td>High — hair cross-section shape strongly heritable</td>
+        <td>Humidity affects hair curl. Chemical and heat treatments change form temporarily. EDAR gene variant in East Asians affects multiple traits simultaneously (straight hair, sweat glands, breast morphology, incisors).</td>
+        <td>Blonde hair in some Melanesians achieved through TYRP1 mutation — different from European blonde (OCA2/HERC2). Convergent evolution: same phenotype (blonde) from different genetic mutations in different racial groups.</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="call pv">
+    <span class="call-lbl">The nature-nurture conclusion for racial traits</span>
+    No racial trait is purely genetic or purely environmental. The concept of <strong>reaction norm</strong> — the range of phenotypes that a single genotype can produce across environments — is crucial. "Racial" phenotypes are not fixed genetic essences but the intersection of genotype and environmental experience. This is why:<br><br>
+    (1) Children of the same genetic parents, raised in different environments, may look phenotypically different from each other<br>
+    (2) Children of genetically distinct parents, raised in the same environment, may converge in appearance<br>
+    (3) Many "racial" traits (stature, CI, nasal form) change measurably within a single generation when environment changes<br><br>
+    These facts are devastating to typological racial thinking, which presupposed fixed, heritable racial essences.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 6: RACE CROSSING ═══ -->
+<section id="race-crossing" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--bbg),#bfdbfe);color:#0C447C">⑥</div>
+    <div style="flex:1"><h2 class="stitle">Race Crossing (Racial Hybridisation) <span class="sec-pt">📋 2012</span></h2>
+    <p class="ssub">The genetics of admixture — hybrid vigour, outcomes, and Indian examples</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr"><strong>Race crossing</strong> (interbreeding between populations classified as different races) has occurred throughout human history wherever different groups have come into contact. Contrary to earlier racist claims of hybrid inferiority or "degeneration," the genetics of race crossing reveals generally neutral or positive outcomes.</p>
+
+  <div class="call bv">
+    <span class="call-lbl">Race crossing — genetic mechanisms and outcomes</span>
+    <strong>Heterosis (hybrid vigour):</strong> Offspring of genetically diverse parents often show enhanced fitness compared to either parent population — due to increased heterozygosity masking deleterious recessive alleles (which are common in inbred populations). Heterosis is the genetic opposite of inbreeding depression.<br><br>
+    <strong>Genetic outcomes of race crossing:</strong><br>
+    <strong>1. Intermediate phenotypes:</strong> F1 hybrids often show intermediate values for polygenic traits. A cross between a dolichocephalic and brachycephalic population produces children with intermediate (mesocephalic) skull forms — but there is wide variation, not a simple average.<br>
+    <strong>2. Dominance:</strong> For traits controlled by one or few genes with dominance relationships, the dominant allele's phenotype appears in heterozygous offspring. Dark skin is typically dominant over light in F1 crosses — though this oversimplifies the polygenic reality.<br>
+    <strong>3. Transgressive segregation:</strong> In F2 and beyond, offspring can exceed the range of either parent population — some individuals are darker or lighter, taller or shorter, than anyone in either parental population. This occurs because new allele combinations are possible.<br>
+    <strong>4. Linkage disequilibrium breakdown:</strong> Allele combinations that were fixed together in an inbred population are broken up by crossing — often beneficial, allowing selection to act on individual alleles rather than haplotype blocks.
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Classic studies on race crossing outcomes</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Castle's guinea pig experiments (1916):</strong> William Castle crossed genetically different strains of guinea pigs — showed that hybrid offspring had intermediate and sometimes extreme phenotypes (transgressive segregation). Applied to human race crossing by analogy.<br><br>
+        <strong>Fischer's Rehoboth Bastards study (1913):</strong> Eugen Fischer studied the descendants of Dutch Boer men × Khoisan women in Rehoboth (Namibia). Found intermediate phenotypes — no evidence of "degeneration" or reduced fitness despite racist predictions. Ironically, Fischer later became a Nazi racial scientist who applied his work to justify sterilisation of mixed-race children.<br><br>
+        <strong>Davenport and Steggerda (Jamaica study, 1929):</strong> Studied mixed European-African Jamaicans. Claimed to find "disharmonies" (e.g., long legs but short arms from mismatched racial features). This was methodologically flawed and politically motivated — later studies found no such disharmonies. Jamaica's mixed population shows normal variation with no fitness reduction.<br><br>
+        <strong>Modern genetic studies:</strong> Admixed populations (Mexican mestizo, African Americans, South Asians) show no evidence of fitness reduction from racial crossing. Admixture is detectable by STRUCTURE/ADMIXTURE analysis of SNP data — but the hybrid populations show normal health outcomes and often enhanced genetic diversity.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">Race crossing in India — a genetic history of admixture</span><span class="acv">▼</span></div>
+      <div class="acb">
+        India is one of the world's greatest natural experiments in race crossing — multiple large-scale admixture events have shaped the Indian population over thousands of years:<br><br>
+        <strong>ANI + ASI admixture:</strong> Ancestral North Indians (related to West Eurasians) and Ancestral South Indians (a unique lineage) mixed extensively ~4,000–2,000 years ago. The degree of ANI/ASI mixture varies across India — broadly, northern and upper-caste populations have more ANI; southern and tribal populations have more ASI. This is documented by Reich et al. (2009) and confirmed by Rakhigarhi ancient DNA (2019).<br><br>
+        <strong>Steppe migration admixture (~1500–2000 BCE):</strong> Bronze Age pastoralists from the Pontic steppe (ancestors of Indo-European language speakers) entered India and mixed with existing populations. This steppe ancestry is enriched in North Indian upper castes and contributes to the R1a Y-chromosome haplogroup pattern.<br><br>
+        <strong>The Anglo-Indian community:</strong> British-Indian admixture from the colonial period (1700s–1947). Phenotypic range in this community illustrates F1 hybrid intermediate phenotypes and within-group variation. The community maintained cultural endogamy post-1947 → a case study in founder effect and drift from a small admixed founding group.<br><br>
+        <strong>Mughal-period admixture:</strong> Central Asian Turkic and Persian admixture into North Indian populations through the Mughal empire (1526–1858). Detectable as elevated Central Asian ancestry in some Muslim communities of North India.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--b)"></span><span class="acn">The racist myth of hybrid degeneration — refuted</span><span class="acv">▼</span></div>
+      <div class="acb">
+        19th–early 20th century racial scientists claimed that crossing between races produced inferior, degenerate offspring — physically weaker, mentally unstable, "disharmonious." This claim was used to justify anti-miscegenation laws (USA: legally prohibited interracial marriage in many states until Loving v. Virginia, 1967), apartheid in South Africa, Nuremberg racial laws in Germany.<br><br>
+        <strong>The evidence against hybrid degeneration:</strong><br>
+        • Heterosis (hybrid vigour) — genetically opposite to the claimed degeneration<br>
+        • No fitness reduction in any studied admixed population<br>
+        • Mixed populations (mestizo, mulatto, Anglo-Indian, Eurasian) show normal or enhanced health outcomes in controlled comparisons<br>
+        • The "disharmony" studies (Davenport & Steggerda) were methodologically fraudulent and politically motivated<br>
+        • The genetic mechanism for degeneration (incompatible "racial genes") does not exist — human populations are not sufficiently differentiated to produce genomic incompatibilities<br><br>
+        <strong>Conclusion:</strong> Race crossing is genetically neutral to beneficial. The myth of hybrid degeneration was a scientifically unfounded tool of racial oppression.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 7: RACISM ═══ -->
+<section id="racism" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--rbg),#fecaca);color:#7f1d1d">⑦</div>
+    <div style="flex:1"><h2 class="stitle">Racism — History, Eugenics &amp; Scientific Refutation <span class="sec-pt">📋 2020 · 2018</span></h2>
+    <p class="ssub">How racial science became racial ideology — and the biological refutation of racism</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <blockquote class="sq">
+    <div class="qt">"Racism is the doctrine that one ethnic group is condemned by Nature to hereditary inferiority and another group is destined to hereditary superiority."</div>
+    <div class="qa">— Theodosius Dobzhansky, Genetics and the Origin of Species (1937)</div>
+  </blockquote>
+
+  <div class="call rv">
+    <span class="call-lbl">Distinguishing race from racism — the key conceptual distinction</span>
+    <strong>Race:</strong> A descriptive category — a group of people sharing certain hereditary biological characteristics (a population concept). A biological claim about human variation.<br>
+    <strong>Racism:</strong> A normative/evaluative doctrine — the belief that racial groups are inherently superior or inferior to one another; the use of race to justify discrimination, exploitation, or violence. A moral-political claim about human worth.<br><br>
+    Race can exist as a population concept (though scientifically contested) without racism. Racism requires both a racial categorisation AND a value hierarchy placed upon it. Scientific anthropology's task is to study human variation honestly while refusing the racial hierarchy that racism imposes.
+  </div>
+
+  <h3 class="sub">History of scientific racism — how biology was weaponised</h3>
+  <div class="tl">
+    <div class="tl-item hi3"><div class="tl-yr">1830s–1860s</div><div class="tl-title">Morton's craniometry — measuring skulls to prove hierarchy</div><div class="tl-desc">Samuel Morton (Philadelphia) amassed 1,000+ skulls, measured cranial capacity, and concluded Caucasians had the largest brains → most intelligent. Stephen Jay Gould (1978, 1981) reanalysed Morton's data and showed Morton unconsciously manipulated measurements to confirm his prejudices — a seminal case study in how bias corrupts science. Note: a 2011 re-analysis partially rehabilitated Morton's raw measurements but confirmed the theoretical framework was pre-determined by racism.</div></div>
+    <div class="tl-item hi"><div class="tl-yr">1883</div><div class="tl-title">Galton — eugenics as racial improvement</div><div class="tl-desc">Francis Galton coined "eugenics" — the "science" of improving racial stock through selective breeding. He proposed encouraging the "fit" (successful, white upper-class Victorians) to have more children (positive eugenics) and discouraging the "unfit" (poor, disabled, non-white) from reproducing (negative eugenics). The conceptual link between race and eugenics was direct and explicit.</div></div>
+    <div class="tl-item hi3"><div class="tl-yr">1904–1940s</div><div class="tl-title">American eugenics — from science to law to atrocity</div><div class="tl-desc">US eugenics movement institutionalised racial hierarchy: forced sterilisation laws targeting "mental defectives" and minorities (60,000+ sterilisations). Immigration Restriction Act (1924) used racial science to restrict Eastern European, Asian, and African immigration. Buck v. Bell (1927) — Supreme Court upheld forced sterilisation. Harry Laughlin's model sterilisation law directly influenced Nazi Germany's 1933 racial laws.</div></div>
+    <div class="tl-item hi3"><div class="tl-yr">1933–1945</div><div class="tl-title">Nazi racial laws — scientific racism's most murderous application</div><div class="tl-desc">Hitler explicitly cited American racial science and eugenics as inspiration. The Nuremberg Laws (1935) used "scientific" racial categories to strip Jews, Roma, and others of citizenship and rights. The Holocaust — the systematic murder of 6 million Jews and millions of others — was explicitly justified through racial science. The Holocaust was the logical endpoint of biological racism's internal logic.</div></div>
+    <div class="tl-item hi4"><div class="tl-yr">1950–present</div><div class="tl-title">Post-war rejection — UNESCO and the scientific consensus</div><div class="tl-desc">The UNESCO Statement on Race (1950) — drafted by leading anthropologists including Ashley Montagu, Claude Lévi-Strauss, and others — declared: (1) All humans belong to one species. (2) Race is primarily a social myth. (3) No evidence for racial mental hierarchies. (4) Racism causes social damage. The 1964 and 1967 statements refined these positions. The scientific community has moved progressively further from biological racial essentialism since then.</div></div>
+  </div>
+
+  <h3 class="sub">The biological refutation of racism — 8 arguments</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">1. Lewontin's 85% finding — most variation is within races</span><span class="acv">▼</span></div>
+      <div class="acb">Richard Lewontin (1972): 85.4% of human genetic variation is within racial groups; only 6.3% between major racial groups; 8.3% between groups within races. This means that randomly picking two people from the same race will produce MORE genetic difference on average than picking one from "Race A" and one from "Race B." The genetic data fundamentally undermines the claim that races are meaningfully distinct biological entities. DNA studies since (including HapMap and 1000 Genomes projects) have broadly confirmed this finding.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">2. Clinal distribution — traits don't co-vary as races should</span><span class="acv">▼</span></div>
+      <div class="acb">If races were real discrete biological types, then skin colour, hair form, cephalic index, blood group, and other "racial" traits should all be highest in the same populations and lowest in others — they should co-vary consistently. They do not. Each trait forms its own independent gradient (cline) across geography. The cephalic index clines cut across the skin colour clines at different angles. Blood group B frequency is highest in Central Asia, not in any "racial" heartland. This non-concordance of traits demonstrates that there is no integrated racial "type" — only independent geographic gradients shaped by local selection and drift.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">3. Race is arbitrary — number of races is undefined</span><span class="acv">▼</span></div>
+      <div class="acb">Racial classification schemes have ranged from 3 races (Cuvier) to 30 (Coon, Garn, Birdsell) to 200+ in some 19th-century schemes. There is no principled biological criterion for deciding how many races exist. This arbitrariness reveals that racial boundaries are drawn by the classifier's cultural categories, not by biological discontinuities in the human population. If races were real biological taxa, there would be a correct number of them — just as there is a correct number of species in a genus. There is no such consensus, revealing that races are a classification grid imposed on continuous variation, not detected in it.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">4. African genetic diversity exceeds all other continents combined</span><span class="acv">▼</span></div>
+      <div class="acb">Africa contains more genetic diversity than all other continents combined — the result of Homo sapiens' 200,000-year evolutionary history in Africa before the Out of Africa migration ~70,000 years ago. The founding population that left Africa was a small subset of African diversity — all non-African populations are less genetically diverse than Africa. This means classifying "Negroid" as one race, while "Caucasoid" is another, dramatically undercounts African diversity and overcounts non-African distinctiveness. Any race classification that treats Africa as one race while dividing the world into other "distinct" races has the biology backwards.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">5. No racial mental hierarchies — IQ and cognitive ability</span><span class="acv">▼</span></div>
+      <div class="acb">The most politically toxic claim of scientific racism was that racial groups differ in intelligence. This has been definitively refuted on multiple grounds: (1) IQ is strongly environmentally influenced — the Flynn Effect (30-point rise in 100 years) is entirely environmental. (2) IQ differences between racial groups are entirely explained by socioeconomic, educational, nutritional, and health factors — when these are controlled for, racial differences disappear. (3) Lewontin's critique: even if IQ is heritable within a group, this says nothing about why groups differ — the environment is different, not the genes (potted plants analogy). (4) No GWAS study has found population-specific intelligence genes — the genetic architecture of cognitive ability is shared across all human populations.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--r)"></span><span class="acn">6. Racism violates human rights — the legal-ethical dimension</span><span class="acv">▼</span></div>
+      <div class="acb"><strong>Legal framework:</strong> International Convention on the Elimination of All Forms of Racial Discrimination (ICERD, 1965) — ratified by 182 countries including India. Article 1 defines racial discrimination as "any distinction, exclusion, restriction or preference based on race, colour, descent, or national or ethnic origin." <br><br><strong>Universal Declaration of Human Rights (UDHR, 1948):</strong> Article 1: "All human beings are born free and equal in dignity and rights." Article 2: "Everyone is entitled to all the rights and freedoms set forth in this Declaration, without distinction of any kind, such as race, colour, sex, language..."<br><br><strong>India's Constitution:</strong> Article 15 prohibits discrimination on grounds of race, religion, caste, sex, or place of birth. India has constitutional protection against racial discrimination — relevant in the context of caste-based discrimination (which has racial/ethnic dimensions) and discrimination against Northeastern people.</div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- PYQs -->
+<section id="pyqs" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">Q</div>
+    <div style="flex:1"><h2 class="stitle">All PYQs — Topic 9.5</h2><p class="ssub">2012–2021 · Full answer frameworks</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="pyq open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span style="font-size:14px">📋</span>
+      <span class="pyq-hdr-t">PYQs — Race &amp; Racism</span>
+      <span class="pyq-hdr-c">8 questions · 2012–2021</span>
+      <span class="pyq-hdr-a">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <div class="pyq-card open">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y21">2021</span><span class="marks">10M</span>
+          <div class="pyq-q">Is race a valid and biologically meaningful concept? Discuss.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>This is the definitive race question — examiner expects balance. Part 1: what gives race some validity (populations DO differ statistically in allele frequencies; racial self-identification correlates with some genetic clustering). Part 2: why race is biologically problematic (Lewontin 85%, clinal variation, arbitrary number of races, non-concordance of traits). Conclude with the consensus — race is more a social construct than a biological category.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">What gives the concept some purchase — the biological kernel</div><div class="psd">Human populations do differ statistically in the frequencies of alleles and phenotypic traits. Geographic ancestry is a real biological fact — Rosenberg et al. (2002) showed that a STRUCTURE analysis of 377 microsatellites clusters most individuals into 5 geographic groups broadly corresponding to continents. Self-identified race correlates with genetic ancestry in many contexts. Certain diseases are more common in some ancestral populations (e.g., sickle-cell in malaria-exposed populations, Tay-Sachs in Ashkenazi Jews). These observations give race/ancestry some practical utility in medicine.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Why race is NOT a valid biological taxonomy</div><div class="psd">(a) Lewontin (1972): 85% of human genetic variation is within racial groups, not between them — the groups do not represent the bulk of human diversity. (b) Clinal distribution: skin colour, cephalic index, nasal index, and blood groups each form independent gradients across geography — they don't co-vary consistently, showing there is no integrated racial "type." (c) Arbitrary classification: schemes have proposed 3 to 200+ races with no principled biological criterion for the correct number. (d) African diversity: Africa contains more genetic diversity than all other continents combined — treating Africa as one "race" (Negroid) dramatically undercounts the actual diversity.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">UNESCO position + modern consensus</div><div class="psd">UNESCO Statements (1950, 1964, 1967): "Race is primarily a social myth." American Anthropological Association (1998): "Race is real as a social category but not a valid biological taxonomy." The modern consensus in biological anthropology: human populations show gradients of variation (clinal variation) that are better described by geographic ancestry than by racial categories. The concept of race, as a discrete biological typology, does not correspond to the continuous, non-concordant, and predominantly within-group variation that characterises human biology.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Conclusion — race is real socially, not biologically</div><div class="psd">Race is real in its social consequences — it determines access to resources, shapes identity, drives discrimination, and affects health outcomes through stress and discrimination. But its social reality does not make it a biological reality. The appropriate concept for biological anthropology is population or ancestral group — statistically different allele frequencies in geographically separated populations — without the essentialist claim that these differences constitute discrete "types" with fixed, hierarchically ordered characteristics.</div><div class="pse">"Race is not a reality of biology but a reality of experience. We cannot understand society without it; we cannot understand biology with it."</div></div></div>
+          <div class="kws"><span class="kw">Lewontin 85%</span><span class="kw">Rosenberg 2002</span><span class="kw">Clinal variation</span><span class="kw">UNESCO 1950/1967</span><span class="kw">Non-concordance of traits</span><span class="kw">African diversity</span><span class="kw">Social construct</span></div>
+          <span class="stip">✓ Both sides must be presented — purely critical OR purely descriptive = partial marks only</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y20">2020</span><span class="marks">10M</span>
+          <div class="pyq-q">Racism and Eugenics.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Define both terms → show their historical connection (eugenics was always racially coded) → history: Galton → American eugenics → Nazi Germany → Indian Emergency → scientific refutation of both → UNESCO position. This is essentially a "connection between two concepts" question.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Definitions</div><div class="psd"><strong>Racism:</strong> The doctrine that racial groups are inherently superior or inferior; the practice of discrimination based on this belief (Dobzhansky). <strong>Eugenics:</strong> The "science" of improving the hereditary qualities of a population through selective reproduction — positive eugenics (encouraging "desirable" traits) and negative eugenics (preventing "undesirable" traits) (Galton, 1883).</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">The historical connection — eugenics was always racial</div><div class="psd">Galton's eugenics explicitly designated certain races as "fit" (white upper-class Europeans) and others as "unfit" (non-white populations, the poor, the disabled). The racial hierarchy of scientific racism provided the target list for eugenic intervention. American eugenics (forced sterilisation of ~60,000, immigration restriction laws) disproportionately targeted racial minorities. Nazi racial laws drew directly on American eugenic science — combining racist ideology with eugenic practice to produce the Holocaust.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">India's experience — Emergency sterilisations</div><div class="psd">India's population control programme during the Emergency (1975–77) under Sanjay Gandhi had eugenic dimensions — targeting poor, Dalit, Scheduled Caste, and Muslim men disproportionately for forced vasectomies (~8 million sterilisations in 1976–77 alone). The programme reflected class-race prejudice. The 2014 Chhattisgarh sterilisation deaths (13 women) demonstrated the continuation of coercive sterilisation practices targeting marginalised communities.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Scientific refutation of both</div><div class="psd">Racism is refuted by: (1) Lewontin 85% — genetic variation is within groups, not between. (2) No intelligence genes show population-specific differences. (3) African genetic diversity exceeds all other continents — racial hierarchy has geography backwards. Eugenics is refuted by: (1) Most "undesirable" traits are recessive — sterilising affected individuals barely affects allele frequencies (carriers are far more numerous). (2) Mutation continuously replenishes deleterious alleles. (3) "Fitness" is environment-specific, not absolute. UNESCO 1950/1967 statements formally declared both to be unscientific.</div></div></div>
+          <div class="kws"><span class="kw">Galton 1883</span><span class="kw">Positive vs negative eugenics</span><span class="kw">American forced sterilisations</span><span class="kw">Nazi racial laws</span><span class="kw">India Emergency</span><span class="kw">Lewontin</span><span class="kw">UNESCO 1950</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y19">2019</span><span class="marks">20M</span>
+          <div class="pyq-q">Describe the somatoscopic and morphometric characteristics used in racial classification. Is the concept of race valid today?</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>20M = two equal halves. Part 1 (technical): cover ALL somatoscopic (skin colour, hair form/colour, eye colour, epicanthal fold, lip form) and morphometric (cephalic index with formula, nasal index with formula, stature, orbital index) criteria — give formulas and categories for indices. Part 2 (critical): validity question — use Lewontin, clinal variation, non-concordance, UNESCO. Equal marks for both parts.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Somatoscopic (non-metric) criteria</div><div class="psd"><strong>Skin colour:</strong> Measured by Von Luschan's scale or spectrophotometry. Ranges from depigmented (Fitzpatrick I) to dark (VI). Polygenic, clinal, adaptive (UV/vitamin D). <strong>Hair form:</strong> Leiotrichous (straight — Mongoloid), Cymotrichous (wavy — Caucasoid), Ulotrichous (woolly — Negroid). Cross-section shape and EDAR gene. <strong>Hair colour:</strong> Determined by eumelanin/phaeomelanin ratio; MC1R gene. Black universal; blonde rare (European + Melanesian — different mutations). <strong>Eye colour:</strong> OCA2/HERC2 — blue (European), brown (universal). <strong>Epicanthal fold:</strong> Common in Mongoloid — possible cold/glare adaptation. <strong>Lip form:</strong> Thin (Caucasoid), medium, thick/everted (Negroid). <strong>Blood groups:</strong> ABO, MN, Rh — objective genetic criteria; but frequencies overlap and form gradients.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Morphometric (metric) criteria</div><div class="psd"><strong>Cephalic Index:</strong> CI = (B/L)×100. Dolichocephalic &lt;75 (Africans, Nordics), Mesocephalic 75–80, Brachycephalic &gt;80 (Mongoloids). Boas (1912) — changes within one generation! <strong>Nasal Index:</strong> NI = (width/height)×100. Leptorrhine &lt;70 (Europeans), Mesorrhine 70–85, Platyrrhine &gt;85 (Africans). Climate-adaptive. <strong>Stature:</strong> Pygmy (&lt;150cm) to very tall (&gt;180cm). Strongly affected by nutrition. <strong>Orbital Index:</strong> Microseme (Africans), Mesoseme, Megaseme (Mongoloids). <strong>Gnathic Index:</strong> Orthognathous (Europeans), Prognathous (Africans, Australoids).</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Is race valid today?</div><div class="psd">Not as a discrete biological taxonomy. Evidence: (1) Lewontin (1972): 85% within-group variation. (2) Clinal distribution: traits form independent gradients, don't co-vary as discrete racial types should. (3) No principled criterion for how many races exist. (4) Africa contains more diversity than all other continents combined. (5) Boas proved CI changes environmentally — morphometric indices are plastic. UNESCO (1967): race is primarily a social myth. Modern consensus: use ancestral geographic population, not race. Race is real as a social category but not a valid biological taxonomy.</div><div class="pse">"The racial types of classical physical anthropology are like constellations — we can see patterns in the stars, but the patterns exist in our minds, not in the stars themselves."</div></div></div>
+          <div class="kws"><span class="kw">CI = B/L × 100</span><span class="kw">NI = breadth/height × 100</span><span class="kw">Leiotrichous · cymotrichous · ulotrichous</span><span class="kw">Von Luschan scale</span><span class="kw">Boas 1912</span><span class="kw">Lewontin 85%</span><span class="kw">Clinal variation</span></div>
+          <span class="stip">✓ Include all formulas with numbers: CI&lt;75/75-80/&gt;80 and NI&lt;70/70-85/&gt;85 — these demonstrate mastery</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y16">2016</span><span class="marks">15M</span>
+          <div class="pyq-q">Discuss the role of heredity and environment in the formation of races.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Systematic coverage: for each major racial trait, give the genetic component (heritability estimate) AND the environmental component (what modifies it). Use Boas (CI), Thomson's Rule (nasal index), Bergmann's Rule (stature), and secular trend as key examples. Conclude that racial traits are not fixed genetic essences — they are reaction norms shaped by both heredity and environment.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Framework — nature + nurture in racial traits</div><div class="psd">No racial trait is purely genetic. All show gene-environment interaction (reaction norm). Heritability estimates measure the proportion of phenotypic variation due to genetic differences in a specific population and environment — they do not mean the trait is fixed or immune to environmental change.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Skin colour — very high heritability, but adaptive and environmentally modified</div><div class="psd">H² ≈ 0.97. Polygenic (6+ major loci). UV radiation → tanning (eumelanin induction). Dark skin evolved independently in Africa, South Asia, Melanesia under similar UV selection — same phenotype, different genotype. Latitude determines average skin colour in populations more reliably than "race."</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Cephalic index — moderate heritability, strong environmental plasticity</div><div class="psd">Franz Boas (1912): 17,821 immigrants in USA — CI of children differs significantly from parents within ONE generation. American-born children of round-headed Eastern Europeans became more elongated; children of long-headed Italians became more rounded. CI responds to childhood nutrition, head sleeping position, uterine environment. Conclusion: CI cannot be a fixed racial marker if it changes so rapidly environmentally.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Stature — high heritability, major secular trend</div><div class="psd">H² ≈ 0.80. Major environmental influence: nutrition. The secular trend — continuous increase in average height over the 20th century in many countries — is entirely environmental (improved nutrition and healthcare). North vs South Korean height difference (~8–10 cm in same ethnic group) is entirely due to different nutritional environments post-partition. Japanese stature increased dramatically post-WWII with dietary westernisation.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Nasal index — climate-adaptive (Thomson's Rule)</div><div class="psd">Narrow noses (leptorrhine) in cold, dry climates — longer nasal passage warms air efficiently. Broad noses (platyrrhine) in hot, humid climates — wider passage allows more evaporation. Native Americans (cold-climate populations) have narrower noses than predicted by "Mongoloid" racial classification — because nasal form follows climate, not racial type.</div></div></div>
+          <div class="pstep"><div class="psn">6</div><div><div class="pst">Conclusion</div><div class="psd">Racial formation is the product of both evolutionary genetics (natural selection, drift, mutation shaping allele frequencies in isolated populations) and environmental modulation of those genetically-influenced traits. Since environment can significantly alter even highly heritable traits (especially in a generation or two), race cannot be a fixed biological category. Races, to the extent they exist, are transient population phenomena shaped by geography, migration, and climate — not fixed essences.</div></div></div>
+          <div class="kws"><span class="kw">Boas 1912 CI study</span><span class="kw">Secular trend in stature</span><span class="kw">Thomson's Rule nasal</span><span class="kw">Bergmann's Rule stature</span><span class="kw">Reaction norm</span><span class="kw">North/South Korea height</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y12">2012</span><span class="marks">20M</span>
+          <div class="pyq-q">What is meant by race crossing? Discuss its genetic consequences with suitable examples.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Definition of race crossing → genetic mechanisms (heterosis, intermediate phenotypes, transgressive segregation, dominance) → classic studies (Fischer, Castle, Jamaica study) → India examples (ANI/ASI admixture, Anglo-Indians) → refutation of hybrid degeneration myth. 20M = thorough coverage with specific studies.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Definition</div><div class="psd">Race crossing (racial hybridisation or admixture) refers to reproduction between individuals classified as belonging to different racial groups. It has occurred throughout human history wherever populations have come into contact through migration, trade, conquest, or colonisation.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Genetic consequences — mechanisms</div><div class="psd"><strong>(a) Intermediate phenotypes:</strong> F1 hybrids often show intermediate values for polygenic traits. A dolichocephalic × brachycephalic cross tends toward mesocephalic offspring — but with wide variation. <strong>(b) Heterosis (hybrid vigour):</strong> Increased heterozygosity masks deleterious recessive alleles → often enhanced fitness compared to either parent population. Genetic opposite of inbreeding depression. <strong>(c) Dominance effects:</strong> For single-gene traits, dominant allele phenotype appears in F1. Dark skin (more pigmentation alleles) often apparent in F1 of dark × light cross. <strong>(d) Transgressive segregation (F2+):</strong> New allele combinations can produce offspring exceeding the range of either parental population — some darker or lighter than anyone in either parental group. <strong>(e) Linkage disequilibrium breakdown:</strong> Fixed allele combinations in inbred populations are disrupted — beneficial for allowing selection to act independently on different alleles.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Classic studies</div><div class="psd"><strong>Fischer (1913, Rehoboth):</strong> Dutch × Khoisan admixed population — intermediate phenotypes; no "degeneration." <strong>Jamaica study:</strong> European-African admixed population — no physiological disharmonies; claims by Davenport & Steggerda (1929) of disharmony were methodologically flawed and racially motivated. <strong>Anglo-Indian community:</strong> British-Indian admixture; phenotypic range illustrates F1 intermediate and F2 transgressive variation.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">India examples</div><div class="psd">ANI (Ancestral North Indian) + ASI (Ancestral South Indian) admixture ~4,000–2,000 years ago. Modern Indians are all admixed to varying degrees — northern/upper caste populations more ANI; southern/tribal populations more ASI (Reich et al. 2009; Rakhigarhi 2019). Steppe migration ancestry (~1500 BCE) added a third layer of admixture, now detectable in North Indian Brahmins and higher-caste groups.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Refutation of hybrid degeneration myth</div><div class="psd">The racist claim of hybrid degeneration (inferior, "disharmonious" offspring of racial crosses) is genetically unfounded: (1) Heterosis predicts the opposite of degeneration. (2) No fitness reduction documented in any admixed human population. (3) Fraudulent studies (Davenport) discredited. (4) The genetic mechanism for degeneration (incompatible racial genes) does not exist in humans — populations are not diverged enough for genomic incompatibilities.</div></div></div>
+          <div class="kws"><span class="kw">Heterosis</span><span class="kw">Transgressive segregation</span><span class="kw">Fischer Rehoboth</span><span class="kw">ANI + ASI</span><span class="kw">Reich 2009</span><span class="kw">Hybrid degeneration refuted</span><span class="kw">Anglo-Indian</span></div>
+          <span class="stip">✓ Fischer Rehoboth study + ANI/ASI India example + heterosis mechanism = high-scoring answer</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- QUIZ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--gbg);color:var(--g)">✓</div>
+    <div style="flex:1"><h2 class="stitle">Quiz — 10 questions · Topic 9.5</h2></div>
+    <div class="sline"></div>
+  </div>
+  <div class="qwrap">
+    <div id="qa">
+      <div class="prog"><div class="prog-f" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--tx3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="qq" id="qt"></div>
+      <div class="qopts" id="qo"></div>
+      <div class="qfb" id="qf"></div>
+      <button class="qnxt" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div style="text-align:center;padding:24px">
+        <div class="qsbig" id="qfin"></div>
+        <div style="font-size:15px;color:var(--tx2);margin-top:6px" id="qpct"></div>
+        <div style="font-size:13px;color:var(--tx3);margin-top:4px" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="qnxt show" onclick="rst()">Retake</button>
+        <a href="dashboard.html" class="btn ghost">Dashboard</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+function toggleSb(){document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')}
+function toggleTree(id){const c=document.getElementById(id);c.classList.toggle('open');c.previousElementSibling.classList.toggle('open')}
+function acc(h){h.parentElement.classList.toggle('open')}
+function togglePyq(h){h.parentElement.classList.toggle('open')}
+function togglePyqCard(h){h.parentElement.classList.toggle('open')}
+
+function calcCI(){
+  const l=parseFloat(document.getElementById('ci-l').value);
+  const b=parseFloat(document.getElementById('ci-b').value);
+  if(isNaN(l)||isNaN(b)||l<=0||b<=0){alert('Enter valid measurements.');return;}
+  const ci=(b/l*100).toFixed(1);
+  let cat='',col='';
+  if(ci<75){cat='Dolichocephalic (long-headed)';col='#14532d';}
+  else if(ci<=80){cat='Mesocephalic (medium-headed)';col='#78350f';}
+  else if(ci<=85){cat='Brachycephalic (round-headed)';col='#be123c';}
+  else{cat='Hyperbrachycephalic (very round-headed)';col='#6d28d9';}
+  const r=document.getElementById('ci-result');
+  r.innerHTML=`<strong>Cephalic Index = ${ci}</strong><br><span style="color:${col};font-weight:600">${cat}</span><br><br>
+  <em>Remember (Boas 1912): this index changes significantly within one generation in response to environmental conditions — it cannot be a fixed racial marker.</em>`;
+  r.classList.add('show');
+}
+
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+
+const QS=[
+  {q:"Franz Boas studied 17,821 immigrants and their US-born children in 1912. What was his key finding about the Cephalic Index, and why was it so damaging to racial typology?",o:["He confirmed that the cephalic index is a fixed racial marker — children had the same CI as their parents","He found that the cephalic index of children born in the USA differed significantly from their parents within ONE generation — proving CI responds to environmental factors. This demolished the claim that CI is a fixed, heritable racial marker, since it changed faster than genetic change could explain.","He found that immigrant children had lower CIs than their parents, proving environmental degeneration","He found that the CI was only useful for distinguishing European from African populations"],a:1,e:"Boas (1912) found: long-headed Southern Italian immigrants → their US-born children had larger (more rounded) CIs. Round-headed Eastern European Jewish immigrants → their US-born children had smaller (more elongated) CIs. The change occurred within ONE generation — far too fast to be genetic. Environmental factors (nutrition, childhood health, uterine environment) explained the change. This proved the CI is environmentally plastic — not a fixed racial marker. It was one of the most important studies in dismantling scientific racism."},
+  {q:"Lewontin's 1972 analysis of allozyme frequencies across 17 loci found that 85.4% of human genetic variation is within racial groups, with only about 6.3% between major racial groups. What is the anthropological implication of this finding?",o:["That races are real biological categories — even 6.3% between-group variation is significant","That racial categories are genetically meaningless for medical purposes","That the genetic differences between races are greater than within races, validating racial taxonomy","That randomly sampling two individuals from the same racial group will on average produce more genetic difference than sampling one from each of two different racial groups — demolishing the premise that races represent the primary axis of human genetic variation. Most human genetic diversity exists within populations, not between them."],a:3,e:"Lewontin's finding reverses the intuition that races capture the main axis of human diversity. If races were the primary source of human variation, between-group differences would be larger than within-group. Instead, 85% is within groups — meaning any two 'white' people are more likely to be genetically more different from each other than either is from a randomly chosen 'Black' person. This statistical reality undermines the biological basis of racial classification as a meaningful taxonomy of human diversity."},
+  {q:"The Nasal Index is calculated as (nasal breadth/nasal height) × 100. A value of 90 would be classified as:",o:["Leptorrhine (narrow nose) — common in Europeans","Mesorrhine (medium nose)","Platyrrhine (broad, flat nose) — a value of 90 is well above the platyrrhine threshold of >85","Hyperleptorrhine — a sub-type of narrow nose"],a:2,e:"Nasal Index categories: Leptorrhine <70 (narrow, as seen in Northern Europeans), Mesorrhine 70–85 (medium, many populations), Platyrrhine >85 (broad/flat, as seen in many Sub-Saharan African populations). A value of 90 is platyrrhine. Crucially, the nasal index variation is primarily adaptive — broad noses in hot, humid climates allow more evaporative surface; narrow noses in cold, dry climates warm air more efficiently over a longer passage. Thomson's Rule: nasal form follows climate, not racial type."},
+  {q:"Blumenbach (1775) coined the term 'Caucasian' for Europeans. What was his original basis for this name, and why is it scientifically problematic?",o:["He found that Caucasian Mountain populations were genetically distinct from all other Europeans","He named European 'race' after a Georgian skull from the Caucasus Mountains that he considered the most beautiful and symmetrical — an aesthetic judgment that embedded European beauty standards into racial classification. This is problematic because it reveals that the classification was based on subjective aesthetic preference, not objective biological criteria.","He found that all Europeans originated in the Caucasus Mountains through genetic analysis","He named it after the Caucasian language family, which he believed was ancestral to all European languages"],a:1,e:"Blumenbach named the Caucasian 'variety' after a skull he obtained from Georgia (Caucasus region) that he personally found most aesthetically pleasing — he considered it the original human form from which others 'degenerated.' This reveals the fundamental problem with early racial classification: the categories were not derived from neutral biological observation but from aesthetic and cultural judgments that privileged European features as the standard of beauty and humanity. The persistence of the term 'Caucasian' in US law and medicine continues to reflect this historically contaminated origin."},
+  {q:"The UNESCO Statement on Race (1950, revised 1951 and 1964) concluded which of the following?",o:["That biological races are real and the three primary races (Caucasoid, Mongoloid, Negroid) are scientifically valid","That 'race is primarily a social myth' with no basis for racial mental hierarchies; that all humans belong to one species capable of interbreeding; and that racism causes enormous social damage. Scientific evidence does not support the claim that racial groups differ in innate intellectual capacity.","That race is purely a social construct with no biological component whatsoever","That the three-race typology should be replaced with a 30-race classification based on genetic data"],a:1,e:"The UNESCO Statement brought together leading anthropologists, geneticists, and sociologists after WWII. Key conclusions: (1) All humans belong to one species Homo sapiens and can interbreed. (2) Biological differences between racial groups do not support a hierarchy of mental capacity. (3) 'Race' as commonly used has little biological reality — it is primarily a social myth. (4) Racism has caused immense human suffering and has no scientific justification. The 1967 statement was the most explicit — drafted by physical anthropologists specifically (not just social scientists) to address the biological claims of racism directly."},
+  {q:"What is 'transgressive segregation' in the context of race crossing, and why does it disprove the racist myth of hybrid degeneration?",o:["It is a legal term for forbidden racial mixing","Transgressive segregation occurs in F2 and beyond when offspring of a racial cross produce extreme phenotypes that fall OUTSIDE the range of either parent population — some individuals are darker, lighter, taller, or shorter than anyone in either parent group. Far from degeneration, this shows enhanced phenotypic diversity and demonstrates that race crossing can produce more variation, not less.","It refers to the dominance of one race's traits over another in F1 hybrids","It is the tendency of hybrid offspring to revert to an ancestral phenotype"],a:1,e:"Transgressive segregation: in F1 crosses between two populations, offspring tend to be intermediate. But in F2 and later generations, new allele combinations arise that can exceed the phenotypic range of either parental population. Some offspring may be more extreme in a trait than anyone in either parent group — darker, lighter, taller, shorter etc. This is the genetic opposite of degeneration (which would predict F2 offspring to be less fit than either parent). Transgressive segregation demonstrates the creative power of genetic recombination across population boundaries."},
+  {q:"The EDAR V370A gene variant is common in East Asian populations and has been positively selected. What multiple phenotypic effects does it produce?",o:["It only affects eye shape — producing the epicanthal fold","It causes the East Asian epicanthal fold, straight hair, and reduced immune function","It produces straight (leiotrichous) hair, increased eccrine sweat gland density, altered breast morphology (denser breast tissue), and shovel-shaped incisors — multiple phenotypic effects from a single genetic variant, illustrating pleiotropic selection approximately 30,000 years ago in East Asia","It is responsible for the flat facial profile characteristic of Mongoloid populations"],a:2,e:"EDAR V370A is a striking example of pleiotropic positive selection. The EDAR gene (Ectodysplasin A receptor) affects the development of ectodermal structures. The East Asian-specific variant V370A produces: (1) Straight hair (circular cross-section vs elliptical in other populations). (2) More numerous eccrine sweat glands (possibly beneficial in certain environments). (3) Denser breast tissue in females (evolutionary significance debated). (4) Shovel-shaped incisors (characteristic dental morphology). All from a single amino acid change. This illustrates how one genetic change can produce multiple 'racial' characteristics simultaneously through pleiotropy."},
+  {q:"Coon, Garn, and Birdsell's 1950 classification proposed 30 races. What fundamental problem does the existence of so many different racial classification schemes (ranging from 3 to 200+) reveal?",o:["It reveals that racial science is progressive — more races are discovered as science advances","It reveals that there is no principled biological criterion for determining the correct number of races. Since the number depends entirely on where the classifier draws the boundary lines on a gradient of continuous variation, the number is arbitrary — a product of the classifier's cultural categories, not biological discontinuities in human populations.","It reveals that 30 is the correct number and earlier 3-race schemes were insufficiently detailed","It reveals that race science needs more genetic data to settle on the correct number"],a:1,e:"The 3-to-200+ range of racial classifications is a diagnostic symptom of the conceptual problem. If biological races were real discrete entities — like species — there would be a principled way to count them that converges on a single answer. The fact that different classification schemes produce wildly different numbers demonstrates that the classifier is drawing arbitrary lines on a continuously varying gradient. The lines reflect cultural categories and research traditions, not biological discontinuities. This is the 'arbitrariness argument' against the biological reality of race."},
+  {q:"The concept of 'heterosis' (hybrid vigour) is relevant to race crossing. What does it predict about the fitness of offspring from crosses between previously isolated populations?",o:["Heterosis predicts that offspring will have lower fitness than either parent — supporting the racist hybrid degeneration hypothesis","Heterosis predicts that offspring from crosses between genetically distinct (previously isolated) populations will often show enhanced fitness compared to either parent population — because increased heterozygosity masks deleterious recessive alleles that accumulated in the inbred parent populations. This is the genetic opposite of hybrid degeneration.","Heterosis only applies to plant crosses and is irrelevant to human race crossing","Heterosis predicts intermediate phenotypes but no change in fitness"],a:1,e:"Heterosis (hybrid vigour): when two inbred lines are crossed, the F1 hybrid often shows superior fitness compared to either parental line. The mechanism: inbred populations accumulate deleterious recessive alleles over generations (genetic drift + founder effects). When two previously isolated populations cross, the offspring are heterozygous at these loci — and the deleterious recessive alleles from each parent are masked by the dominant normal allele from the other parent. The predicted fitness effect of race crossing is therefore the OPPOSITE of 'degeneration' — enhanced fitness. This is why the scientific evidence on race crossing consistently shows no fitness reduction in admixed populations."},
+  {q:"Why does the concept of 'clinal variation' undermine the typological race concept?",o:["Because clinal variation shows that races are even more distinct than previously thought","Because clinal variation demonstrates that human traits like skin colour, nasal index, and cephalic index vary continuously and gradually across geography, forming smooth gradients rather than discrete clusters. Each trait forms its own independent cline at different rates and directions — they don't co-vary consistently as a discrete racial 'type' should. This non-concordance of traits shows there is no integrated racial type to be found in nature.","Because clines show that there are more than 30 races, all merging into one another","Because clinal variation means race is entirely genetically determined with no environmental component"],a:1,e:"Clinal variation: a cline is a gradual change in a population characteristic across a geographic gradient. Skin colour forms a cline with latitude (UV). Nasal index forms a cline with temperature/humidity. Cephalic index forms its own cline at different angles. Blood group B frequency forms a cline from West to East across Eurasia. The crucial point: these clines don't align — if you drew a map of skin colour variation and compared it to a map of nasal index variation, the boundaries would be in completely different places. A racial 'type' should have all its characteristics moving together. They don't — proving there is no integrated racial type in nature, only separate adaptive gradients for each trait."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw()}
+function draw(){
+  if(qi>=QS.length){done();return}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='qopt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b)});
+  document.getElementById('qf').className='qfb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='qnxt';
+}
+function ans(i,btn){
+  document.querySelectorAll('.qopt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='qfb show ok';fb.textContent='✓ '+q.e;sc++}
+  else{btn.classList.add('wrong');document.querySelectorAll('.qopt')[q.a].classList.add('correct');fb.className='qfb show no';fb.textContent='✗ '+q.e}
+  document.getElementById('qn').className='qnxt show';
+}
+function nxt(){qi++;draw()}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% — '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review racial criteria and Lewontin basics.','Revisit Boas, clinal variation, and race crossing.','Good — core race concepts clear.','Strong — ready for any 9.5 question.','Excellent — race and racism fully mastered.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init()}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

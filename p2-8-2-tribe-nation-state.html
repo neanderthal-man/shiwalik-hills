@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paper 2 · Unit 8.2 | Tribe and the Nation-State</title>
+    <link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+    <div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
+      <div class="app-shell">
+<nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Tribe and the Nation-State</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Constitutional Framework — 5th and 6th Schedules</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>PESA — Panchayats Extension to Scheduled Areas (1996)</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>UNDRIP — UN Declaration on Rights of Indigenous Peoples (2007)</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Tribe-Nation Relationships — International Comparative Models</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Naga Peace Process — India's Longest Negotiation on Tribal Sovereignty</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Scheduled Areas</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">UNDRIP &amp; 4th World</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Global Comparisons</span><div class="freq-bar"><div class="freq-fill" style="width:65%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 8.2</div>
+  </nav>
+
+    <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> &rsaquo; Paper 2 &rsaquo; Tribe and Nation State</div>
+    <div class="page-header">
+            <button class="ham" onclick="toggleSidebar()">&#9776;</button>
+            <div>
+                <h1>Tribe and the Nation-State</h1>
+                <p>Paper 2 · Unit 8.2 | Constitutional Frameworks, International Rights, Case Studies</p>
+            </div>
+        </div>
+
+        <div class="pillar-divider" id="p1">
+            <span class="pillar-badge p1c">PILLAR 1</span>
+            <h2>Constitutional Framework — 5th and 6th Schedules</h2>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>Fifth Schedule — Tribal Self-Governance in Peninsular India</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p>The Fifth Schedule (Article 244) applies to Scheduled Areas in 10 states: Andhra Pradesh, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Rajasthan, and Telangana. It is the constitutional mechanism for protecting tribal self-governance in peninsular India.</p>
+
+                <h4>Key Constitutional Provisions:</h4>
+                <ul>
+                    <li><strong>Governor's Special Powers:</strong> The Governor has DISCRETION to not apply Central/State laws to Scheduled Areas; can apply them with modifications. This discretionary power is unique — no other governor has such authority.</li>
+                    <li><strong>Tribes Advisory Council (TAC):</strong> Governors must set up TAC — composed mainly of ST MLAs — to advise on tribal matters. Membership typically 20% Government officials, 80% ST representatives.</li>
+                    <li><strong>Scheduled Areas Declaration:</strong> President declares Scheduled Areas based on: preponderance of tribal population, compactness of tribal settlement, economic backwardness relative to surrounding areas. This is a dynamic process — areas can be added/removed.</li>
+                    <li><strong>Regulation of Land Alienation:</strong> Governor can prohibit transfer of land in Scheduled Areas and regulate money-lending to STs. Land alienation laws prevent non-tribals from purchasing tribal land — enforced by state governments.</li>
+                </ul>
+
+                <div class="acc-eg"><strong>Examiner Tip:</strong> The Fifth Schedule is LESS powerful than the Sixth Schedule. It creates protections (negative rights — preventing harm) but NOT devolved governance (positive rights — tribal control over their own affairs). Governors rarely use their special powers in practice.</div>
+
+                <h4>Critical Assessment of 5th Schedule Implementation:</h4>
+                <p>Despite strong constitutional language, the Fifth Schedule has been more honored in breach than observance. Governors almost never use their discretion to prevent application of laws to Scheduled Areas. Land alienation continues despite legal prohibitions in most states. Mining, dams, and infrastructure projects proceed in Scheduled Areas despite theoretical protections. Despite prohibitions, land alienation happens through benami (fake name) transactions, fraudulent documentation, and corruption of revenue officials.</p>
+
+                <h4>Landmark Cases Interpreting 5th Schedule:</h4>
+                <p><strong>Samatha v. State of AP (1997):</strong> Supreme Court ruled that no private mining can occur in 5th Schedule areas; land can only be transferred to tribals or state agencies. Landmark decision protecting tribal lands from private capital. However, this ruling has been repeatedly violated in practice through loopholes and administrative action.</p>
+            </div>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>Sixth Schedule — Autonomous Districts in Northeast India</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p>The Sixth Schedule (Article 244 read with Article 275) applies to tribal areas of Assam, Meghalaya, Tripura, and Mizoram. The Sixth Schedule is MUCH STRONGER than the Fifth Schedule because it creates actual DEVOLVED GOVERNANCE.</p>
+
+                <h4>Autonomous District Council (ADC) Structure:</h4>
+                <p>Creates AUTONOMOUS DISTRICT COUNCILS (ADCs) with legislative, executive, and judicial powers. These are NOT merely advisory bodies but actual governing institutions with real authority. ADCs can ENACT LAWS on specified subjects: social customs and personal law of tribe, management of forests other than reserved forests, village administration and local governance, money lending and moneylenders regulation, marriage and divorce subject to tribe's customary law, inheritance of property, agricultural holdings and tenant farmer relations.</p>
+
+                <h4>ADC Executive and Fiscal Powers:</h4>
+                <ul>
+                    <li><strong>Tax Authority:</strong> ADCs can levy taxes on land, professions, trades, vehicles, and other economic activities within the district.</li>
+                    <li><strong>Budget Control:</strong> ADCs prepare their own budgets; collect their own revenues; have some fiscal autonomy from state government.</li>
+                    <li><strong>Customary Law Courts:</strong> ADC courts can hear cases involving tribe members and adjudicate according to tribal customary law — not state/national law.</li>
+                </ul>
+
+                <h4>Key ADCs and Governance Models:</h4>
+                <ul>
+                    <li><strong>Bodoland Territorial Council (Assam):</strong> Created after lengthy Bodo agitation (1987-2003). Represents four Bodo communities. Has become a parallel governance structure in lower Assam.</li>
+                    <li><strong>Khasi Hills Autonomous District Council (Meghalaya):</strong> The most developed ADC. Has functioning legislative council, health, education, agriculture departments. Matrilineal inheritance of property — unique in India — is recognized in ADC law.</li>
+                    <li><strong>Garo Hills ADC (Meghalaya):</strong> Another strong ADC. Both Khasi and Garo ADCs maintain significant cultural autonomy.</li>
+                    <li><strong>Chakma Autonomous District Council (Mizoram):</strong> Represents Chakma tribe. Water-dependent livelihoods (in Aizawl). Water management is a key ADC function.</li>
+                </ul>
+
+                <h4>6th Schedule vs. 5th Schedule — Structural Difference:</h4>
+                <p><strong>5th Schedule = PROTECTION:</strong> Negative rights — protecting tribals from exploitation, preventing land alienation, restricting development. But does NOT give tribals control over their own governance. Top-down protection, often paternalistic. <strong>6th Schedule = DEVOLUTION:</strong> Positive rights — actual governance power transfers to tribal councils. Tribals make their own laws on specified subjects, collect their own taxes, run their own institutions. Bottom-up self-governance.</p>
+
+                <div class="acc-eg"><strong>Examiner Tip:</strong> The relative political stability in Northeast tribal areas (compared to mainland tribal insurgencies) reflects partly the stronger 6th Schedule governance framework. Autonomous councils provide institutional channels for tribal political assertion.</div>
+            </div>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>5th Schedule vs. 6th Schedule Comparison</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <table class="compare">
+                    <thead>
+                        <tr>
+                            <th>Dimension</th>
+                            <th>5th Schedule</th>
+                            <th>6th Schedule</th>
+                            <th>PESA 1996</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Geographic Scope</strong></td>
+                            <td>Peninsular India (10 states)</td>
+                            <td>Northeast (4 states)</td>
+                            <td>Overlaps 5th Schedule areas</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Population Covered</strong></td>
+                            <td>~50 million tribals</td>
+                            <td>~8 million tribals</td>
+                            <td>~50 million (in 5th Schedule areas only)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Type of Authority</strong></td>
+                            <td>PROTECTIVE — Governor can restrict laws, TAC advises</td>
+                            <td>DEVOLVED — ADCs have legislative, executive, judicial powers</td>
+                            <td>GRAM SABHA PRIMACY — village assembly is supreme</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Legislative Powers</strong></td>
+                            <td>None — states make laws, Governor can exclude/modify</td>
+                            <td>STRONG — ADCs enact laws on enumerated subjects</td>
+                            <td>VERY STRONG — Gram sabha overrules panchayat on specified matters</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Land Control</strong></td>
+                            <td>Land alienation prohibited (in theory)</td>
+                            <td>ADCs manage land distribution; customary law applies</td>
+                            <td>Gram sabha must approve any land acquisition</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Forest Rights</strong></td>
+                            <td>Governor can regulate; most policy by state/center</td>
+                            <td>ADC controls non-reserved forests</td>
+                            <td>Gram sabha owns minor forest produce</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Implementation Status</strong></td>
+                            <td>Weak — many protections violated in practice</td>
+                            <td>STRONGER — ADCs are functioning governing bodies</td>
+                            <td>Very Weak — conforming legislation issues</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="pillar-divider" id="p2">
+            <span class="pillar-badge p2c">PILLAR 2</span>
+            <h2>PESA — Panchayats Extension to Scheduled Areas (1996)</h2>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>PESA Framework — The Most Important Tribal Governance Law</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p>PESA (Panchayats Extension to Scheduled Areas Act, 1996) is perhaps the MOST IMPORTANT tribal protection law in post-Independence India. It extended Panchayati Raj Institutions to 5th Schedule areas BUT with CRITICAL MODIFICATIONS protecting tribal self-governance and preventing outsider domination.</p>
+
+                <h4>The PESA Framework — Core Principles:</h4>
+
+                <h5>1. GRAM SABHA PRIMACY — The Village Assembly is Supreme</h5>
+                <p>PESA makes the gram sabha (village assembly of all adults, or their representatives) the PRIMARY governance unit in Scheduled Areas — far more powerful than gram sabhas in non-scheduled areas. The gram sabha is not just advisory; it has MANDATORY decision-making power on specified matters. Gram sabha is responsible for identifying poverty, selecting beneficiaries for government schemes, monitoring implementation. Gram sabha must certify authenticity of tribal certificates. Gram sabha has veto power over land alienation even within panchayat.</p>
+
+                <h5>2. MANDATORY CONSULTATION ON LAND ACQUISITION</h5>
+                <p>Section 4(d) of PESA: Any land acquisition in Scheduled Areas requires GRAM SABHA CONSULTATION. This is one of the most important provisions. Government cannot unilaterally acquire tribal land for projects. Gram sabha must be informed of proposed acquisition, its purposes, and benefits. Land can only be acquired for "public purpose" (narrowly defined). Gram sabha consent is MANDATORY before acquisition proceeds. This is the closest India has come to implementing FPIC (Free Prior Informed Consent) — though not a true veto.</p>
+
+                <h5>3. NATURAL RESOURCES MANAGEMENT BY GRAM SABHA</h5>
+                <p>Section 4(m): Gram sabha has ownership and management rights over minor forest produce (MFP) — tendu leaves, mahua flowers, amla, bamboo, honey, lac. Before PESA, forest contractors monopolized MFP, paying tribals minimal wages. PESA Section 4(m)(iii) gives gram sabhas ownership rights — a crucial livelihood transfer. Gram sabha also manages minor water bodies and minor minerals.</p>
+
+                <h5>4. TRADITIONAL INSTITUTIONS PRESERVATION</h5>
+                <p>Section 4(g): States must recognize and preserve tribal customary law, traditions, and practices. The gram sabha can enforce tribal social norms, preserve tribal cultural institutions, protect traditional dispute resolution.</p>
+
+                <div class="acc-eg"><strong>Examiner Tip:</strong> PESA is the BRIDGE between 5th Schedule (top-down protection) and 6th Schedule (devolved governance). It takes the protective framework of 5th Schedule and adds GRAM SABHA POWER — making tribals active participants in governance rather than passive beneficiaries of protection.</div>
+            </div>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>PESA Implementation — The Enormous Gap Between Law and Reality</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p>Despite PESA's revolutionary provisions (passed in 1996, in force since 1997), implementation has been deeply disappointing. The gap between statutory language and ground reality is perhaps larger for PESA than any other tribal protection law.</p>
+
+                <h4>Implementation Failures:</h4>
+
+                <h5>1. CONFORMING LEGISLATION — The Critical Gap</h5>
+                <p>PESA is a central law, but it requires STATE governments to pass conforming legislation amending their Panchayati Raj Acts to operationalize PESA's provisions. This is where the first major failure occurs. Only about 11 states have passed conforming legislation, and these often DILUTE PESA's central provisions. Odisha's conforming law removes gram sabha's right to REFUSE land acquisition. Chhattisgarh's law allows state government to override gram sabha decisions if deemed "against national interest" — vast loophole. Several states simply have not passed conforming legislation, meaning PESA remains a "dead letter".</p>
+
+                <h5>2. BUREAUCRATIC AND CORPORATE RESISTANCE</h5>
+                <p>Even where conforming legislation is passed, implementation faces systematic resistance from district administrations, forest department, and mining companies who view gram sabha power as obstacle to "efficient" development. Gram sabha consultations are treated as rituals to complete, not genuine participation. Forestry officials resist gram sabha management of minor forest produce. Private companies resist gram sabha consultation requirements. Large infrastructure projects routinely proceed despite gram sabha opposition.</p>
+
+                <h5>3. MINING WITHOUT CONSENT — Flagrant Violations</h5>
+                <p>Odisha, home to the most important mining sector in tribal areas (bauxite, iron ore, manganese), has systematically violated PESA's consultation requirements. Mining leases granted to Vedanta, NALCO, Tata Steel WITHOUT proper gram sabha consultation. Multiple Supreme Court interventions ordering consultation, but implementation remains weak. <strong>Niyamgiri Case (2013):</strong> Supreme Court ordered that gram sabha vote be held on proposed bauxite mining by Vedanta in Niyamgiri hills (Odisha). Dongria Kondh tribe voted AGAINST mining. Decision upheld in court. BUT: Vedanta continues mining operations on adjacent lands, effectively circumventing the Niyamgiri decision.</p>
+
+                <h5>4. CAPACITY AND TECHNICAL BARRIERS</h5>
+                <p>Even where gram sabhas are willing to exercise their PESA powers, they face enormous capacity barriers. Gram sabha members are mostly illiterate farmers. They cannot evaluate complex EIA documents. Companies submit 500+ page EIAs in English; gram sabhas are given 30 days to decide. Short-term job creation (100-200 mining jobs) vs. long-term environmental destruction. Gram sabhas lack capacity for this analysis. NGO support (OXFAM, Vasundhara, Campaign for Survival and Dignity) is essential — but most gram sabhas lack access to such support.</p>
+
+                <div class="acc-eg"><strong>Examiner Tip:</strong> PESA is a REVOLUTIONARY law on paper but a MODEST FORCE on the ground due to implementation failures. The paradox: PESA's success requires precisely what most tribal areas lack — literate gram sabha members, access to legal expertise, effective state support for gram sabha capacity building, and absence of corruption.</div>
+            </div>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>Judicial Interpretation — Samatha v. State of Andhra Pradesh (1997)</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p><strong>Samatha v. State of Andhra Pradesh (1997), Supreme Court:</strong> One of the most important Supreme Court cases interpreting the 5th Schedule's protection of tribal lands.</p>
+
+                <h4>Case Facts:</h4>
+                <p>Samatha, an Adivasi rights organization, challenged the state of Andhra Pradesh's allocation of mineral-rich Scheduled Area land to private mining companies. The state government had granted mining leases without consulting tribals.</p>
+
+                <h4>Supreme Court's Landmark Ruling:</h4>
+                <ul>
+                    <li><strong>No Private Mining in Scheduled Areas:</strong> The Supreme Court ruled that PRIVATE mining companies cannot be granted mining leases in 5th Schedule Scheduled Areas. Private capital cannot directly control tribal resources.</li>
+                    <li><strong>Land Can Only Go to Tribals or State:</strong> Land in Scheduled Areas can be transferred only to tribals or state agencies — not to private companies.</li>
+                    <li><strong>PESA's Gram Sabha Consultation:</strong> Court explicitly referenced PESA's requirement that gram sabha consent is mandatory for land acquisition in Scheduled Areas.</li>
+                    <li><strong>Article 244 + PESA Synthesis:</strong> The court synthesized the 5th Schedule's protective framework with PESA's gram sabha empowerment to argue that tribal lands are not ordinary property — they are COLLECTIVE tribal patrimony protected by the Constitution.</li>
+                </ul>
+
+                <h4>Significance and Implementation Gaps:</h4>
+                <p>The Samatha judgment is the strongest judicial protection of tribal lands in India. However, despite Samatha, mining continues in Scheduled Areas through: state-owned enterprises (which are technically not "private"), Public-Private Partnerships (PPPs), administrative overrides claiming "national interest", inadequate gram sabha consultation. While private companies cannot directly hold mining leases, they can form joint ventures with state mineral corporations, gaining effective control while technically complying with Samatha. Samatha's tribal land protection does not extend to forest lands (which are deemed "state property" under Indian law). This is a massive loophole — most tribal lands are forested.</p>
+            </div>
+        </div>
+
+        <div class="pillar-divider" id="p3">
+            <span class="pillar-badge p3c">PILLAR 3</span>
+            <h2>UNDRIP — UN Declaration on Rights of Indigenous Peoples (2007)</h2>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>UNDRIP Framework — The International Indigenous Rights Document</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p>The UN Declaration on the Rights of Indigenous Peoples (UNDRIP, adopted September 2007) is the most comprehensive international statement of indigenous peoples' rights. India VOTED FOR UNDRIP in the UN General Assembly. However, India has NOT passed specific domestic legislation implementing UNDRIP's most controversial provision — Free Prior Informed Consent (FPIC).</p>
+
+                <h4>UNDRIP's Core Provisions:</h4>
+
+                <h5>1. RIGHT TO SELF-DETERMINATION (Articles 3-4)</h5>
+                <p>Indigenous peoples have the right to self-determination — to determine their own political status and pursue their own economic, social, and cultural development. This is the overarching principle — but its meaning is contested. WEAK INTERPRETATION: Self-determination means cultural rights and autonomy within existing states (India's preferred interpretation). STRONG INTERPRETATION: Self-determination includes right to separate statehood or secession (rejected by most nation-states).</p>
+
+                <h5>2. FREE, PRIOR AND INFORMED CONSENT — FPIC (Article 32)</h5>
+                <p>This is UNDRIP's most important and most contested provision: "Indigenous peoples have the right to determine and develop priorities and strategies for the development or use of their lands or territories... [States shall] obtain... free and informed consent prior to the approval of any project affecting their lands or territories." FREE: Consent given voluntarily, without coercion, bribery, or manipulation. PRIOR: Consent sought BEFORE project approval, not after; not a rubber-stamp process. INFORMED: Indigenous peoples must have complete information about project impacts in their own language. CONSENT: Yes/No power — indigenous peoples can refuse projects affecting their lands. This is the most contested aspect — governments argue this is a "veto" that blocks legitimate development.</p>
+
+                <h5>3. RIGHTS TO LANDS, TERRITORIES, AND RESOURCES (Articles 25-26)</h5>
+                <p>Indigenous peoples have collective rights to lands, territories, and natural resources they have traditionally occupied or used. States must recognize and respect these rights. Includes hunting and fishing rights in traditional territories, traditional resource use patterns, protection of sacred sites and culturally significant landscapes, right to redress for lands taken without consent.</p>
+
+                <h5>4. CULTURAL RIGHTS (Articles 11-16)</h5>
+                <p>Indigenous peoples have rights to maintain, protect, and develop their cultural heritage: right to maintain indigenous languages, right to maintain cultural practices and institutions, right to maintain traditional knowledge systems and intellectual property, right to pass cultural heritage to next generation.</p>
+
+                <h5>5. REPARATIONS AND REDRESS (Articles 26-27)</h5>
+                <p>Indigenous peoples have right to redress for lands and resources taken without free, prior, and informed consent. This includes return of lands taken from indigenous peoples (where possible), compensation for loss of lands and resources, remedy for environmental degradation caused by development on indigenous lands.</p>
+
+                <div class="acc-eg"><strong>Examiner Tip:</strong> UNDRIP is aspirational international law — it has NO enforcement mechanism. UN human rights mechanisms can investigate violations, but cannot force states to comply. However, UNDRIP is increasingly cited in national courts (e.g., Supreme Court of India in Niyamgiri case cited FPIC principles even though India has not ratified ILO 169 which makes FPIC binding).</div>
+            </div>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>India's Position on UNDRIP and FPIC Implementation</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p>India voted FOR UNDRIP in 2007, signaling support for international indigenous rights framework. However, India has NOT passed specific domestic legislation implementing UNDRIP's provisions, particularly FPIC. The gap between international commitment and domestic implementation is wide.</p>
+
+                <h4>India's FPIC Jurisprudence — Court-Driven Rather Than Legislative:</h4>
+
+                <h5>The Niyamgiri Case (2013) — Closest to FPIC Implementation:</h5>
+                <p><strong>Supreme Court Case: Vedanta Alumina Ltd v. Union of India and Others (2013):</strong> BACKGROUND: Vedanta Alumina wanted to mine bauxite in Niyamgiri hills (Odisha), home to Dongria Kondh tribe (PVTG). Vedanta had environmental approval; mining lease was granted. But Niyamgiri is sacred to Dongria Kondh. SUPREME COURT'S REVOLUTIONARY STEP: Court ordered that a gram sabha vote be held in villages to determine whether Dongria Kondh consent to mining. This is the FIRST TIME an Indian court operationalized something like FPIC. THE VOTE: December 2010, gram sabhas in 12 villages voted. Result: 95%+ opposition to mining. Vedanta's project was rejected. COURT'S LANGUAGE: Court explicitly referenced UNDRIP's FPIC principle, even without citing ILO 169. Court held that gram sabha vote is mandatory before any mining in tribal sacred sites. LIMITATION: The Niyamgiri ruling applied specifically to mining in sacred sites; court did not establish FPIC as general principle for all development projects in tribal areas.</p>
+
+                <h5>Why India Has NOT Ratified ILO 169:</h5>
+                <p>India's stated reasons for not ratifying ILO 169 (which makes FPIC binding): NATIONAL DEVELOPMENT ARGUMENT: Government argues that FPIC could block critical development projects (dams, highways, power plants) if indigenous communities refuse. This would hamper "national development." SOVEREIGNTY ARGUMENT: FPIC is presented as limiting India's sovereign right to develop its natural resources. Some argue it cedes decision-making power to indigenous minorities. ALTERNATIVE: DEVELOPMENT-FOCUSED APPROACH: India prefers the "tribal development" approach (TSP, tribal sub-plans, PVTG schemes, FRA) to the "self-determination" approach of UNDRIP/ILO 169.</p>
+
+                <h4>Virginius Xaxa's Critique — Development vs. Self-Determination:</h4>
+                <p><strong>Virginius Xaxa</strong> (sociologist, tribal scholar): argues that India's approach to tribal communities reflects a fundamental misunderstanding of indigenous rights. INDIA TREATS TRIBALS AS "BACKWARD COMMUNITIES REQUIRING DEVELOPMENT": Official tribal policy frames tribals as poor, uneducated, requiring external expertise and resources. Tribals are OBJECTS of policy — recipients of development schemes. INTERNATIONAL FRAMEWORK TREATS INDIGENOUS PEOPLES AS PEOPLES WITH SELF-DETERMINATION RIGHTS: UNDRIP, ILO 169 recognize indigenous peoples as collectives with inherent rights to self-determination — not as objects requiring external development. THE PARADOX: India provides strong legal protections to tribal communities (5th Schedule, PESA, FRA, reservation) but denies them self-determination (FPIC). This creates the situation where tribals are perpetually dependent on government/courts to enforce their rights rather than possessing inherent decision-making power.</p>
+
+                <div class="acc-eg"><strong>Examiner Tip:</strong> This is a critical distinction for UPSC anthropology: INDIA'S MODEL (legal protection + development) vs. INTERNATIONAL INDIGENOUS RIGHTS MODEL (self-determination + FPIC). Both claim to help tribals, but they rest on different premises about tribal agency and rights. This difference is central to all UPSC questions on tribals.</div>
+            </div>
+        </div>
+
+        <div class="pillar-divider" id="p4">
+            <span class="pillar-badge p4c">PILLAR 4</span>
+            <h2>Tribe-Nation Relationships — International Comparative Models</h2>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>Comparative Models — How States Manage Indigenous/Tribal Peoples</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p>Different countries have developed different constitutional and policy models for indigenous peoples. Comparing these models helps us understand India's tribal policies in global context.</p>
+
+                <h4>CANADA — Aboriginal Title and Treaty Rights Model:</h4>
+                <p>Canada's relationship with First Nations (indigenous peoples) is based on TREATIES and ABORIGINAL TITLE (recognized ownership of traditional lands). British North America Act (1867) recognized Crown's fiduciary duty to First Nations. Constitution Act (1982) recognized "existing aboriginal and treaty rights" of First Nations, Inuit, and Métis peoples. This gave constitutional protection to indigenous rights. Haida Nation v. British Columbia (2004): Supreme Court established "duty to consult and accommodate" — government must consult indigenous peoples and accommodate their concerns before authorizing projects on or near their traditional territories. This is similar to but stronger than India's PESA consultation requirement. Truth and Reconciliation Commission: Investigated the Residential School system (1870s-1996) — where indigenous children were forcibly taken from families and "civilized" through assimilation. The TRC documented this as cultural genocide and recommended reparations. FNFTA (First Nations Fiscal and Statistical Management Act, 2005) gives First Nations fiscal autonomy — ability to raise taxes and control budgets. This goes beyond India's 6th Schedule autonomy.</p>
+
+                <h4>AUSTRALIA — Native Title Model:</h4>
+                <p>Australia's relationship with Aboriginal peoples was historically based on TERRA NULLIUS (empty land doctrine — treating Australia as empty before British colonization). Mabo Decision (1992): High Court overturned terra nullius doctrine after 200 years. Court recognized that Aboriginal peoples had native title (ownership) of lands based on continuous occupation and connection to land. This was revolutionary — transforming Aboriginal peoples from "landless" to "land owners" in law. Native Title Act (1993) established statutory framework for recognizing and protecting native title. Aboriginals can claim native title through court procedures; if proven, they gain ownership of traditional lands (subject to existing pastoral leases). MAJOR LIMITATION: Native Title Act only recognizes title to land; does not recognize indigenous governance authority (as 6th Schedule does in India). Aboriginal communities own land but have limited control over resource use (mining companies can lease minerals from Crown even on native title land). Northern Territory Intervention (2007): Federal government suspended Racial Discrimination Act in Northern Territory, imposing paternalistic policies on Aboriginal communities (alcohol bans, compulsory income management). This was widely condemned as racist and contrary to indigenous self-determination principles.</p>
+
+                <h4>UNITED STATES — Tribal Sovereignty Model:</h4>
+                <p>USA recognizes Native American tribes as "domestic dependent nations" with sovereignty over internal affairs. John Marshall's Doctrine (1832): Chief Justice Marshall recognized tribes as "domestic dependent nations" — having sovereignty over their internal affairs but under federal guardianship. This "nation to nation" relationship is foundational to US tribal law. Indian Reorganization Act (1934): Ended allotment policy (dividing tribal lands into individual parcels); established tribal governments with constitutive authority. Tribes can govern their members, levy taxes, maintain courts. Indian Self-Determination and Education Assistance Act (1975): Gives tribes control over administration of federal programs and services on tribal lands. Tribes receive federal funding to run their own schools, health programs, justice systems. Native American Graves Protection and Repatriation Act (NAGPRA, 1990): Requires museums and institutions to return cultural patrimony (human remains, sacred objects, funerary objects) to tribes. Significant recognition of indigenous cultural rights. SOVEREIGNTY LIMITATIONS: Tribal sovereignty is subordinate to federal sovereignty; tribes have no control over minerals on their lands (federal government controls). Tribal sovereignty is "limited" — they are not fully sovereign nations.</p>
+
+                <h4>NEW ZEALAND — Treaty of Waitangi Model:</h4>
+                <p>New Zealand's indigenous (Maori) rights are based on the Treaty of Waitangi (1840) — a treaty between British Crown and Maori chiefs. Crown promised to respect Maori rights to land and governance. However, Crown later broke nearly every treaty promise — massive land theft and cultural suppression followed. Waitangi Tribunal (1975) established to investigate treaty breaches and recommend remedies. Over 50 years, Tribunal has published dozens of reports documenting systemic violations and recommending land returns and reparations. Unlike truth commissions (Canada, Australia), Tribunal's role is ongoing. Maori Cultural Renaissance: From 1970s onwards, Maori cultural revival — te reo (Maori language) revitalization, haka (war dance) in national identity, Maori arts and literature flourishing. Te Reo Maori made official language (2016). Co-Management Arrangements: Maori are co-managers of national parks, forests, fisheries. Statutory Board Harvest Limits (SBHL) for fisheries include Maori quota. This is a model of resource co-management. ONGOING PROCESS: Unlike Australia/Canada where commissions ended, New Zealand's Waitangi Tribunal continues investigating treaty breaches. Relationship remains politically contentious — recent Maori Rights protests (2023-24) show ongoing tensions.</p>
+
+                <div class="acc-eg"><strong>Comparative Framework:</strong> CANADA emphasizes Aboriginal title (land ownership) + duty to consult + fiscal autonomy. AUSTRALIA emphasizes native title (land ownership) but limited governance. USA emphasizes tribal sovereignty (governance power) but limited land control. NEW ZEALAND emphasizes treaty relations + cultural recognition + co-management. INDIA emphasizes legal protection (5th/6th Schedule, PESA) + development (TSP, PVTG schemes) but LIMITED self-determination and NO international indigenous rights framework ratification.</div>
+            </div>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>India's Tribal Citizenship — Paradoxes and Contradictions</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p>India presents a profound paradox in its relationship with tribal communities: the Indian state has strong legal protections for tribal communities (5th Schedule, 6th Schedule, PESA, Forest Rights Act, ST reservation) BUT the IMPLEMENTATION gap is enormous AND tribal communities remain disproportionately marginalized.</p>
+
+                <h4>The Paradox Explained:</h4>
+                <p>Tribals in India are simultaneously: CONSTITUTIONALLY PROTECTED AS SPECIAL GROUPS: 5th & 6th Schedules, PESA, FRA, reservation in jobs/education/legislatures (Articles 330, 332, 335, 338) provide legal protections that are among the strongest for any minority group globally. DISPROPORTIONATELY DISPLACED BY DEVELOPMENT: Despite legal protections, tribals have been displaced more than any other Indian group. Dams alone have displaced 50+ million people; coal mining displaces hundreds of thousands; forest conservation displaces tribals from forest commons they've used for centuries. SUBJECT TO MOST EXTREME ARMED CONFLICT: Naxalite insurgency in tribal areas (Chhattisgarh, Odisha, Jharkhand) represents the most lethal internal conflict in India. AFSPA (Armed Forces Special Powers Act) in Northeast tribal areas suspends ordinary law and enables security forces to use extraordinary force. MOST ECONOMICALLY MARGINALIZED COMMUNITIES: Tribal HDI (Human Development Index) is consistently lowest among all Indian groups. Tribal poverty rates: 50%+ in many states (compared to ~25% overall poverty). Tribal literacy rates lag by 15-20 percentage points behind national average.</p>
+
+                <h4>Virginius Xaxa's Explanation — The Development vs. Rights Paradox:</h4>
+                <p>The paradox exists because India treats tribals NOT as indigenous peoples with self-determination rights but as BACKWARD COMMUNITIES REQUIRING DEVELOPMENT. Development Paradigm: Official tribal policy frames tribals as economically backward, educationally deprived, culturally "primitive" — requiring external expertise, resources, and intervention to "develop" them. This frames tribals as OBJECTS of policy — recipients of government schemes — rather than SUBJECTS with inherent rights. International Indigenous Rights Paradigm (UNDRIP, ILO 169): Recognizes indigenous peoples as collectives with inherent self-determination rights, collective land rights, and the right to refuse projects affecting their lives. This frames indigenous peoples as SUBJECTS of rights — exercising their own agency. The Consequence: India's legal protections (5th Schedule, PESA) are PROTECTION-based (protecting tribals from exploitation) but NOT SELF-DETERMINATION-based (empowering tribals to control their own destinies). This creates a situation where tribals are perpetually dependent on courts, bureaucracies, and government programs to enforce their rights. They do not exercise rights autonomously — they appeal to external authorities to give them rights.</p>
+
+                <h4>Specific Manifestations of This Paradox:</h4>
+                <p>DISPLACEMENT DESPITE PROTECTION: PESA Section 4(d) requires gram sabha consultation for land acquisition. However, "public purpose" projects (dams, national parks, wildlife sanctuaries) are routinely approved despite tribal opposition by invoking "national interest" and administrative overrides. Tribals' consultation rights are overridden by national development priority. RESERVATION WITHOUT POWER: ST reservation in jobs and education is a significant achievement (15% in government jobs, reserved seats in Parliament). However, tribals holding reserved positions often serve in non-tribal areas or in implementing policies they don't believe in. Reservation does not translate into tribal control over tribal development — it translates into tribal participation in non-tribal governance. FOREST RIGHTS WITHOUT CONTROL: Forest Rights Act 2006 recognizes tribal livelihood rights in forests. However, forest management decisions (which areas to conserve, which to open for tourism, which for timber extraction) are made by Wildlife Institute of India, forest department experts — not by tribal communities. Tribals have rights to collect from forests but not to decide forest management policy.</p>
+
+                <div class="acc-eg"><strong>Critical Insight for UPSC:</strong> This paradox is the central analytical framework for tribals in UPSC anthropology. All major questions ultimately ask: Why do tribals have strong legal rights but poor ground outcomes? The answer lies in this paradox — protection without self-determination; development without agency; inclusion without power. Resolving this paradox would require shifting from development paradigm to rights paradigm: Ratify ILO 169; make FPIC (Free Prior Informed Consent) legally binding; operationalize UNDRIP's FPIC principle; pass legislation making it a statutory requirement; strengthen PESA to make gram sabha decisions on land/resources binding; recognize tribal collective ownership of minerals and major forest produce.</p>
+            </div>
+        </div>
+
+        <div class="pillar-divider" id="p5">
+            <span class="pillar-badge p5c">PILLAR 5</span>
+            <h2>Naga Peace Process — India's Longest Negotiation on Tribal Sovereignty</h2>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>Naga Peace Talks — The World's Longest Ongoing Negotiation</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p>The Naga peace process is the world's longest ongoing peace negotiation — from the 1997 ceasefire agreement to the present (2024), 27 years of talks. The central issue: Naga tribal nationalism vs. Indian state sovereignty. The case study reveals fundamental tensions between tribal self-determination and modern nation-state integrity.</p>
+
+                <h4>Background — The Naga Nationalist Movement:</h4>
+                <ul>
+                    <li><strong>Naga National Council (NNC), 1947:</strong> Immediately after Indian independence, Naga elites declared Naga independence (14 August 1947 — same day India became independent). The Naga leadership — influenced by British administration's separate treatment of Naga areas — believed Nagas were a separate nation.</li>
+                    <li><strong>Armed Struggle, 1955-1997:</strong> When India refused to recognize Naga independence, the NNC launched armed insurgency (1955). The Indian Army conducted brutal counter-insurgency — with mass killings, village raids, rape documented by historians.</li>
+                    <li><strong>NSCN Formation, 1980:</strong> National Socialist Council of Nagalim (NSCN) — a Marxist-nationalist group — split from NNC. NSCN-IM (NSCN — Isak-Muivah faction) emerged as dominant group (1988 onwards). NSCN-K (Khaplang faction) less influential.</li>
+                    <li><strong>42-Year War (1955-1997):</strong> One of India's longest internal conflicts. Estimated deaths: 5,000-10,000 (mostly civilians). Nagas were under virtual military occupation; AFSPA (Armed Forces Special Powers Act) suspended ordinary law.</li>
+                </ul>
+
+                <h4>The 1997 Ceasefire and Talks:</h4>
+                <ul>
+                    <li><strong>Ceasefire Agreement (July 1997):</strong> After 42 years of conflict, GoI and NSCN-IM agreed to ceasefire. This was historic — first time India agreed to ceasefire with armed group explicitly demanding sovereignty.</li>
+                    <li><strong>Ceasefire Terms:</strong> Both sides agreed to halt military operations; NSCN-IM agreed not to declare independence unilaterally; GoI agreed to negotiate political settlement. The ceasefire has held (with minor violations) for 27 years.</li>
+                    <li><strong>Negotiating Framework:</strong> Talks conducted between GoI interlocutor and NSCN-IM representatives.</li>
+                </ul>
+
+                <h4>Key Issues in Negotiation:</h4>
+
+                <h5>1. SOVEREIGNTY — The Irreconcilable Demand:</h5>
+                <p>NSCN-IM Position: Demands sovereignty for "Nagalim" (Greater Nagaland). Nagalim includes Nagaland state (current), Naga-inhabited areas of Assam, Naga-inhabited areas of Manipur, Naga-inhabited areas of Arunachal Pradesh. Total population: ~2.5-3 million Nagas spread across 4 states. GoI Position: India absolutely refuses to cede any territory. Territorial integrity is a foundational principle. GoI's maximum offer: autonomy within Nagaland state (modified 6th Schedule or special administrative arrangements).</p>
+
+                <h5>2. FLAG AND CONSTITUTION:</h5>
+                <p>NSCN-IM Demand: Separate Naga flag and constitution — symbols of statehood/nationhood. GoI Position: Indian flag must be primary symbol. Constitution of India is supreme law. Some limited concessions possible (Naga cultural symbols, use of Naga language in administration) but not separate flag/constitution.</p>
+
+                <h5>3. INTEGRATION INTO NAGALAND vs. SEPARATE STATUS:</h5>
+                <p>NSCN-IM Demand: Naga areas from other states should be separated from those states and integrated into a single Nagaland. This implies redrawing state boundaries. GoI Position: Would destabilize Northeast; other states would never agree; constitutional amendment required. Not feasible.</p>
+
+                <h4>The Framework Agreement (2015):</h4>
+                <p>Framework Agreement on the Settlement of the Naga Political Issue: Signed 3 August 2015 by GoI and NSCN-IM. This is the closest the two sides have come to a settlement. However, the full contents were NOT publicly released — this itself is contentious. What is known: Framework Agreement accepted the "Indo-Naga relationship" — acknowledging Nagas' distinct identity and need for political settlement. GoI committed to addressing Naga aspirations within Indian constitutional framework. NSCN-IM committed to give up sovereignty demand and accept whatever framework is negotiated within Indian Constitution. What is unknown: The specific terms of the Framework Agreement have NOT been publicly disclosed. This secrecy frustrates Naga civil society, other Naga groups (NSCN-K), and other state governments (Assam, Manipur, Arunachal Pradesh) who worry their interests are being negotiated away in secret.</p>
+
+                <h4>Implementation Status:</h4>
+                <p>Framework Agreement was signed 2015; it is now 2024. NINE YEARS later, a final political settlement agreement has NOT been reached. Talks remain ongoing. Some observers believe negotiations have stalled over the sovereignty issue — GoI and NSCN-IM remain far apart on what "within Indian Constitution" means.</p>
+
+                <div class="acc-eg"><strong>Examiner Tip:</strong> The Naga case is UNIQUE because it's the only major Indian peace process where the armed group explicitly demanded sovereignty and the state acknowledged enough legitimacy of the Naga claim to sign a ceasefire and Framework Agreement. This is not a typical internal conflict resolution. It reveals India's constitutional vulnerability — how to accommodate a people who identify as a separate nation within a territorial nation-state?</div>
+            </div>
+        </div>
+
+        <div class="acc-item">
+            <div class="acc-head" onclick="acc(this)">
+                <div><h3>What the Naga Case Reveals About Tribe-Nation Tensions</h3></div>
+                <span class="acc-icon">▼</span>
+            </div>
+            <div class="acc-body">
+                <p>The Naga peace process is not just a conflict resolution story; it's a window into fundamental tensions between ethnic nationalism and state sovereignty, between tribal collective identity and modern nation-statehood.</p>
+
+                <h4>Key Tensions Revealed:</h4>
+
+                <h5>1. ETHNIC SELF-DETERMINATION vs. TERRITORIAL INTEGRITY:</h5>
+                <p>Nagas have a strong collective identity — distinct language (Nagamese, Nagaland), distinct culture, common history of resistance to British and Indian rule. This ethnic identity makes Nagas a coherent "people" with plausible claim to self-determination. However, Nagas are scattered across 4 states. Uniting them into a single Nagaland would require boundary changes — destabilizing the federal system. The paradox: Naga self-determination (ethnically defined) conflicts with state territorial integrity (territorially defined).</p>
+
+                <h5>2. SOVEREIGNTY vs. AUTONOMY:</h5>
+                <p>Nagas aspire to sovereignty (a separate nation-state). India offers autonomy (self-governance within the Indian Union). The gap between these two positions is unbridgeable. Autonomy gives Nagas control over internal affairs (language, culture, customary law) but not over external relations (defense, foreign policy, currency) or ultimate sovereignty. From Naga perspective, this is incomplete — they would still be subordinate to India. From Indian perspective, this is the maximum concession — ceding sovereignty would mean losing territory and creating secessionist precedent.</p>
+
+                <h5>3. CUSTOMARY LAW vs. NATIONAL LAW:</h5>
+                <p>Nagas have strong customary legal systems — clan councils (khels), headmen (gaon burah), customary dispute resolution. NSCN-IM demands that Naga customary law be supreme in Naga areas (similar to 6th Schedule). However, Indian Constitution is supreme law — constitutional rights cannot be overridden by customary law. How can both be accommodated?</p>
+
+                <h4>Precedents and Concerns:</h4>
+                <ul>
+                    <li><strong>Kashmir Precedent:</strong> GoI's offer of autonomy to Kashmir (Article 370, since abrogated in 2019) is often cited as potential model for Nagas. However, Kashmir autonomy created a separate identity that eventually demanded independence. From GoI's perspective, this is a cautionary tale — autonomy can be stepping stone to secession.</li>
+                    <li><strong>6th Schedule as Model:</strong> The 6th Schedule's ADC model (Meghalaya, Assam) is the strongest autonomy offered to tribal areas in India. If applied to Nagaland, it would give Nagas governance control, customary law recognition, resource management. But NSCN-IM wants MORE than 6th Schedule — they want sovereignty or near-sovereignty status.</li>
+                    <li><strong>Precedent Risk:</strong> If GoI grants sovereignty to Nagas, other ethnic groups might demand the same (Khalistanis, Assamese nationalists, Kashmiri nationalists). India's integrity would be threatened. This is why GoI is adamant — it cannot concede sovereignty on principle.</li>
+                </ul>
+
+                <h4>Current Situation (2024):</h4>
+                <ul>
+                    <li><strong>Ceasefire Holds:</strong> The ceasefire has held for 27 years — remarkable achievement given the intensity of earlier conflict.</li>
+                    <li><strong>Talks Stalled:</strong> But a final political settlement remains elusive. The Framework Agreement 2015 seems to have reached its limits — both sides are dug in on sovereignty issue.</li>
+                    <li><strong>Broader Naga Concerns:</strong> Other Naga groups (NSCN-K, civil society) are frustrated by slow progress and secret negotiations. Integration of Naga areas from other states into Nagaland remains a sensitive issue — Assam and Manipur oppose.</li>
+                    <li><strong>Younger Generation:</strong> Young Nagas born after 1997 ceasefire have not experienced active conflict. Some are impatient with slow negotiation pace; others are questioning whether sovereignty demand is still relevant in globalized world.</li>
+                </ul>
+
+                <div class="acc-eg"><strong>UPSC Insight:</strong> The Naga case is paradigmatic for all tribal nationalism questions. It forces confrontation with the question: Can a modern nation-state accommodate the self-determination aspirations of ethnic peoples? India's answer so far is "not fully" — offering autonomy, protection, development but not sovereignty. International frameworks (UNDRIP, ILO 169) suggest self-determination is a right; Indian constitutional framework resists this. The Naga peace process reveals this irresolution at the heart of India's tribal policy.</div>
+            </div>
+        </div>
+
+        <div class="pyq-section">
+            <div class="pyq-header" onclick="togglePyq(this)">
+                <div><h3>PYQ: Examine Constitutional Protections for Tribals in India</h3></div>
+                <span class="pyq-icon">▼</span>
+            </div>
+            <div class="pyq-body">
+                <div class="pyq-card">
+                    <div class="pyq-year-badge y2023">2023 | 15 marks</div>
+                    <h4>Question:</h4>
+                    <p>Examine the constitutional provisions for protection of tribal communities in India and their effectiveness. Discuss gaps between written protections and ground implementation.</p>
+
+                    <h4>Answer Outline:</h4>
+                    <ol class="pyq-steps">
+                        <li>5th Schedule — Scheduled Areas Protection: Article 244; 10 states; Governor's discretionary powers; Tribes Advisory Council; land alienation prohibition; Samatha case ruling on no private mining.</li>
+                        <li>6th Schedule — Northeast Autonomous Governance: Article 244; ADCs with legislative, executive, judicial powers; customary law recognition; stronger than 5th Schedule; ADC examples (Khasi Hills, Bodoland).</li>
+                        <li>PESA 1996 — Gram Sabha Empowerment: Gram sabha primacy; mandatory consultation for land acquisition (Section 4(d)); ownership of minor forest produce (Section 4(m)(iii)); customary law preservation; critical gap between statutory language and state-level conforming legislation weakness.</li>
+                        <li>Forest Rights Act 2006: Livelihood rights in forests; community forest ownership; tribal knowledge recognition; FRA implementation issues.</li>
+                        <li>Constitutional Reservation (Articles 330, 332, 335, 338): ST representation in Parliament/legislatures; ST jobs reservation (15%); ST scholarships; SC/ST Commission. Significance and limitations.</li>
+                        <li>Implementation Gaps: (a) 5th Schedule — TACs inactive, Governor powers unused, land alienation continues despite prohibition; (b) PESA — states haven't passed conforming legislation or have diluted it; (c) Mining continues in Scheduled Areas despite protections; (d) Forest conservation displaces tribals despite FRA.</li>
+                        <li>Judicial Activism: Samatha case (no private mining), Niyamgiri case (gram sabha vote on mining), various forest rights cases showing courts stepping in where executive/legislative protection fails.</li>
+                        <li>Structural Problem — Development vs. Self-Determination: India's protections are "protective" (preventing harm) not "self-determination-based" (empowering tribals to control their own development). Compare with UNDRIP/ILO 169 frameworks. This is the fundamental gap.</li>
+                        <li>Reform Recommendations: Ratify ILO 169; operationalize FPIC; strengthen gram sabha powers; increase tribal representation in decision-making; address resource allocation to tribal development.</li>
+                    </ol>
+
+                    <h4>Key Keywords:</h4>
+                    <div class="tag-row">
+                        <span class="chip">5th Schedule</span>
+                        <span class="chip">6th Schedule</span>
+                        <span class="chip">PESA</span>
+                        <span class="chip">Gram Sabha</span>
+                        <span class="chip">Samatha v. AP</span>
+                        <span class="chip">Forest Rights Act</span>
+                        <span class="chip">Scheduled Areas</span>
+                        <span class="chip">Tribes Advisory Council</span>
+                        <span class="chip">Customary Law</span>
+                        <span class="chip">Land Alienation</span>
+                    </div>
+
+                    <div class="score-tip"><strong>Scoring: 15/15:</strong> Define all major protection mechanisms (5th Schedule, 6th Schedule, PESA); explain key provisions (especially PESA gram sabha powers); provide specific examples (Samatha, Niyamgiri, FRA); critically assess implementation gaps with evidence; compare constitutional framework with international standards; propose structural reforms addressing development vs. self-determination gap. Use recent cases and cite scholar names.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="pyq-section">
+            <div class="pyq-header" onclick="togglePyq(this)">
+                <div><h3>PYQ: Comparative Analysis of Indigenous Rights Models</h3></div>
+                <span class="pyq-icon">▼</span>
+            </div>
+            <div class="pyq-body">
+                <div class="pyq-card">
+                    <div class="pyq-year-badge y2022">2022 | 10 marks</div>
+                    <h4>Question:</h4>
+                    <p>Compare India's approach to tribal/indigenous peoples' rights with international models (Canada, Australia, USA, New Zealand). What are the key differences?</p>
+
+                    <h4>Answer Outline:</h4>
+                    <ol class="pyq-steps">
+                        <li>India's Model — Legal Protection + Development: 5th/6th Schedule; PESA; FRA; reservation. Protective (preventing harm) rather than self-determination-based. Development approach framing tribals as "backward communities" requiring external support.</li>
+                        <li>Canada's Model — Aboriginal Title + Self-Government: Aboriginal title recognized; treaties; duty to consult (Haida Nation, 2004); fiscal autonomy (FNFTA); Truth and Reconciliation Commission on residential schools.</li>
+                        <li>Australia's Model — Native Title + Limited Governance: Mabo (1992) overturned terra nullius; Native Title Act recognizes ownership of traditional lands. BUT: governance power limited; NT Intervention shows paternalism; resource control with Crown.</li>
+                        <li>USA Model — Tribal Sovereignty: Tribes as "domestic dependent nations" (John Marshall); Indian Self-Determination Act (1975); tribal control over internal affairs; but limited to reservation lands; federal sovereignty ultimate.</li>
+                        <li>New Zealand Model — Treaty-Based + Cultural Recognition: Treaty of Waitangi (1840) foundational; Waitangi Tribunal investigates breaches; Te Reo (Maori language) official; co-management of fisheries/forests; ongoing reparations process.</li>
+                        <li>Key Comparative Dimensions: Land rights (title vs. protection), Governance (sovereignty vs. autonomy vs. consultation), Self-determination (recognized vs. not), Cultural rights, Reparations, International rights framework (UNDRIP/ILO 169 ratification).</li>
+                        <li>India's Unique Position: Only major democracy that has NOT ratified ILO 169; voted FOR UNDRIP but not implementing it; strongest legal protections (on paper) but not based on self-determination principle.</li>
+                    </ol>
+
+                    <h4>Key Keywords:</h4>
+                    <div class="tag-row">
+                        <span class="chip">Aboriginal Title</span>
+                        <span class="chip">Native Title</span>
+                        <span class="chip">Tribal Sovereignty</span>
+                        <span class="chip">Treaty of Waitangi</span>
+                        <span class="chip">Haida Nation</span>
+                        <span class="chip">Mabo Decision</span>
+                        <span class="chip">Self-Determination</span>
+                        <span class="chip">FPIC</span>
+                        <span class="chip">ILO 169</span>
+                        <span class="chip">UNDRIP</span>
+                    </div>
+
+                    <div class="score-tip"><strong>Scoring: 10/10:</strong> Briefly outline each country's model (1-2 sentences); identify key institutional mechanism (Aboriginal title, tribal sovereignty, etc.); explain India's distinctiveness; identify the principle difference (development vs. self-determination); conclude with implications for India.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="callout green">
+            <h4>Key Examiner Expectation:</h4>
+            <p>All questions on tribals test whether you understand the GAP between India's legal framework (strong protections, reservation, representation) and ground reality (continued displacement, marginalization, violent conflict). The explanation of this gap requires understanding the difference between PROTECTION (preventing harm) and SELF-DETERMINATION (empowering agency). India's model emphasizes the former; international indigenous rights frameworks emphasize the latter. This distinction is the analytical backbone of all tribal policy questions.</p>
+        </div>
+
+        <hr class="divider">
+
+        
+        <!-- ENRICHMENT: Global tribe-nation state case studies -->
+        <div class="acc-item">
+          <div class="acc-head" onclick="acc(this)">
+            <span class="acc-toggle">▶</span>
+            <h3>Tribes and Nation-States: Global Comparative Case Studies</h3>
+          </div>
+          <div class="acc-body">
+            <div class="v-def">
+              <span class="v-def-term">Nation-State</span>
+              <span class="v-def-body">A sovereign state where majority of subjects share the same culture, ethnicity, and are conscious of it — ideally, cultural boundaries match political ones. Most modern countries are multi-ethnic; tribes face integration pressures wherever dominant ethnic groups control state machinery.</span>
+            </div>
+            <div class="v-table">
+              <table>
+                <thead><tr><th>Region</th><th>Key Tribal Communities</th><th>Challenges</th><th>State Response</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td><strong>South America</strong></td>
+                    <td>Awa &amp; Aymara (Brazil/Chile), Mapuche (Chile), Huaorani (Ecuador), Maya (Central America)</td>
+                    <td>Displacement due to major developmental projects and deforestation in Amazon basin. Decades of civil wars, drug trafficking, and international conflicts affected Mapuche, Huaorani, Maya. Amazon tribes face irreversible changes from rapid economic transformation.</td>
+                    <td>ILO Convention 169 (1989) — indigenous peoples' rights to consultation before development. Brazil's FUNAI (Fundação Nacional do Índio). Bolivia/Ecuador — indigenous constitutional rights. But implementation gap: Amazon deforestation accelerating.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Africa</strong></td>
+                    <td>Bushmen/San (Kalahari), Batwa (Uganda), Ogiek (Kenya), Nuer and Dinka (South Sudan)</td>
+                    <td>Bushmen/San lost forestland due to privatisation, mining, wildlife sanctuaries. Colonial-era arbitrary boundary divisions forced diverse tribes into same states — causing perpetual civil conflict (Nuer vs. Dinka in South Sudan). Batwa "forest peoples" evicted from forest homes for gorilla conservation.</td>
+                    <td>South Africa — post-apartheid recognition of San identity; land claims. Kenya — Supreme Court (2017) ruled Ogiek eviction illegal. South Sudan — still in conflict; tribal divisions exploited politically. African Commission on Human and Peoples' Rights — ACHPR framework.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>South Asia &amp; South-East Asia</strong></td>
+                    <td>Vedda (Sri Lanka), NE Indian tribes (Naga, Bodo, Mizo), Penan (Malaysia), Lumad (Philippines), tribal communities of Vietnam highlands</td>
+                    <td>NE India: decades of separatist movements — Naga, ULFA, Bodo (Bangladesh) armed conflicts. Central India: tribal displacement due to mining and wildlife reserves. Sri Lanka: Vedda cultural identity threatened by state assimilation policy. SE Asia: loss of land and forests to development; armed conflicts between tribes and states.</td>
+                    <td>India: 5th and 6th Schedules, PESA, Forest Rights Act; Naga peace talks (1997–ongoing). Sri Lanka: Vedda Protected Area. Malaysia: Orang Asli policy (integration but limited land rights). Philippines: IPRA 1997 (Indigenous Peoples' Rights Act).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>North America</strong></td>
+                    <td>Native Americans/First Nations, Inuit (Canada), Métis, Navajo, Sioux, Cherokee (USA)</td>
+                    <td>Denied citizenship rights for decades — confined to small reservations. Cultural assimilation through residential schools (Canada: forced removal of Indigenous children; Canada's Truth and Reconciliation Commission 2015 called it "cultural genocide"). Many struggle to maintain cultural identity amid socio-economic marginalisation.</td>
+                    <td>USA: Declaration of Indian Rights (1954) — right to preserve culture; Indian Self-Determination Act (1975). Canada: Constitution Act 1982 — recognised aboriginal and treaty rights; Truth &amp; Reconciliation Commission. Affirmative action, self-governance rights. USA — Wounded Knee occupation (1973) as tribal resistance.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Australia</strong></td>
+                    <td>Aboriginal Australians — Pitjantjatjara, Arrernte, Luritja, Warlpiri (desert communities), Torres Strait Islanders</td>
+                    <td>White settlers ejected natives from lands; some employed in farms under harsh conditions. "Stolen Generations" — Aboriginal children forcibly removed from families (1910–1970). Dispossessed of sacred lands. Social problems: poverty, alcoholism, high incarceration rates.</td>
+                    <td>From 1974: "Multiculturalism" as official policy — equal respect for native cultures; recognition of traditional bonds with sacred land. Native Title Act 1993 (post-Mabo case) — recognised Aboriginal land rights. 2008: PM Rudd's formal apology for Stolen Generations. AIATSIS (Australian Institute of Aboriginal and Torres Strait Islander Studies) — cultural preservation.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="v-highlight">
+              <strong>Anthropological Conclusion:</strong> The process of assimilation of tribes into modern nation-states has been less than perfect everywhere. Tribes exist as "nations within nations" — their claims to sovereignty, land, and cultural distinctiveness challenge the nation-state's monopoly on identity. The tension between tribal sovereignty and state authority is a universal feature of post-colonial governance.
+            </div>
+          </div>
+        </div>
+
+        <div id="quiz">
+            <h2>Knowledge Self-Check Quiz</h2>
+            <p style="text-align: center; margin: 20px 0;"><strong>Question <span id="qctr">1/4</span></strong></p>
+            <div id="qbox" style="background: white; padding: 20px; border-radius: 6px; margin: 20px 0;"></div>
+            <div style="text-align: center; margin: 20px 0; gap: 10px; display: flex; justify-content: center;">
+                <button onclick="showQ(qi-1)" style="padding: 8px 16px; background: #6b7280; color: white; border: none; border-radius: 4px; cursor: pointer;">← Previous</button>
+                <button onclick="showQ(qi+1)" style="padding: 8px 16px;  color: white; border: none; border-radius: 4px; cursor: pointer;">Next →</button>
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; text-align: center; color: #666; font-size: 14px;">
+            <p>Paper 2 · Unit 8.2 · Tribe and Nation-State | Constitutional Frameworks, PESA, UNDRIP, International Comparison, Naga Case</p>
+        </div>
+    
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-8-1-religions-tribal-societies.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Religions in Tribal Societies</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-9-1-tribal-policies-ptg.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Tribal Policies & PVTGs</span>
+      </a>
+    </div>
+  </main>
+
+    <script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');if(el && tog){el.classList.toggle('open');tog.classList.toggle('open');}}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+const QUIZ=[
+{q:"The Sixth Schedule differs from the Fifth Schedule in that:",opts:["The Fifth Schedule provides stronger tribal protection than the Sixth Schedule","The Sixth Schedule creates Autonomous District Councils with actual legislative and judicial powers — much stronger than the Fifth Schedule's protection mechanism","Both schedules provide identical protections","The Sixth Schedule applies to all tribal areas in India"],a:1,exp:"The Sixth Schedule (Northeast — Assam, Meghalaya, Tripura, Mizoram) creates ADCs with real legislative powers. The Fifth Schedule (peninsular tribal areas) is primarily a PROTECTION mechanism with no devolved legislative authority."},
+{q:"PESA (1996) Section 4(m)(iii) is significant for tribals because:",opts:["It provides reservations in government employment for tribal communities","It gives gram sabhas in Scheduled Areas ownership rights over minor forest produce","It creates special courts for tribal land cases","It prohibits non-tribals from settling in Scheduled Areas"],a:1,exp:"PESA Section 4(m)(iii) gives gram sabhas in 5th Schedule areas ownership rights over minor forest produce (MFP — tendu leaves, mahua, amla, etc.) — a crucial livelihood source for tribal communities. Before PESA, forest contractors monopolized MFP collection."},
+{q:"The UN Declaration on Rights of Indigenous Peoples (UNDRIP, 2007) provision most contested by nation-states is:",opts:["Right to education in indigenous languages","Free, Prior and Informed Consent (FPIC) before projects affecting indigenous lands","Right to maintain cultural heritage","Right to participate in national political processes"],a:1,exp:"FPIC is most contested because it gives indigenous communities what governments interpret as a 'veto' over development projects. India's Niyamgiri case (2013) — SC directing gram sabha vote on mining — is the closest India has come to operationalizing FPIC."},
+{q:"Virginius Xaxa's critique of Indian tribal policy argues:",opts:["India provides too many protections to tribal communities","Tribals in India are treated as backward communities requiring development rather than as indigenous peoples with self-determination rights — making them perpetual objects of policy, not rights-bearing subjects","The 5th Schedule should be abolished for tribal integration","Reservation is the only effective tribal policy"],a:1,exp:"Xaxa argues that India's 'development approach' denies tribals' status as peoples with inherent rights to self-determination. The international indigenous rights framework (UNDRIP, ILO 169) recognizes self-determination; India's framework recognizes protection and development but not sovereignty."}
+];
+let qi=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div style="font-weight:bold; margin-bottom:15px; font-size:16px;">'+Q.q+'</div><div style="display:flex; flex-direction:column; gap:10px;">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')" style="padding:10px; text-align:left; border:2px solid #d1d5db; border-radius:4px; background:white; cursor:pointer; transition:all 0.2s;">'+o+'</button>').join('')+'</div><div id="qexp" style="display:none; margin-top:15px; padding:15px; background:#fef3c7; border-left:4px solid #f59e0b; border-radius:4px; font-size:14px; line-height:1.6;">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct){b.style.background='#dcfce7';b.style.borderColor='#22c55e';}else if(j===chosen){b.style.background='#fee2e2';b.style.borderColor='#ef4444';}});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+    </script>
+</div>
+</div>
+</body>
+</html>

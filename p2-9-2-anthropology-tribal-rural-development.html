@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Applied Anthropology · Tribal & Rural Development — Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Applied Anthropology: Tribal & Rural</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Applied Anthropology: Definition, Foundations & Types</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Action Anthropology — Sol Tax & The Fox Project</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Participatory Rural Appraisal (PRA) — Robert Chambers & Participatory Development</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Tribal Development Programmes in India — Policy & Anthropological Input</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Post-Development Critique — Why Development Often Fails</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Applied Anthropology</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">PRA Methods</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Action Anthropology</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 9.2</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 2 › Applied Anthropology &amp; Tribal/Rural Development</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 2 · Unit 9.2</span>
+      <h1 class="chapter-title">Applied Anthropology in Tribal &amp; Rural Development<br><em>Sol Tax · Robert Chambers · James Ferguson · Arturo Escobar</em></h1>
+      <p class="chapter-intro">Applied Anthropology is the application of anthropological methods, theories, and insights to solve practical human problems — development, health, policy, displacement. This unit covers the HISTORICAL EVOLUTION (Malinowski → Sol Tax → PRA) and the CRITICAL ASSESSMENT (post-development critique by Ferguson and Escobar). In India, applied anthropology shapes tribal development programmes (TSP, ITDP, PM-JANMAN, MGNREGS). Both "how to do" development AND "why development fails" are UPSC staples at 15–20 marks.</p>
+      <div class="tag-row">
+        <span class="chip">Applied Anthropology</span>
+        <span class="chip">Sol Tax — Action Anthropology</span>
+        <span class="chip">Robert Chambers — PRA</span>
+        <span class="chip c-gold">⭐ Action Anthropology — High Frequency</span>
+        <span class="chip">Participatory Rural Appraisal</span>
+        <span class="chip">Post-Development Critique</span>
+        <span class="chip">James Ferguson</span>
+        <span class="chip">Arturo Escobar</span>
+        <span class="chip c-coral">15-20 marks asked</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Pillar 1 covers foundational definitions and types of applied anthropology — Malinowski, Margaret Mead, Edward Spicer. Pillar 2 deep-dives into Sol Tax's Action Anthropology and the Fox Project — UPSC's favourite case. Pillar 3 covers Robert Chambers' Participatory Rural Appraisal (PRA) — the dominant development methodology in India. Pillar 4 connects to actual tribal programmes (TSP, MGNREGS, EMRS). Pillar 5 is CRITICAL — Ferguson and Escobar's post-development theory shows why development often fails. All 5 pillars together give you a COMPLETE answer framework.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Applied Anthropology: Definition, Foundations &amp; Types</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔧 Applied Anthropology — Definition &amp; Historical Foundations</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Applied Anthropology is the application of anthropological knowledge, methods, theories, and research findings to solve practical problems faced by real communities — development, health, education, business, conflict resolution, policy-making, forensics. It bridges the gap between academic anthropology (theory) and action (real-world change).</p>
+
+          <p><strong>Malinowski's "Practical Anthropology" (1929):</strong> Bronislaw Malinowski, the functional anthropologist, argued that anthropologists MUST be engaged with practical problems — not just studying cultures for abstract knowledge. He wrote: "The anthropologist's duty is not to study cultures as museum pieces, but to help solve the living problems of societies." This call for engagement was revolutionary — it challenged the idea that anthropology should be purely academic.</p>
+
+          <p><strong>Why "Applied"?</strong> Because it applies anthropological insights to CHANGE societies, not merely DESCRIBE them. An applied anthropologist working on tribal health would use anthropological knowledge of tribal beliefs about illness, healing practices, social organization, and communication to design a health programme that actually WORKS — not impose outside medical models that the community rejects.</p>
+
+          <p><strong>Margaret Mead's Role (1901-1978):</strong> Mead was instrumental in promoting applied anthropology — she worked on numerous policy issues (education, gender, war) and famously said: <em>"Never doubt that a small group of thoughtful, committed citizens can change the world; indeed it is the only thing that ever has."</em> She believed anthropologists should engage in social change.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Always define Applied Anthropology with examples: "The application of anthropological methods to practical problems — e.g., designing health programmes for tribal communities by understanding their existing health beliefs rather than imposing external medical models." This shows you can APPLY the concept, not just memorize a definition.</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1b">
+        <div class="acc-head" onclick="acc(this)"><span>📊 Types of Applied Anthropology &amp; Edward Spicer's Framework</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Edward Spicer</strong> (anthropologist) developed one of the most useful typologies of applied anthropology. He distinguished between:</p>
+
+          <ul>
+            <li><strong>Medical Anthropology:</strong> Applying anthropology to health systems — understanding how communities perceive illness, treatment-seeking behaviour, relationship between health and culture. Examples: designing malaria prevention programmes that incorporate indigenous healing practices; maternal health programmes that work WITH traditional midwives, not against them.</li>
+
+            <li><strong>Urban Anthropology:</strong> Studying cities and applying findings to urban problems — slum improvement, migration, urban social services. Example: designing better public services for urban migrants by understanding their social networks and trust patterns.</li>
+
+            <li><strong>Development Anthropology:</strong> Anthropology applied to development projects — tribal development, rural programmes, livelihood initiatives. This is the PRIMARY focus of UPSC Unit 9.2. Example: Participatory Rural Appraisal (PRA) for watershed development.</li>
+
+            <li><strong>Business/Organizational Anthropology:</strong> Corporate culture, workplace dynamics, consumer behaviour. Growing field — Google, Microsoft hire anthropologists to understand user behaviour.</li>
+
+            <li><strong>Forensic Anthropology:</strong> Applying physical anthropology to crime investigation — identifying remains, estimating time of death, building criminal profiles.</li>
+
+            <li><strong>Educational Anthropology:</strong> Understanding educational processes, school cultures, teaching-learning dynamics. Applied to curriculum design, teacher training, education policy.</li>
+
+            <li><strong>Policy Anthropology:</strong> Advising governments on policy issues. Example: anthropological input on tribal policy, displacement rehabilitation, minority rights.</li>
+          </ul>
+
+          <p><strong>Spicer's Crucial Distinction:</strong> Spicer distinguished between <strong>INSTRUMENTAL VALUE</strong> (applied anthropology explicitly designed to achieve specific practical goals) and <strong>NON-INSTRUMENTAL VALUE</strong> (anthropological insights that indirectly influence policy and practice, even if not directly intended). For example, a village study might be intended as pure research, but its findings about social organization could inform better governance structures — non-instrumental value.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Question asks 'Distinguish Applied and Academic Anthropology' — use Spicer's framework: Applied is problem-oriented, goal-specific, instrumental; Academic is theory-oriented, knowledge-generating, may have non-instrumental applications. Both are valuable — applied without theory is shallow; theory without application is sterile."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1c">
+        <div class="acc-head" onclick="acc(this)"><span>⚖️ Pure vs Applied Anthropology — The Great Distinction</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <table style="width:100%;border-collapse:collapse;margin:1rem 0;">
+            <tr style="background:#e8f1f5;border-bottom:2px solid #1a5276;">
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>DIMENSION</strong></th>
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>ACADEMIC (PURE)</strong></th>
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>APPLIED</strong></th>
+            </tr>
+            <tr>
+              <td style="padding:12px;border:1px solid #ccc;"><strong>PRIMARY GOAL</strong></td>
+              <td style="padding:12px;border:1px solid #ccc;">Generate new knowledge; advance theory</td>
+              <td style="padding:12px;border:1px solid #ccc;">Solve practical problems; achieve change</td>
+            </tr>
+            <tr style="background:#f8f9fa;">
+              <td style="padding:12px;border:1px solid #ccc;"><strong>ORIENTATION</strong></td>
+              <td style="padding:12px;border:1px solid #ccc;">Understanding (how things work)</td>
+              <td style="padding:12px;border:1px solid #ccc;">Action (making things better)</td>
+            </tr>
+            <tr>
+              <td style="padding:12px;border:1px solid #ccc;"><strong>RELATIONSHIP TO SUBJECT</strong></td>
+              <td style="padding:12px;border:1px solid #ccc;">Distance/objectivity — studying others</td>
+              <td style="padding:12px;border:1px solid #ccc;">Engagement — working WITH communities</td>
+            </tr>
+            <tr style="background:#f8f9fa;">
+              <td style="padding:12px;border:1px solid #ccc;"><strong>TIME FRAME</strong></td>
+              <td style="padding:12px;border:1px solid #ccc;">Long-term research; no deadline</td>
+              <td style="padding:12px;border:1px solid #ccc;">Project-based; must deliver results</td>
+            </tr>
+            <tr>
+              <td style="padding:12px;border:1px solid #ccc;"><strong>EVALUATION</strong></td>
+              <td style="padding:12px;border:1px solid #ccc;">Theoretical contribution to discipline</td>
+              <td style="padding:12px;border:1px solid #ccc;">Impact on beneficiaries; does it work?</td>
+            </tr>
+            <tr style="background:#f8f9fa;">
+              <td style="padding:12px;border:1px solid #ccc;"><strong>EXAMPLE</strong></td>
+              <td style="padding:12px;border:1px solid #ccc;">L.P. Vidyarthi's Sacred Complex study (understanding pilgrimage systems)</td>
+              <td style="padding:12px;border:1px solid #ccc;">Designing a PRA-based watershed development programme</td>
+            </tr>
+          </table>
+
+          <p><strong>BUT THE BOUNDARY IS BLURRY:</strong> The best applied anthropology is theory-informed (understanding why things work), and the best academic anthropology has practical relevance. Vidyarthi's study was academic but has clear applications for understanding religious tourism and management of sacred sites.</p>
+
+          <div class="acc-item" style="border:1px solid #fbbf24;background:#fffbeb;margin:1rem 0;">
+            <div class="acc-head" onclick="acc(this)" style="background:#fef3c7;"><span>📚 Benefits of Anthropological Approach in Development</span><span class="acc-arrow">▼</span></div>
+            <div class="acc-body">
+              <p><strong>1. CULTURAL SENSITIVITY:</strong> Anthropologists study cultures on their own terms, respecting local values. A development programme designed without understanding local culture often fails. Example: Water conservation programme in Rajasthan failed because it didn't account for the cultural significance of groundwater harvesting in the region.</p>
+
+              <p><strong>2. PARTICIPATORY METHODS:</strong> Applied anthropologists use participant observation and immersion — they don't parachute in with solutions. They involve communities in diagnosing problems and designing solutions. This creates OWNERSHIP and sustainability.</p>
+
+              <p><strong>3. INDIGENOUS KNOWLEDGE INTEGRATION:</strong> Communities have centuries of knowledge about their environment, health, agriculture, social organization. Applied anthropology values and integrates this — rather than assuming external "expert" knowledge is always superior. Example: Working WITH traditional forest management practices in tribal areas rather than imposing "scientific" forestry.</p>
+
+              <p><strong>4. ADDRESSING ROOT CAUSES, NOT SYMPTOMS:</strong> Anthropological analysis goes deep — structural inequalities, power dynamics, historical injustices. Applied work that only addresses symptoms (e.g., providing jobs without addressing discrimination) fails. This is where Ferguson's critique comes in: development programmes often treat symptoms, not causes.</p>
+
+              <p><strong>5. SUSTAINABILITY:</strong> Changes that align with community values and local institutions are more likely to persist long-term. Top-down programmes often collapse when external support ends. Anthropological approaches build on existing social capital and institutions.</p>
+            </div>
+          </div>
+
+          <div class="callout blue">
+            <strong>⚠️ UPSC FREQUENTLY ASKS:</strong> "Distinguish applied anthropology from academic anthropology" or "Explain the role of anthropology in tribal development." Know these distinctions clearly. Also: "Is anthropologist a scientist or activist?" — Standard answer: Applied anthropology requires engagement but must maintain ethical distance and not impose researcher's values on community.
+          </div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#6366f1">ST</div>
+        <div>
+          <div class="scholar-name">Sol Tax</div>
+          <div class="scholar-tag">Anthropologist — University of Chicago (1907-1995)</div>
+          <div class="scholar-text">Founder of Action Anthropology. The Fox Project (1951-1956) was the landmark applied anthropology initiative — working WITH Fox Indians to achieve THEIR development goals, not imposing external development. Tax's philosophy: anthropologist as catalyst, facilitating community agency and self-determination. His work challenged the idea that anthropologists should be passive observers; they should be engaged and ethical activists.</div>
+          <div class="scholar-use">📝 Use for: Action Anthropology, Fox Project, catalyst role, self-determination, ethical engagement, applied methodology.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#8b5cf6">RM</div>
+        <div>
+          <div class="scholar-name">Robert Chambers</div>
+          <div class="scholar-tag">Development Practitioner — IDS Sussex (1932–present)</div>
+          <div class="scholar-text"><em>Rural Development: Putting the Last First</em> (1983); PRA methodology (1992 onwards). Revolutionized development practice by centering community participation rather than top-down expert-driven programmes. His insight: "We have always assumed the poor know nothing; in fact, they know far more about their own situations than external experts." PRA tools (transect walks, seasonal calendars, social mapping) operationalized his philosophy. Won multiple international development awards.</div>
+          <div class="scholar-use">📝 Use for: PRA methodology, participatory development, reversal of learning, rural development philosophy, practical tools.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Action Anthropology — Sol Tax &amp; The Fox Project</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🎯 Sol Tax: Anthropologist as Catalyst (1951-1956 Fox Project)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Sol Tax (1907-1995)</strong> at the University of Chicago pioneered <strong>Action Anthropology</strong> through the <strong>Fox Project (1951-1956)</strong> among the Mesquakie (Fox) Indians of Iowa, USA.</p>
+
+          <p><strong>CORE PRINCIPLE:</strong> The anthropologist should work WITH a community, not ON them or FOR them. The anthropologist is a CATALYST — helping communities achieve THEIR own goals and aspirations, not imposing external development agendas.</p>
+
+          <p><strong>THE FOX PROJECT CONTEXT:</strong> The Fox Indians (Mesquakie) faced severe marginalization and poverty in post-World War II Iowa. Tax did NOT arrive with a development plan. Instead, he asked: What do YOU want to achieve? What are YOUR goals for your community?</p>
+
+          <p><strong>FOX INDIANS' GOALS:</strong></p>
+          <ul>
+            <li><strong>Self-Determination:</strong> Control over tribal affairs and land — freedom from federal paternalism.</li>
+            <li><strong>Economic Self-Sufficiency:</strong> Reduce economic dependence on government handouts.</li>
+            <li><strong>Cultural Preservation:</strong> Maintain Mesquakie language, traditions, and identity.</li>
+            <li><strong>Education:</strong> Access to quality education for Fox children without assimilation pressure.</li>
+          </ul>
+
+          <p><strong>TAX'S FACILITATIVE ROLE:</strong> Rather than designing programmes, Tax:</p>
+          <ul>
+            <li>Listened and learned from Fox leaders about their vision for development.</li>
+            <li>Connected them with resources, expertise, and outside partners.</li>
+            <li>Supported their decision-making processes without controlling outcomes.</li>
+            <li>Documented their experiences and shared learnings with broader anthropological community.</li>
+          </ul>
+
+          <p><strong>OUTCOMES — MODEST BUT SIGNIFICANT:</strong></p>
+          <ul>
+            <li><strong>Craft Revival:</strong> Fox Indians revived traditional crafts (textiles, beadwork) and created a market. This was THEIR initiative, supported by Tax's connections.</li>
+            <li><strong>Powwow Economy:</strong> Developed powwows (tribal gatherings) into cultural and economic events attracting visitors — sustainable tourism model.</li>
+            <li><strong>Self-Governance:</strong> Strengthened tribal self-determination — Fox maintained control over their development trajectory.</li>
+            <li><strong>Knowledge Generation:</strong> Tax documented the process, creating a model for applied anthropology. His students learned how to do engaged, ethical work.</li>
+          </ul>
+
+          <p><strong>THREE GOALS OF ACTION ANTHROPOLOGY:</strong> Tax explicitly stated that action anthropology should achieve SIMULTANEOUSLY:</p>
+          <ol>
+            <li><strong>Help community members achieve what THEY want:</strong> Instrumental goal — improve material conditions, education, health on community's own terms.</li>
+            <li><strong>Create knowledge:</strong> Generate understanding of social change processes, community development, adaptation. Academic contribution.</li>
+            <li><strong>Train next generation of anthropologists:</strong> Action Anthropology as a teaching method — students learn applied methodology through engagement.</li>
+          </ol>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Question: 'Explain Sol Tax's contribution to Action Anthropology with reference to the Fox Project.' ANSWER STRUCTURE: (1) Define action anthropology — anthropologist as catalyst, community self-determination; (2) Fox Indians context — marginalization, economic dependence; (3) Tax's approach — listened, facilitated, didn't impose; (4) Outcomes — craft revival, powwow economy, maintained cultural identity; (5) THREE GOALS — help community, generate knowledge, train students; (6) Significance — model for ethical applied work that respects agency."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2b">
+        <div class="acc-head" onclick="acc(this)"><span>⚡ The Catalyst Role — Neither Passive Observer Nor Directive Expert</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>ACTION ANTHROPOLOGY REJECTS TWO EXTREMES:</strong></p>
+
+          <p><strong>EXTREME 1 — "PURE" OBJECTIVITY:</strong> Older anthropological tradition claimed anthropologist should be a detached observer, studying culture without intervention or moral judgment. Problem: This neutrality is FALSE — by choosing to study one community and not another, by publishing findings used by colonial or national governments, the "neutral" observer is already politically engaged.</p>
+
+          <p><strong>EXTREME 2 — DIRECTIVE DEVELOPMENT:</strong> Western development programmes of the 1950s-60s sent "experts" to design and impose development projects on communities. Problem: Ignores community knowledge and agency; projects fail because they don't fit local conditions or values.</p>
+
+          <p><strong>ACTION ANTHROPOLOGY'S MIDDLE GROUND:</strong> The anthropologist is ENGAGED and ETHICAL. Engaged means: aligned with community's goals, working to improve their conditions. Ethical means: respects community agency; doesn't impose values; maintains intellectual integrity and scholarly standards.</p>
+
+          <p><strong>CRITICISM OF TAX'S APPROACH:</strong> Can the anthropologist be truly "value-neutral"? Even by facilitating, Tax brought his values (belief in community self-determination) and his power (access to resources, universities, publishers). <strong>Gerald Berreman</strong> critiqued: "The anthropologist can never be fully neutral — we must acknowledge our positionality and power, not hide behind a false catalyst role."</p>
+
+          <p><strong>RESPONSE TO CRITICISM:</strong> Action Anthropology doesn't claim to be value-neutral; it claims to be TRANSPARENT about values (supporting community agency, self-determination, cultural respect) and ETHICAL in acknowledging power dynamics.</p>
+
+          <div class="callout purple" style="border-color:#9333ea;background:#faf5ff;">
+            <strong>⚠️ VALUE-NEUTRALITY DEBATE:</strong> UPSC sometimes asks: "Can anthropologist be neutral?" Standard answer: Pure neutrality is impossible — but transparency about values and ethical commitments is essential. Applied anthropologist should serve community while maintaining scholarly integrity, not pretending to be above politics.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2c">
+        <div class="acc-head" onclick="acc(this)"><span>🇮🇳 India Parallel — Tribal Research Institutes &amp; Tribal Development</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>ACTION ANTHROPOLOGY IN INDIA:</strong> Tribal Research Institutes (TRIs) in India adopted some principles of action anthropology while also serving state interests.</p>
+
+          <p><strong>TRIBAL RESEARCH INSTITUTES:</strong> Established in several states to study tribal communities and advise on tribal development. Example: Chhattisgarh Institute of Indigenous Knowledge Systems. These institutes attempt to:</p>
+          <ul>
+            <li>Conduct research on tribal issues (land alienation, education, health).</li>
+            <li>Train tribal scholars and researchers.</li>
+            <li>Advise governments on tribal policy.</li>
+            <li>Support tribal agency and self-determination.</li>
+          </ul>
+
+          <p><strong>TENSION:</strong> TRIs serve BOTH state interests (governance, control) and tribal interests (self-determination). This tension is inherent in applied anthropology serving both government and community.</p>
+
+          <p><strong>CONTROVERSIAL CASE — JARAWA CONTACT:</strong> The Andaman & Nicobar Islands are home to the Jarawa, a Particularly Vulnerable Tribal Group (PVTG). Since 2000, there has a debate about whether to make contact with isolated Jarawa groups or maintain their isolation. Government anthropologists advise on contact strategy — informed by action anthropology but also by government's sovereignty interests. Critics argue: Does Jarawa contact serve Jarawa agency or government assimilation agenda?</p>
+
+          <p><strong>KEY POINT:</strong> The Fox Project worked because Sol Tax had institutional autonomy (university-based) and Fox Indians had some bargaining power. In India, anthropologists often work within government hierarchies where state interests may override community interests. Applied anthropology's ethical commitment to community self-determination is continuously tested by structural power imbalances.</p>
+
+          <div class="freq-bar-wrap"><span class="freq-label">ACTION ANTHROPOLOGY FREQUENCY</span><div class="freq-bar"><div class="freq-fill" style="width:65%"></div></div></div>
+        </div>
+      </div>
+
+      <div class="callout blue">
+        <strong>📌 COMPARISON WITH TRADITIONAL COLONIAL ANTHROPOLOGY:</strong> E.P. Evans-Pritchard studied the Nuer of Sudan (1930s) as a "pure" anthropologist but his findings were used by British colonial authorities to administer Nuer territory more effectively. Even his scholarly "neutrality" served colonial power. This is why Action Anthropology — explicitly aligning with community interests — is a MORAL ADVANCE, not just a methodological one.
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Participatory Rural Appraisal (PRA) — Robert Chambers &amp; Participatory Development</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📋 Robert Chambers: From "Putting the Last First" to PRA (1983-1992)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Robert Chambers (b. 1932)</strong>, Institute for Development Studies (IDS), Sussex, UK. Development practitioner (not classical anthropologist) who revolutionized development practice through PRA.</p>
+
+          <p><strong>KEY INSIGHT — "PUTTING THE LAST FIRST" (1983):</strong> Chambers' book title captures his philosophy: development should prioritize the poorest, most marginalized communities. But conventional development practised the OPPOSITE — experts in capital cities designed programmes for rural poor without asking them. Result: poor communities remained poor.</p>
+
+          <p><strong>FUNDAMENTAL CRITIQUE:</strong> <em>"We have always assumed that we, the educated development experts, know what poor people need. In reality, poor people know far more about their own situations, constraints, opportunities, and solutions than any external expert ever can."</em></p>
+
+          <p><strong>REVERSAL OF LEARNING:</strong> The key insight of PRA is a complete REVERSAL: Instead of expert-to-community (top-down), it should be community-to-expert (bottom-up learning). Outsiders (development workers, researchers) come to LISTEN and LEARN, not to teach or impose solutions.</p>
+
+          <p><strong>PRA METHODOLOGY (1992 ONWARDS):</strong> Chambers developed a toolkit of participatory methods:</p>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin:1.5rem 0;">
+            <div class="callout blue">
+              <strong>TRANSECT WALKS</strong><br>
+              Walk through the area WITH community members, observing conditions, crops, water sources, soil types, social boundaries. Outsider learns landscape ecology &amp; social geography simultaneously.
+            </div>
+            <div class="callout green">
+              <strong>SOCIAL MAPPING</strong><br>
+              Community members map their village — marking houses, schools, wells, temples, rich/poor households, caste boundaries, migration patterns. Reveals social structure far better than surveys.
+            </div>
+            <div class="callout coral">
+              <strong>SEASONAL CALENDARS</strong><br>
+              Map activities, food availability, income, water access, disease incidence by season. Reveals vulnerability periods and adaptive strategies.
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin:1.5rem 0;">
+            <div class="callout purple">
+              <strong>RANKING EXERCISES</strong><br>
+              Communities rank varieties of crops by yield, taste, drought-resistance. Ranking soil types by fertility. Reveals local knowledge &amp; priorities.
+            </div>
+            <div class="callout gold">
+              <strong>VENN DIAGRAMS</strong><br>
+              Represent institutions (NGOs, government, temples, schools) as circles; size = importance; overlaps = collaboration. Shows which institutions communities trust.
+            </div>
+            <div class="callout blue">
+              <strong>HISTORICAL TIMELINES</strong><br>
+              Major events in community — droughts, wars, famines, technological changes. Reveals adaptive history &amp; resilience patterns.
+            </div>
+          </div>
+
+          <p><strong>KEY PRINCIPLE — NOT EXTRACTIVE:</strong> PRA is NOT a survey extracting data from community; it's PARTICIPATORY — community members do the mapping, analysing, planning. Outsider facilitates. This creates OWNERSHIP. When community designs solution (e.g., watershed development plan), they're invested in implementation.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Question: 'What is Participatory Rural Appraisal? Explain its tools.' ANSWER: (1) Definition — PRA is participatory methodology for rural development, reversing the learning flow so communities are teachers; (2) Tools — list at least 4 tools with examples; (3) Key principle — NOT extractive, builds community agency; (4) Application in India — watershed development, MGNREGS planning; (5) Distinction — PRA vs RRA (speed); (6) Critique — can still be manipulated; (7) Example — show you know a specific Indian project using PRA."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3b">
+        <div class="acc-head" onclick="acc(this)"><span>⚙️ PRA vs RRA vs PLA — Distinguishing Development Methodologies</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:14px;">
+            <tr style="background:#e8f1f5;border-bottom:2px solid #1a5276;">
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>METHOD</strong></th>
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>INITIATOR</strong></th>
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>DURATION</strong></th>
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>COMMUNITY ROLE</strong></th>
+              <th style="padding:12px;text-align:left;border:1px solid #ccc;"><strong>USE CASE</strong></th>
+            </tr>
+            <tr>
+              <td style="padding:12px;border:1px solid #ccc;"><strong>RRA</strong><br>(Rapid Rural Appraisal)</td>
+              <td style="padding:12px;border:1px solid #ccc;">External experts</td>
+              <td style="padding:12px;border:1px solid #ccc;">2-4 weeks</td>
+              <td style="padding:12px;border:1px solid #ccc;">Informants — provide information to experts</td>
+              <td style="padding:12px;border:1px solid #ccc;">Quick assessment; baseline for larger project</td>
+            </tr>
+            <tr style="background:#f8f9fa;">
+              <td style="padding:12px;border:1px solid #ccc;"><strong>PRA</strong><br>(Participatory Rural Appraisal)</td>
+              <td style="padding:12px;border:1px solid #ccc;">Community + external facilitators</td>
+              <td style="padding:12px;border:1px solid #ccc;">3-6 months</td>
+              <td style="padding:12px;border:1px solid #ccc;">Researchers — identify problems, design solutions</td>
+              <td style="padding:12px;border:1px solid #ccc;">In-depth development planning; builds community ownership</td>
+            </tr>
+            <tr>
+              <td style="padding:12px;border:1px solid #ccc;"><strong>PLA</strong><br>(Participatory Learning &amp; Action)</td>
+              <td style="padding:12px;border:1px solid #ccc;">Community-led</td>
+              <td style="padding:12px;border:1px solid #ccc;">Ongoing</td>
+              <td style="padding:12px;border:1px solid #ccc;">Leaders — continuous reflection, adaptation</td>
+              <td style="padding:12px;border:1px solid #ccc;">Long-term adaptive management; social movement building</td>
+            </tr>
+          </table>
+
+          <p><strong>EXAMPLE OF THE DIFFERENCE:</strong> A watershed development project in Rajasthan:</p>
+          <ul>
+            <li><strong>RRA approach (2 weeks):</strong> External consultants visit, interview villagers, measure water levels, propose bund construction. Report submitted to government. Villagers see consultants leave; no ownership of plan.</li>
+            <li><strong>PRA approach (6 months):</strong> External facilitators work WITH villagers. Seasonal calendars reveal water stress April-May. Transect walk shows degraded catchment area. Social mapping shows which families will benefit most from different solutions. Villagers collectively design plan — some prefer check dams, others prefer percolation tanks. Villagers implement with support.</li>
+            <li><strong>PLA approach (ongoing):</strong> After bunds are built, villagers monitor water levels themselves; adjust design based on results. Develop groundwater management committee. Adapt to climate variability. Shift from extraction to recharge focus based on learning.</li>
+          </ul>
+
+          <p><strong>DISTINCTION — "PARTICIPATORY" VS "EXTRACTIVE":</strong> RRA is not "bad" — rapid assessment has its place — but it's EXTRACTIVE: experts extract information and decide. PRA is PARTICIPATORY: community participates in decision-making. PLA adds LEARNING and ADAPTATION over time.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3c">
+        <div class="acc-head" onclick="acc(this)"><span>🌾 PRA Applications in India — Real Projects &amp; Impact</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>WATERSHED DEVELOPMENT PROGRAMMES:</strong> Rajasthan, Gujarat, Madhya Pradesh adopted PRA extensively. Foresters and water engineers work WITH villages to design water harvesting structures. Result: Groundwater improved in many areas; crops became more productive; income stability increased. Rainfed agriculture transitioned to semi-irrigated.</p>
+
+          <p><strong>MGNREGS (MAHATMA GANDHI NATIONAL RURAL EMPLOYMENT GUARANTEE SCHEME):</strong> Under PRA methodology, village councils identify work priorities. Instead of top-down deciding to build roads, villagers identify what they actually need (bund repair, pond deepening, tree planting). Labour is provided by local community. High uptake in Odisha, Madhya Pradesh, Rajasthan — because programme aligns with community priorities.</p>
+
+          <p><strong>HEALTH PROGRAMMES:</strong> Participatory health programmes in tribal areas work WITH traditional health knowledge. Instead of imposing allopathic doctors, programmes support ASHA (Accredited Social Health Activists) who are community members, bridge between modern and traditional medicine. PRA tools like seasonal calendars identify health vulnerability periods (e.g., malaria spikes in monsoon).</p>
+
+          <p><strong>IRDP (INTEGRATED RURAL DEVELOPMENT PROGRAMME, 1978-1999):</strong> Failed to achieve poverty reduction despite significant investment. REASON: Top-down design; didn't understand local context, priorities, or capacities. If IRDP had used PRA methodology, outcomes would likely have been better. This is why many current programmes (MGNREGS, PMAY) emphasize participatory planning.</p>
+
+          <div class="callout green">
+            <strong>🌱 PRA EMERGED AS CRITIQUE:</strong> PRA emerged from FAILURE of top-down development projects in the 1980s. Chambers observed: Traditional development has very poor success rate — projects don't align with community needs, don't build local capacity, don't persist after external funding ends. PRA's bottom-up approach has much higher success rate. This shift from "development knows best" to "community knows best" is one of the most important changes in development thinking in the last 40 years.
+          </div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#f97316">JF</div>
+        <div>
+          <div class="scholar-name">James Ferguson</div>
+          <div class="scholar-tag">Anthropologist — Stanford University (b. 1959)</div>
+          <div class="scholar-text"><em>The Anti-Politics Machine: "Development," Depoliticization, and Bureaucratic Power in Lesotho</em> (1990). Ferguson's critique: Development programmes present poverty as a technical problem solvable by experts, but poverty is actually a political-economic problem rooted in inequality and power imbalances. Development discourse DEPOLITICIZES poverty — masks structural causes. Result: projects fail because they treat symptoms (lack of technology, lack of education) without addressing causes (land dispossession, unequal labour markets, colonial legacies).</div>
+          <div class="scholar-use">📝 Use for: Post-development critique, depoliticization, development as discourse, structural inequality, why development fails.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#ec4899">AE</div>
+        <div>
+          <div class="scholar-name">Arturo Escobar</div>
+          <div class="scholar-tag">Anthropologist — University of North Carolina (b. 1951)</div>
+          <div class="scholar-text"><em>Encountering Development: The Making and Unmaking of the Third World</em> (1995). Escobar applies Foucault's discourse analysis to development: "Development" is a discourse/regime of knowledge-power that constructs the "Third World" as backward, needing Western expertise. This justifies Western intervention and control. Alternative: grassroots, place-based, ecological approaches to development that respect cultural differences and environmental limits. Post-development anthropology.</div>
+          <div class="scholar-use">📝 Use for: Post-development theory, discourse analysis of development, Western hegemony, alternatives to development, ecological anthropology.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Tribal Development Programmes in India — Policy &amp; Anthropological Input</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📋 Tribal Sub-Plan (TSP) &amp; Integrated Tribal Development Projects (ITDPs)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>TRIBAL SUB-PLAN (TSP) — 1974 ONWARDS:</strong> India's main policy framework for tribal development. The core idea: set aside resources from state plans explicitly for ST (Scheduled Tribe) communities. Renamed <strong>"Schedule Tribe Component"</strong> in recent years.</p>
+
+          <p><strong>MECHANISM:</strong> Central and state governments allocate a certain percentage of plan funds proportional to ST population. If a state has 10% ST population, 10% of plan funds go to TSP. This ensures resources reach tribal communities instead of being diverted.</p>
+
+          <p><strong>EVALUATION:</strong> TSP has led to increased investment in tribal education, health, and livelihood. But: (1) Implementation quality varies; (2) Many programmes remain top-down despite policy intent; (3) Land alienation — the root cause of tribal poverty — remains inadequately addressed.</p>
+
+          <p><strong>INTEGRATED TRIBAL DEVELOPMENT PROJECTS (ITDP):</strong> 20-22 ITDPs in tribal areas (numbers vary by government reporting). These are area-based, holistic development programmes covering: agriculture, livelihood, education, health, infrastructure, social services.</p>
+
+          <p><strong>MODIFIED AREA DEVELOPMENT APPROACH (MADA):</strong> Evolved approach — 247 clusters with 50% or more ST population. Focuses on GEOGRAPHIC clusters rather than individual projects. Allows for integrated development across multiple sectors.</p>
+
+          <p><strong>ANTHROPOLOGICAL ROLE:</strong> Anthropologists contribute to ITDPs by:</p>
+          <ul>
+            <li>Understanding tribal culture, values, social organization — ensuring programmes don't alienate communities.</li>
+            <li>Identifying local languages for programme delivery — monolingual Hindi/English programmes often fail.</li>
+            <li>Working WITH traditional tribal governance systems (gram sabhas, tribal councils) rather than bypassing them.</li>
+            <li>Respecting customary practices related to land, water, forest use instead of imposing external models.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4b">
+        <div class="acc-head" onclick="acc(this)"><span>🏠 PM-JANMAN (2023) &amp; Particularly Vulnerable Tribal Groups (PVTGs)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>PM-JANMAN SCHEME (2023) — Rs 24,000 CRORE ALLOCATION:</strong> "Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyaan" — Prime Minister's Grand Justice Mission for tribal people. Launched by PM Modi in 2023. Focus: 75 Particularly Vulnerable Tribal Groups (PVTGs).</p>
+
+          <p><strong>WHAT ARE PVTGs?</strong> Identified by Ministry of Tribal Affairs: tribal groups with extremely low literacy, low population, economic backwardness, relative geographical isolation. Examples: Jarawa (Andaman & Nicobar Islands, ~400 people), Sentinalese (uncontacted, ~50-150 people), Koro (Arunachal Pradesh, ~1,000 people), Limon (Mizoram), Dhebar Devi (Tamil Nadu).</p>
+
+          <p><strong>PM-JANMAN COMPONENTS:</strong></p>
+          <ul>
+            <li><strong>Housing:</strong> Ashirvad scheme — Rs 2.5 lakh per PVTG household for housing construction.</li>
+            <li><strong>Water & Sanitation:</strong> Safe water access, toilets — basic infrastructure often completely absent in PVTG areas.</li>
+            <li><strong>Livelihood Support:</strong> Skill training, vocational education, market linkage for forest products.</li>
+            <li><strong>Education:</strong> Eklavya Model Residential Schools (EMRS) — target 740 EMRS schools by 2030; quality education for ST children away from home.</li>
+            <li><strong>Health:</strong> Health camps, maternal health, disease screening.</li>
+            <li><strong>Road Connectivity:</strong> Basic road access to markets and services.</li>
+          </ul>
+
+          <p><strong>ANTHROPOLOGICAL CONCERN:</strong> PVTGs are often geographically isolated AND culturally distinct. Large-scale development can have unintended consequences: cultural disruption, dependency creation, loss of traditional knowledge systems. Anthropologists argue: development should be CAREFULLY DESIGNED to respect PVTG agency and cultural integrity. Example: Jarawa contact is controversial — development via contact risks cultural erosion.</p>
+
+          <p><strong>EMRS (EKLAVYA MODEL RESIDENTIAL SCHOOLS):</strong> Special schools for ST children. Goals: quality education, leadership development, cultural pride. Debate: Do EMRS create cultural bridges or cultural alienation? Some argue: boarding schools separate children from home culture; better to strengthen village schools. Others argue: village schools lack resources; EMRS provides real educational opportunity.</p>
+
+          <p><strong>VAN DHAN VIKAS KENDRAS:</strong> "Forest Resources Development Centers" — support tribal livelihood through minor forest products (honey, herbs, bamboo, lac). Anthropological input: work WITH traditional tribal forest use practices instead of imposing outside models. Example: Honey collection in Chhattisgarh — traditionalists have sustainably collected forest honey for generations; programmes should support, not replace, this knowledge.</p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4c">
+        <div class="acc-head" onclick="acc(this)"><span>📅 MGNREGS &amp; Timeline of Tribal Development Policies</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>MGNREGS (MAHATMA GANDHI NREGS, 2005):</strong> 100 days rural employment guarantee per household per year. Wage work on public assets — water harvesting, road building, afforestation, etc. Tribal areas show HIGHEST uptake — suggests programme aligns with livelihood needs. Anthropological significance: provides wage income in period of agricultural slack, reducing seasonal migration.</p>
+
+          <p><strong>POLICY TIMELINE — TRIBAL DEVELOPMENT 1950-2023:</strong></p>
+
+          <ul style="list-style-type:none;padding:0;">
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>1950:</strong> Constitution recognizes ST; provides protections and development focus.</li>
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>1972:</strong> Dandakaranya Project — tribal resettlement; mixed outcomes.</li>
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>1974:</strong> Tribal Sub-Plan begins — dedicated fund for ST development.</li>
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>1978:</strong> IRDP (Integrated Rural Development) — includes tribal communities; later replaced.</li>
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>1989:</strong> Scheduled Castes & Tribes (Prevention of Atrocities) Act — legal protection against discrimination.</li>
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>1996:</strong> PESA (Panchayats Extension to Scheduled Areas) Act — tribal self-governance in tribal areas.</li>
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>2005:</strong> MGNREGS launched — 100 days wage guarantee, high tribal uptake.</li>
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>2006:</strong> Forest Rights Act (FRA) — tribal forest rights recognition; still contested implementation.</li>
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>2009:</strong> TSC (Tribal Sub-Committee) recommendations on PVTG-specific strategies.</li>
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>2013:</strong> NSP (National Tribal Policy) — comprehensive framework for tribal development.</li>
+            <li style="padding:12px;border-left:4px solid #1a5276;margin:8px 0;"><strong>2023:</strong> PM-JANMAN — Rs 24,000 crore for PVTGs; focus on housing, water, connectivity.</li>
+          </ul>
+
+          <p><strong>ASSESSMENT:</strong> Policies have evolved from RESETTLEMENT (Dandakaranya, 1970s) → IN-SITU DEVELOPMENT (IRDP, TSP, 1980s-2000s) → RIGHTS-BASED (FRA, PESA) → TARGETED SUPPORT FOR MOST VULNERABLE (PM-JANMAN, 2023). Anthropological understanding of tribal cultures and aspirations has slowly influenced policy, though structural issues (land alienation, discrimination) remain unresolved.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5 -->
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏹 Anthropology in Tribal Development — 8 Roles with Scholar Case Studies</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-table">
+            <div class="v-table-title">Anthropology's Role in Tribal Development: Key Scholars & Case Studies</div>
+            <table>
+              <thead><tr><th>Role</th><th>Scholar</th><th>Case Study & Impact</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Cultural Interpretation & Sensitivity</strong></td><td>Verrier Elwin</td><td>Contributed to tribal development by understanding and respecting Gond and Baiga tribal customs. His insights influenced culturally sensitive development programs — the "integration without assimilation" paradigm.</td></tr>
+                <tr><td><strong>Policy Formulation</strong></td><td>Dr. L.P. Vidyarthi</td><td>Shaped India's tribal policies through his Nature-Man-Spirit Complex. His emphasis on tribal cultures influenced PESA Act, 1996 and the philosophy of Panch Sheel.</td></tr>
+                <tr><td><strong>Social Impact Assessment</strong></td><td>Dr. S.C. Tripathy</td><td>Study of tribal displacement due to the Hirakud Dam directly influenced rehabilitation policies for dam-displaced communities.</td></tr>
+                <tr><td><strong>Inclusive Education</strong></td><td>N.K. Bose</td><td>Advocated for using tribal languages in education to prevent cultural erosion — foundational for the multilingual education policy.</td></tr>
+                <tr><td><strong>Tribal Health Practices</strong></td><td>Dr. Nadeem Hasnain</td><td>Integrated traditional tribal healthcare practices with modern medical systems, creating culturally appropriate health delivery models.</td></tr>
+                <tr><td><strong>Sustainable Development</strong></td><td>Dr. Madhumala Chattopadhyay</td><td>Work on Andaman tribes led to sustainable development respecting tribal relationship with environment — particularly relevant for Sentinelese and Jarawa contact policies.</td></tr>
+                <tr><td><strong>Economic Development</strong></td><td>Prof. K.S. Singh</td><td>Study guided economic development initiatives for the Munda tribe — informing specific livelihood programmes combining traditional and modern economic activities.</td></tr>
+                <tr><td><strong>Conflict Resolution</strong></td><td>Prof. Virginius Xaxa</td><td>Mediated conflicts between tribal communities and tea estate owners in Assam — demonstrating anthropology's role in bridging between corporate/state interests and tribal rights.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="v-table">
+            <div class="v-table-title">Anthropology's Role in Rural Development: Case Studies</div>
+            <table>
+              <thead><tr><th>Aspect of Rural Development</th><th>Anthropological Contribution</th><th>Scholar & Case Study</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Understanding Rural Culture</strong></td><td>Interpretation of customs, beliefs, and traditions for development relevance</td><td>M.N. Srinivas' study on rural Karnataka's caste system influenced culturally sensitive development policies</td></tr>
+                <tr><td><strong>Participatory Development</strong></td><td>Fostering community involvement in development projects</td><td>Dr. B.K. Roy Burman's advocacy led to community-led sanitation programs in rural West Bengal</td></tr>
+                <tr><td><strong>Agricultural Advancement</strong></td><td>Integrating traditional farming with modern sustainable methods</td><td>A.R. Vasavi's work on farmer suicides shaped agricultural support policies promoting sustainability</td></tr>
+                <tr><td><strong>Empowerment & Capacity Building</strong></td><td>Enhancing rural community capabilities for self-reliance</td><td>Prof. Satish Kedia's initiatives in Bihar fostered self-reliance and empowerment among rural communities</td></tr>
+                <tr><td><strong>Rural Health & Nutrition</strong></td><td>Analysing health practices for effective public health strategies</td><td>Veena Das' research on health practices in Punjab guided rural health interventions</td></tr>
+                <tr><td><strong>Gender Equality</strong></td><td>Highlighting gender disparities for more inclusive policies</td><td>Dr. Leela Dube's work reduced gender inequality in rural Madhya Pradesh through policy initiatives</td></tr>
+                <tr><td><strong>Land Rights & Usage</strong></td><td>Influencing land reform policies through land use studies</td><td>Prof. B.S. Baviskar's research in Uttar Pradesh played a role in shaping land reform policies</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>💬 Anthropologists on Development — Quotes & Limitations</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <div class="v-cards v-cards-2">
+            <div class="v-card c1">
+              <div class="v-card-title">Verrier Elwin</div>
+              <div class="v-card-body"><em>"Leave the tribals alone."</em> — Advocated minimal interference and preservation of tribal autonomy. Initially isolationist but later moderated position to "integration without assimilation" under Nehru's influence.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">D.N. Majumdar</div>
+              <div class="v-card-body"><em>"Understand before you intervene."</em> — Emphasised the need to thoroughly understand tribal socio-economic structures before any policy implementation. Anthropological knowledge as prerequisite for development.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">M.N. Srinivas</div>
+              <div class="v-card-body">Advocated a <em>'middle way'</em> — integrating traditional and modern through Sanskritisation. Demonstrated that social mobility is possible within cultural frameworks without wholesale Westernisation.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">L.P. Vidyarthi</div>
+              <div class="v-card-body"><em>"Anthropologists should be social doctors and engineers."</em> — Emphasised the role of anthropology in diagnosing societal problems and prescribing solutions. His Nature-Man-Spirit Complex became framework for tribal development planning.</div>
+            </div>
+            <div class="v-card c5">
+              <div class="v-card-title">Kathleen Gough</div>
+              <div class="v-card-body">Believed anthropologists should <em>"strive towards practical applications"</em> — addressing issues like poverty and social inequality. Argued anthropologists must take political positions against exploitation, not just observe.</div>
+            </div>
+            <div class="v-card c6">
+              <div class="v-card-title">Oscar Lewis</div>
+              <div class="v-card-body">Creator of the <em>"Culture of Poverty"</em> concept — stressed on addressing cultural factors in poverty alleviation. Poor communities develop a self-perpetuating culture of poverty; development must address both economic and cultural dimensions.</div>
+            </div>
+          </div>
+
+          <div class="v-points">
+            <div class="v-points-title">11 Limitations of Anthropology in Development (UPSC Weakness Analysis)</div>
+            <div class="v-point">
+              <div class="v-point-icon">🔀</div>
+              <div class="v-point-content"><strong>Diverse Roles:</strong> Anthropologists have diverse roles as analysts, advisors, consultants — creating confusion about their exact contributions to development</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">🏚️</div>
+              <div class="v-point-content"><strong>Gradualism Mismatch:</strong> Anthropologists' gradual approach clashes with rapid development preferences; cultural relativism sometimes opposes necessary modernisation</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">🔬</div>
+              <div class="v-point-content"><strong>Preservation vs. Change:</strong> Anthropologists' focus on cultural preservation can hinder acceptance of modern innovations that could benefit communities</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">📊</div>
+              <div class="v-point-content"><strong>Qualitative vs. Quantitative:</strong> Anthropology's qualitative strength might not meet development's quantitative needs — policy requires statistics, not just ethnography</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">🔭</div>
+              <div class="v-point-content"><strong>Micro vs. Macro:</strong> Anthropologists excel at micro-level community understanding, while development typically operates at macro-national level</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">⏱️</div>
+              <div class="v-point-content"><strong>Timing and Feedback:</strong> Anthropological fieldwork's extended nature (months/years) doesn't align with urgent development project timelines</div>
+            </div>
+            <div class="v-point">
+              <div class="v-point-icon">🌍</div>
+              <div class="v-point-content"><strong>Perceived Isolationism:</strong> Some anthropologists seen as colonial remnants or isolationists, limiting their engagement and reception in mainstream development discourse</div>
+            </div>
+          </div>
+
+          <div class="v-highlight">
+            <strong>Balanced UPSC Answer:</strong> Acknowledge anthropology's <em>genuine contributions</em> (cultural sensitivity, social impact assessment, participatory methods) AND its <em>genuine limitations</em> (qualitative/quantitative gap, gradualism vs. urgency, micro-macro mismatch). The ideal conclusion: "Applied anthropology, especially action anthropology (Sol Tax's model), represents the best synthesis — empowering communities to set their own development agenda while anthropologists provide tools and bridge cultural gaps."
+          </div>
+        </div>
+      </div>
+
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Post-Development Critique — Why Development Often Fails</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🚫 James Ferguson: "The Anti-Politics Machine" (1990)</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>FERGUSON'S CORE ARGUMENT:</strong> Development programmes present poverty as a TECHNICAL PROBLEM solvable by experts (engineers, economists, educators). But poverty is actually a POLITICAL PROBLEM rooted in unequal access to land, resources, labour, and power. By treating poverty as technical, development programmes DEPOLITICIZE it — mask the structural causes and international power imbalances that create poverty.</p>
+
+          <p><strong>CASE STUDY — LESOTHO:</strong> Ferguson studied development programmes in Lesotho. Programme designers said: "Lesotho is poor because it lacks technology and modern knowledge. Solution: bring in experts, build infrastructure, train people in modern techniques." But the ACTUAL reason Lesotho was poor: Colonial history had dispossessed Africans of land; migrant labour system forced Basotho men to work in South African mines for wages; land alienation and labour exploitation created poverty — NOT lack of technology.</p>
+
+          <p><strong>CONSEQUENCES:</strong> A development programme that addresses "lack of technology" will fail if the actual problem is "structural landlessness and labour exploitation." The programme might introduce modern farming techniques, but if people don't own land, they can't farm. The programme inadvertently BLAMES the poor for their poverty: "You're poor because you don't know modern methods" — ignoring systemic inequalities.</p>
+
+          <p><strong>THE "ANTI-POLITICS MACHINE":</strong> Development bureaucracies are designed to APPEAR apolitical (focused on technical solutions) but actually SERVE political interests — maintaining existing power structures, creating dependence on Western experts and capital, supporting compliant governments. The machine is "anti-politics" because it eliminates space for political discussion of CAUSES of poverty.</p>
+
+          <div class="callout coral">
+            <strong>⚠️ FERGUSON'S CRITIQUE IS ESSENTIAL FOR UPSC:</strong> Many exam questions ask: "Why do development projects often fail?" Ferguson's answer: Because they misdiagnose the problem. They treat poverty as technical when it's political. An applied anthropologist using Ferguson's insights would ask: What are the STRUCTURAL causes of poverty in this community? Land alienation? Caste discrimination? Unequal trade relationships? Only addressing these root causes — not just implementing technology — can create sustainable change.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5b">
+        <div class="acc-head" onclick="acc(this)"><span>🌍 Arturo Escobar: "Encountering Development" &amp; Post-Development Theory</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>ESCOBAR'S FRAMEWORK:</strong> Using Foucault's concept of discourse, Escobar argues that "Development" itself is a DISCOURSE — a regime of knowledge-power that produces what we think about the "Third World."</p>
+
+          <p><strong>HOW DEVELOPMENT DISCOURSE WORKS:</strong></p>
+          <ol>
+            <li><strong>REPRESENTATION:</strong> Development discourse represents poor countries as "backward," "underdeveloped," "needing modernization." This representation IS A CONSTRUCTION — not a natural fact. A pre-industrial agricultural society is not "backward" — it's different, with its own rationality and values.</li>
+
+            <li><strong>EXPERT KNOWLEDGE:</strong> Once poor countries are represented as "backward," the discourse positions Western experts (economists, engineers, development professionals) as the ONLY people who can solve the problem. This legitimates Western intervention and control.</li>
+
+            <li><strong>POWER EFFECTS:</strong> The discourse produces real effects: it justifies Western investment and political influence in poor countries; it creates dependency on Western loans and expertise; it undermines local knowledge and self-reliance; it converts self-sufficient communities into dependent consumers.</li>
+          </ol>
+
+          <p><strong>EXAMPLE — "UNDERDEVELOPMENT" IN INDIA:</strong> Pre-colonial India had sophisticated textile, spice, steel industries. Colonialism DESTROYED these, creating "underdevelopment." Post-independence "development" programmes tried to rebuild using Western industrial models. But a more authentic alternative would: (1) STUDY what India's pre-colonial economy was doing right; (2) BUILD on indigenous knowledge and institutions; (3) Develop along own trajectory, not following Western path.</p>
+
+          <p><strong>ALTERNATIVE DEVELOPMENT:</strong> Escobar and post-development thinkers propose:</p>
+          <ul>
+            <li><strong>Grassroots Development:</strong> Community-led, based on local knowledge and resources, NOT top-down from experts.</li>
+            <li><strong>Place-Based Development:</strong> Respect local ecology, cultures, identities — not homogenizing all communities into one Western model.</li>
+            <li><strong>Ecological Development:</strong> Recognize environmental limits; sustainable livelihoods, not endless growth.</li>
+            <li><strong>Cultural Autonomy:</strong> Communities maintain control over cultural values and knowledge — not Westernization disguised as development.</li>
+          </ul>
+
+          <p><strong>CRITIQUE OF POST-DEVELOPMENT:</strong> Critics say: Post-development rejects development entirely — but poor communities DO need better health, education, income. The solution isn't to reject development but to DEMOCRATIZE it — communities define development on their own terms, not Western experts' terms. This is what PRA tries to do: bottom-up development design.</p>
+
+          <div class="callout purple">
+            <strong>📌 POST-DEVELOPMENT THINKERS YOU MUST KNOW:</strong> James Ferguson, Arturo Escobar, Wolfgang Sachs, Vandana Shiva. These appear CONSTANTLY in UPSC questions on "critiques of development" or "why development fails." Know their key arguments and which author to cite for which concept: Ferguson = depoliticization; Escobar = discourse; Shiva = ecological destruction; Sachs = development as Westernization.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5c">
+        <div class="acc-head" onclick="acc(this)"><span>⚠️ Criticisms of PRA &amp; Ethical Issues in Applied Anthropology</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>PRA CRITIQUES:</strong> While PRA is an improvement over top-down development, critics identify problems:</p>
+
+          <p><strong>1. "PARTICIPATION: THE NEW TYRANNY" (Cooke & Kothari, 2001):</strong> Participation can be MANIPULATED. Government consultants use PRA tools (community meetings, mapping exercises) to give appearance of participation while actually implementing predetermined plans. "Participatory" meetings become spaces where elites dominate and marginals stay silent.</p>
+
+          <p><strong>2. MASK FOR POWER RELATIONS:</strong> PRA can hide power imbalances. In a social mapping exercise, poorest households might not attend or speak; thus their needs invisible. Women and lower castes often silenced in "community" discussions. Appearance of consensus often masks domination of powerful.</p>
+
+          <p><strong>3. TOKENISM:</strong> Community participates in planning but not in major decisions; real power remains with government/donors. Communities design details, but externals decide overall budget, timeline, goals.</p>
+
+          <p><strong>4. SKILLS REQUIRED:</strong> Good PRA requires highly skilled facilitators. Poor implementation — untrained facilitators — makes PRA worse than useless; creates cynicism.</p>
+
+          <p><strong>5. SHORT-TERM TIMELINES:</strong> PRA often has 3-6 month timeline. But real participation requires ONGOING engagement. After months of meetings, when external facilitators leave, community motivation wanes.</p>
+
+          <p><strong>APPLIED ANTHROPOLOGY — ETHICAL ISSUES:</strong></p>
+
+          <p><strong>ANTHROPOLOGIST AS ADVOCATE VS INSIDER CRITIC:</strong> Should applied anthropologist be an ADVOCATE for the community (pushing for their interests against government) or an INSIDER CRITIC (working within the system to improve it from inside)? Both roles have costs. Advocacy may alienate government, limiting influence. Insider role may compromise independence.</p>
+
+          <p><strong>INDIGENOUS KNOWLEDGE VS WESTERN SCIENCE:</strong> Applied programmes often valorize "indigenous knowledge" but also push "scientific" approaches. What if they conflict? Example: tribal medicine uses plant-based remedies; modern medicine says they're ineffective. Applied anthropologist must help communities navigate this WITHOUT devaluing indigenous knowledge OR forcing modern medicine.</p>
+
+          <p><strong>DEVELOPMENT ITSELF:</strong> Is development an appropriate goal? Vandana Shiva (environmental activist, indigenous knowledge advocate) argues: "Development destroys. The Chipko Movement resisted development — women hugged trees to prevent logging, which was presented as 'development.' True progress means ecological health and cultural integrity, not GDP growth." Applied anthropologist must grapple: Am I facilitating development or facilitating resistance to destructive development?</p>
+
+          <p><strong>RESPONSIBLE APPLIED ANTHROPOLOGY:</strong> Best practices:</p>
+          <ul>
+            <li>TRANSPARENCY: Clear about whose interests we serve, what our values are.</li>
+            <li>COMMUNITY CONTROL: Communities direct the work, not external anthropologist.</li>
+            <li>LONG-TERM ENGAGEMENT: Not hit-and-run projects; sustained support.</li>
+            <li>ATTENTION TO INTERNAL POWER: Recognize hierarchies within communities; ensure marginalized voices heard.</li>
+            <li>STRUCTURAL ANALYSIS: Address root causes (land alienation, discrimination), not just symptoms (lack of income).</li>
+            <li>ETHICAL CONSTRAINTS: Refuse to work on projects that exploit communities or violate human rights.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout coral">
+        <strong>🔄 ALTERNATIVE DEVELOPMENT — SUSTAINABLE DEVELOPMENT &amp; UNDRIP:</strong> International frameworks have emerged: Sustainable Development Goals (SDGs, UN 2015); UN Declaration on Rights of Indigenous Peoples (UNDRIP, 2007). These attempt to address post-development critiques: development should be community-controlled, ecologically sustainable, rights-based, culturally respectful. Applied anthropologists increasingly work within these frameworks.
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section>
+      <div class="pillar-divider"><span class="pillar-badge p1c">PYQ PANEL</span><span>Previous Year Questions &amp; Answer Frameworks</span></div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><h3>PYQ Card 1: Sol Tax & Action Anthropology</h3><span class="pyq-arrow">▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-year-badge">2022 · 15 marks</div>
+            <p><strong>Question:</strong> "Explain the contribution of Sol Tax to action anthropology with reference to the Fox Project. What does it signify for development practice?"</p>
+
+            <div class="examiner-pattern">
+              <strong>Examiner Pattern (What they're testing):</strong> Whether you understand action anthropology's philosophy and can apply it to concrete case study. They want to know: Do you understand that anthropology can engage ethically without imposing? Can you explain why Fox Project is significant?
+            </div>
+
+            <div class="pyq-steps">
+              <strong>Answer Structure (15-mark answer needs all these elements):</strong>
+              <ol style="margin-left:20px;">
+                <li><strong>Define Action Anthropology (2 marks):</strong> Anthropology applied to solve practical problems while respecting community agency. Anthropologist as catalyst, not director or passive observer.</li>
+                <li><strong>Sol Tax Background (1 mark):</strong> University of Chicago anthropologist; pioneered action anthropology through Fox Project 1951-56.</li>
+                <li><strong>Fox Context (2 marks):</strong> Mesquakie (Fox) Indians of Iowa — marginalized, economically dependent, seeking self-determination. Tax didn't impose; asked what THEY wanted.</li>
+                <li><strong>Tax's Approach (3 marks):</strong> Catalyst role — listened to Fox goals; connected them with resources; facilitated without directing. Three simultaneous goals: help community achieve their goals + generate knowledge + train students.</li>
+                <li><strong>Outcomes (2 marks):</strong> Craft revival, powwow economy, cultural preservation, self-governance strengthened. Modest but significant because FOX-DIRECTED.</li>
+                <li><strong>Significance for Development (3 marks):</strong> Shows development must be community-defined, not expert-imposed. Respects agency. Contrasts with colonial development that imposed solutions. Ethical alternative.</li>
+                <li><strong>Limitations (1 mark):</strong> Value-neutrality impossible — Tax brought his values; power imbalances exist even with "catalyst" role. But transparency about values is ethical.</li>
+                <li><strong>Conclusion (1 mark):</strong> Action Anthropology remains influential in development thinking; PRA builds on Tax's insights.</li>
+              </ol>
+            </div>
+
+            <div class="pyq-keywords">
+              <strong>Key Terms to Use:</strong> action anthropology, catalyst, Fox Project, Mesquakie, self-determination, community agency, participatory, three goals, craft revival, powwow, ethical engagement, vs colonial anthropology.
+            </div>
+
+            <div class="score-tip">
+              <strong>Scoring Tip (15/15):</strong> Your answer must show you understand SOL TAX SPECIFICALLY (not just any applied anthropology). Must explain FOX PROJECT SPECIFICALLY (not just general development). Must contrast with traditional development. Use specific details (craft revival, powwow economy, three goals of action anthropology).
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><h3>PYQ Card 2: PRA & Development Methods</h3><span class="pyq-arrow">▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-year-badge">2020 · 15 marks</div>
+            <p><strong>Question:</strong> "What is Participatory Rural Appraisal (PRA)? Explain its tools and techniques. How does it differ from traditional top-down development?"</p>
+
+            <div class="examiner-pattern">
+              <strong>Examiner Pattern:</strong> Tests whether you know PRA methodology in detail (tools matter!) and understand WHY it's better than top-down. They want specific tool names and examples.
+            </div>
+
+            <div class="pyq-steps">
+              <strong>Answer Structure:</strong>
+              <ol style="margin-left:20px;">
+                <li><strong>Define PRA (2 marks):</strong> Participatory Rural Appraisal — development methodology where communities are RESEARCHERS, identifying problems and designing solutions. Reversal of learning: outsiders learn FROM insiders.</li>
+                <li><strong>Robert Chambers (1 mark):</strong> "Putting the Last First" (1983); PRA development 1992 onwards.</li>
+                <li><strong>Explain 4-5 PRA Tools with examples (4 marks):</strong>
+                  <ul style="margin-left:20px;">
+                    <li>Transect walks — observe landscape WITH community</li>
+                    <li>Social mapping — village map showing houses, rich/poor, caste boundaries</li>
+                    <li>Seasonal calendars — water/food/income availability by season</li>
+                    <li>Ranking exercises — community ranks crop varieties or soil types</li>
+                    <li>Venn diagrams — represents local institutions and their importance</li>
+                  </ul>
+                </li>
+                <li><strong>Key Principle — Participatory not Extractive (2 marks):</strong> Community does the analysis; outsider facilitates. Creates OWNERSHIP because community designed solution.</li>
+                <li><strong>Difference from top-down (3 marks):</strong> Top-down: experts design in office; impose on community. Fails because doesn't understand local context. PRA: bottom-up; community-designed; succeeds because aligned with needs.</li>
+                <li><strong>Applications in India (2 marks):</strong> Watershed development (Rajasthan), MGNREGS planning, health programmes.</li>
+                <li><strong>Limitations (1 mark):</strong> Can be manipulated; power dynamics can persist; requires skilled facilitators.</li>
+              </ol>
+            </div>
+
+            <div class="pyq-keywords">
+              <strong>Key Terms:</strong> PRA, Robert Chambers, participatory, reversal of learning, transect walks, social mapping, seasonal calendars, ranking, ownership, Chambers, bottom-up.
+            </div>
+
+            <div class="score-tip">
+              <strong>Scoring Tip (15/15):</strong> MUST list at least 4 PRA tools with brief explanations. Examiners test specific knowledge here. Must contrast clearly with top-down. India examples required. Critique shows depth.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><h3>PYQ Card 3: Applied Anthropology & Tribal Development</h3><span class="pyq-arrow">▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-year-badge">2018 · 20 marks</div>
+            <p><strong>Question:</strong> "Discuss the role of applied anthropology in tribal development in India. What are the key programmes and their limitations?"</p>
+
+            <div class="examiner-pattern">
+              <strong>Examiner Pattern:</strong> 20-mark question needs comprehensive coverage. They want you to connect theory (applied anthropology definition) to practice (actual Indian programmes). Must know TSP, ITDP, MGNREGS, PM-JANMAN.
+            </div>
+
+            <div class="pyq-steps">
+              <strong>Answer Structure (20 marks = comprehensive):</strong>
+              <ol style="margin-left:20px;">
+                <li><strong>Applied Anthropology Definition (2 marks):</strong> Application of anthropological knowledge to solve practical problems in tribal communities. Focus on cultural sensitivity, participation, respecting indigenous knowledge.</li>
+                <li><strong>Why Anthropology Needed for Tribal Development (2 marks):</strong> Tribals have distinct cultures, languages, social systems. Top-down programmes ignoring culture fail. Anthropology ensures programmes are culturally appropriate.</li>
+                <li><strong>Tribal Sub-Plan (TSP) (2 marks):</strong> 1974 onwards; allocate funds proportional to ST population; ensures resources reach tribals. Mechanism and significance.</li>
+                <li><strong>ITDP & MADA (2 marks):</strong> Integrated Tribal Development Projects (20-22); Modified Area Development Approach (247 clusters). Holistic area-based approach.</li>
+                <li><strong>MGNREGS (2 marks):</strong> 100-day wage guarantee; high tribal uptake; provides income security during agricultural slack; PRA-based community planning improves implementation.</li>
+                <li><strong>PM-JANMAN (2023) (2 marks):</strong> Rs 24,000 crore for 75 PVTGs; housing, water, connectivity, education (EMRS). Targeted support for most vulnerable.</li>
+                <li><strong>Anthropological Input in These Programmes (3 marks):</strong> Understanding tribal culture, languages, customs; working WITH tribal governance (gram sabhas); respecting indigenous knowledge; ensuring community participation in planning.</li>
+                <li><strong>Limitations (3 marks):</strong> (a) Root cause — land alienation — inadequately addressed; (b) Implementation quality varies; (c) Top-down despite participatory policy; (d) Inadequate tribal representation in design of programmes; (e) Post-development critique: do development programmes serve tribal interests or maintain control?</li>
+                <li><strong>Future Directions (2 marks):</strong> More participatory approaches (PRA); rights-based development (FRA, PESA); community-led development; addressing structural inequalities.</li>
+              </ol>
+            </div>
+
+            <div class="pyq-keywords">
+              <strong>Key Terms:</strong> Applied anthropology, TSP, ITDP, MADA, MGNREGS, PM-JANMAN, PVTG, cultural sensitivity, indigenous knowledge, participation, FRA, PESA, land alienation, anthropological input.
+            </div>
+
+            <div class="score-tip">
+              <strong>Scoring Tip (20/20):</strong> This is comprehensive question. Need: (1) theoretical foundation (applied anthropology); (2) list of programmes (TSP, ITDP, MGNREGS, PM-JANMAN); (3) how anthropology contributes to each; (4) assessment of what works and limitations; (5) future directions. Using specific data (Rs 24,000 crore, 75 PVTGs, 740 EMRS) impresses examiners.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHOLARS -->
+    <section>
+      <div class="pillar-divider"><span class="pillar-badge p2c">KEY SCHOLARS</span><span>Applied Anthropology Thinkers</span></div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#d97706">JF</div>
+        <div>
+          <div class="scholar-name">James Ferguson</div>
+          <div class="scholar-tag">Anthropologist — Stanford University</div>
+          <div class="scholar-text"><em>The Anti-Politics Machine</em> (1990). Ferguson's critique: Development programmes depoliticize poverty — present it as a technical problem solvable by experts, when it's actually a political problem rooted in inequality. Development discourse masks structural causes (land alienation, labour exploitation) and creates dependency on Western experts. This critique is essential for understanding why so many development projects fail.</div>
+          <div class="scholar-use">📝 Use for: Critique of development, why development fails, depoliticization, structural inequality, post-development theory, limits of applied anthropology.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#ec4899">AE</div>
+        <div>
+          <div class="scholar-name">Arturo Escobar</div>
+          <div class="scholar-tag">Anthropologist — University of North Carolina</div>
+          <div class="scholar-text"><em>Encountering Development</em> (1995). Escobar uses Foucault's discourse analysis to show how "Development" is a discourse that constructs poor countries as "backward" and justifies Western intervention. Alternative development: grassroots, place-based, ecologically sustainable, culturally autonomous. Escobar's work is foundational for post-development anthropology.</div>
+          <div class="scholar-use">📝 Use for: Post-development theory, development as discourse, Western hegemony, alternatives to development, ecological anthropology, critique of development.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+      <h2>Knowledge Self-Check Quiz</h2>
+      <p style="text-align:center;margin:20px 0;"><strong>Question <span id="qctr">1/5</span></strong></p>
+      <div id="qbox" style="background:white;padding:20px;border-radius:8px;margin:20px 0;border:1px solid #e0e0e0;"></div>
+      <div style="text-align:center;margin:20px 0;display:flex;justify-content:center;gap:10px;">
+        <button onclick="showQ(qi-1)" style="padding:10px 20px;background:#9ca3af;color:white;border:none;border-radius:6px;cursor:pointer;font-weight:500;">← Previous</button>
+        <button onclick="showQ(qi+1)" style="padding:10px 20px;background:#3b82f6;color:white;border:none;border-radius:6px;cursor:pointer;font-weight:500;">Next →</button>
+      </div>
+    </section>
+
+    <hr style="margin:40px 0;border:none;height:1px;background:#d1d5db;">
+    <div style="text-align:center;color:#6b7280;font-size:13px;padding:20px;">
+      <p>Paper 2 · Unit 9.2 · Applied Anthropology in Tribal & Rural Development | Sol Tax · Action Anthropology · Robert Chambers · PRA · Tribal Programmes · Post-Development Critique</p>
+    </div>
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-9-1-tribal-policies-ptg.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous Chapter</span>
+        <span class="chapter-nav-title">Tribal Policies & PVTGs</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-9-3-regionalism-communalism-movements.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next Chapter</span>
+        <span class="chapter-nav-title">Regionalism, Communalism & Movements</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+const QUIZ=[
+{q:"Sol Tax's 'Action Anthropology' approach (Fox Project, 1951-56) differs from traditional applied anthropology primarily because:",opts:["Tax imposed modern farming techniques on the Fox Indians","Tax worked WITH the Fox Indians to achieve THEIR own goals and self-determination, not imposed external development","Tax studied the Fox Indians purely for academic publication","Tax replaced traditional Fox knowledge with Western scientific knowledge"],a:1,exp:"Action Anthropology's core principle: anthropologist as CATALYST. Tax didn't have a predetermined development plan. He asked Fox Indians what THEY wanted to achieve (craft revival, cultural preservation, economic independence, self-determination). He facilitated their goals, not imposed external ones. This distinguishes action anthropology from top-down development."},
+{q:"Robert Chambers' PRA (Participatory Rural Appraisal) methodology is based on the principle of:",opts:["Rapid assessment by external experts to quickly identify and solve problems","Reversal of learning — outsiders learn FROM communities; communities are researchers, not research subjects","Government bureaucrats designing development plans for rural communities","Western technology transfer to underdeveloped areas"],a:1,exp:"Chambers' key insight: 'Putting the Last First' — the poor know far more about their situation than external experts. PRA REVERSES the flow: instead of expert-to-community, it's community-to-expert learning. Communities identify problems, design solutions. Outsider facilitates. This creates OWNERSHIP unlike top-down approaches."},
+{q:"James Ferguson's critique in 'The Anti-Politics Machine' argues that development programmes DEPOLITICIZE poverty by:",opts:["Making poor people too educated to organize politically","Treating poverty as a technical problem solvable by expert knowledge, when poverty is actually rooted in political and structural inequalities like land alienation and unequal labour","Discouraging poor communities from political participation","Eliminating all government involvement in development"],a:1,exp:"Ferguson's crucial critique: Development programmes present poverty as technical — 'lack of technology,' 'lack of knowledge' — solvable by expert input. But the REAL problem is political-structural: land dispossession, labour exploitation, unequal power. By treating symptoms (technology) instead of causes (inequality), development programmes fail AND mask the need for structural political change."},
+{q:"The Tribal Sub-Plan (TSP), initiated in 1974, operates on the principle that:",opts:["All government spending should prioritize scheduled tribes exclusively","A percentage of plan funds proportional to ST population should be earmarked for ST development programmes","Tribal development is the responsibility of tribal communities alone, not government","India should not have tribal development programmes, only individual welfare schemes"],a:1,exp:"TSP Mechanism (1974 onwards): If a state has 15% ST population, 15% of state plan funds go to TSP. This ensures resources reach ST communities instead of being diverted to general development. It's a RESOURCE GUARANTEE mechanism, not perfect but better than absence of dedicated allocation."},
+{q:"Post-development thinkers like Arturo Escobar argue that 'Development' is fundamentally a DISCOURSE because it:",opts:["Development words are hard to understand","'Development' constructs poor countries as 'backward' and justifies Western intervention and control, representing power-knowledge, not objective truth","Development programmes always involve written communication","Development is only discussed in academic settings"],a:1,exp:"Escobar uses Foucault: 'Development' is discourse — a regime of knowledge-power that CONSTRUCTS what we think about poor countries and legitimates Western intervention. Pre-colonial India had sophisticated economies; calling it 'underdeveloped' is REPRESENTATION serving Western interests. True alternative: grassroots, place-based, community-controlled development."}
+];
+let qi=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div style="font-weight:600;margin-bottom:15px;font-size:15px;">'+Q.q+'</div><div style="display:flex;flex-direction:column;gap:10px;">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')" style="padding:12px;text-align:left;border:2px solid #d1d5db;border-radius:6px;background:white;cursor:pointer;font-size:14px;transition:all 0.2s;">'+o+'</button>').join('')+'</div><div id="qexp" style="display:none;margin-top:15px;padding:15px;background:#fef3c7;border-left:4px solid #f59e0b;border-radius:4px;font-size:14px;line-height:1.6;">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct){b.style.background='#dcfce7';b.style.borderColor='#22c55e'}else if(j===chosen){b.style.background='#fee2e2';b.style.borderColor='#ef4444'}});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

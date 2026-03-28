@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Characteristics of Primates · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Characteristics of Primates</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Order Primates: Classification &amp; Overview</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Anatomical Characteristics of Primates</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Behavioral Characteristics of Primates</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Hominoids vs Other Primates: Key Comparisons</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Primatology: Methods &amp; Key Studies</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Primate Anatomy</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Social Organization</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Hominoid Comparison</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 1.5</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Characteristics of Primates</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 1.5</span>
+      <h1 class="chapter-title">Characteristics of Primates<br><em>Anatomical Features · Behavioral Traits · Classification &amp; Human Place in Evolution</em></h1>
+      <p class="chapter-intro">Primates are our closest living relatives in the animal kingdom. Understanding primate anatomy and behavior illuminates the evolutionary origins of distinctively human traits — our large brains, complex social organization, tool use, and language. This unit examines the defining characteristics that unite primates as an order, the variations within the order, and especially the diagnostic features that distinguish apes from monkeys and humans from other apes. Primatology — the scientific study of non-human primates — is foundational for physical anthropology and repeatedly appears in UPSC examinations. Questions test knowledge of primate classification, anatomical adaptations, social behavior, and the methodologies used by primatologists in field and laboratory settings.</p>
+      <div class="tag-row">
+        <span class="chip">Primate Classification</span>
+        <span class="chip">Grasping Hands &amp; Binocular Vision</span>
+        <span class="chip">Brain &amp; Cognition</span>
+        <span class="chip">Social Organization</span>
+        <span class="chip c-gold">⭐ Hominoid Features</span>
+        <span class="chip">Tool Use &amp; Intelligence</span>
+        <span class="chip">Field Primatology</span>
+        <span class="chip c-coral">Human-Great Ape Comparison</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Start with Pillar 1 for comprehensive understanding of primate classification and Linnaean taxonomy. Pillars 2–3 cover the anatomical and behavioral characteristics that define the order — essential foundation. Pillar 4 focuses on apes specifically and human-ape comparisons — high-frequency exam topic. Pillar 5 covers field methodologies and major primatologists. The comparison tables synthesize key data. PYQ panels provide model answer frameworks for common question types. Use the quiz to test your knowledge of primate features, classification, and significance for human evolution.</div>
+    </section>
+
+    <!-- PILLAR 1: CLASSIFICATION & OVERVIEW -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Order Primates: Classification &amp; Overview</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔬 Linnaean Classification &amp; Primate Definition</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Taxonomic Position:</strong> Primates are classified in the Linnaean hierarchy as:</p>
+          <ul>
+            <li><strong>Kingdom:</strong> Animalia (animals)</li>
+            <li><strong>Phylum:</strong> Chordata (vertebrates with notochord)</li>
+            <li><strong>Class:</strong> Mammalia (mammals — warm-blooded, hair, milk production)</li>
+            <li><strong>Order:</strong> Primates (~500 species, primarily tropical)</li>
+          </ul>
+          <p><strong>What Defines Primates?</strong> The order Primates is defined by a suite of characteristics reflecting adaptation to ARBOREAL (tree-living) life:</p>
+          <ul>
+            <li><strong>Grasping hands &amp; feet:</strong> Opposable thumbs (in most primates; lost in some monkeys). Pentadactyly (5 digits). Friction ridges (fingerprints) for grip. Replaced claws with flat nails.</li>
+            <li><strong>Forward-facing eyes:</strong> Binocular vision (both eyes face forward, giving overlap of visual fields) → stereoscopic vision → depth perception. Reduced olfaction (sense of smell diminished).</li>
+            <li><strong>Generalized teeth:</strong> Unspecialized dentition (not adapted to single diet like carnivores or herbivores). Allows omnivorous diet. Dental formula varies: 2-1-2-3 or 2-1-3-3 (incisors-canines-premolars-molars per quadrant).</li>
+            <li><strong>Postorbital bar/closure:</strong> Bony protection for eyes. All primates have at least a postorbital bar; anthropoids have postorbital closure (complete bony ring).</li>
+            <li><strong>Enlarged brain:</strong> Particularly cerebral cortex. Large brain relative to body size (high encephalization quotient). Longest gestation and childhood development of all mammals.</li>
+            <li><strong>Arboreal locomotion:</strong> Diverse modes — quadrupedal, brachiating (swinging by arms), bipedal (humans). Flexible limbs, mobile shoulders.</li>
+            <li><strong>Reproductive patterns:</strong> Usually single births. Long juvenile dependency. Long lifespan. Slow reproductive rate.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Primate definition questions want you to explain HOW each characteristic is an adaptation to TREE LIFE. Don't just list features — explain functional significance. Grasping hands = grip branches; forward eyes = judge distances while moving through branches; large brain = problem-solving in complex arboreal environment."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1b">
+        <div class="acc-head" onclick="acc(this)"><span>🌳 Primate Classification: Suborders &amp; Groups</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Two Major Suborders Based on Nose Structure:</strong></p>
+          <ul>
+            <li><strong>Strepsirrhini (Wet-nosed Primates):</strong> Lemurs, lorises, galagos. "Strepsi" = twisted, "rrhini" = nose. Wet nose (rhinarium) like dogs/cats. Retain many primitive characteristics — tooth comb (front teeth used for grooming), relatively small brain, nocturnal or cathemeral (active day and night). Limited to Madagascar and Africa (some in Asia). ~100 species. NOT ancestral to other primates but parallel lineage that split ~60 million years ago.</li>
+            <li><strong>Haplorhini (Dry-nosed Primates):</strong> Tarsiers, and Simiiformes (monkeys and apes). "Haplo" = simple, "rrhini" = nose. Dry nose like primates. More advanced: forward-facing eyes, postorbital closure, larger brain, diurnal activity. This is the group containing humans.</li>
+          </ul>
+          <p><strong>Haplorhini = Tarsiers + Simiiformes</strong></p>
+          <p><strong>Simiiformes (Monkeys and Apes) Further Divided:</strong></p>
+          <ul>
+            <li><strong>Platyrrhini (New World Monkeys, ~130 species):</strong> Found in Central and South America. Characteristics: flat nose with side-facing nostrils (hence "platyrrhine"), prehensile tail (grasping tail for balance in trees), smaller body size. Dental formula 3-1-3-3. Examples: spider monkeys, capuchins, howler monkeys. Separate evolutionary radiation from Old World monkeys — split ~40 million years ago.</li>
+            <li><strong>Catarrhini (Old World Monkeys + Apes, ~300 species):</strong> Found in Africa and Asia. Characteristics: narrow nose with downward-facing nostrils (hence "catarrhine"), no prehensile tail, generally larger body. Dental formula 2-1-2-3. Divided into two families: Cercopithecoidea (monkeys) and Hominoidea (apes + humans).</li>
+          </ul>
+          <p><strong>Hominoidea (Apes):</strong> Gibbons (Hylobatidae, ~13 species, "lesser apes," monogamous, brachiating), Pongidae (Great apes: orangutan [Borneo/Sumatra], gorilla, chimpanzee, bonobo), and Hominidae (humans).</p>
+          <p><strong>Key Fact:</strong> Humans are classified as primates within Haplorhini → Simiiformes → Catarrhini → Hominoidea (apes) → Hominidae (great apes including humans). Our evolutionary classification places us WITHIN apes, not separate from them. Genetic evidence confirms humans and chimpanzees share ~98.7% DNA.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Classification questions test whether you understand the HIERARCHICAL STRUCTURE. Know: Primates → Strepsirrhini vs. Haplorhini → Platyrrhini vs. Catarrhini → Cercopithecoidea vs. Hominoidea. And critically: Humans are WITHIN Hominoidea (apes), not a separate category. This reflects evolutionary relatedness."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p1c">
+        <div class="acc-head" onclick="acc(this)"><span>📊 Primate Classification Table</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Suborder/Group</th>
+                <th>Characteristics</th>
+                <th>Species Count</th>
+                <th>Distribution</th>
+                <th>Examples</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Strepsirrhini</strong><br>(Wet-nosed)</td>
+                <td>Wet nose, tooth comb, nocturnal, small brain, primitive traits</td>
+                <td>~100</td>
+                <td>Madagascar, Africa, Asia</td>
+                <td>Lemurs, lorises, galagos</td>
+              </tr>
+              <tr>
+                <td><strong>Platyrrhini</strong><br>(New World Monkeys)</td>
+                <td>Flat nose (side nostrils), prehensile tail, 3-1-3-3 teeth, smaller size</td>
+                <td>~130</td>
+                <td>Central &amp; South America</td>
+                <td>Spider monkeys, capuchins, howler monkeys</td>
+              </tr>
+              <tr>
+                <td><strong>Cercopithecoidea</strong><br>(Old World Monkeys)</td>
+                <td>Narrow nose (downward nostrils), no tail, 2-1-2-3 teeth, cheek pouches, ischial callosities</td>
+                <td>~130</td>
+                <td>Africa, Asia</td>
+                <td>Macaques, baboons, colobus, langurs</td>
+              </tr>
+              <tr>
+                <td><strong>Hylobatidae</strong><br>(Gibbons — Lesser Apes)</td>
+                <td>Small (~7 kg), brachiating, monogamous, no tail, 2-1-2-3 teeth, arm length exceeds body</td>
+                <td>~13</td>
+                <td>Southeast Asia (forests)</td>
+                <td>Gibbon, siamang</td>
+              </tr>
+              <tr>
+                <td><strong>Pongidae &amp; Hominidae</strong><br>(Great Apes + Humans)</td>
+                <td>Large brain, no tail, complex social, high intelligence, shared DNA (apes + humans ~25M ya common ancestor)</td>
+                <td>~10 apes + humans</td>
+                <td>Africa (gorilla, chimp, bonobo), SE Asia (orangutan), Worldwide (humans)</td>
+                <td>Gorilla, chimpanzee, bonobo, orangutan, humans</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e40af">CL</div>
+        <div>
+          <div class="scholar-name">Carl Linnaeus (Carolus Linnaeus)</div>
+          <div class="scholar-tag">Naturalist — Systema Naturae (1758) — Linnaean Classification System</div>
+          <div class="scholar-text">Swedish naturalist who devised the hierarchical taxonomic classification system (Kingdom, Phylum, Class, Order, Family, Genus, Species) that organizes all living organisms. In Systema Naturae (10th edition, 1758), he classified humans within the order Primates alongside lemurs and monkeys — revolutionary because it placed humans within the animal kingdom explicitly. His taxonomy remains the foundational framework for biological classification.</div>
+          <div class="scholar-use">📝 Use for: Linnaean classification, primate taxonomy, evolutionary relationships, humans within Primates, classification history.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2: ANATOMICAL CHARACTERISTICS -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Anatomical Characteristics of Primates</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>✋ Grasping Hands &amp; Feet: Adaptations for Arboreal Life</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>The Primate Hand:</strong> Fundamentally adapted for grasping branches, not for walking or running. Key features:</p>
+          <ul>
+            <li><strong>Opposable Thumbs (Pollex):</strong> The thumb can touch the other fingers — a power grip (holding) or precision grip (fine manipulation). Allows both strong grasping and fine motor control. Humans retain excellent opposable thumbs; some monkeys show reduced thumb (spider monkeys); some lemurs have more specialized hands.</li>
+            <li><strong>Pentadactyly:</strong> Five digits (thumb + 4 fingers) — the primitive mammalian condition. Allows flexible movement. Specialized claws (as in carnivores) replaced by flat nails. Some primates reduced fingers (e.g., colobus monkeys).</li>
+            <li><strong>Friction Ridges (Dermatoglyphics):</strong> Fingerprints and foot prints — tiny ridges increase friction for grip on wet branches. Each individual has unique pattern (forensic significance). Develops in utero; does not change throughout life.</li>
+            <li><strong>Tactile Sensitivity:</strong> Rich sensory nerves in fingers — primates explore objects by touch. Increased sensitivity allowed transition to non-specialized diet (can identify foods by feel, texture).</li>
+            <li><strong>Limb Proportions:</strong> Arm and leg lengths vary — primates show different locomotor strategies. Brachiators (gibbons) have arms longer than legs. Terrestrial quadrupeds have more equal limbs. Bipedal humans have legs longer than arms.</li>
+          </ul>
+          <p><strong>The Primate Foot:</strong> Adapted for gripping branches. Opposable big toe (hallux) in most primates (lost in humans and some apes). Allows firm grasp on branches. Humans have non-prehensile foot (big toe aligned with other toes, specialized for bipedal walking, not grasping).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Questions often ask about 'grasping hands' as a primate adaptation. Explain the FUNCTIONAL SIGNIFICANCE: grasping allows movement through 3D arboreal environment, allows fine manipulation of food, allows carrying infants while moving. This shows you understand adaptation, not just structure."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2b">
+        <div class="acc-head" onclick="acc(this)"><span>👁️ Vision &amp; Sensory Adaptations</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Binocular &amp; Stereoscopic Vision:</strong> Most primates have forward-facing eyes — both eyes look in approximately the same direction. This creates overlap of visual fields (binocular vision). The brain compares slightly different images from each eye to judge distance/depth (stereoscopic vision). CRITICAL for navigating 3D forest environment — knowing exact distances when jumping between branches.</p>
+          <ul>
+            <li><strong>Postorbital Bar:</strong> All primates have a bony rod separating eye socket from temporal region (where jaw muscles attach). Protects the eye. Anthropoids (monkeys and apes) have postorbital CLOSURE — complete bony ring around eye socket — providing even more protection.</li>
+            <li><strong>Color Vision:</strong> Most primates have trichromatic (3-color) vision like humans — separate perception of red, green, blue. Some primates (especially males in some species) are color-blind (dichromatic). Color vision helps identify ripe fruits and young leaves (red/orange tend to be nutritious). New World monkeys mostly have dichromatic vision in males but some females are trichromatic.</li>
+            <li><strong>Reduced Olfaction:</strong> Unlike most mammals (who rely heavily on smell), primates have reduced sense of smell — olfactory bulb is proportionately small. Primates rely much more on VISION than on smell. This reflects shift from nocturnal (smell-based) to diurnal (vision-based) activity.</li>
+            <li><strong>Fovea Centralis:</strong> A specialized region in the retina with highest concentration of cones (color-sensitive cells) — gives sharp central vision. Humans have prominent fovea; nocturnal primates have less developed fovea.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Explain visual adaptation as SOLUTION to arboreal life: binocular/stereoscopic vision = judge distances safely between branches; color vision = identify nutritious fruits; postorbital protection = protect eyes in complex forest. This shows understanding of form-function relationship."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2c">
+        <div class="acc-head" onclick="acc(this)"><span>🧠 Brain &amp; Cognitive Capacity</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Enlarged Brain:</strong> Primates have proportionately LARGER brains than most mammals. Measured by:</p>
+          <ul>
+            <li><strong>Absolute Brain Size:</strong> Lemurs ~4 cc, monkeys 50–150 cc, apes 300–500 cc, humans 1200–1500 cc.</li>
+            <li><strong>Encephalization Quotient (EQ):</strong> Brain size relative to EXPECTED size for body weight. Humans have highest EQ (~7.0 times larger than predicted for body size). Apes have EQ ~2–3; Old World monkeys ~2; lemurs ~1.7. Higher EQ = more neocortex devoted to higher functions.</li>
+            <li><strong>Brain Organization:</strong> Particularly expanded NEOCORTEX (most recently evolved brain region, site of higher cognition). Primates have larger association cortex — areas for learning, memory, planning, abstract thought. Cerebellum is also expanded (important for movement coordination).</li>
+            <li><strong>Prolonged Development:</strong> Humans (and primates generally) have extended childhood — long gestation (9 months humans; 3–7 months other primates), dependent infancy (2–3 years in chimps; 14+ years in humans before full maturity). Long childhood allows extended learning period — cultural transmission, skill development.</li>
+          </ul>
+          <p><strong>Cognitive Implications:</strong> Larger brain enables problem-solving, learning, memory, behavioral flexibility, tool use, and in humans — symbolic thought, language, abstract reasoning.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "When asked about brain differences, distinguish ABSOLUTE SIZE (humans largest, but size doesn't measure intelligence) from ENCEPHALIZATION QUOTIENT (humans highest ratio of brain to body; indicates cognitive potential) from BRAIN ORGANIZATION (neocortex expansion). Use specific numbers to show precision."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2d">
+        <div class="acc-head" onclick="acc(this)"><span>🦷 Dentition &amp; Feeding Adaptation</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Generalized Dentition:</strong> Primates retain the generalized mammalian dental pattern — designed not for specialization (like herbivore molars or carnivore canines) but for OMNIVORY. All primates eat some combination of fruits, leaves, insects, occasionally meat.</p>
+          <p><strong>Dental Formula:</strong> Expressed as incisors-canines-premolars-molars per quadrant (one side of upper/lower jaw):</p>
+          <ul>
+            <li>Most primates: 2-1-2-3 (humans, apes, Old World monkeys) = 32 total teeth</li>
+            <li>New World monkeys: 3-1-3-3 = 36 teeth</li>
+            <li>Lemurs: variable, often 2-1-3-3</li>
+          </ul>
+          <p><strong>Tooth Structure &amp; Function:</strong></p>
+          <ul>
+            <li><strong>Incisors (front teeth):</strong> Chisel-shaped for cutting/biting fruits, insects, occasionally bark.</li>
+            <li><strong>Canines:</strong> Pointed, used for tearing/puncturing. In some primates (especially males) highly developed for threat display or fighting (dimorphism). In humans, canines are reduced — less aggressive competition.</li>
+            <li><strong>Premolars &amp; Molars (cheek teeth):</strong> Cusped (not flat like herbivore molars, not blade-like like carnivore shears). Surface has bumps for crushing fruits and seeds while maintaining some cutting ability.</li>
+          </ul>
+          <p><strong>Dietary Variation:</strong> Different primates emphasize different foods — folivores (leaf-eaters) have larger molars for grinding; frugivores (fruit-eaters) have cusped molars for processing. Dental morphology reflects diet.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Dental formula questions test whether you understand that primates are GENERALISTS. Don't emphasize specialized teeth (like herbivores have) but emphasize FLEXIBILITY — the dental arrangement allows eating diverse foods. This reflects the primate adaptive strategy: omnivory."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p2e">
+        <div class="acc-head" onclick="acc(this)"><span>🦴 Skeletal Anatomy &amp; Locomotion</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Skeletal Features Distinctive to Primates:</strong></p>
+          <ul>
+            <li><strong>Clavicle (Collarbone):</strong> Most mammals lack clavicles (they reduce mobility for running). Primates RETAIN clavicles — enables broad shoulder movement (important for arm mobility in trees, and for brachiating apes).</li>
+            <li><strong>Mobile Shoulder Joint:</strong> Primate shoulder joint is highly mobile — allows arm to move in many directions (not just forward-back like in carnivores). Essential for arboreal movement.</li>
+            <li><strong>Radius &amp; Ulna (Forearm Bones):</strong> Can PRONATE (rotate so palm faces down) and SUPINATE (rotate so palm faces up). This flexibility allows grasping objects at different angles, essential for precision manipulation.</li>
+            <li><strong>Pelvic Anatomy:</strong> Varies dramatically among primates reflecting different locomotor strategies. Quadrupedal primates have longer pelvis; bipedal humans have shorter, bowl-shaped pelvis optimized for upright walking.</li>
+            <li><strong>Vertebral Column:</strong> Primates have variable spinal curvature. Quadrupedal primates have C-shaped spine (curves uniformly). Humans have S-shaped spine (neck curves inward, thorax curves outward, lumbar curves inward) — adaptation for maintaining upright posture and balancing bipedal movement.</li>
+          </ul>
+          <p><strong>Locomotor Modes:</strong></p>
+          <ul>
+            <li><strong>Quadrupedalism:</strong> Most primates (lemurs, monkeys) — walk on all fours. Allows stability but slower.</li>
+            <li><strong>Brachiation:</strong> Gibbons and siamangs — swing by arms through trees (arm over arm). Extremely fast and efficient in trees. Requires long arms and flexible shoulders.</li>
+            <li><strong>Knuckle-walking:</strong> Gorillas, chimpanzees, bonobos — walk on ground with knuckles (not palms) supporting weight, keeping fingers flexed. Terrestrial but maintains hand flexibility.</li>
+            <li><strong>Bipedalism:</strong> Humans — walk on two legs. Requires shortened pelvis, inward-turned toes, modified spine. Free hands for carrying, tool use. Slower but allows long-distance travel and sustained manual work.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Locomotor questions want you to explain WHY different primates use different modes — tied to environment and body size. Gibbons brachiate because they're light; apes are too heavy for efficient brachiation so knuckle-walk; humans bipedal for tool use and ground-based existence. Connect anatomy to behavior."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">WH</div>
+        <div>
+          <div class="scholar-name">William Howells</div>
+          <div class="scholar-tag">Physical Anthropologist — Comparative Anatomy &amp; Morphometry</div>
+          <div class="scholar-text">Conducted systematic comparative analysis of primate skeletal anatomy and human variation using precise morphometric methods (body and cranial measurements). His work demonstrated the continuity of anatomical features from primates through humans, showing humans as part of the primate order, not separately created. Established quantitative methods for comparative primatology.</div>
+          <div class="scholar-use">📝 Use for: primate anatomy, comparative methods, skeletal morphology, human-primate comparison, anatomical features.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3: BEHAVIORAL CHARACTERISTICS -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Behavioral Characteristics of Primates</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>👥 Social Organization &amp; Group Structure</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Most primates are SOCIAL animals</strong> — they live in groups rather than solitary. But group structure varies enormously:</p>
+          <ul>
+            <li><strong>Solitary:</strong> Orangutans — typically solitary, adult males especially territorial. Females + dependent young; males only interact for mating. Reflects diet (scattered fruiting trees don't support groups) and male intolerance.</li>
+            <li><strong>Pair-bonded:</strong> Gibbons and some New World monkeys — monogamous couples with dependent offspring. Joint territory defense, biparental care. Male and female bond closely.</li>
+            <li><strong>One-Male Groups:</strong> Gorillas — single dominant male (silverback) with several females and offspring. Male provides protection; females have no choice of mate. Hamadryas baboons also one-male structure (extremely male-dominated, high male violence).</li>
+            <li><strong>Multimale-Multifemale Groups:</strong> Most macaques, chimpanzees, bonobos — multiple males and females in complex hierarchies. Fission-fusion dynamics in some species (group size varies; members leave/join fluidly). Females form stable bonds with other females; males form coalitions with other males for dominance and territorial defense.</li>
+            <li><strong>Fission-Fusion (Chimpanzees):</strong> Loose associations of 25–100 individuals who form and reform temporary subgroups depending on activity (feeding parties of 2–10 animals; coalitions for territory patrol). Greatest flexibility in grouping.</li>
+          </ul>
+          <p><strong>Sex Differences in Groups:</strong> Many primates show sexual dimorphism (differences between males/females) reflecting social structure. Highly male-dominated groups (gorillas, hamadryas baboons) show larger males with bigger canines. Egalitarian groups show less dimorphism.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Social organization questions test whether you understand diversity — don't assume all primates live in large groups. Mention orangutan solitary, gibbon monogamous, gorilla one-male, chimpanzee fission-fusion as EXAMPLES of variation. This shows nuanced understanding."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3b">
+        <div class="acc-head" onclick="acc(this)"><span>💬 Communication &amp; Cognition</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Communication Systems:</strong> Primates use multiple communication channels:</p>
+          <ul>
+            <li><strong>Vocalizations:</strong> Species-specific calls — alarm calls (different calls for aerial predator vs. terrestrial predator), food calls, contact calls, aggressive barks. Gorillas have limited vocalizations; chimpanzees have pant-hoots, screams, food grunts. Primate calls are largely INNATE (not learned), though context of use is learned.</li>
+            <li><strong>Facial Expressions:</strong> Fear grin (teeth showing), play face (open mouth relaxed), threat yawn (showing canines). Primates are highly sensitive to facial expressions — key for social coordination.</li>
+            <li><strong>Body Postures &amp; Gestures:</strong> Erect posture = dominance/threat; hunched posture = submission. Arm movements, tail positions (in species with tails). Bonobo females raise arm to solicit mating or coalition support.</li>
+            <li><strong>Grooming &amp; Touch:</strong> Grooming (picking parasites/dirt from fur) is PRIMARY SOCIAL BEHAVIOR — reinforces bonds, de-escalates conflict, establishes dominance relationships. Most time spent in primate groups is grooming.</li>
+            <li><strong>Chemical Communication:</strong> Scent marking (in many species) — conveys information about territory, reproductive status, identity.</li>
+          </ul>
+          <p><strong>Language &amp; Apes:</strong> Laboratory studies have taught apes to understand and use SYMBOLS. Washoe (chimpanzee) learned American Sign Language (130+ signs). Koko (gorilla) learned sign language. These demonstrate that apes understand REFERENTIAL meaning (sign = object/action) but do NOT develop grammar in human sense. They lack SYNTAX (rule-based ordering). Chimpanzees can recognize sentences like "put ball in box" vs. "put box in ball" but struggle with complex grammar.</li>
+            <li><strong>Self-Recognition:</strong> Great apes (and some monkeys) show MIRROR SELF-RECOGNITION — can recognize themselves in mirrors, touching their own face when marked. This indicates SELF-AWARENESS, sense of separate identity. Most animals fail mirror test; humans, apes, dolphins, elephants pass.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Communication questions distinguish LANGUAGE (human, grammatical, creative) from COMMUNICATION (universal in primates). Mention ape sign language studies show referential understanding but NOT grammar — this shows apes have cognitive sophistication but language is uniquely human in its complexity."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3c">
+        <div class="acc-head" onclick="acc(this)"><span>🔧 Tool Use &amp; Intelligence</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Tool Use in Primates:</strong> Jane Goodall's revolutionary observation in 1960 — chimpanzees at Gombe Stream (Tanzania) fashioned sticks to fish for termites. This challenged the belief that tool-making was uniquely human. Subsequent research shows:</p>
+          <ul>
+            <li><strong>Chimpanzees:</strong> Most sophisticated tool users. Termite fishing (strip leaves from stick, insert into termite mound, extract termites). Stone tools (crack open nuts with stones). Leaf sponges (crumpled leaves soak up drinking water). Branches as weapons/displays. Some populations use different tools than others — cultural variation!</li>
+            <li><strong>Bonobos:</strong> Lesser tool users than chimps in wild, but capable in captivity. Less hunting/meat-eating than chimps; more terrestrial.</li>
+            <li><strong>Gorillas:</strong> Minimal tool use in wild. Primarily use body size and strength rather than tools.</li>
+            <li><strong>Orangutans:</strong> Solitary forest dwellers; less tool use in wild but capable. Some use sticks to test water depth.</li>
+            <li><strong>Old World Monkeys:</strong> Minimal tool use naturally, but capable of learning in captivity (e.g., macaques using stones for cracking shellfish in some populations).</li>
+            <li><strong>New World Monkeys:</strong> Capuchins show most sophisticated tool use among monkeys — crack nuts with stones (generations of learning).</li>
+          </ul>
+          <p><strong>Cultural Transmission:</strong> Chimpanzee tool use shows CULTURAL variation — different groups use different tools for same task (some use moss sponges, others don't; some use sticks to probe, others don't). Skills are learned from mothers/group members over years, not innate. This is PROTO-CULTURE — behavior transmitted socially across generations.</p>
+          <p><strong>Problem-solving &amp; Planning:</strong> Chimpanzees show ability to solve novel problems through insight and trial-and-error. Stack boxes to reach hanging fruit. Plan hunting strategies cooperatively. Delayed gratification (in some measure). But language, abstract symbolic thought, and moral reasoning remain distinctively human.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Tool use questions should include Jane Goodall's Gombe studies, termite fishing example, and cultural variation between chimpanzee groups. Emphasize that while tool use isn't uniquely human, human tool complexity and abstract tool design IS unique. Humans make tools to make tools; apes don't."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3d">
+        <div class="acc-head" onclick="acc(this)"><span>⚖️ Dominance, Conflict &amp; Reconciliation</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Dominance Hierarchies:</strong> Most primates live in groups with LINEAR or NEAR-LINEAR dominance hierarchies — individual A dominates B, B dominates C, etc. Established through aggression, threats, submissive behavior. Higher-ranking individuals get preferential access to food, mates, resting spots. Hierarchies are more rigid in some species (hamadryas baboons, gorillas) and more flexible in others (bonobos, some macaque groups).</p>
+          <p><strong>Aggression &amp; Conflict Resolution:</strong> Primates show varying levels of aggression and violence:</p>
+          <ul>
+            <li><strong>Chimpanzees:</strong> Highly aggressive, males hunt red colobus monkeys and eat meat. Territorial warfare — males raid neighboring communities, kill rivals, take territory. Males form coalitions to challenge alpha male. High male intrasexual (male-on-male) competition.</li>
+            <li><strong>Bonobos:</strong> Less aggressive (sometimes called "pygmy chimpanzees" though actually separate species). Females form coalitions against males, preventing male dominance. More affiliative and sexual. Rarely kill for meat or in warfare.</li>
+            <li><strong>Gorillas:</strong> Low aggression between individuals (though silverback male will fight to protect group). Males are gentle giants despite size difference. Minimal tool use, more vegetarian (bamboo).</li>
+          </ul>
+          <p><strong>Reconciliation &amp; Affiliative Behavior:</strong> Frans de Waal's work (starting 1980s) shows that after conflicts, primates RECONCILE — rivals engage in affiliative behavior (grooming, touching, sitting together). This reduces post-conflict stress and maintains group cohesion. Reconciliation is especially common in apes. Some species mediate conflicts (third party pulls apart fighters). Chimps engage in consolation — comforting distressed individuals.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Dominance questions should balance aggression with cooperation — primates are not simply 'nasty, brutish' but show complex strategies of alliance, reconciliation, and emotional bonds. Mention de Waal's reconciliation work as evidence of emotional sophistication and conflict resolution capacity."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#dc2626">JG</div>
+        <div>
+          <div class="scholar-name">Jane Goodall</div>
+          <div class="scholar-tag">Primatologist — Gombe Stream (Tanzania) — Chimpanzee Field Studies (1960–present)</div>
+          <div class="scholar-text">Revolutionized primatology through 60+ years of continuous field observation of wild chimpanzees. Documented tool use (termite fishing) — challenging belief that tool-making was uniquely human. Described individual personalities, family bonds, hunting, territorial warfare, and complex social behavior. Established long-term field study as standard methodology. Founded Jane Goodall Institute for wildlife conservation and animal welfare.</div>
+          <div class="scholar-use">📝 Use for: chimpanzee behavior, tool use, field methodology, primate intelligence, territorial behavior, social organization, Gombe studies.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c3aed">DF</div>
+        <div>
+          <div class="scholar-name">Dian Fossey</div>
+          <div class="scholar-tag">Primatologist — Mountain Gorillas (Rwanda) — Long-term Field Study (1967–1985)</div>
+          <div class="scholar-text">Pioneered the study of mountain gorillas in Rwanda's Virunga Mountains through 18 years of continuous observation. Demonstrated that gorillas are gentle, family-oriented, intelligent animals — contradicting prevailing images of brutal "King Kong" stereotypes. Documented infancy, play, learning, social bonds. Her habituation techniques (slowly gaining trust of gorillas) became standard. Became advocate for gorilla conservation; murdered in 1985 under disputed circumstances. Her work was transformative for conservation biology and animal protection.</div>
+          <div class="scholar-use">📝 Use for: gorilla behavior, mountain gorillas, field habituation methods, conservation anthropology, primate intelligence, social bonds.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e40af">FDW</div>
+        <div>
+          <div class="scholar-name">Frans de Waal</div>
+          <div class="scholar-tag">Primatologist — Behavioral Ecology — Reconciliation &amp; Emotional Life</div>
+          <div class="scholar-text">Dutch primatologist who documented reconciliation behavior in primates and other animals — after conflicts, former combatants engage in affiliative behavior (grooming, embracing, mounting) to restore relationships. His work established that animals have emotional complexity, social complexity, and capacity for conflict resolution. Challenged view of nature as "red in tooth and claw"; showed altruism, fairness, empathy in primates. Author of Primates and Philosophers, Good Natured, and numerous influential books.</div>
+          <div class="scholar-use">📝 Use for: reconciliation behavior, primate emotions, affiliative behavior, conflict resolution, behavioral ecology, animal consciousness.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4: HOMINOIDS VS OTHER PRIMATES -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Hominoids vs Other Primates: Key Comparisons</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🦍 Great Apes: Anatomy &amp; Classification</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>What Makes Apes Different From Monkeys?</strong></p>
+          <ul>
+            <li><strong>No Tail:</strong> Apes lack external tails entirely (monkeys have prominent tails for balance in trees). Loss of tail reflects transition to more terrestrial/semi-terrestrial existence.</li>
+            <li><strong>Body Size:</strong> Apes are MUCH LARGER than monkeys. Gibbons (smallest apes) ~7 kg; orangutans ~40 kg; gorillas ~180 kg males, ~90 kg females. Size reflects shift from arboreal to semi-terrestrial life.</li>
+            <li><strong>Brachiating Adaptation:</strong> Apes have long arms relative to legs (arm-to-leg ratio higher than monkeys), and highly mobile shoulder joints. Gibbons are spectacular brachiators; other apes use modified brachiation. Humans lost brachiating anatomy — our relatively short arms reflect bipedalism.</li>
+            <li><strong>Knuckle-walking (Ground Locomotion):</strong> Gorillas, chimpanzees, bonobos walk on ground with knuckles supporting weight (not palm). Forefinger and middle finger form supporting pillar. Keeps hands partially flexed and dexterous. Represents intermediate stage between arboreal brachiation and full bipedalism.</li>
+            <li><strong>Brain Size:</strong> All apes have larger brains than monkeys. Gibbons ~105 cc; orangutans ~405 cc; gorillas ~500 cc; chimpanzees ~420 cc; humans ~1350 cc. But brain size alone doesn't determine intelligence (gorillas don't show greater problem-solving than chimps despite larger brains).</li>
+            <li><strong>Intelligence &amp; Learning:</strong> Apes show greater behavioral flexibility, innovation, learning capacity than monkeys. Longer juvenile period allows extensive learning. Complex tool use (especially chimps), self-awareness (mirror test), understanding cause-effect, planning.</li>
+            <li><strong>Dental Formula:</strong> Apes retain 2-1-2-3 (32 teeth). Canines are relatively large in apes (especially males) reflecting male-male competition and threat display (particularly prominent in gorillas, chimps).</li>
+          </ul>
+          <p><strong>Great Apes in Detail:</strong></p>
+          <ul>
+            <li><strong>Orangutan (Pongo):</strong> Southeast Asia (Borneo, Sumatra). Highly arboreal despite large body size. Solitary adults (fission). Reddish-brown fur. Relatively quiet. Intelligent tool users. Facing extinction due to habitat loss (palm oil plantations). ~13,000 wild individuals remaining.</li>
+            <li><strong>Gorilla (Gorilla):</strong> Central Africa (congo basin). Largest primate (males 180 kg). Terrestrial herbivore (bamboo, leafy vegetation). One-male groups, silverback male leads/protects. Intelligent, gentle despite power. Mountain gorillas endangered; lowland gorillas more numerous. ~100,000 wild individuals.</li>
+            <li><strong>Chimpanzee (Pan troglodytes):</strong> Central Africa. Highly social, complex fission-fusion groups. Omnivorous (some hunting of colobus monkeys). Tool use sophisticated. Males form coalitions, engage in territorial warfare. Most studied ape. ~250,000–300,000 wild individuals.</li>
+            <li><strong>Bonobo (Pan paniscus):</strong> Congo Basin (Democratic Republic of Congo). Recently recognized as separate from chimpanzee (~1 million years ago divergence). Less aggressive than chimps. Females form coalitions against male dominance (unusual among primates). More sexually affiliative. ~15,000–30,000 wild individuals.</li>
+            <li><strong>Gibbon (Hylobates):</strong> Southeast Asia forests. Smallest ape (~7 kg). Most perfectly adapted to brachiation — can swing 50 km per day through treetops. Monogamous (rare in primates). Call duets (male-female sing together). ~11 species, many endangered.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Ape characteristics questions want specific examples: mention no tail, long arms, large brains, tool use, social complexity. For each ape, know: habitat, diet, group structure, conservation status. This shows comprehensive knowledge of actual living diversity, not just abstract characteristics."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4b">
+        <div class="acc-head" onclick="acc(this)"><span>👨👨‍🦲 Humans vs Great Apes: Key Differences &amp; Similarities</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Genetic Comparison:</strong> Molecular evidence shows:</p>
+          <ul>
+            <li>Humans and chimpanzees share ~98.7% DNA</li>
+            <li>Humans and gorillas share ~98.3% DNA</li>
+            <li>Humans and orangutans share ~97.7% DNA</li>
+            <li>This genetic similarity reflects relatively recent common ancestry — humans and chimp last common ancestor lived ~6–7 million years ago (mya); humans and gorilla ~10 mya.</li>
+          </ul>
+          <p><strong>Anatomical Comparison (Humans vs. Apes):</strong></p>
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Trait</th>
+                <th>Gorilla</th>
+                <th>Chimpanzee</th>
+                <th>Human</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Locomotion</strong></td>
+                <td>Knuckle-walking (terrestrial)</td>
+                <td>Knuckle-walking &amp; quadrupedal</td>
+                <td>Bipedal (fully upright)</td>
+              </tr>
+              <tr>
+                <td><strong>Pelvis</strong></td>
+                <td>Narrow, elongated</td>
+                <td>Narrow, elongated</td>
+                <td>Short, bowl-shaped (for upright posture)</td>
+              </tr>
+              <tr>
+                <td><strong>Spine</strong></td>
+                <td>C-shaped curve</td>
+                <td>C-shaped curve</td>
+                <td>S-shaped curve (neck + lumbar inward, thorax outward)</td>
+              </tr>
+              <tr>
+                <td><strong>Leg Length</strong></td>
+                <td>Relatively short</td>
+                <td>Relatively short</td>
+                <td>Much longer than arms (1:1 leg-arm ratio)</td>
+              </tr>
+              <tr>
+                <td><strong>Foot</strong></td>
+                <td>Opposable big toe, grasping</td>
+                <td>Opposable big toe, grasping</td>
+                <td>Non-prehensile, big toe aligned (for walking)</td>
+              </tr>
+              <tr>
+                <td><strong>Brain Size</strong></td>
+                <td>~500 cc</td>
+                <td>~420 cc</td>
+                <td>~1350 cc</td>
+              </tr>
+              <tr>
+                <td><strong>Canine Teeth</strong></td>
+                <td>Large, dimorphic</td>
+                <td>Large, dimorphic</td>
+                <td>Reduced, small</td>
+              </tr>
+              <tr>
+                <td><strong>Language Capacity</strong></td>
+                <td>No grammar, no syntax</td>
+                <td>No grammar, no syntax</td>
+                <td>Full grammatical language with syntax</td>
+              </tr>
+              <tr>
+                <td><strong>Tool Making</strong></td>
+                <td>Minimal in wild</td>
+                <td>Complex tool use (termite fishing, nut cracking)</td>
+                <td>Highly complex, abstract tools; tools to make tools</td>
+              </tr>
+              <tr>
+                <td><strong>Culture</strong></td>
+                <td>Minimal cultural transmission</td>
+                <td>Proto-cultural (regional variation in tool use)</td>
+                <td>Extensive culture, symbolic meaning, morality</td>
+              </tr>
+              <tr>
+                <td><strong>Childhood Dependency</strong></td>
+                <td>~3–4 years</td>
+                <td>~4–5 years</td>
+                <td>14+ years (to teens)</td>
+              </tr>
+              <tr>
+                <td><strong>Lifespan (Wild)</strong></td>
+                <td>~35–40 years</td>
+                <td>~35–45 years</td>
+                <td>~60–80 years (shorter in traditional societies)</td>
+              </tr>
+            </tbody>
+          </table>
+          <p><strong>Behavioral Comparisons:</strong></p>
+          <ul>
+            <li><strong>Hunting &amp; Meat-eating:</strong> Chimpanzees hunt colobus monkeys cooperatively, engaging in meat-sharing (sometimes withheld as social strategy). Gorillas are herbivorous. Humans were historically hunters, then farmers, omnivorous with dietary variability.</li>
+            <li><strong>Warfare &amp; Territoriality:</strong> Chimpanzees show territorial aggression, raiding neighboring communities. Bonobos show less warfare. Humans show complex patterns — cooperative war, ritual combat, but also elaborate peace-making systems (law, diplomacy).</li>
+            <li><strong>Child Care &amp; Pair Bonding:</strong> Apes show limited pair bonding (except gibbons). Humans show diverse mating systems (monogamy, polygyny, polyandry) with cultural elaboration. Extended family care of children (alloparenting) in humans, less so in other apes.</li>
+            <li><strong>Moral Cognition:</strong> Primates show some sense of fairness (inequity aversion in capuchin studies), reconciliation, consolation. But human MORALITY is uniquely elaborate — abstract principles (justice, rights, duties), moral language, conscience, judgment of abstract actions.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Comparison questions should use the table format — give specific anatomical/behavioral differences with numbers when possible. For each difference, explain the FUNCTIONAL significance. Bipedalism → upright posture → free hands for tools and carrying. Large brain → language and abstract thought. Extended childhood → extensive learning and cultural transmission. This shows understanding of form-function relationships."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e3a8a">BB</div>
+        <div>
+          <div class="scholar-name">Birutė Galdikas</div>
+          <div class="scholar-tag">Primatologist — Orangutans (Borneo) — Long-term Field Study (1971–present)</div>
+          <div class="scholar-text">Pioneered long-term study of wild orangutans in Borneo, Indonesia since 1971. Demonstrated orangutan intelligence, tool use, and complex social behavior despite solitary lifestyle. Documented infant learning, mother-infant bonds lasting many years, and problem-solving capabilities. Established Orangutan Foundation International for conservation of endangered wild orangutans. Called one of Leakey's "Trimates" (alongside Goodall and Fossey — all studied by mentor Louis Leakey).</div>
+          <div class="scholar-use">📝 Use for: orangutan behavior, field methodology, solitary primate social behavior, tool use in great apes, conservation anthropology.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5: PRIMATOLOGY METHODS & STUDIES -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Primatology: Methods &amp; Key Studies</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔬 Field Primatology Methods</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Long-term Field Observation:</strong> The cornerstone of primatology, established by Goodall, Fossey, and Galdikas. Studies are longitudinal (10+ years, often 20–40+ years), allowing understanding of:</p>
+          <ul>
+            <li>Life histories (birth, maturation, reproduction, death)</li>
+            <li>Generational dynamics (mothers teaching offspring)</li>
+            <li>Social changes over time (leadership changes, fission/fusion)</li>
+            <li>Environmental variation (seasonal patterns, climate impacts)</li>
+          </ul>
+          <p><strong>Habituation:</strong> Gradual process of accustoming wild primates to human presence. Researchers move slowly, avoid direct eye contact, spend weeks/months approaching until animals ignore them. Essential for detailed observation without interference. Habituation takes months to years.</p>
+          <p><strong>Focal Animal Sampling:</strong> Follow one individual continuously, recording all behaviors. Provides detailed behavioral profile. Contrast with scan sampling (snapshot at regular intervals) or ad libitum sampling (record interesting behaviors as observed).</li>
+          <p><strong>Behavioral Categories:</strong> Researchers code behaviors: feeding, resting, traveling, affiliative (grooming, playing), aggressive, reproductive. Time budgets quantify: % of time spent feeding vs. socializing, etc.</p>
+          <p><strong>Technology in Primatology:</strong></p>
+          <ul>
+            <li><strong>Radio Telemetry:</strong> Collars with radio transmitters track animal movements, ranging patterns, home range size.</li>
+            <li><strong>GPS &amp; GIS:</strong> Precise location tracking and habitat mapping.</li>
+            <li><strong>Genetic Analysis:</strong> DNA from fecal samples (non-invasive) or blood determines parentage, kinship, population genetic structure.</li>
+            <li><strong>Camera Traps:</strong> Automatic cameras document rare events, nocturnal activity, predation.</li>
+            <li><strong>Acoustic Analysis:</strong> Record and analyze vocalizations — call types, context, individual recognition.</li>
+          </ul>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Methodology questions test understanding of how researchers ACTUALLY STUDY wild primates. Mention habituation (essential first step), focal animal sampling, behavioral categories, long-term commitment. Show that conclusions about intelligence/culture rest on decades of careful observation, not speculation."</div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p5b">
+        <div class="acc-head" onclick="acc(this)"><span>🇮🇳 Primatology in India</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Indian Primates:</strong> India is home to several primate species:</p>
+          <ul>
+            <li><strong>Rhesus Macaque (Macaca mulatta):</strong> Widely distributed across India. Highly adaptable, found in temples, cities, forests. Extensively studied — thousands of research papers. Often used in laboratory research (ethical controversies). ~200,000–500,000 in wild India. Central to understanding Old World monkey behavior and ecology.</li>
+            <li><strong>Hanuman Langur / Northern Plains Gray Langur (Semnopithecus entellus):</strong> Distributed across India. Sacred to Hindus (Hanuman = monkey deity). Leaf-eating specialists (folivorous). Multi-female groups. Extensively studied by Indian primatologists. Key discovery: Infanticide hypothesis.</li>
+            <li><strong>Lion-tailed Macaque (Macaca silenus):</strong> Endemic to Western Ghats, southern India. Rare, endangered (~3,000–4,000 remaining). Highly endangered due to habitat loss. Conservation priority.</li>
+            <li><strong>Nilgiri Langur (Semnopithecus johnii):</strong> Endemic to Nilgiri Hills, southern India. Rare, endangered.</li>
+            <li><strong>Slender Loris (Loris tardigradus):</strong> Nocturnal, small, endemic to southern India (Western Ghats). Rarely studied.</li>
+          </ul>
+          <p><strong>Key Indian Primatology Studies:</strong></p>
+          <ul>
+            <li><strong>S.M. Mohnot (Monkey Man of India):</strong> Pioneering Indian primatologist who studied Hanuman langurs in Jodhpur, Rajasthan since 1960s. First long-term Indian study. Documented behavior, ecology, population dynamics. Advanced understanding of Indian primates.</li>
+            <li><strong>Infanticide in Langurs (Hrdy &amp; Mohnot):</strong> Sarah Blaffer Hrdy (American primatologist) studied infanticide in langurs — when male takeovers occur, incoming males kill unrelated infants. Mothers respond by resuming estrus, allowing reproduction with new males. Controversial finding — initially dismissed as artifact of captivity/observation, but later confirmed across populations and species. Demonstrates that reproductive strategy includes infanticide (fitness advantage to killer male; sad but real).</li>
+            <li><strong>Macaque Studies:</strong> Studies of rhesus and bonnet macaques investigated: aggression, kinship, maternal behavior, nutrition, disease transmission.</li>
+          </ul>
+          <p><strong>Conservation Issues:</strong> Indian primates face habitat loss (deforestation, agriculture, urban expansion), human-wildlife conflict (crop raiding by macaques/langurs), poaching (for pet trade, traditional medicine). Protected areas (national parks, sanctuaries) provide refuge but are often insufficient. Religious/cultural significance of some species (langurs, macaques) provides some protection but also conflicts (temple macaques overpopulation in urban areas).</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Indian primatology questions want you to name Indian primate species, mention key researchers (Mohnot especially), and discuss conservation challenges. The infanticide discovery (Hrdy + Mohnot) is important — it changed understanding of primate reproductive strategies and showed that data must be replicated across populations before acceptance."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#dc2626">HR</div>
+        <div>
+          <div class="scholar-name">Sarah Blaffer Hrdy</div>
+          <div class="scholar-tag">Primatologist &amp; Evolutionary Anthropologist — Infanticide &amp; Maternal Behavior</div>
+          <div class="scholar-text">American primatologist who conducted groundbreaking studies on infanticide in primates, particularly in Hanuman langurs. Discovered that when males take over groups, they kill unrelated infants, causing mothers to resume reproduction with the new male. Initially controversial (seemed too brutal for "natural"), but replicated across populations. Work demonstrated that reproductive strategy includes infanticide as male fitness maximization. Expanded primate studies to include female perspectives and maternal behavior — previously overlooked.</div>
+          <div class="scholar-use">📝 Use for: infanticide in primates, reproductive strategies, langur studies, maternal behavior, evolutionary behavior, human reproductive ecology.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">SMM</div>
+        <div>
+          <div class="scholar-name">S.M. Mohnot</div>
+          <div class="scholar-tag">Indian Primatologist — Hanuman Langur (Jodhpur) — Field Studies (1960s–present)</div>
+          <div class="scholar-text">Pioneering Indian primatologist who conducted the first long-term Indian study of wild primates — Hanuman langurs at Jodhpur, Rajasthan since 1960s. Documented behavior, ecology, reproduction, and discovered infanticide in langurs. Worked collaboratively with international researchers like Sarah Hrdy. Advanced primatology in India and established field study as appropriate methodology for Indian universities. Called "Monkey Man of India" for his dedication to primate research.</div>
+          <div class="scholar-use">📝 Use for: Indian primatology, langur behavior, field methodology in India, infanticide discovery, monkey research in India.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">LK</div>
+        <div>
+          <div class="scholar-name">Louis Leakey</div>
+          <div class="scholar-tag">Paleontologist &amp; Anthropologist — Founder of Modern Primatology</div>
+          <div class="scholar-text">Legendary paleontologist (and director of Nairobi National Museum) who recognized the importance of studying living primates to understand human evolution. In the 1960s, he recruited and funded three young women — Jane Goodall (chimpanzees), Dian Fossey (gorillas), and Birutė Galdikas (orangutans) — to conduct groundbreaking long-term field studies. These "Trimates" revolutionized primatology. Leakey believed that understanding our closest living relatives would illuminate human nature. His vision created modern behavioral primatology.</div>
+          <div class="scholar-use">📝 Use for: history of primatology, Goodall/Fossey/Galdikas, primate field methodology, human-primate comparison, evolutionary anthropology, conservation.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section id="compare">
+      <div class="pillar-divider"><span class="pillar-badge p1c">TABLE</span><span>Primate Comparative Overview</span></div>
+      <table class="compare">
+        <thead>
+          <tr>
+            <th>Characteristic</th>
+            <th>Old World Monkeys</th>
+            <th>Gibbons</th>
+            <th>Great Apes</th>
+            <th>Humans</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Body Size</strong></td>
+            <td>Small-medium (2–30 kg)</td>
+            <td>Small (7 kg)</td>
+            <td>Large (40–180 kg)</td>
+            <td>Medium-large (40–100 kg)</td>
+          </tr>
+          <tr>
+            <td><strong>Brain Size</strong></td>
+            <td>40–100 cc</td>
+            <td>105 cc</td>
+            <td>400–500 cc</td>
+            <td>1200–1500 cc</td>
+          </tr>
+          <tr>
+            <td><strong>Tail</strong></td>
+            <td>Present, long</td>
+            <td>Absent</td>
+            <td>Absent</td>
+            <td>Absent (coccyx)</td>
+          </tr>
+          <tr>
+            <td><strong>Primary Locomotion</strong></td>
+            <td>Quadrupedal arboreal</td>
+            <td>Brachiation (arm swinging)</td>
+            <td>Knuckle-walking terrestrial</td>
+            <td>Fully bipedal</td>
+          </tr>
+          <tr>
+            <td><strong>Social Group Structure</strong></td>
+            <td>Multi-male, multi-female groups</td>
+            <td>Pair-bonded (monogamous)</td>
+            <td>Varies: one-male (gorilla), fission-fusion (chimp), solitary (orangutan)</td>
+            <td>Variable (monogamy, polygyny, polyandry)</td>
+          </tr>
+          <tr>
+            <td><strong>Tool Use</strong></td>
+            <td>Minimal (rare)</td>
+            <td>None documented</td>
+            <td>Complex (especially chimps)</td>
+            <td>Highly complex, abstract</td>
+          </tr>
+          <tr>
+            <td><strong>Language Capacity</strong></td>
+            <td>Calls, no grammar</td>
+            <td>Calls, duets, no grammar</td>
+            <td>Referential comprehension, limited grammar</td>
+            <td>Full grammatical language, syntax, semantics</td>
+          </tr>
+          <tr>
+            <td><strong>Cultural Transmission</strong></td>
+            <td>Minimal</td>
+            <td>Minimal</td>
+            <td>Proto-cultural (chimp regional variation)</td>
+            <td>Extensive, symbolic culture</td>
+          </tr>
+          <tr>
+            <td><strong>Juvenile Dependency Period</strong></td>
+            <td>2–3 years</td>
+            <td>2–3 years</td>
+            <td>3–5 years</td>
+            <td>14+ years (to teens)</td>
+          </tr>
+          <tr>
+            <td><strong>Estimated Wild Population</strong></td>
+            <td>~4 million species (collectively)</td>
+            <td>~400,000</td>
+            <td>~300,000 (chimps), 100,000 (gorillas), 13,000 (orangutans)</td>
+            <td>~8 billion</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p5c">PAST YEAR QUESTIONS</span><span>Characteristics of Primates</span></div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Diagnostic Features of Order Primates (2022, 20 marks)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2022">2022</span>
+              <span>"Describe the diagnostic features of Order Primates and explain their significance for understanding primate evolution and ecology."</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Comprehensive question on primate DEFINITION. Wants: all major characteristics + functional explanations (why these traits matter) + how they relate to evolutionary history + connection to ecology (arboreal adaptation).</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (1 mark):</strong> Order Primates defined by suite of characteristics reflecting arboreal adaptation. ~500 species, primarily tropical. Understanding these features illuminates primate evolution and human place within primates.</li>
+                <li><strong>Anatomical Characteristics (10 marks, 2 each):</strong>
+                  <ul>
+                    <li><strong>Grasping Hands/Feet:</strong> Opposable thumbs, pentadactyly, friction ridges. Significance: grip branches securely, manipulate objects, tactile sensitivity allows non-specialized diet (feeding selectivity).</li>
+                    <li><strong>Binocular/Stereoscopic Vision:</strong> Forward-facing eyes, postorbital bar/closure, color vision, reduced olfaction. Significance: judge distances accurately for safe movement through trees; color vision identifies ripe fruits; reduced reliance on smell allows diurnal activity.</li>
+                    <li><strong>Enlarged Brain:</strong> Particularly expanded neocortex, high encephalization quotient. Significance: problem-solving, learning, memory, behavioral flexibility. Supports extended childhood and cultural transmission.</li>
+                    <li><strong>Generalized Dentition:</strong> Unspecialized teeth (2-1-2-3 or 3-1-3-3). Significance: omnivorous diet, feeding flexibility. Not specialized for single food type like herbivore or carnivore.</li>
+                    <li><strong>Arboreal Adaptations in Skeleton:</strong> Clavicle retained, mobile shoulder, pronating/supinating forearms. Significance: flexible movement through 3D environment; allows diverse locomotor modes (brachiation, quadrupedalism, bipedalism in humans).</li>
+                  </ul>
+                </li>
+                <li><strong>Behavioral/Reproductive Characteristics (4 marks):</strong> Social living (group living), complex communication, long juvenile dependency, single births, long lifespan. Significance: extended learning period allows cultural transmission; group living supports predator defense and cooperative feeding; communication coordinates group activity.</li>
+                <li><strong>Ecological Significance (3 marks):</strong> These features enable primates to exploit arboreal niche — tree-dwelling environment that requires: reliable grip (hands/feet), accurate distance judgment (binocular vision), tool use and problem-solving (large brain), dietary flexibility (generalized teeth), social cooperation (group living). Arboreal niche drove primate evolution.</li>
+                <li><strong>Evolutionary Significance (2 marks):</strong> These characteristics appear early in primate evolution and persist through modern primates — showing descent from common arboreal ancestor. Variations in these traits (e.g., tail loss in apes, brain expansion in humans) reflect adaptive radiation to different ecological niches.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>diagnostic features</span><span>grasping hands</span><span>binocular vision</span><span>enlarged brain</span><span>generalized dentition</span><span>arboreal adaptation</span><span>postorbital closure</span><span>opposable thumbs</span><span>social organization</span><span>evolutionary significance</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> The key to high marks is explaining functional significance of each feature — not just listing characteristics. For each trait, explain WHY it matters for arboreal life or group living. This shows understanding of adaptation, not mere memorization.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Anatomical Distinctions — Hominoids vs. Other Primates (2019, 15 marks)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2019">2019</span>
+              <span>"Discuss the anatomical features that distinguish Hominoids (apes) from other primates and explain the evolutionary significance of these differences."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants comparison (apes vs. monkeys specifically) + listing of distinguishing features + explanation of functional significance + evolutionary implications (shift from arboreal to terrestrial, increased brain complexity). Common high-frequency question type.</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition (1 mark):</strong> Hominoidea (apes) are superfamily including gibbons, great apes (orangutan, gorilla, chimp, bonobo), and humans. Distinct from Cercopithecoidea (Old World monkeys).</li>
+                <li><strong>Key Distinctions (8 marks, detailed):</strong>
+                  <ul>
+                    <li><strong>No Tail:</strong> Apes lack external tail; monkeys have prominent tails (balance in trees). Significance: tail loss reflects transition to terrestrial/semi-terrestrial existence where tail unnecessary for balance.</li>
+                    <li><strong>Body Size:</strong> Apes much larger (7–180 kg) than most monkeys (2–30 kg). Significance: size increase made brachiating inefficient; larger animals more terrestrial. Size supports greater strength for ground-living.</li>
+                    <li><strong>Long Arms &amp; Brachiating Adaptation:</strong> Apes have arm-to-leg ratio favoring arms (especially gibbons). Shoulder mobility for brachiation and manipulation. Significance: energy-efficient movement in trees (gibbons); basis for knuckle-walking ground locomotion (gorillas, chimps).</li>
+                    <li><strong>Brain Size:</strong> Apes have proportionately larger brains (300–500 cc) than monkeys (40–100 cc). Apes especially show neocortex expansion. Significance: greater cognitive capacity, problem-solving, innovation, social complexity.</li>
+                    <li><strong>Dental Canines:</strong> Apes have larger canines (particularly males) than expected for body size — used in threat/aggression display. Monkeys also have large canines but different functional relationship to body size. Significance: canine dimorphism reflects male-male competition strategies.</li>
+                    <li><strong>Social Complexity:</strong> Apes show more variable and flexible social structures (orangutan solitary, gibbon monogamous, gorilla one-male, chimp multimale-multifemale, bonobo female-philopatric) compared to relatively standardized monkey groups. Significance: reflects greater behavioral flexibility and learning capacity.</li>
+                  </ul>
+                </li>
+                <li><strong>Evolutionary Significance (4 marks):</strong>
+                  <ul>
+                    <li>Transition from arboreal quadrupedalism to terrestrial/semi-terrestrial movement (visible in knuckle-walking)</li>
+                    <li>Increased brain size enables greater learning, innovation, symbolic thought (culminating in human language and abstract reasoning)</li>
+                    <li>Loss of tail allows bipedalism in humans (fundamental human adaptation)</li>
+                    <li>Increased social complexity and tool use (especially in chimps) — foundation for human culture</li>
+                  </ul>
+                </li>
+                <li><strong>Taxonomic Implication (2 marks):</strong> These distinctions show that apes are evolutionary progression from monkeys — they represent increasing complexity and behavioral flexibility. Humans are apes, continuous with this progression. We are not separate from nature; we are primates.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Hominoidea</span><span>apes</span><span>no tail</span><span>long arms</span><span>brachiating</span><span>large brain</span><span>social complexity</span><span>behavioral flexibility</span><span>knuckle-walking</span><span>bipedalism</span><span>evolutionary significance</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Use a comparison format — For each ape characteristic, note how it differs from monkeys AND explain functional significance. The evolutionary significance section is where you demonstrate comprehensive understanding — show how ape features set stage for human evolution.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Social Organization of Primates (2017, 20 marks)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2017">2017</span>
+              <span>"Give an account of the social organization among primates, highlighting the diversity of group structures and the factors influencing variation."</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Comprehensive question on primate sociality. Wants: description of different social structures (solitary, monogamous, one-male, multimale-multifemale) + specific examples + factors explaining variation (ecology, body size, sexual dimorphism, mating systems) + implications (dominance, cooperation, conflict).</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (2 marks):</strong> Most primates are social animals living in groups. But social structures vary enormously — solitary, pair-bonded, one-male, multimale-multifemale. Variation reflects different ecological pressures and evolutionary strategies.</li>
+                <li><strong>Social Structure Types (8 marks, detailed examples):</strong>
+                  <ul>
+                    <li><strong>Solitary:</strong> Orangutans (adult males especially). Females + dependent offspring; males only interact for mating. Example: Borneo rainforests, scattered fruiting trees don't support groups.</li>
+                    <li><strong>Monogamous Pairs:</strong> Gibbons, some New World monkeys. Male-female bonded pair with dependent offspring. Joint territory defense. Biparental care. Example: Gibbons singing duets in Southeast Asian forests.</li>
+                    <li><strong>One-Male/Multi-Female:</strong> Gorillas (one silverback with 5–15 females), hamadryas baboons, some colobus. Single powerful male controls females; females have no mate choice (reproductive monopoly). Example: Mountain gorillas, Virunga Mountains.</li>
+                    <li><strong>Multimale-Multifemale:</strong> Most macaques, chimpanzees, most Old World monkeys. Multiple males and females with complex hierarchies. Females form coalitions; males form coalitions for dominance. Example: Gombe chimpanzees (25–100 individuals, fission-fusion).</li>
+                  </ul>
+                </li>
+                <li><strong>Ecological Factors (4 marks):</strong>
+                  <ul>
+                    <li><strong>Food Distribution:</strong> Scattered food (orangutan diet) supports solitary foraging; clumped food supports groups. Fruit vs. leaf eating affects group size and stability.</li>
+                    <li><strong>Predation Pressure:</strong> Higher predation risk favors group living (more eyes to spot predators, group defense). Low predation can support solitary existence.</li>
+                    <li><strong>Body Size:</strong> Large animals (orangutan, gorilla) less efficient at brachiation, shift terrestrial. Small animals (gibbons) maintain arboreal territory-based monogamy.</li>
+                    <li><strong>Reproductive Synchrony:</strong> Female reproductive synchrony affects male mating strategy. Synchronized breeding → multiple females in estrus → benefits from multimale group; asynchronous breeding → benefits from one-male monopoly.</li>
+                  </ul>
+                </li>
+                <li><strong>Social-Sexual Factors (3 marks):</strong>
+                  <ul>
+                    <li><strong>Sexual Dimorphism:</strong> Extreme dimorphism (males >40% heavier, larger canines) indicates intense male-male competition and one-male social systems (males compete for access to females). Low dimorphism indicates more equal mating opportunities.</li>
+                    <li><strong>Mating System:</strong> Monogamy (gibbon), polygyny (gorilla, most primates), or promiscuity (multimale groups) affects male-female relationships and parental investment.</li>
+                    <li><strong>Infant Care:</strong> Monogamous primates show biparental care (both parents invest). Polygynous primates show primarily maternal care; males invest little in offspring (except protecting territory from rival males).</li>
+                  </ul>
+                </li>
+                <li><strong>Social Dynamics &amp; Cooperation (2 marks):</strong> Dominance hierarchies, coalition formation, cooperation in defense and hunting, reconciliation after conflict. Differences between species reflect social structure (hierarchical one-male vs. more egalitarian multifemale coalitions).</li>
+                <li><strong>Implications for Human Evolution (1 mark):</strong> Human ancestors likely multimale-multifemale with sexual dimorphism suggesting polygyny or mixed mating patterns. Understanding primate social variation helps contexttualize human social evolution.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>social organization</span><span>solitary</span><span>monogamous</span><span>one-male groups</span><span>multimale-multifemale</span><span>fission-fusion</span><span>dominance hierarchies</span><span>sexual dimorphism</span><span>ecological factors</span><span>food distribution</span><span>predation</span><span>coalition</span><span>cooperation</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> The key is explaining VARIATION — don't just describe one group type but contrast multiple types and explain WHY each exists under particular conditions. Use specific examples (Gombe chimps, Virunga gorillas, gibbon duets). The ecological factors section is where synthesis earns high marks.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Morphological Features &amp; Taxonomic Significance (2014, 15 marks)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2014">2014</span>
+              <span>"What are the morphological features of primates? Discuss their taxonomic significance in understanding primate classification and evolution."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants: comprehensive anatomical description + explanation of how morphology is used in taxonomy (classification) + specific examples of how features vary between groups + phylogenetic significance (which features are primitive, which derived, showing relationships).</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition of Morphology (1 mark):</strong> Morphological features are anatomical characteristics used to describe and classify organisms. In primates, morphology reveals evolutionary relationships and adaptation to ecological niches.</li>
+                <li><strong>Major Morphological Features (8 marks):</strong>
+                  <ul>
+                    <li><strong>Cranial/Brain Features:</strong> Postorbital bar vs. closure; brain size (encephalization quotient); neocortex expansion. Taxon-specific: primates have all have postorbital bar; anthropoids have closure.</li>
+                    <li><strong>Nasal Structure:</strong> Wet nose (Strepsirrhini) vs. dry nose (Haplorhini); flat nose with side nostrils (Platyrrhini) vs. narrow nose with downward nostrils (Catarrhini). Primary subdivision of Primates.</li>
+                    <li><strong>Dental Formula:</strong> 2-1-2-3 (catarrhines), 3-1-3-3 (platyrrhines), variable in strepsirrhines. Specific dental formulas identify taxonomic groups.</li>
+                    <li><strong>Limb Proportions &amp; Locomotion:</strong> Arm-to-leg ratio, presence/absence of tail, skeletal adaptations. Variation reflects locomotor mode (quadrupedal monkeys vs. brachiating gibbons vs. bipedal humans).</li>
+                    <li><strong>Sexual Dimorphism:</strong> Size and canine differences between males/females. Indicates mating system and social structure.</li>
+                    <li><strong>Body Size:</strong> From tiny lemurs (~100 g) to large gorillas (~180 kg). Size correlates with ecological niche and metabolic demands.</li>
+                  </ul>
+                </li>
+                <li><strong>Taxonomic Application (4 marks):</strong>
+                  <ul>
+                    <li><strong>Suborder Division:</strong> Nasal morphology (wet vs. dry nose) is PRIMARY taxonomic feature dividing Strepsirrhini from Haplorhini (reflects ~60 million year divergence).</li>
+                    <li><strong>Superfamily Division:</strong> Platyrrhini vs. Catarrhini separated by dental formula and nose structure (reflects ~40 million year divergence, separate radiation in New vs. Old World).</li>
+                    <li><strong>Family/Genus Identification:</strong> Specific dental patterns, skeletal features identify gibbons, orangutans, gorillas, chimpanzees, humans. For example: humans distinguished by full bipedalism, reduced canines, large brain, presence of language.</li>
+                    <li><strong>Species Recognition:</strong> Morphological variation (coloration, size, facial features) allows individual species identification despite similar overall body plans.</li>
+                  </ul>
+                </li>
+                <li><strong>Evolutionary/Phylogenetic Significance (2 marks):</strong> Shared morphological features indicate common ancestry — all primates share forward-facing eyes, grasping hands, etc., indicating descent from common ancestor. Variations in morphology reflect adaptation to different ecological niches over evolutionary time. Morphological features combined with genetic data give robust phylogenetic signal for understanding primate evolution and human place within Primates.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>morphology</span><span>cranial features</span><span>nasal structure</span><span>postorbital bar</span><span>dental formula</span><span>limb proportions</span><span>sexual dimorphism</span><span>body size</span><span>taxonomy</span><span>phylogenetic significance</span><span>evolutionary relationships</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Show how morphology is used practically in taxonomy — specific features distinguish Strepsirrhini from Haplorhini, Platyrrhini from Catarrhini, etc. Use examples of how a specific morphological feature (nasal structure, dental formula, brain size) allows researchers to classify unknown primate specimens. This demonstrates command of both anatomy and taxonomy.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Tool Use &amp; Human Evolution (2011, 10 marks)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2011">2011</span>
+              <span>"Write a note on primate tool use and its significance for understanding human evolution and the origins of culture."</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> 'Note' format means concise (2–3 pages). Wants: types of tool use observed in primates + specific examples (especially Goodall's termite fishing) + how tool use varies between species + cultural implications (learning, transmission) + significance for human evolution (tool use as precursor to human technology).</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (1 mark):</strong> Tool use once considered uniquely human. Jane Goodall's 1960 observation of chimpanzee tool use revolutionized this view. Tool use now recognized across primates, particularly apes, but human tool complexity remains unparalleled.</li>
+                <li><strong>Primate Tool Use Examples (3 marks):</strong>
+                  <ul>
+                    <li><strong>Chimpanzees (Most Sophisticated):</strong> Termite fishing (strip leaves from stick, insert in mound, extract termites); nut cracking (hammer stone, anvil stone); leaf sponges (crumple leaves to soak water); branch dragging/waving (threat display/tool).</li>
+                    <li><strong>Bonobos &amp; Gorillas:</strong> Less tool use in wild than chimps. But capable of learning in captivity.</li>
+                    <li><strong>Orangutans:</strong> Stick probing for water/insects. Solitary lifestyle limits cultural transmission.</li>
+                    <li><strong>Capuchins (Monkeys):</strong> Nut cracking with stones — most sophisticated monkey tool use, showing generational learning.</li>
+                  </ul>
+                </li>
+                <li><strong>Cultural Dimension (2 marks):</strong> Chimpanzee tool use shows CULTURAL VARIATION — different populations use different tools and techniques. Gombe chimpanzees fish for termites; Mahale chimpanzees primarily forage on ground vegetation. Skills transmitted from mothers to offspring over years of observation and practice. This is PROTO-CULTURE — behavior socially inherited across generations, not innate.</li>
+                <li><strong>Significance for Human Evolution (2 marks):</strong>
+                  <ul>
+                    <li>Tool use provides selective pressure for brain expansion (better tools require planning, innovation, problem-solving) — human brain likely expanded partly in response to intensifying tool use</li>
+                    <li>Tool use freed hands from locomotion (bipedalism) — allowed carrying, manipulation, crafting</li>
+                    <li>Tool use enabled hunting, food processing, defense — dietary and ecological expansion</li>
+                    <li>Tool traditions show that humans are not unique in culture — it's a matter of degree (complexity, abstraction, symbolic meaning)</li>
+                  </ul>
+                </li>
+                <li><strong>Limitations of Non-human Tool Use (1 mark):</strong> Primate tools are direct-use implements (stick for termites, stone for nuts). Humans make ABSTRACT tools, tools to make tools, tools with symbolic significance. Language enables designing tools mentally before creating them. This is qualitatively different from primate tool use.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>tool use</span><span>chimpanzees</span><span>termite fishing</span><span>nut cracking</span><span>Jane Goodall</span><span>Gombe</span><span>cultural variation</span><span>proto-culture</span><span>human evolution</span><span>brain expansion</span><span>bipedalism</span><span>abstract tools</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> The key is connecting tool use to EVOLUTION — show how tool use creates selective pressures (brain expansion, free hands, dietary expansion) that shaped human evolution. Also emphasize CULTURAL TRANSMISSION — this is where humans and primates overlap (cultural learning) but humans extend it infinitely further through language and symbolism.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p5c">QUIZ</span><span>Practice Questions — Characteristics of Primates</span></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- ENRICHMENT: PDF-derived additions for Primates -->
+
+    <!-- Clark's 10 Evolutionary Trends -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>📈 Clark's Ten Evolutionary Trends in Primates</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>W.E. Le Gros Clark</strong> identified ten evolutionary trends that characterise the primate order as a whole. These trends explain how primates progressively diverged from ancestral mammals toward greater neural, sensory, and behavioural sophistication.</div>
+        <div class="v-points">
+          <div class="v-point"><div class="v-point-icon">1</div><div class="v-point-text"><strong>Elaboration &amp; perfection of the visual apparatus</strong> — developing varying degrees of binocular (stereoscopic) vision; forward-facing eyes; colour vision in diurnal primates.</div></div>
+          <div class="v-point"><div class="v-point-icon">2</div><div class="v-point-text"><strong>Reduction of the olfactory apparatus (smell)</strong> — reduction of snout and olfactory bulbs as vision became the dominant sense.</div></div>
+          <div class="v-point"><div class="v-point-icon">3</div><div class="v-point-text"><strong>Loss of certain elements of primitive mammalian dentition</strong> — reduction in tooth number; preservation of a simple cusp pattern in molar teeth (bunodont teeth).</div></div>
+          <div class="v-point"><div class="v-point-icon">4</div><div class="v-point-text"><strong>Progressive expansion &amp; elaboration of the brain</strong> — especially the cerebral cortex; increased brain-to-body ratio; expansion of association areas for complex behaviour.</div></div>
+          <div class="v-point"><div class="v-point-icon">5</div><div class="v-point-text"><strong>Progressive development of gestational processes</strong> — efficient foetal nourishment via placenta; increasing foetal dependency on maternal physiology.</div></div>
+          <div class="v-point"><div class="v-point-icon">6</div><div class="v-point-text"><strong>Prolongation of postnatal life periods</strong> — extended infancy, adolescence, and lifespan; linked to increased learning and behavioural flexibility.</div></div>
+          <div class="v-point"><div class="v-point-icon">7</div><div class="v-point-text"><strong>Preservation of generalised limb structure</strong> — pentadactyly (five digits); retention of clavicle (which tends to be reduced in other mammals); allows diverse locomotor modes.</div></div>
+          <div class="v-point"><div class="v-point-icon">8</div><div class="v-point-text"><strong>Enhanced free mobility of digits</strong> — especially opposable thumb and big toe for grasping; prehensile ability for skilled manipulation.</div></div>
+          <div class="v-point"><div class="v-point-icon">9</div><div class="v-point-text"><strong>Replacement of sharp compressed claws with flattened nails</strong> — and development of sensitive tactile pads on digits; enhances fine manipulation and sensory feedback.</div></div>
+          <div class="v-point"><div class="v-point-icon">10</div><div class="v-point-text"><strong>Progressive abbreviation of the snout/muzzle</strong> — correlated with reduced olfaction and enhanced vision; creates the distinctive primate face.</div></div>
+        </div>
+        <div class="v-highlight"><strong>UPSC Tip:</strong> Clark's trends explain WHY primates share certain features (stereoscopic vision, opposable thumbs, large brain, long lifespan). They are trends — not all apply to all primates — but collectively distinguish the order. Often asked: "What evolutionary trends characterise primates?" List 4–5 with brief explanations.</div>
+      </div>
+    </div>
+
+    <!-- Primate Life Cycle Table -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>⏳ Landmarks in the Primate Life Cycle (Comparative Table)</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Key pattern:</strong> Gestation, age of first birth, and lifespan all increase up the primate ladder — from prosimians through monkeys, apes, to humans. This reflects Clark's Trend 6 (prolongation of postnatal life) and the increasing dependence on learning.</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Species</div><div>Gestation (days)</div><div>Age of First Birth (yrs)</div><div>Max Lifespan (yrs)</div></div>
+          <div class="v-table-row"><div>Ring-tailed Lemur (<em>Lemur catta</em>)</div><div>134–138</div><div>3</div><div>27</div></div>
+          <div class="v-table-row"><div>Rhesus Macaque (<em>Macaca mulatta</em>)</div><div>164</div><div>4.5</div><div>29</div></div>
+          <div class="v-table-row"><div>Yellow Baboon (<em>Papio hamadryas</em>)</div><div>175</div><div>5.5</div><div>40</div></div>
+          <div class="v-table-row"><div>White-handed Gibbon (<em>Hylobates lar</em>)</div><div>205</div><div>9.3</div><div>44</div></div>
+          <div class="v-table-row"><div>Borneo Orangutan (<em>Pongo pygmaeus</em>)</div><div>244</div><div>12–15</div><div>59</div></div>
+          <div class="v-table-row"><div>Western Lowland Gorilla (<em>Gorilla gorilla</em>)</div><div>256</div><div>9–11</div><div>50</div></div>
+          <div class="v-table-row"><div>Chimpanzee (<em>Pan troglodytes</em>)</div><div>240</div><div>11.5–15</div><div>53</div></div>
+          <div class="v-table-row"><div>Humans (<em>Homo sapiens</em>)</div><div>270</div><div>16–20</div><div>80–90</div></div>
+        </div>
+        <div class="v-highlight"><strong>Pattern to note:</strong> Orangutans have the longest birth intervals among non-human primates (one offspring every 3–8 years) — making them among the slowest-reproducing mammals. Gibbons are monogamous; gorillas are polygynous (one-male, multi-female); chimpanzees are promiscuous. This table is frequently tested in UPSC.</div>
+      </div>
+    </div>
+
+    <!-- Comprehensive Primate Ecology/Behavior/Reproduction/Locomotion Table -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🦍 Primate Species: Ecology, Social Behaviour, Reproduction &amp; Locomotion</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-table">
+          <div class="v-table-head"><div>Primate</div><div>Ecology</div><div>Social Behaviour</div><div>Reproduction</div><div>Locomotion</div></div>
+          <div class="v-table-row"><div><strong>Tarsiers</strong></div><div>Nocturnal, Southeast Asia</div><div>Solitary &amp; territorial; vocalizations &amp; scent marking</div><div>Slow rate; single offspring</div><div>Excellent climbers &amp; leapers</div></div>
+          <div class="v-table-row"><div><strong>Lemurs</strong></div><div>Native to Madagascar; diverse diet</div><div>Social; varying group sizes; diverse structures</div><div>Breeding season; 1–6 offspring</div><div>Mostly arboreal; various gaits</div></div>
+          <div class="v-table-row"><div><strong>Monkeys</strong></div><div>Widespread; varied diet</div><div>Highly social; large groups; complex hierarchies; vocalizations</div><div>Diverse reproductive patterns</div><div>Climbers &amp; quadrupedal walkers</div></div>
+          <div class="v-table-row"><div><strong>Lesser Apes (Gibbons)</strong></div><div>Monogamous; small family groups; hooting calls</div><div>Territorial; emigrate from natal groups at adolescence</div><div>Slow rate; monogamous mating</div><div>Arboreal; brachiation through forest canopy</div></div>
+          <div class="v-table-row"><div><strong>Orangutans</strong></div><div>Borneo &amp; Sumatra; predominantly frugivorous</div><div>Relatively solitary; avoid confrontations via long calls</div><div>Very low rate; 1 offspring every 3–8 yrs</div><div>Arboreal; swing through trees; quadrumanous locomotion</div></div>
+          <div class="v-table-row"><div><strong>Chimpanzees</strong></div><div>Diurnal; frugivorous</div><div>Complex fission-fusion groups; permanent male bonds; grooming &amp; gestures</div><div>No distinct breeding season; 1 offspring</div><div>Knuckle-walkers; upright bipedal walking when needed</div></div>
+          <div class="v-table-row"><div><strong>Gorillas</strong></div><div>Folivorous; largest primates</div><div>One-male, multi-female groups; dominant silverback leads</div><div>Slow rate; offspring every 4 yrs</div><div>Knuckle-walkers; primarily terrestrial but can climb</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Locomotor Patterns Table -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🏃 Primate Locomotor Patterns (All 9 Types)</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Locomotion reflects adaptation:</strong> Primate locomotor patterns diversified from a common arboreal ancestor. Each pattern is adapted to a specific ecological niche — forest canopy, ground, river margins. Understanding locomotion helps trace evolutionary relationships.</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Locomotor Pattern</div><div>Description</div><div>Found Among</div></div>
+          <div class="v-table-row"><div><strong>Vertical clinging &amp; leaping</strong></div><div>Animal rests vertically on trunk; uses powerful legs to leap from tree to tree; hops/moves bipedally on ground</div><div>Nocturnal prosimians — Tarsiers, galagos</div></div>
+          <div class="v-table-row"><div><strong>Branch running &amp; walking</strong></div><div>Walks, climbs, jumps on branches; legs longer than arms; long fingers/toes for grasping</div><div>Arboreal monkeys — Lemurs, tamarins, guenons, mangabeys</div></div>
+          <div class="v-table-row"><div><strong>Ground running &amp; walking</strong></div><div>Terrestrial; do not grasp ground; arms and legs nearly equal length; shorter fingers/toes</div><div>Terrestrial monkeys — Baboons, mandrill</div></div>
+          <div class="v-table-row"><div><strong>Old World semibrachiation</strong></div><div>Branch running with significant time suspended under branches; considerable leaping</div><div>Colobus monkeys, langurs</div></div>
+          <div class="v-table-row"><div><strong>Slow climbing</strong></div><div>Cautious, deliberate movement through branches; body suspended from above; arm swinging propulsion</div><div>Nocturnal prosimians — Lorises, potto</div></div>
+          <div class="v-table-row"><div><strong>True brachiation</strong></div><div>Hand-over-hand locomotion along branch; body suspended underneath by arms; highly specialised</div><div>Lesser apes — Gibbons, siamang</div></div>
+          <div class="v-table-row"><div><strong>New World semibrachiation</strong></div><div>Similar to Old World but uses prehensile tail for additional suspension under branches</div><div>New World monkeys — Spider monkeys, howler monkeys, woolly monkeys</div></div>
+          <div class="v-table-row"><div><strong>Quadrumanous locomotion</strong></div><div>Uses both forelimbs and hindlimbs for slow suspension; all four limbs function as "hands"</div><div>Orangutans</div></div>
+          <div class="v-table-row"><div><strong>Knuckle walking</strong></div><div>Semi-erect quadrupedalism; upper body supported by knuckles (not palms)</div><div>Chimpanzees, gorillas</div></div>
+          <div class="v-table-row"><div><strong>Erect bipedalism</strong></div><div>Habitual walking on two legs; heel-toe stride; unique to humans; freeing of hands for tool use</div><div>Humans (Homo sapiens) only</div></div>
+        </div>
+        <div class="v-highlight"><strong>Exam Tip:</strong> "Illustrate with examples the various types of locomotion pattern among non-human primates" (15 Marks, 2020). Know at least 5–6 patterns with their primate examples. True brachiation (gibbons) is different from semibrachiation (colobus/langurs). Only humans show habitual erect bipedalism.</div>
+      </div>
+    </div>
+
+    <!-- Comparative Anatomy: Man vs Apes -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🔬 Comparative Anatomy: Man vs Great Apes — Structural Differences</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Humans (Homo sapiens)</div>
+            <div class="v-compare-item"><strong>Skull:</strong> Brain volume 1300–1450 cc; large rounded cranium; small facial portion; vertical face; prominent forehead; foramen magnum anterior (for upright posture)</div>
+            <div class="v-compare-item"><strong>Teeth &amp; Jaw:</strong> Smaller teeth; reduced, non-projecting canines; parabolic dental arcade; shallow lower jaw; vertical incisors</div>
+            <div class="v-compare-item"><strong>Vertebral Column:</strong> S-shaped curve (cervical, thoracic, lumbar, sacral) for balance and weight distribution; barrel-shaped thorax; longer clavicles</div>
+            <div class="v-compare-item"><strong>Pelvis:</strong> Basin-shaped; supports abdominal organs; narrow birth canal (difficult childbirth); adapted for bipedal locomotion</div>
+            <div class="v-compare-item"><strong>Leg:</strong> Femur angled from hip to knee (valgus angle) for efficient bipedal striding; slightly curved femur to bear body weight; heel-toe stride</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Great Apes (Gorilla / Chimpanzee)</div>
+            <div class="v-compare-item"><strong>Skull:</strong> Brain volume 365–550 cc; small braincase; large facial portion; prognathous (projecting) face; no forehead; large brow ridge; foramen magnum posterior</div>
+            <div class="v-compare-item"><strong>Teeth &amp; Jaw:</strong> Larger teeth; large projecting canines; U-shaped (parallel) dental arcade; large zygomatic arch; large chewing muscles</div>
+            <div class="v-compare-item"><strong>Vertebral Column:</strong> Single C-shaped curve; inverted cone-shaped thorax; adapted for quadrupedal locomotion</div>
+            <div class="v-compare-item"><strong>Pelvis:</strong> Long, flat ilium; wide birth canal (easier birth despite large offspring); not adapted for upright posture</div>
+            <div class="v-compare-item"><strong>Leg:</strong> Femurs nearly parallel to one another; adapted for knuckle-walking; less efficient for sustained bipedalism</div>
+          </div>
+        </div>
+        <div class="v-highlight"><strong>Key insight:</strong> These anatomical differences reflect the shift to habitual bipedalism in humans — which required changes in skull balance (foramen magnum moved forward), pelvis shape, femur angle, and foot structure. Each skeletal change is interrelated with erect posture. "Discuss evolutionary significance of bipedalism" (20 Marks, 2019) — always list ≥ 5 skeletal changes and their functional benefits (freed hands for tools, longer stride, sustained running).</div>
+      </div>
+    </div>
+
+    <!-- Primate Distribution Table -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🌍 Living Major Primates: Distribution &amp; Social Organisation</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-table">
+          <div class="v-table-head"><div>Primate Species</div><div>Distribution</div><div>Social Organisation</div><div>Mating System</div></div>
+          <div class="v-table-row"><div><em>Homo sapiens</em> (Humans)</div><div>Worldwide, all continents</div><div>Varied; nuclear &amp; extended family, communities</div><div>Predominantly pair-bond (monogamy)</div></div>
+          <div class="v-table-row"><div><em>Pan troglodytes</em> (Chimpanzees)</div><div>Central &amp; West Africa (dense forests &amp; savannas)</div><div>Fission-fusion; permanent male alliances</div><div>Promiscuous (multi-male, multi-female)</div></div>
+          <div class="v-table-row"><div><em>Pan paniscus</em> (Bonobos)</div><div>Democratic Republic of Congo (dense forests)</div><div>Female-bonded; fission-fusion; less aggression</div><div>Promiscuous; sex used for conflict resolution</div></div>
+          <div class="v-table-row"><div><em>Gorilla spp.</em> (Gorillas)</div><div>Central &amp; Eastern Africa (tropical forests)</div><div>One-male (silverback) + females + offspring</div><div>Polygynous (one silverback, multiple females)</div></div>
+          <div class="v-table-row"><div><em>Pongo spp.</em> (Orangutans)</div><div>Sumatra (<em>P. abelii</em>) &amp; Borneo (<em>P. pygmaeus</em>)</div><div>Mostly solitary; females with young</div><div>Semi-solitary; minimal male-female bonds</div></div>
+          <div class="v-table-row"><div><em>Hylobates spp.</em> (Gibbons)</div><div>SE Asia: Thailand, Indonesia, Malaysia</div><div>Monogamous pairs + offspring; territorial</div><div>Monogamous (lifelong pair bonds)</div></div>
+          <div class="v-table-row"><div><em>Macaca spp.</em> (Macaques)</div><div>India, China, Japan, SE Asia</div><div>Multi-male, multi-female; dominance hierarchy</div><div>Polygynous with female choice</div></div>
+          <div class="v-table-row"><div>Baboons (<em>Papio spp.</em>)</div><div>Africa (savanna &amp; woodland)</div><div>Multi-male, multi-female; strong hierarchy</div><div>Polygynous; male competition intense</div></div>
+        </div>
+        <div class="v-highlight"><strong>Primatology in India:</strong> India is home to ~16 primate species — Hanuman langur (<em>Presbytis entellus</em>), rhesus macaque, bonnet macaque, lion-tailed macaque (Western Ghats, endangered), Hoolock gibbon (Assam — India's only ape), Nilgiri langur, Assamese macaque. The Hanuman langur is the most widely studied Indian primate — Sugiyama's and Yoshiba's studies on infanticide after male takeover are landmark research.</div>
+      </div>
+    </div>
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-1-4.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Human Evolution & Emergence of Man</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-1-6-phylogenetic-status-hominids.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Phylogenetic Status of Hominids</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"The primary anatomical division of Primates into Strepsirrhini and Haplorhini is based on:",opts:["Brain size differences","Nasal morphology (wet vs. dry nose)","Presence or absence of tail","Dental formula variation"],a:1,exp:"The fundamental suborder division within Primates is based on NASAL MORPHOLOGY. Strepsirrhini (wet-nosed) have a rhinarium like dogs/cats; Haplorhini (dry-nosed) lack it. This division reflects ~60 million years of independent evolution. The nasal structure is the most reliable CHARACTER for this classification."},
+  {q:"Which primate characteristic is described as 'binocular vision with stereoscopic depth perception'?",opts:["Forward-facing eyes allowing both eyes to focus on same point, creating overlapping visual fields","Side-facing eyes allowing wide panoramic vision","Eyes adapted for nocturnal vision in darkness","Eyes with high concentration of rod cells for motion detection"],a:0,exp:"Binocular vision means both eyes face forward, creating OVERLAPPING visual fields. The brain compares slightly different images from each eye to judge DISTANCE/DEPTH — stereoscopic vision. Critical for arboreal primates judging safe distances when jumping between branches in 3D forest environment. Forward-facing eyes are a KEY primate adaptation."},
+  {q:"Jane Goodall's groundbreaking 1960 observation of chimpanzees at Gombe Stream demonstrated:",opts:["Chimpanzees have larger brains than humans","Chimpanzees fashioned tools (termite fishing) — challenging the belief that tool-making was uniquely human","Chimpanzees speak with grammatical language","Chimpanzees live in nuclear family groups like humans"],a:1,exp:"Goodall observed chimpanzees fashioning sticks to fish for termites from mounds — the first documented tool use in non-human animals. This revolutionary discovery overturned the assumption that tool-making defined humanity. Subsequent studies showed tool use across primates (especially apes) but human tool complexity remains unique."},
+  {q:"Sexual dimorphism in primates (males larger than females) is most pronounced in species with:",opts:["Monogamous pair-bonding (gibbons)","One-male multifemale groups (gorillas, hamadryas baboons)","Multimale-multifemale groups (macaques, chimpanzees)","Solitary social structure (orangutans)"],a:1,exp:"Extreme sexual dimorphism (males 40%+ heavier, larger canines) indicates intense male-male competition for reproductive access to females. One-male groups (one male monopolizes breeding rights) show highest dimorphism. Monogamous species show minimal dimorphism (males and females similar size). Dimorphism reflects reproductive strategy — who competes for mates."},
+  {q:"The 'Sapir-Whorf hypothesis' in linguistic anthropology proposes that:",opts:["All human languages are equally complex grammatically","Language structure shapes thought and perception — different languages encode different worldviews","Humans evolved language from primate vocalizations through gradual modification","Language is a cultural invention independent of biological capacity"],a:1,exp:"The Sapir-Whorf hypothesis (weak version: linguistic relativity) proposes that language INFLUENCES thought — the structure and categories of one's language may shape cognitive patterns and worldviews. Example: color terminology varies; languages with more color terms show slightly faster color perception/memory. Language influences but does not determine thought (strong version is discredited)."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

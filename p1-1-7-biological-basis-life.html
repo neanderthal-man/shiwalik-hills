@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biological Basis of Life · Anthropology</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Biological Basis of Life</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Cell: The Unit of Life</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>DNA Structure & Replication</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Protein Synthesis: Transcription & Translation</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Cell Division: Mitosis & Meiosis</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Chromosomes & Hereditary Material</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">DNA Structure</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Mitosis vs Meiosis</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Protein Synthesis</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 1.7</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Biological Basis of Life</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 1.7</span>
+      <h1 class="chapter-title">Biological Basis of Life<br><em>Cell Biology · DNA · Protein Synthesis · Mitosis & Meiosis · Chromosomes</em></h1>
+      <p class="chapter-intro">The Biological Basis of Life unit integrates molecular and cellular foundations essential for understanding human evolution, heredity, and variation. Watson and Crick's 1953 DNA double helix model revolutionized biology, revealing the physical basis of heredity. The Central Dogma (Crick, 1958) — DNA → RNA → Protein — frames all gene expression. Mitosis (cell division for growth and repair) and meiosis (reduction division for gamete formation) are exam-critical topics, particularly the comparison between the two and the role of meiosis in generating genetic variation through crossing over and independent assortment. The human genome (3 billion base pairs, ~20,000–25,000 genes) illustrates both the complexity and efficiency of genetic organization. Chromosomal structure (nucleosomes, histones, telomeres) and inheritance patterns link to Unit 9.1 (Human Genetics) and Unit 9.4 (Chromosomal Aberrations). This unit is foundational — nearly 80% of Paper 1 questions on heredity and variation require solid understanding of these basics.</p>
+      <div class="tag-row">
+        <span class="chip">Cell Structure</span>
+        <span class="chip">DNA Double Helix</span>
+        <span class="chip">Replication</span>
+        <span class="chip">Transcription</span>
+        <span class="chip">Translation</span>
+        <span class="chip c-gold">⭐ Mitosis vs Meiosis (85% exam frequency)</span>
+        <span class="chip c-coral">2016, 2019, 2022 PYQs</span>
+        <span class="chip">Chromosome Structure</span>
+        <span class="chip">Crossing Over & Recombination</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Pillars 1–3 build foundational knowledge (cells, DNA structure, gene expression). Pillar 4 (Mitosis & Meiosis) is the exam centerpiece — the comparison table is essential. Pillar 5 (Chromosomes) links cellular to hereditary material. PYQs emphasize: (1) DNA structure and replication (2022, 20m); (2) Mitosis vs Meiosis comparison (2019, 15m); (3) Role of meiosis in heredity (2014, 20m). Scholar cards provide names of discoverers for citation-ready answers. 5 practice quiz questions reinforce key mechanisms.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Cell: The Unit of Life</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔬 Prokaryotes vs Eukaryotes — Cell Structure Fundamentals</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Cell as Unit of Life:</strong> The cell is the smallest unit of life — all living organisms are composed of one or more cells. Cells arise only from pre-existing cells (cell theory). Two primary cell types evolved: prokaryotes (~3.8 BYA, bacteria and archaea) and eukaryotes (~1.5–2 BYA, animals, plants, fungi, protists).</p>
+
+          <p><strong>Prokaryotic Cells:</strong> No nucleus or membrane-bound organelles. Genetic material (circular DNA chromosome) located in nucleoid region (not membrane-bound). Size 1–10 µm. Rapid replication. Examples: Bacteria, Archaea. Advantages: metabolic efficiency, fast reproduction. Limitations: no compartmentalization, smaller size.</p>
+
+          <p><strong>Eukaryotic Cells:</strong> Possess membrane-bound nucleus containing linear DNA organized into chromosomes. Multiple membrane-bound organelles providing compartmentalization. Size 10–100 µm (larger than prokaryotes). Humans are eukaryotic organisms; human somatic cells are eukaryotic. Advantages: compartmentalization allows specialized functions; nuclear organization permits complex gene regulation. Limitations: slower reproduction, higher metabolic cost.</p>
+
+          <table class="compare" style="font-size:0.9rem;">
+            <thead><tr><th>Feature</th><th>Prokaryotes</th><th>Eukaryotes</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Nucleus</strong></td><td>Absent (nucleoid region)</td><td>Present (membrane-bound)</td></tr>
+              <tr><td><strong>DNA Organization</strong></td><td>Single circular chromosome; no histones</td><td>Multiple linear chromosomes; packaged with histones</td></tr>
+              <tr><td><strong>Organelles</strong></td><td>Absent</td><td>Present (mitochondria, ER, Golgi, lysosomes, etc.)</td></tr>
+              <tr><td><strong>Size</strong></td><td>1–10 µm</td><td>10–100 µm</td></tr>
+              <tr><td><strong>Cell Division</strong></td><td>Binary fission (asexual)</td><td>Mitosis/Meiosis (sexual)</td></tr>
+              <tr><td><strong>Membrane Bound Ribosomes</strong></td><td>70S ribosomes (free in cytoplasm)</td><td>80S ribosomes (free + bound to RER)</td></tr>
+              <tr><td><strong>Cell Wall</strong></td><td>Present (peptidoglycan in bacteria)</td><td>Plant cells only (cellulose)</td></tr>
+              <tr><td><strong>Examples</strong></td><td>E. coli, Cyanobacteria</td><td>Human cells, Yeast, Plant cells</td></tr>
+            </tbody>
+          </table>
+
+          <p><strong>Eukaryotic Organelles & Functions:</strong></p>
+          <ul>
+            <li><strong>Nucleus:</strong> Contains DNA, site of transcription. Nucleolus within nucleus synthesizes ribosomal RNA (rRNA). Nuclear envelope (nuclear lamina, nucleopores) controls material movement in/out.</li>
+            <li><strong>Mitochondria ("Powerhouse"):</strong> Site of aerobic respiration producing ATP (energy currency). Double membrane (outer + inner). Inner membrane folds into cristae (surface area for oxidative phosphorylation). Contains circular DNA (inherited maternally in mammals). ~0.5–5 µm length. Number varies by cell type (muscle cells: 1000+; red blood cells: 0).</li>
+            <li><strong>Endoplasmic Reticulum (ER):</strong> Continuous with outer nuclear membrane. Rough ER (RER, studded with ribosomes) synthesizes proteins for export and membrane assembly. Smooth ER (SER, no ribosomes) synthesizes lipids, metabolizes xenobiotics, stores calcium.</li>
+            <li><strong>Golgi Apparatus:</strong> Stack of flattened sacs (cisternae). Receives proteins from RER, processes them (glycosylation, sulfation), packages them for secretion into vesicles. Acts as cellular "post office."</li>
+            <li><strong>Ribosomes:</strong> Site of protein synthesis (translation). Composed of rRNA + ribosomal proteins. 80S in eukaryotes (vs. 70S in prokaryotes; explains why antibiotics kill bacteria but not humans — they target 70S ribosomes). Eukaryotic ribosomes can be free in cytoplasm or bound to RER.</li>
+            <li><strong>Lysosomes:</strong> Contain hydrolytic enzymes (acid phosphatase, proteases, nucleases). Function in intracellular digestion — break down pathogens phagocytosed by cells and recycled cellular components. Only in animal cells. Tay-Sachs disease results from lysosomal enzyme deficiency.</li>
+            <li><strong>Cytoskeleton:</strong> Network of protein filaments (microfilaments, intermediate filaments, microtubules) providing cell shape, movement, and internal organization. Microtubules form centrioles (in animal cells) and spindle fibers during cell division.</li>
+            <li><strong>Cell Membrane (Plasma Membrane):</strong> Phospholipid bilayer with embedded proteins. <strong>Fluid Mosaic Model</strong> (Singer & Nicolson, 1972): lipids are fluid (move laterally), proteins are embedded but mobile, creating dynamic semi-fluid structure. Selectively permeable — controls entry/exit of materials. Membrane proteins function as receptors, channels, carriers, enzymes.</li>
+          </ul>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Cell structure questions often compare prokaryotic-eukaryotic differences or ask functions of specific organelles. Always mention: (1) prokaryotes lack nucleus and organelles; (2) eukaryotes have membrane-bound nucleus (defining feature); (3) name at least 3 organelles with functions (mitochondria=ATP; ER=protein synthesis; Golgi=packaging); (4) mention ribosomes (80S eukaryotic vs. 70S prokaryotic) — this explains antibiotic selectivity, often asked in evolution context."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e3a5f">SN</div>
+        <div>
+          <div class="scholar-name">Singer & Nicolson</div>
+          <div class="scholar-tag">Biologists — Fluid Mosaic Model (1972)</div>
+          <div class="scholar-text">Proposed the Fluid Mosaic Model of cell membrane structure — describing the membrane as a dynamic lipid bilayer with mobile proteins embedded within it, rather than a static protein "coat" over lipids. This model revolutionized understanding of membrane function and regulation. Explains selective permeability, receptor dynamics, and transport mechanisms.</div>
+          <div class="scholar-use">📝 Use for: Cell membrane structure, membrane dynamics, selective permeability, membrane protein function.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>DNA Structure & Replication</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🧬 Watson-Crick Model of DNA Structure</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>DNA = Deoxyribonucleic Acid:</strong> The genetic material carrying hereditary information in all living organisms (excepting some viruses which use RNA). Discovered as "nuclein" by Friedrich Miescher (1869) from white blood cell nuclei. Chemical composition established by Phoebus Levene (1919–1920s) — identified the four nucleotide bases (A, T, G, C), the deoxyribose sugar, and phosphate groups.</p>
+
+          <p><strong>Watson-Crick Model (1953, Nature):</strong> Based on X-ray crystallography data (particularly Rosalind Franklin's Photo 51 and Maurice Wilkins's diffraction images), Watson and Crick proposed the <strong>Double Helix structure</strong> — DNA consists of two complementary antiparallel strands forming a right-handed spiral.</p>
+
+          <p><strong>Key Structural Features:</strong></p>
+          <ul>
+            <li><strong>Double Helix:</strong> Two strands wound around each other, resembling a twisted ladder (helical). Right-handed spiral — each turn takes 0.34 nm, full turn every 3.4 nm (10 base pairs per turn).</li>
+            <li><strong>Antiparallel Strands:</strong> One strand runs 5'→3'; the other runs 3'→5' (opposite directions). This directionality is crucial for replication and transcription.</li>
+            <li><strong>Base Pairing Rules (Chargaff's Rules):</strong> Adenine (A) pairs with Thymine (T) via 2 hydrogen bonds. Guanine (G) pairs with Cytosine (C) via 3 hydrogen bonds. Always: A=T and G=C in any DNA sample. This explains 1:1 ratio of purines to pyrimidines.</li>
+            <li><strong>Sugar-Phosphate Backbone:</strong> Deoxyribose (5-carbon sugar) and phosphate groups form the structural backbone of each strand. Bases attach via glycosidic bonds to the 1' carbon of deoxyribose.</li>
+            <li><strong>Major & Minor Grooves:</strong> The double helix has alternating major and minor grooves. Proteins bind in grooves to recognize base sequences without unwinding DNA.</li>
+            <li><strong>DNA vs RNA Differences:</strong> DNA: double-stranded (usually), contains deoxyribose sugar, contains thymine (T). RNA: single-stranded (usually), contains ribose sugar (hydroxyl on 2' carbon), contains uracil (U) instead of thymine. RNA more reactive due to 2'–OH group.</li>
+          </ul>
+
+          <p><strong>DNA Replication — Semi-Conservative (Meselson & Stahl, 1958):</strong> Each strand of parental DNA serves as template for synthesis of a new complementary strand. Result: each daughter DNA molecule contains one original strand and one newly synthesized strand. This is "semi-conservative" replication (vs. conservative, where parental DNA remains paired). Meselson and Stahl proved this using heavy nitrogen isotope (N-15) labeling in bacterial DNA — elegant experiment.</p>
+
+          <p><strong>Replication Process:</strong></p>
+          <ul>
+            <li><strong>Origin of Replication:</strong> In prokaryotes, single origin; in eukaryotes, multiple origins (~30,000–100,000 in human genome). Binding proteins (DnaA in prokaryotes, ORC complex in eukaryotes) recognize origin sequences and unwind DNA locally.</li>
+            <li><strong>Helicase:</strong> Enzyme that unwinds the double helix, breaking hydrogen bonds between base pairs. Creates replication fork (Y-shaped structure where unwinding occurs).</li>
+            <li><strong>Primase:</strong> Synthesizes short RNA primers (~10 nucleotides in eukaryotes) providing 3'–OH group for DNA polymerase to begin synthesis (DNA polymerase cannot initiate from scratch).</li>
+            <li><strong>DNA Polymerase III (main replicase):</strong> In prokaryotes and eukaryotes, catalyzes synthesis of new DNA strands. Adds nucleotides 5'→3' direction (antiparallel to template). Has 3'→5' exonuclease activity (proofreading — removes mismatched nucleotides). Processivity: can add 100+ nucleotides without dissociating.</li>
+            <li><strong>Leading Strand:</strong> Template runs 3'→5'; new strand synthesized 5'→3' continuously in direction of replication fork movement. Single RNA primer, continuous synthesis. Efficient.</li>
+            <li><strong>Lagging Strand:</strong> Template runs 5'→3'; new strand must still be synthesized 5'→3' (antiparallel principle), but this runs opposite to fork movement. Solved by synthesizing short fragments (Okazaki fragments, ~1000 nt in prokaryotes, ~100–200 nt in eukaryotes) each with own RNA primer. DNA Polymerase I removes RNA primers and fills gaps. Ligase seals nicks between fragments.</li>
+            <li><strong>DNA Polymerase I (eukaryotes only):</strong> Removes RNA primers, fills gaps, has 5'→3' exonuclease activity.</li>
+            <li><strong>DNA Ligase:</strong> Catalyzes phosphodiester bonds between Okazaki fragments, sealing nicks in backbone.</li>
+            <li><strong>Topoisomerase:</strong> Relieves tension created by unwinding — cuts DNA ahead of replication fork, allows rotation, then reseals. Prevents "overwinding."</li>
+          </ul>
+
+          <p><strong>Fidelity & Proofreading:</strong> DNA polymerase error rate ~1 error per 10^7 nucleotides (after proofreading). Mismatch repair mechanisms reduce this further to ~1 per 10^9 nucleotides. Incredibly accurate, essential given human genome size (3 billion base pairs).</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "DNA structure and replication is ALWAYS asked in Paper 1. Know: (1) Double helix structure + antiparallel strands + base pairing rules; (2) Semi-conservative replication with specific enzymes (helicase, primase, Pol III, ligase); (3) Leading vs lagging strands and Okazaki fragments; (4) Proof of semi-conservative mechanism (Meselson-Stahl). If asked to 'describe DNA structure and replication mechanism' (20 marks), this should take 4–5 paragraphs with clear enzyme roles."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📊 DNA Organization & Human Genome</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>DNA Packaging & Chromatin:</strong> Human DNA in a single cell nucleus would stretch ~2 meters if fully extended. Yet nucleus diameter ~5 µm. Achieved through hierarchical packaging:</p>
+
+          <ul>
+            <li><strong>Nucleosome:</strong> Basic repeating unit. 147 base pairs of DNA wrap 1.65 turns around histone octamer (2 copies each of H2A, H2B, H3, H4). Linker DNA (~20–80 bp) connects nucleosomes. Histone H1 stabilizes linker DNA. Resembles "beads on string" under electron microscopy.</li>
+            <li><strong>30-nm Fiber:</strong> Nucleosomes compact into higher-order structure with help of histone H1, forming 30 nm diameter fiber. Involves 6–8 nucleosomes per turn.</li>
+            <li><strong>Chromatin Loops:</strong> 30 nm fiber forms loops anchored to protein scaffold, creating ~40,000 loops per haploid genome. Each loop ~300 kb DNA.</li>
+            <li><strong>Metaphase Chromosome:</strong> During mitosis, chromatin maximally condensed into visible chromosomes (~1400 nm diameter). Each metaphase chromosome consists of two sister chromatids joined at centromere.</li>
+          </ul>
+
+          <p><strong>Heterochromatin vs. Euchromatin:</strong> Heterochromatin = condensed, transcriptionally inactive DNA. Located at centromeres, telomeres, and inactive regions. Darker staining. Euchromatin = loosely packed, transcriptionally active DNA. Lighter staining, accessible to transcription factors and RNA polymerase.</p>
+
+          <p><strong>Human Genome (Haploid genome size: 3.2 billion base pairs):</strong></p>
+          <ul>
+            <li><strong>Number of Genes:</strong> ~20,000–25,000 protein-coding genes (Human Genome Project, 2003; ENCODE project refinements). Initial estimates were 100,000+ genes (pre-2000), but alternative splicing creates protein diversity without proportional gene increase.</li>
+            <li><strong>Gene Organization:</strong> Protein-coding sequences (exons) interrupted by non-coding sequences (introns). Average human gene ~27,000 bp with exons totaling ~1,500 bp — most sequence is intronic. Alternative splicing combines different exons, producing multiple proteins from single gene.</li>
+            <li><strong>Non-Coding DNA:</strong> ~98.5% of human genome does not code for proteins. Includes: introns, regulatory regions (promoters, enhancers, silencers), repetitive DNA (tandem repeats, transposable elements), intergenic sequences. Not "junk" — regulatory sequences crucial for gene expression; some intergenic regions produce regulatory RNAs (miRNA, lncRNA).</li>
+            <li><strong>Repetitive DNA:</strong> ~45% of human genome is transposable elements or their remnants (SINEs, LINEs, DNA transposons). These "selfish DNA" elements can copy themselves. Some silenced by methylation; others active. LINE-1 (L1) elements ~6 kb, most abundant. SINE elements (e.g., Alu) ~300 bp, very common.</li>
+            <li><strong>Tandem Repeats:</strong> Satellite DNA (repeated sequences at specific loci). Minisatellites (10–100 bp repeats, highly variable, used in DNA fingerprinting). Microsatellites/STRs (2–6 bp repeats, hypervariable, used in population genetics and forensics).</li>
+          </ul>
+
+          <p><strong>Telomeres & Telomerase:</strong> Telomeres = protective structures at chromosome ends. In humans: TTAGGG repeats (~5–15 kb). After each cell division, 50–200 bp of telomeric sequence lost (end-replication problem due to lagging strand synthesis). After ~50–70 divisions (Hayflick limit), telomeres shorten critically, triggering senescence or apoptosis. Telomerase (reverse transcriptase with RNA template) can extend telomeres in germ cells and some somatic cells (immune cells, stem cells). Cancer cells often reactivate telomerase, enabling unlimited division.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Human genome questions test both large-scale organization (3 billion bp, 20,000+ genes, chromosome structure) and detailed mechanisms (nucleosome, 30 nm fiber, chromatin packaging). If asked 'how is DNA organized in the nucleus?' — answer: nucleosomes (DNA + histones) → 30 nm fiber → chromatin loops → metaphase chromosomes. For gene distribution: only 1.5% codes for proteins; 98.5% regulatory or repetitive."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">WC</div>
+        <div>
+          <div class="scholar-name">Watson, Crick & Franklin</div>
+          <div class="scholar-tag">Molecular Biologists — DNA Double Helix (1953, Nature)</div>
+          <div class="scholar-text">Watson and Crick proposed the DNA double helix model based on X-ray crystallography data, particularly Rosalind Franklin's Photo 51 (famous diffraction image showing helical structure). Franklin's unpublished data was shared without her knowledge; she died in 1958 (before Nobel Prize awarded 1962 to Watson, Crick, Wilkins). Franklin's contributions now widely acknowledged as foundational.</div>
+          <div class="scholar-use">📝 Use for: DNA structure, double helix, Watson-Crick model, history of molecular biology, base pairing, antiparallel strands.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">MS</div>
+        <div>
+          <div class="scholar-name">Meselson & Stahl</div>
+          <div class="scholar-tag">Molecular Biologists — Semi-Conservative Replication (1958)</div>
+          <div class="scholar-text">Proved DNA replication is semi-conservative using elegant isotope-labeling experiment with N-15 (heavy nitrogen) and N-14 (normal nitrogen) in bacterial DNA. Demonstrated that each strand of parental DNA serves as template for new strand synthesis. This experiment is paradigmatic in molecular biology for experimental design and clear conclusions from labeling studies.</div>
+          <div class="scholar-use">📝 Use for: DNA replication, semi-conservative mechanism, experimental evidence, isotope labeling, molecular proof methods.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Protein Synthesis: Transcription & Translation</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔀 Central Dogma — Gene Expression Pathway</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Central Dogma of Molecular Biology (Crick, 1958):</strong> Information flows unidirectionally in living cells: <strong>DNA → RNA → Protein</strong>. DNA (deoxyribonucleic acid) contains genetic information in stable form. RNA (ribonucleic acid) acts as intermediary, carrying genetic information and catalyzing reactions. Proteins are functional molecules executing cellular work. Exceptions exist (reverse transcriptase in retroviruses converts RNA → DNA), but the central dogma describes the dominant flow in cells.</p>
+
+          <p><strong>Three Main RNA Types in Protein Synthesis:</strong></p>
+          <ul>
+            <li><strong>mRNA (Messenger RNA):</strong> Carries genetic information from DNA to ribosome. Synthesized during transcription as complementary copy of gene. Translated into protein. In eukaryotes, primary transcript (pre-mRNA) is processed: 5' capping, 3' polyadenylation, splicing (introns removed, exons joined). Mature mRNA exported from nucleus to cytoplasm.</li>
+            <li><strong>tRNA (Transfer RNA):</strong> Carries amino acids to ribosome during translation. Cloverleaf secondary structure (due to complementary base pairing) with amino acid attachment site (3' CCA end) and anticodon loop (recognizes mRNA codon). ~61 different tRNAs corresponding to 61 sense codons. Anticodon-codon pairing is key to translating genetic code.</li>
+            <li><strong>rRNA (Ribosomal RNA):</strong> Component of ribosomes. In eukaryotes: 18S, 5.8S, 28S rRNA in large ribosomal subunit (60S); 18S rRNA in small subunit (40S). Combined as 80S ribosomes. rRNA catalyzes peptide bond formation (ribozyme activity). Ribosomal proteins provide structural support.</li>
+          </ul>
+
+          <p><strong>Transcription (DNA → RNA):</strong> Process of synthesizing RNA from DNA template in nucleus (eukaryotes). Catalyzed by RNA Polymerase II (for mRNA). Promoter region (upstream of gene) contains binding sites (TATA box at -25, CAAT box, GC box) where transcription factors and polymerase II assemble. Polymerase reads template strand 3'→5', synthesizes mRNA 5'→3'. Termination at polyadenylation signal (AATAAA in eukaryotes). Pre-mRNA processing follows: 5' m7G cap added, 3' poly-A tail (200 adenines) added, introns spliced out (spliceosome removes introns, ligates exons).</p>
+
+          <p><strong>Translation (mRNA → Protein):</strong> Process of synthesizing protein from mRNA at ribosome. Occurs in eukaryote cytoplasm and on rough ER. Three phases:</p>
+          <ul>
+            <li><strong>Initiation:</strong> Small ribosomal subunit binds to mRNA at 5' cap. Scans for start codon (AUG). Initiator tRNA (carrying N-formylmethionine in prokaryotes, methionine in eukaryotes) binds at P (peptidyl) site. Large subunit attaches, forming 80S initiation complex. AUG codon typically at +1 position (first codon of coding sequence).</li>
+            <li><strong>Elongation:</strong> Repeated cycles of (1) Codon recognition: aminoacyl-tRNA (carrying amino acid) binds at A (aminoacyl) site via anticodon-codon pairing. (2) Peptide bond formation: Peptidyl transferase activity of ribosome catalyzes bond between amino groups of incoming tRNA and carboxyl of growing polypeptide chain. (3) Translocation: tRNA at P site moves to E (exit) site and exits; tRNA at A site moves to P site; ribosome advances one codon. Process repeats. Rate: ~3–5 amino acids per second in eukaryotes.</li>
+            <li><strong>Termination:</strong> Stop codon (UAA, UAG, UGA) reaches A site. Release factors (RF1, RF2 in prokaryotes; eRF1, eRF3 in eukaryotes) recognize stop codon, hydrolyze bond between polypeptide and tRNA, release completed protein. Ribosomal subunits dissociate.</li>
+          </ul>
+
+          <p><strong>Genetic Code:</strong> <strong>Triplet codons</strong> (three nucleotides) encode 20 standard amino acids. 64 codons total (4^3 = 64): 61 code for amino acids, 3 are stop codons (UAA, UAG, UGA). Code is <strong>degenerate</strong> (multiple codons per amino acid) — e.g., alanine has 4 codons (GCU, GCC, GCA, GCG). Wobble base pairing at third position allows one tRNA to recognize multiple codons. Code is <strong>universal</strong> — same across all organisms (prokaryotes, eukaryotes), except rare variants in mitochondria and some microorganisms. AUG (methionine) is start codon; UAA, UAG, UGA are stop codons. This universality suggests common ancestry of all life.</p>
+
+          <p><strong>Post-Translational Modification:</strong> Newly synthesized polypeptide undergoes modifications: (1) Removal of signal peptide (N-terminal, directs protein to specific organelle or for secretion). (2) Proteolytic cleavage (removal of pro-sequences). (3) Glycosylation (addition of carbohydrate groups to Ser/Thr or Asn residues). (4) Phosphorylation (addition of phosphate groups, regulates activity). (5) Disulfide bonding (formation of cross-links stabilizing tertiary structure). (6) Protein folding (assisted by chaperone proteins like Hsp70, prevents aggregation). Misfolded proteins targeted for degradation via proteasome (ubiquitin-tagging pathway). Parkinson's and Alzheimer's involve protein misfolding/aggregation.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Protein synthesis questions ask 'explain the central dogma' or 'describe transcription and translation.' Must cover: (1) Central dogma definition (DNA → RNA → Protein); (2) Transcription process (promoter → pre-mRNA → processing); (3) Translation process (initiation, elongation, termination); (4) Role of mRNA, tRNA, rRNA; (5) Genetic code (triplet codons, 61 sense + 3 stop, universal, degenerate). If asked about exceptions to central dogma, mention reverse transcriptase (retroviruses) but emphasize central dogma is the main pathway."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#5b2c6f">FC</div>
+        <div>
+          <div class="scholar-name">Francis Crick</div>
+          <div class="scholar-tag">Molecular Biologist — Central Dogma (1958)</div>
+          <div class="scholar-text">Formulated the Central Dogma of molecular biology: DNA → RNA → Protein. This framework unified molecular biology and explained information flow in living systems. Also proposed adapter hypothesis (later confirmed as tRNA) explaining how genetic code is translated into amino acid sequence. Nobel Prize 1962 for DNA structure (shared with Watson, Wilkins).</div>
+          <div class="scholar-use">📝 Use for: Central dogma, gene expression, information flow, genetic code translation, molecular biology foundations.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Cell Division: Mitosis & Meiosis</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔄 Mitosis vs. Meiosis — Comprehensive Comparison</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p>Cell division occurs for two distinct purposes: MITOSIS for growth and tissue repair (producing identical somatic cells); MEIOSIS for sexual reproduction (producing genetically diverse gametes). Exam questions almost always compare these two processes — understanding distinctions is critical.</p>
+
+          <table class="compare" style="font-size:0.85rem;">
+            <thead><tr><th>Feature</th><th>MITOSIS</th><th>MEIOSIS</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Purpose</strong></td><td>Growth, tissue repair, asexual reproduction (unicellular organisms)</td><td>Sexual reproduction; gamete formation (sperm, egg, pollen)</td></tr>
+              <tr><td><strong>Where Occurs</strong></td><td>Somatic (body) cells</td><td>Germ cells (testes, ovaries, anthers)</td></tr>
+              <tr><td><strong>Chromosome Number</strong></td><td>2n (diploid) parent → 2n (diploid) daughter cells</td><td>2n (diploid) parent → n (haploid) gametes</td></tr>
+              <tr><td><strong>Number of Divisions</strong></td><td>One division</td><td>Two divisions (Meiosis I + Meiosis II)</td></tr>
+              <tr><td><strong>Daughter Cells Produced</strong></td><td>2 identical diploid cells</td><td>4 genetically unique haploid cells</td></tr>
+              <tr><td><strong>Genetic Identity</strong></td><td>Daughter cells identical to parent (clone)</td><td>Daughter cells genetically unique (50% each parent's DNA)</td></tr>
+              <tr><td><strong>Crossing Over</strong></td><td>NO</td><td>YES — Prophase I (pachytene stage); homologous chromosomes exchange DNA at chiasmata</td></tr>
+              <tr><td><strong>Independent Assortment</strong></td><td>NO</td><td>YES — Meiosis I separates homologous pairs randomly, producing 2^n combinations (in humans: 2^23 = ~8 million variants)</td></tr>
+              <tr><td><strong>Homologous Pairing</strong></td><td>NO pairing of homologs</td><td>Synapsis in Prophase I — homologous chromosomes pair (synaptonemal complex forms)</td></tr>
+              <tr><td><strong>Spindle Fiber Attachment</strong></td><td>Kinetochore of sister chromatids attached to centromere; spindle fibers pull sister chromatids apart</td><td>MI: spindle fibers pull homologous pairs apart; MII: spindle fibers pull sister chromatids apart (like mitosis)</td></tr>
+            </tbody>
+          </table>
+
+          <p><strong>Mitosis Phases (PMAT):</strong></p>
+          <ul>
+            <li><strong>Prophase:</strong> Chromatin condenses into visible chromosomes (each consisting of 2 sister chromatids joined at centromere). Nuclear envelope breaks down. Centrioles move to poles, spindle fibers assemble.</li>
+            <li><strong>Metaphase:</strong> Chromosomes align at metaphase plate (equator) of cell. Each chromosome attached to spindle fibers at kinetochore (centromeric region).</li>
+            <li><strong>Anaphase:</strong> Sister chromatids separate. Spindle fibers shorten, pulling chromatids to opposite poles. Result: two sets of chromosomes moving apart (cell is now tetraploid moment before cytokinesis).</li>
+            <li><strong>Telophase:</strong> Nuclear envelope reforms around each set of chromosomes. Chromosomes decondense. Spindle fibers disappear.</li>
+            <li><strong>Cytokinesis (overlaps telophase):</strong> Cytoplasm divides. In animal cells, cleavage furrow (contractile ring of actin and myosin) pinches cell in two. In plant cells, cell plate forms from Golgi vesicles.</li>
+          </ul>
+
+          <p><strong>Meiosis — Two Divisions with Genetic Recombination:</strong></p>
+
+          <p><strong>Meiosis I (Reductional Division):</strong> Homologous chromosomes separate, reducing ploidy from diploid (2n) to haploid (n).</p>
+          <ul>
+            <li><strong>Prophase I:</strong> Most complex phase. Homologous chromosomes undergo synapsis (pairing) forming bivalents (tetrads). Synaptonemal complex (protein scaffold) holds homologs together. <strong>Crossing over (recombination):</strong> During pachytene (late Prophase I), homologous chromosomes exchange segments at chiasmata — non-sister chromatids break and recombine, exchanging DNA. This is primary source of genetic variation in meiosis. Chiasma (plural: chiasmata) = visible crossover point.</li>
+            <li><strong>Metaphase I:</strong> Bivalents align at metaphase plate (instead of individual chromosomes as in mitosis). Each homolog attached to spindle fibers from opposite poles.</li>
+            <li><strong>Anaphase I:</strong> Homologous chromosomes separate (not sister chromatids — they stay together). Each chromosome consists of 2 sister chromatids. Homologs pulled to opposite poles. <strong>Independent assortment:</strong> Random segregation of homologous pairs. In humans (23 chromosome pairs), possible combinations = 2^23 = ~8 million. This is second major source of genetic variation.</li>
+            <li><strong>Telophase I:</strong> Two nuclei form, each with haploid chromosome number (n=23 in humans). Cell divides into two secondary spermatocytes (in males) or secondary oocyte + first polar body (in females). Chromosomes remain condensed (no decondensation in many organisms).</li>
+          </ul>
+
+          <p><strong>Meiosis II (Equational Division):</strong> Similar to mitosis but starts with haploid cells. Sister chromatids separate, producing four haploid cells. Prophase II, Metaphase II, Anaphase II, Telophase II mirror mitotic phases.</p>
+
+          <p><strong>Sources of Genetic Variation in Meiosis:</strong></p>
+          <ul>
+            <li><strong>Crossing Over (Recombination):</strong> Occurs ~1–3 times per chromosome pair. Exchanges alleles between homologous chromosomes. Creates new allele combinations not present in either parent. Can alter linkage relationships.</li>
+            <li><strong>Independent Assortment:</strong> Random segregation of homologous pairs during Meiosis I. With 23 chromosome pairs, produces 2^23 = ~8.4 million possible gamete types. Only 2 of these are parental types; remaining ~8.4 million are recombinant.</li>
+            <li><strong>Random Fertilization:</strong> Any sperm (8.4 million variants) can fertilize any egg (8.4 million variants), producing ~7 × 10^13 possible zygote genotypes (for heterozygous loci). This explains why siblings differ despite same parents.</li>
+          </ul>
+
+          <p><strong>Errors in Meiosis — Nondisjunction:</strong> Failure of chromosomes to separate properly during Meiosis I or II produces aneuploid gametes. Nondisjunction produces gametes with extra or missing chromosomes. Example: Trisomy 21 (Down syndrome) results from gamete with two chromosome 21s (nondisjunction) fertilizing normal gamete (one chromosome 21) → zygote has three chromosome 21s. Risk increases with maternal age (advanced maternal age increases meiotic errors).</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Mitosis vs Meiosis is asked in ~85% of Paper 1 exams. Standard question: 'Compare mitosis and meiosis with reference to [chromosome number / genetic variation / number of divisions].' Use the table above — cover: purpose (growth vs. reproduction); divisions (1 vs. 2); chromosome number (2n→2n vs. 2n→n); genetic variation (identical vs. unique); crossing over + independent assortment in meiosis. Always give specific examples: human mitosis produces 2 diploid cells from 2n=46; meiosis produces 4 haploid cells from 2n=46 (n=23 each)."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c3aed">GM</div>
+        <div>
+          <div class="scholar-name">Gregor Mendel</div>
+          <div class="scholar-tag">Friar & Geneticist — Laws of Inheritance (1866)</div>
+          <div class="scholar-text">Through garden pea experiments, discovered the fundamental laws of inheritance (segregation, independent assortment, dominance) decades before meiosis was understood. His work was rediscovered in 1900. Demonstrated that heredity follows predictable patterns. Provided genetic foundation that later explained during meiosis.</div>
+          <div class="scholar-use">📝 Use for: Inheritance patterns, genetic variation, meiosis consequences, independent assortment biological basis.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Chromosomes & Hereditary Material</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🗂️ Chromosome Structure & Organization</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Chromosome Definition:</strong> In eukaryotes, a chromosome is a structure containing DNA and proteins (histones and non-histones) organized to achieve efficient packaging and regulation of genetic material. During cell division (mitosis/meiosis), chromosomes become visible under light microscope as discrete bodies (~0.5–10 µm diameter).</p>
+
+          <p><strong>Histone Proteins & Nucleosome Organization:</strong> DNA wraps around histone octamer (2 copies each of H2A, H2B, H3, H4) forming nucleosome — 147 base pairs wrapped ~1.65 turns. Histone H1 (linker histone) binds to linker DNA, stabilizing nucleosome. Histones are highly conserved proteins, abundant (nucleosomes are ~1 histone per 200 bp DNA; ~30 million nucleosomes per nucleus). Histone tails (N-terminal extensions) are sites of covalent modification (acetylation, methylation, phosphorylation) — epigenetic regulation — affecting gene expression without changing DNA sequence.</p>
+
+          <p><strong>Chromatin Fiber Hierarchy:</strong> Nucleosomes (11 nm beads) → 30 nm fiber (with H1; ~6–8 nucleosomes per turn) → chromatin loops (anchored to protein scaffold, ~300 kb DNA per loop) → metaphase chromosomes (maximally condensed, ~1400 nm; visible in microscope). During G1 phase of cell cycle, chromatin is mostly euchromatic (loosely packed, transcriptionally active). Prior to mitosis, chromatin condenses into visible chromosomes.</p>
+
+          <p><strong>Chromosome Anatomy:</strong></p>
+          <ul>
+            <li><strong>Centromere:</strong> Specialized chromosomal region where sister chromatids join. Contains repetitive satellite DNA and kinetochore proteins (>100 proteins including CENP-A, CENP-B). Spindle fibers attach at kinetochore during cell division. Centromeres are major heterochromatic regions.</li>
+            <li><strong>Telomeres:</strong> Protective caps at chromosome ends. Sequence: TTAGGG repeats (humans), ~5–15 kb total length. Consist of repetitive DNA + specialized shelterin protein complex (TRF1, TRF2, POT1, etc.). Prevent chromosome fusion and degradation. Shorten with each cell division (end-replication problem) until critically short, triggering senescence. Telomerase (reverse transcriptase) extends telomeres in germ cells and stem cells.</li>
+            <li><strong>Chromosome Arms:</strong> Separated at centromere into p (petit, short) and q (long) arms. Metacentric chromosomes have arms of similar length. Submetacentric have unequal arms. Acrocentric have short arm with little DNA (satellite DNA, rRNA genes). Telocentric have centromere at tip (no p arm — rare in mammals).</li>
+            <li><strong>Banding Patterns:</strong> G-banding (Giemsa stain) produces alternating light and dark bands on metaphase chromosomes. Dark bands = heterochromatin (late-replicating, condensed, gene-poor). Light bands = euchromatin (early-replicating, loosely packed, gene-rich). Bands useful for chromosome identification and detecting structural aberrations.</li>
+          </ul>
+
+          <p><strong>Human Karyotype:</strong> Humans have 46 chromosomes = 22 pairs of autosomes + 1 pair of sex chromosomes. Autosomes numbered 1–22 in order of decreasing size. Females: XX. Males: XY. Karyotype is characteristic banding pattern and chromosome number — differs between species. Karyotyping reveals chromosomal number abnormalities (aneuploidies) and structural aberrations (deletions, duplications, inversions, translocations).</p>
+
+          <p><strong>Sex Chromosomes & Sex Determination:</strong> In mammals (including humans), males are XY, females are XX. Y chromosome carries male-determining gene (SRY — sex-determining region Y), which triggers testis development and male sexual differentiation. X chromosome contains ~1100 genes (20% of all genes) but most X-linked genes are present in males as single copy (hemizygous). X-inactivation in females: in each cell, one X is randomly inactivated (becomes Barr body), equalizing gene dosage between sexes. Result: female is mosaic (some cells express paternal X, others maternal X). This explains calico cat pattern (patchy color due to random X-inactivation in different cell populations).</p>
+
+          <p><strong>Lyon Hypothesis (X-inactivation):</strong> Proposed by Mary Lyon (1961). In female mammals, one X chromosome per cell is inactivated (randomly) early in development, becoming heterochromatic Barr body. Inactivation is stable — all descendant cells inherit same X inactivation pattern (clonal inactivation). Produces female mosaic for X-linked traits. Testis cell and sperm produce males with single X, so no X-inactivation in males (males express all X-linked genes in all cells). X-inactivation reactivated in germ cells (eggs undergo X-reactivation, allowing both X alleles to be considered in next generation).</p>
+
+          <p><strong>Special Chromosomes — Polytene & Lampbrush:</strong> Polytene chromosomes (found in Drosophila salivary glands, larval fat bodies, Malpighian tubules): result from repeated DNA replication without cell division (endoreplication), producing ~1000 copies of same DNA in parallel. Visible banding pattern reveals gene loci — used in classical Drosophila genetics. Puffed regions = transcriptionally active. Lampbrush chromosomes (amphibian oocytes, especially newts): very large, decondensed, with many transcription loops radiating from axis — look like bottle brushes under microscope. Active transcription of rRNA, histone genes prior to meiosis. Historically important for understanding transcription.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Chromosome structure questions test understanding of organization at multiple scales. If asked 'describe chromosome ultrastructure,' answer: nucleosomes (histone-DNA complexes) → 30 nm fiber (with H1) → chromatin loops → metaphase chromosome. If asked about human karyotype, mention: 46 chromosomes (22 autosomes + XX or XY); numbering by size (1–22); bands (G-banding shows euchromatin/heterochromatin). Sex chromosome differences: males XY (hemizygous for X-linked genes); females XX (X-inactivation produces mosaicism for X-linked traits)."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#2d5016">ML2</div>
+        <div>
+          <div class="scholar-name">Mary Lyon</div>
+          <div class="scholar-tag">Geneticist — X-Inactivation Hypothesis (1961)</div>
+          <div class="scholar-text">Proposed that in female mammals, one X chromosome per cell is randomly inactivated early in development, becoming a Barr body (heterochromatic condensed structure visible in nucleus). This X-inactivation equips gene dosage between XX females and XY males. Lyon's work explained sex-linked inheritance patterns and the mosaic phenotypes seen in heterozygous females. The inactivation is maintained through cell division (clonal inactivation).</div>
+          <div class="scholar-use">📝 Use for: Sex chromosome inheritance, X-inactivation, dosage compensation, female mosaicism, Barr bodies, sex-linked traits.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p1c">PAST YEAR QUESTIONS</span><span>Representative PYQs — Biological Basis of Life</span></div>
+
+      <div id="p1pyq">
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: DNA Structure & Replication (2022, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2022">2022</span>
+                <span>"Describe the structure of DNA and explain the mechanism of its replication."</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Two-part question: structure (50%) + replication mechanism (50%). Structure part requires: double helix, antiparallel strands, base pairing rules, sugar-phosphate backbone. Replication part requires: semi-conservative mechanism, specific enzymes (helicase, primase, Pol III, ligase), leading vs lagging strands, Okazaki fragments, proof of semi-conservative model.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (1 mark):</strong> DNA (deoxyribonucleic acid) = genetic material; discovered Miescher 1869; structure determined Watson-Crick 1953; replication mechanism Meselson-Stahl 1958. Heredity depends on accurate DNA replication.</li>
+                  <li><strong>DNA Structure (6 marks):</strong> (a) <strong>Double Helix:</strong> Two complementary strands wound around each other forming right-handed spiral. 0.34 nm per base pair; 3.4 nm per turn (10 bp per turn). (b) <strong>Antiparallel Strands:</strong> One strand runs 5'→3'; opposite strand 3'→5'. Directionality crucial for replication/transcription. (c) <strong>Base Pairing Rules:</strong> A pairs T (2 H-bonds); G pairs C (3 H-bonds). Follows Chargaff's rules: A=T, G=C in any DNA. (d) <strong>Sugar-Phosphate Backbone:</strong> Deoxyribose (5-carbon sugar) connected via phosphodiester bonds; phosphate groups form external backbone. Bases attached via glycosidic bonds to 1' carbon of deoxyribose. (e) <strong>Major/Minor Grooves:</strong> Helical structure creates alternating grooves where proteins recognize bases. (f) <strong>DNA vs RNA:</strong> DNA: double-stranded, deoxyribose, thymine. RNA: single-stranded, ribose, uracil.</li>
+                  <li><strong>Semi-Conservative Replication (5 marks):</strong> (a) <strong>Mechanism:</strong> Each DNA strand serves as template for synthesis of new complementary strand. Result: each daughter DNA = 1 parental strand + 1 new strand. (b) <strong>Proof — Meselson-Stahl (1958):</strong> Used N-15 (heavy nitrogen) to label parental DNA. After one replication in N-14 medium: all DNA was "hybrid" (one heavy, one light strand), proving semi-conservative model over conservative or dispersive. Elegant isotope-labeling experiment. (c) <strong>DNA Replication Origins:</strong> In prokaryotes: single origin of replication (oriC). In eukaryotes: multiple origins (~30,000–100,000 in human genome) fire asynchronously, allowing completion in reasonable time.</li>
+                  <li><strong>Replication Enzymes & Process (6 marks):</strong> (a) <strong>Helicase:</strong> Unwinds double helix by breaking hydrogen bonds, creating replication fork (Y-shaped). (b) <strong>Primase:</strong> Synthesizes short RNA primers (~10 nt eukaryotes) — DNA polymerase cannot initiate de novo, requires 3'–OH primer. (c) <strong>DNA Polymerase III (main replicase):</strong> Synthesizes new DNA 5'→3' direction. Has 3'→5' exonuclease activity (proofreading). (d) <strong>Leading Strand:</strong> Template 3'→5'; synthesis continuous 5'→3' in direction of fork movement. Single primer, efficient. (e) <strong>Lagging Strand:</strong> Template 5'→3'; synthesis must be 5'→3' (antiparallel rule) but opposes fork direction. Solution: Okazaki fragments (~1000 nt prokaryotes, ~100–200 nt eukaryotes), each with own primer. DNA Polymerase I (eukaryotes) removes primers, fills gaps. (f) <strong>DNA Ligase:</strong> Seals nicks between Okazaki fragments via phosphodiester bonds. (g) <strong>Topoisomerase:</strong> Relieves tension from unwinding. (h) <strong>Proofreading:</strong> Error rate ~1 per 10^9 nucleotides (after proofreading); essential given genome size.</li>
+                  <li><strong>Accuracy & Significance (2 marks):</strong> High-fidelity replication ensures genetic stability across generations. Errors → mutations → genetic variation and sometimes disease (cancer-related genes when mutated). Semi-conservative replication allows error detection and repair.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>DNA structure</span><span>double helix</span><span>antiparallel</span><span>base pairing</span><span>sugar-phosphate backbone</span><span>semi-conservative replication</span><span>Meselson-Stahl</span><span>replication fork</span><span>helicase</span><span>primase</span><span>DNA polymerase</span><span>leading strand</span><span>lagging strand</span><span>Okazaki fragments</span><span>DNA ligase</span><span>proofreading</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> 15/20 typical for structure + basic replication. 18–20/20 requires: detailed structure (6 marks including grooves, antiparallel detail) + semi-conservative model with Meselson-Stahl proof (5 marks) + complete enzyme list with specific roles (helicase, primase, Pol III, Pol I, ligase) and leading/lagging strand explanation (6 marks) + accuracy statement (2 marks).</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Mitosis vs Meiosis (2019, 15 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2019">2019</span>
+                <span>"Compare mitosis and meiosis with special reference to chromosome number and genetic variation."</span>
+                <span class="pyq-marks">15 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Comparison format. Specifically asks about chromosome numbers and genetic variation — must emphasize these. Chromosome number part: explain reductional division (MI); genetic variation part: crossing over + independent assortment.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (1 mark):</strong> Both mitosis and meiosis are cell division processes, but serve different purposes and produce different outcomes. Mitosis = growth/repair; meiosis = sexual reproduction.</li>
+                  <li><strong>Purpose & Function (2 marks):</strong> Mitosis: growth, tissue repair, asexual reproduction (unicellular). Meiosis: sexual reproduction, gamete formation (sperm, egg, pollen). Meiosis crucial for sexual reproduction; mitosis for maintaining multicellular organisms.</li>
+                  <li><strong>Chromosome Number Changes (3 marks):</strong> Mitosis: 2n parent → 2 × 2n daughter cells (diploid remains diploid). In humans: 2n=46 parent → two 2n=46 daughter cells (identical). Meiosis: 2n parent → 4 × n gametes (haploid). In humans: 2n=46 parent → four n=23 gametes (haploid). Meiosis I is reductional division (separates homologous pairs); Meiosis II is equational division (separates sister chromatids, like mitosis). This explains sexual reproduction — gametes (n) fuse to restore diploid zygote (2n = n + n).</li>
+                  <li><strong>Number of Divisions (1 mark):</strong> Mitosis: single division producing 2 cells. Meiosis: two divisions producing 4 cells.</li>
+                  <li><strong>Genetic Variation — Mitosis (1 mark):</strong> Mitosis produces genetically identical daughter cells (clones of parent). No crossing over, no independent assortment, no source of variation. Used for growth where genetic identity is essential (all cells of organism are genetically identical if derived from mitosis of single zygote).</li>
+                  <li><strong>Genetic Variation — Meiosis (4 marks):</strong> Meiosis generates genetic diversity via: (a) <strong>Crossing Over (Recombination):</strong> During Prophase I, homologous chromosomes pair (synapsis) and exchange DNA segments at chiasmata. Non-sister chromatids break and recombine. Creates new allele combinations not present in parents. Can occur 1–3 times per chromosome pair. (b) <strong>Independent Assortment:</strong> During Meiosis I, homologous pairs segregate randomly to opposite poles. In humans with 23 pairs, produces 2^23 = ~8.4 million possible gamete genotypes (each sperm or egg is unique unless identical twins from mitosis). (c) <strong>Random Fertilization:</strong> Any sperm (~8.4 million variants) can fertilize any egg (~8.4 million variants) → ~7 × 10^13 possible zygote genotypes. Explains why siblings differ despite same parents.</li>
+                  <li><strong>Homologous Chromosome Pairing (1 mark):</strong> Mitosis: no pairing of homologous chromosomes. Meiosis: Prophase I involves synapsis (pairing of homologs), forming bivalents (tetrads). Homologous pairs aligned together at metaphase plate (not individual chromosomes).</li>
+                  <li><strong>Significance (2 marks):</strong> Mitosis maintains genetic stability within organism (essential for development, growth, tissue maintenance). Meiosis generates genetic diversity (essential for evolution, adaptation, and prevention of genetic degeneration in populations). Together, mitosis and meiosis explain both genetic stability (within organism) and genetic variation (between organisms).</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>mitosis</span><span>meiosis</span><span>chromosome number</span><span>2n → 2n vs 2n → n</span><span>genetic variation</span><span>crossing over</span><span>independent assortment</span><span>recombination</span><span>homologous pairing</span><span>synapsis</span><span>genetic diversity</span><span>random fertilization</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> 12/15 typical if you cover purpose, chromosome numbers, and mention crossing over + independent assortment. 13–15/15 requires explicit explanation of HOW crossing over works (pairing + chiasmate + DNA exchange) and HOW independent assortment produces 2^23 variants, with statement on random fertilization creating zygote diversity.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Cell Structure & Organelles (2016, 15 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2016">2016</span>
+                <span>"Describe the ultrastructure of a eukaryotic cell and explain the functions of its major organelles."</span>
+                <span class="pyq-marks">15 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> "Ultrastructure" means detailed cellular organization visible under electron microscopy. Wants organelle list with functions. Often includes comparison with prokaryotes implicitly (by emphasizing eukaryotic features).</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (1 mark):</strong> Eukaryotic cells are compartmentalized with membrane-bound organelles, allowing specialization and regulation. Humans are eukaryotic organisms. Cell size typically 10–100 µm.</li>
+                  <li><strong>Cell Membrane (1 mark):</strong> Phospholipid bilayer with embedded proteins (Fluid Mosaic Model, Singer & Nicolson 1972). Selectively permeable, controls entry/exit.</li>
+                  <li><strong>Nucleus (2 marks):</strong> Contains DNA organized into chromosomes (with histones). Nuclear envelope (double membrane with pores, nuclear lamina) regulates material movement. Nucleolus produces rRNA. Site of transcription. Defines eukaryotes.</li>
+                  <li><strong>Mitochondria (1 mark):</strong> Double membrane (outer + inner), cristae (folds of inner membrane). Site of aerobic respiration, ATP production. Circular DNA (maternal inheritance). Essential for energy metabolism.</li>
+                  <li><strong>Endoplasmic Reticulum (1 mark):</strong> Continuous with outer nuclear membrane. Rough ER (RER, ribosomes): protein synthesis for export/membrane insertion. Smooth ER (SER, no ribosomes): lipid synthesis, detoxification, calcium storage.</li>
+                  <li><strong>Golgi Apparatus (1 mark):</strong> Stack of cisternae. Receives proteins from ER, processes (glycosylation, phosphorylation), packages into vesicles for secretion. "Post office" of cell.</li>
+                  <li><strong>Ribosomes (1 mark):</strong> Sites of protein synthesis (translation). 80S eukaryotic (vs 70S prokaryotic). Free in cytoplasm (cytoplasmic protein synthesis) or bound to RER (secreted/membrane proteins).</li>
+                  <li><strong>Lysosomes (1 mark):</strong> Contain hydrolytic enzymes for intracellular digestion. Break down pathogens, recycled organelles. Animal cells only (plant cells have vacuoles).</li>
+                  <li><strong>Centrioles (0.5 mark):</strong> Paired cylindrical structures (9 × 3 microtubule arrangement) at centrosome. Organize spindle fibers during cell division. Absent in plant cells.</li>
+                  <li><strong>Cytoskeleton (0.5 mark):</strong> Microfilaments (actin), intermediate filaments, microtubules. Provide shape, internal organization, movement.</li>
+                  <li><strong>Prokaryote Contrast (1 mark):</strong> Prokaryotes lack nucleus and organelles; have circular DNA in nucleoid region. Smaller (1–10 µm). No membrane compartmentalization. Ribosomes 70S. Simple organization.</li>
+                  <li><strong>Significance (2 marks):</strong> Compartmentalization allows specialization (different organelles for different functions) and regulation (isolated environments permit independent control). Enables complexity and efficiency impossible in prokaryotes. Eukaryotic organization correlates with larger cell size and multicellularity.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>eukaryotic cell</span><span>ultrastructure</span><span>organelles</span><span>nucleus</span><span>mitochondria</span><span>endoplasmic reticulum</span><span>Golgi apparatus</span><span>ribosomes</span><span>lysosomes</span><span>centrioles</span><span>cytoskeleton</span><span>compartmentalization</span><span>membrane-bound</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> 12/15 typical for listing organelles with basic functions. 13–15/15 requires detailed structure descriptions (e.g., mitochondria: double membrane, cristae, ATP production; RER: ribosomes bound for protein export; Golgi: cisternae for processing and packaging) + contrast with prokaryotes + significance statement about compartmentalization.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Central Dogma & Gene Expression (2014, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2014">2014</span>
+                <span>"Explain the central dogma of molecular biology with reference to transcription and translation."</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants central dogma definition (DNA → RNA → Protein) + detailed transcription (promoter, pre-mRNA processing in eukaryotes) + detailed translation (genetic code, mRNA-tRNA-ribosome interaction, three phases). 20 marks — expect comprehensive answer.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (1 mark):</strong> Central Dogma (Crick, 1958): genetic information flows DNA → RNA → Protein. Explains how genes (DNA) are expressed as functional molecules (proteins).</li>
+                  <li><strong>Central Dogma Definition (2 marks):</strong> DNA contains genetic information in stable form (backbone, hydrogen-bonded bases). RNA acts as intermediary — carries genetic information from DNA to ribosome, and in some organisms (like ribozymes) performs catalytic functions. Protein executes cellular functions (enzymes, structure, regulation).</li>
+                  <li><strong>Transcription (5 marks):</strong> (a) <strong>Process:</strong> Synthesis of RNA from DNA template in nucleus (eukaryotes). RNA Polymerase II (for mRNA) catalyzes. (b) <strong>Initiation:</strong> Promoter region (TATA box ~-25, CAAT box, GC box) upstream of gene. Transcription factors assemble at promoter, recruit Pol II. (c) <strong>Elongation:</strong> Pol II reads template strand 3'→5', synthesizes mRNA 5'→3' (complementary and antiparallel). Unwinding via helicase, synthesis speed ~40 nt/sec. (d) <strong>Termination:</strong> Polyadenylation signal (AATAAA) triggers release. (e) <strong>Pre-mRNA Processing (Eukaryotes only):</strong> Primary transcript modified: 5' m7G cap (7-methylguanosine) added, 3' poly-A tail (200 adenines) added, splicing (introns removed, exons ligated by spliceosome). Mature mRNA exported to cytoplasm. (f) <strong>Result:</strong> mRNA carries genetic information from gene to ribosome.</li>
+                  <li><strong>Genetic Code (4 marks):</strong> (a) <strong>Triplet Codons:</strong> Each codon = 3 nucleotides encoding amino acid. 64 codons for 20 amino acids. (b) <strong>Degenerate:</strong> Multiple codons per amino acid (e.g., alanine: GCU, GCC, GCA, GCG). Wobble base pairing at third position. (c) <strong>Start Codon:</strong> AUG (methionine, initiates translation). <strong>Stop Codons:</strong> UAA, UAG, UGA (terminate translation). (d) <strong>Universal:</strong> Same code across organisms (with rare exceptions), evidence of common ancestry.</li>
+                  <li><strong>Translation (6 marks):</strong> (a) <strong>Components:</strong> mRNA, ribosomes (80S eukaryotic), tRNAs (61 sense tRNAs + other RNAs). (b) <strong>Initiation:</strong> Small ribosomal subunit binds mRNA 5' cap, scans for AUG. Initiator tRNA (methionine) binds at P site. Large subunit attaches, forming 80S initiation complex. (c) <strong>Elongation (Repeated Cycles):</strong> Codon recognition: aminoacyl-tRNA (amino acid attached) binds at A site via anticodon-codon pairing. Peptide bond formation: peptidyl transferase (ribozyme activity) catalyzes bond between incoming amino acid carboxyl and growing chain amino. Translocation: P site tRNA moves to E site, exits; A site tRNA moves to P; ribosome advances one codon. Speed ~5 aa/sec eukaryotes. (d) <strong>Termination:</strong> Stop codon recognized by release factors (eRF1, eRF3 eukaryotes). Polypeptide hydrolyzed, released. Ribosomal subunits dissociate. (e) <strong>Post-Translational Modification:</strong> Signal peptide removal, proteolytic cleavage, glycosylation, phosphorylation, disulfide bonding, folding (assisted by chaperones). Misfolded proteins degraded (proteasome, ubiquitin pathway).</li>
+                  <li><strong>tRNA Structure & Function (2 marks):</strong> tRNA = transfer RNA. Cloverleaf secondary structure (via intramolecular base pairing). Anticodon loop recognizes mRNA codon. 3' CCA end carries amino acid. Each tRNA is specific for one amino acid (aminoacyl-tRNA synthetases catalyze charging). ~61 different tRNAs.</li>
+                  <li><strong>Significance (1 mark):</strong> Central Dogma explains how genes (DNA) are expressed as functional proteins determining phenotype. Understanding central dogma enables manipulation of gene expression (medicine, biotechnology).</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Central Dogma</span><span>DNA → RNA → Protein</span><span>transcription</span><span>translation</span><span>RNA Polymerase II</span><span>promoter</span><span>pre-mRNA processing</span><span>splicing</span><span>introns exons</span><span>genetic code</span><span>codons</span><span>degenerate</span><span>mRNA</span><span>tRNA</span><span>ribosome</span><span>aminoacyl-tRNA</span><span>anticodon</span><span>peptide bond</span><span>translation phases</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> This is a comprehensive 20-mark question. 15/20 requires: central dogma + transcription (promoter, Pol II, processing with cap/tail/splicing) + genetic code (triplet, degenerate, universal) + translation (initiation, elongation, termination). 18–20/20 requires detailed molecular mechanisms: specific transcription factors, nucleotide-by-nucleotide synthesis directions, ribosomal sites (A, P, E), tRNA anticodon-codon pairing mechanics, peptidyl transferase catalysis, and post-translational modifications.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Chromosome Structure (2011, 10 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2011">2011</span>
+                <span>"Write a note on the structure of chromosomes."</span>
+                <span class="pyq-marks">10 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> "Note" format (shorter) asks for key features of chromosome structure. Expect: definition, hierarchical packaging (nucleosome → 30 nm → loops → metaphase), centromere, telomeres, human karyotype basics.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Definition (1 mark):</strong> Chromosome = structure containing DNA and proteins (histones, non-histones) organized to fit in nucleus and regulate gene expression. Visible during mitosis/meiosis (metaphase) as discrete bodies.</li>
+                  <li><strong>Nucleosome — Basic Unit (2 marks):</strong> DNA (147 bp) wraps around histone octamer (2 × H2A, H2B, H3, H4) forming nucleosome (~11 nm). Linker DNA (~20–80 bp) connects nucleosomes. Histone H1 stabilizes linker. "Beads on string" appearance. ~30 million nucleosomes per nucleus.</li>
+                  <li><strong>Chromatin Fiber Hierarchy (2 marks):</strong> Nucleosomes compact into 30 nm fiber (with H1, ~6–8 nucleosomes per turn). 30 nm fiber forms chromatin loops (~300 kb DNA per loop) anchored to protein scaffold. Loops organize into metaphase chromosomes (~1400 nm diameter, maximally condensed prior to mitosis).</li>
+                  <li><strong>Chromosome Anatomy (2 marks):</strong> <strong>Centromere:</strong> Region where sister chromatids join; contains kinetochore proteins and satellite DNA; heterochromatic. <strong>Telomeres:</strong> Ends of chromosome; TTAGGG repeats (~5–15 kb); shelterin proteins; prevent chromosome fusion/degradation. <strong>Arms:</strong> Centromere separates p (short) and q (long) arms. Banding patterns (G-banding) reveal euchromatin (light, transcriptionally active) and heterochromatin (dark, condensed).</li>
+                  <li><strong>Human Karyotype (1 mark):</strong> Humans have 46 chromosomes = 22 autosomes (numbered 1–22) + 1 sex chromosome pair (XX females, XY males). Karyotype characteristic for species.</li>
+                  <li><strong>Significance (2 marks):</strong> Chromosome structure allows DNA packaging (2 meters DNA in 5 µm nucleus). Hierarchical organization enables gene regulation (euchromatin accessible, heterochromatin silent). Centromere/telomere structures essential for chromosome segregation and stability. Differences in chromosome structure (banding, size) allow karyotype analysis, detection of aberrations.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>chromosome structure</span><span>nucleosome</span><span>histone</span><span>chromatin</span><span>30 nm fiber</span><span>centromere</span><span>telomere</span><span>karyotype</span><span>banding</span><span>heterochromatin</span><span>euchromatin</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> 8/10 typical if you cover nucleosomes + 30 nm fiber + centromere/telomere + karyotype. 9–10/10 requires clear hierarchical progression (nucleosome → 30 nm → loops → metaphase chromosome) with specific measurements (147 bp DNA per nucleosome, 11 nm nucleosome, 30 nm fiber, 1400 nm metaphase) and explicit mention of histone H1 role and kinetochore proteins.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p1c">QUIZ</span><span>Practice Questions — Biological Basis of Life</span></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-1-6-phylogenetic-status-hominids.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Phylogenetic Status of Hominids</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-1-8-prehistoric-archaeology.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Prehistoric Archaeology</span>
+      </a>
+    </div>
+  </main>
+</div>
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"In Watson-Crick's DNA double helix model, the two strands run in opposite directions. This property is called:",opts:["Complementary base pairing","Semi-conservative replication","Antiparallel orientation","Chargaff's rule"],a:2,exp:"The two strands of DNA run in opposite directions — one strand 5'→3', the other 3'→5'. This antiparallel orientation is a fundamental feature of DNA structure required by the geometry of the double helix and essential for semi-conservative replication (each strand serves as template for a new complementary strand)."},
+  {q:"The Meselson-Stahl experiment (1958) proved that DNA replication is semi-conservative by using which isotope labeling strategy?",opts:["Phosphorus-32 (P-32) to label DNA","Nitrogen-15 (N-15) to label DNA","Carbon-14 (C-14) to label DNA","Tritium (H-3) to label DNA"],a:1,exp:"Meselson and Stahl used heavy nitrogen isotope N-15 to label both DNA strands, then replicated in normal N-14 medium. After one replication, all DNA was 'hybrid' (one N-15 strand, one N-14 strand), proving each parental strand served as template — the definition of semi-conservative replication."},
+  {q:"During meiosis, crossing over (recombination) occurs during which phase?",opts:["Prophase I (pachytene stage)","Metaphase I","Anaphase II","Telophase II"],a:0,exp:"Crossing over occurs during Prophase I, specifically the pachytene substage when homologous chromosomes are tightly paired (synapsis) in a bivalent. Non-sister chromatids exchange DNA segments at chiasmata. This creates new allele combinations, contributing to genetic variation in gametes."},
+  {q:"What is the key difference between mitosis and meiosis regarding genetic composition of daughter cells?",opts:["Mitosis produces identical diploid cells; meiosis produces genetically unique haploid cells","Mitosis produces haploid cells; meiosis produces diploid cells","Mitosis produces four daughter cells; meiosis produces two daughter cells","Mitosis involves crossing over; meiosis does not"],a:0,exp:"Mitosis produces 2 identical diploid (2n) daughter cells from a diploid parent — a clone. Meiosis produces 4 genetically unique haploid (n) gametes from a diploid parent. Genetic uniqueness in meiosis results from crossing over (recombination) and independent assortment (random segregation of homologous pairs)."},
+  {q:"The human genome contains approximately 20,000–25,000 protein-coding genes. What percentage of the human genome is non-coding DNA?",opts:["Approximately 10% non-coding","Approximately 50% non-coding","Approximately 75% non-coding","Approximately 98.5% non-coding"],a:3,exp:"Despite ~20,000–25,000 genes, only about 1.5% of human DNA codes for proteins (exons). The remaining 98.5% is non-coding: introns, regulatory regions (promoters, enhancers), repetitive DNA (transposable elements, tandem repeats), and intergenic sequences. These non-coding regions have important regulatory roles, contrary to earlier 'junk DNA' dismissals."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

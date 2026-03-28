@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phylogenetic Status of Hominids · Anthropology</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Phylogenetic Status of Hominids</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Phylogeny & Hominid Classification</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Australopithecus (4.2–1.2 MYA)</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Homo habilis & H. rudolfensis</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Homo erectus & Archaic Homo sapiens</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Neanderthals & Modern Homo sapiens</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Australopithecus</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Homo erectus</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Neanderthals</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 1.6</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Phylogenetic Status of Hominids</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 1.6</span>
+      <h1 class="chapter-title">Phylogenetic Status of Hominids<br><em>Australopithecus · Homo habilis · Erectus · Neanderthals · Sapiens</em></h1>
+      <p class="chapter-intro">The phylogenetic reconstruction of human evolution has undergone revolutionary change in the past 50 years. The discovery of Lucy (Australopithecus afarensis, 1974, Johanson) shattered the assumption that large brain came first; instead, bipedalism emerged ~4 MYA while brains remained small. The Australopithecines, discovered primarily in East Africa (Ethiopia, Kenya, Tanzania) and South Africa, represent the critical bridge between ape ancestors and the genus Homo. H. erectus spread out of Africa reaching Java and China; molecular evidence (Svante Pääbo, Nobel 2022) has confirmed interbreeding between Neanderthals and modern humans, fundamentally altering our understanding of human origins. The Out of Africa hypothesis—supported by genetics, fossil, and archaeological evidence—shows modern humans originated in Africa ~300 KYA and spread globally by ~40 KYA, replacing or absorbing other hominins. This unit integrates fossil evidence, molecular data, tool industries, and behavioral markers across 4+ million years of human evolution.</p>
+      <div class="tag-row">
+        <span class="chip">Australopithecus</span>
+        <span class="chip">Homo habilis</span>
+        <span class="chip">Homo erectus</span>
+        <span class="chip">Neanderthals</span>
+        <span class="chip c-gold">⭐ Lucy (A. afarensis) — Iconic</span>
+        <span class="chip c-coral">Fossil evidence (2020, 2023 PYQs)</span>
+        <span class="chip">Out of Africa Model</span>
+        <span class="chip">DNA — Neanderthal Admixture</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Start with Pillar 1 for phylogenetic foundations. Pillars 2–5 trace each major genus/species with key sites, dates, brain sizes, and tool industries. The comparative table in Pillar 2 is exam-critical. Pillars 4–5 emphasize the Out of Africa debate and Neanderthal-sapiens interaction — these appear repeatedly in PYQs. Scholar cards give names for every discovery. 5 PYQs below are representative of 15–20 mark questions on this topic.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Phylogeny & Hominid Classification</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🧬 Hominid Definition & Modern Classification</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Hominidae:</strong> The family containing great apes (Gorilla, Pan/chimpanzee, Pongo/orangutan) and modern humans. Modern molecular phylogenetics based on DNA comparisons has revolutionized this classification. The classic system (Hominoidea = apes + humans; Hominidae = humans only) has been replaced by the taxonomic framework: <strong>Hominidae includes all great apes and humans</strong>.</p>
+          <p><strong>Hominina (Subtribe):</strong> Within Hominidae, the subtribe Hominina contains all bipedal apes — humans (genus Homo) and all exclusively human ancestors since the split from chimpanzees. This includes Australopithecus (bipedal but ape-like brain), Homo habilis, H. erectus, Neanderthals, and H. sapiens. The key diagnostic feature of Hominina is obligate or habitual bipedalism, not large brain size.</p>
+          <p><strong>Molecular Clock Evidence:</strong> DNA and protein comparisons establish divergence dates: Chimp-human split approximately <strong>6–7 million years ago (MYA)</strong>. Gorilla divergence from the chimp-human clade occurred ~<strong>8–10 MYA</strong>. These molecular dates constrain fossil interpretation — any hominin fossil older than 7 MYA cannot be from human lineage after chimp split.</p>
+          <p><strong>Phylogenetic Tree Representation:</strong></p>
+          <pre style="background:#f3f3f3;padding:1rem;border-radius:4px;font-family:monospace;font-size:0.9rem;overflow-x:auto;">
+                              Living
+                              ─────
+         ┌──────────────────→ Homo sapiens (anatomically modern humans)
+         │  3–0 MYA          │
+         │  ────────────────→ H. neanderthalensis (200–40 KYA, Europe/W. Asia)
+         │
+         └────────────────→ H. erectus & H. ergaster (1.9–0.3 MYA, Africa/Asia)
+                             │
+                             └─→ H. habilis & H. rudolfensis (2.5–1.5 MYA)
+                                  │
+                                  └─→ Australopithecus afarensis (3.9–2.9 MYA)
+                                       │
+                                       ├─→ A. africanus (3–2.1 MYA, gracile)
+                                       │
+                                       └─→ Robust Australopithecus
+                                           (A. robustus, A. boisei, 2.5–1 MYA)
+                                            │
+                                            └─→ A. anamensis (4.2 MYA, Kenya)
+                                                 ↑
+                                                LAST COMMON ANCESTOR
+                                                with Chimpanzees (6–7 MYA)
+          </pre>
+          <p><strong>Cladistics vs. Morphology:</strong> Cladistic analysis identifies taxa based on <strong>shared derived characters</strong> (synapomorphies) — features that arose in a common ancestor and were inherited by descendants. Morphological analysis relies on visible skeletal features. Modern phylogenetics integrates both approaches plus molecular data. Cladistics avoids ancestral species ("grades") and focuses on branching patterns ("clades"). This is why H. erectus may be reclassified as part of H. sapiens in some frameworks — cladistically, once H. sapiens emerged, all its ancestors are technically within that clade.</p>
+          <p><strong>Homoplasy vs. Homology:</strong> <strong>Homology</strong> = shared characters inherited from common ancestor (e.g., bipedalism in all hominins). <strong>Homoplasy</strong> = similar characters evolving independently in different lineages (convergent evolution). Distinguishing them is critical — superficial similarity (e.g., large brains in primates vs. cetaceans) does not indicate relationship.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Phylogenetic questions test both factual knowledge (dates, fossils) and conceptual understanding. Always mention: (1) molecular clock dates (chimp split 6–7 MYA); (2) key diagnostic for Hominina = bipedalism, NOT large brain; (3) the branching order — understand why A. afarensis is ancestral to later hominins. The phylogenetic tree itself is worth drawing if space permits."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#064e3b">DJ</div>
+        <div>
+          <div class="scholar-name">Donald Johanson</div>
+          <div class="scholar-tag">Paleoanthropologist — International Afar Research Expedition</div>
+          <div class="scholar-text">Discovered Lucy (Australopithecus afarensis) in Hadar, Ethiopia in 1974. Revolutionized understanding of human evolution by showing bipedalism preceded large brains. Lucy's 3.2 MYA age and relatively complete skeleton made her perhaps the most iconic hominin fossil. Johanson's work firmly established East Africa as cradle of human evolution.</div>
+          <div class="scholar-use">📝 Use for: Australopithecus, Lucy, bipedalism, East African fossils, early human evolution, hominin discovery.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#1e3a5f">SP</div>
+        <div>
+          <div class="scholar-name">Svante Pääbo</div>
+          <div class="scholar-tag">Swedish Geneticist — Nobel Prize 2022 — Ancient DNA</div>
+          <div class="scholar-text">Pioneered extraction and sequencing of ancient DNA from Neanderthals and Denisovans. Proved interbreeding between Neanderthals and modern humans (~50 KYA) through genetic evidence — 1–4% Neanderthal DNA in non-African moderns. His work revolutionized human evolutionary understanding by moving beyond fossils to molecular proof of admixture. Nobel Prize recognized this paradigm shift.</div>
+          <div class="scholar-use">📝 Use for: Neanderthal genetics, interbreeding, Out of Africa, modern human origins, ancient DNA methods, Denisovans.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Australopithecus (4.2–1.2 MYA)</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🦴 Australopithecine Species & Key Fossils</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <table class="compare" style="font-size:0.9rem;">
+            <thead><tr><th>Species</th><th>Date Range</th><th>Key Site</th><th>Brain (cc)</th><th>Discoverer/Year</th><th>Key Features</th></tr></thead>
+            <tbody>
+              <tr><td><strong>A. anamensis</strong></td><td>4.2 MYA</td><td>Kenya (Turkana area)</td><td>400</td><td>Leakey (1995)</td><td>Oldest, most primitive. Bipedal but retains ape-like features. Teeth mosaic of ape and human characteristics.</td></tr>
+              <tr><td><strong>A. afarensis</strong></td><td>3.9–2.9 MYA</td><td>Hadar, Ethiopia</td><td>430</td><td>Johanson & White (1974)</td><td><strong>LUCY (3.2 MYA)</strong> — most complete skeleton. Small brain, small body (3.5 ft tall), small canines, clear bipedalism. Laetoli footprints (3.6 MYA) — earliest definitive bipedal evidence. Arboreal traits retained (long arms, curved fingers).</td></tr>
+              <tr><td><strong>A. africanus</strong></td><td>3–2.1 MYA</td><td>South Africa (Taung, Sterkfontein)</td><td>400–450</td><td>Dart (1924)</td><td>Taung Child — gracile form. Similar to afarensis but slightly larger brain. Stone tools possibly associated. More humanlike face than afarensis.</td></tr>
+              <tr><td><strong>A. robustus</strong><br>(Paranthropus)</td><td>2.0–1.2 MYA</td><td>South Africa (Kromdraai, Swartkrans)</td><td>450–500</td><td>Broom (1938)</td><td>Robust form — heavy sagittal crest, powerful jaws, large molars for grinding hard foods. Dead-end branch (not ancestor to Homo). Possibly coexisted with H. habilis.</td></tr>
+              <tr><td><strong>A. boisei</strong><br>("Zinj"/Paranthropus)</td><td>2.3–1.0 MYA</td><td>E. Africa (Olduvai, Lake Turkana)</td><td>450–500</td><td>L.S.B. Leakey (1959)</td><td>Largest teeth of any hominin. Massive sagittal crest. Hyperspecialized for hard-seed eating. East African robust australopithecine. Extinct dead-end.</td></tr>
+            </tbody>
+          </table>
+
+          <p><strong>Gracile vs. Robust Australopithecines:</strong> <strong>Gracile forms</strong> (A. afarensis, A. africanus) show smaller teeth, less powerful jaws, and slight brain size increase — possible ancestors to Homo. <strong>Robust forms</strong> (A. robustus, A. boisei) show massive chewing apparatus adapted to hard foods (seeds, nuts, bark) — evolutionary dead-ends that coexisted briefly with early Homo before extinction around 1 MYA. Both shared bipedalism and small brains (~430–500 cc, 1/3 modern human).</p>
+
+          <p><strong>Lucy (Australopithecus afarensis, 3.2 MYA):</strong> Discovered in 1974 at Hadar, Ethiopia by Donald Johanson and Yves Coppens. The specimen is 40% complete skeleton — remarkable preservation showing both human and ape traits. Height ~3 ft 7 in. Brain ~430 cc. Pelvis shows clear bipedal adaptation (S-shaped spine, forward-facing acetabulum). But arms are long relative to legs, fingers curved for gripping — suggesting part-time tree dwelling. Her sex (female) inferred from small size. Named "Lucy" after Beatles song "Lucy in the Sky with Diamonds." Most iconic fossil in paleoanthropology.</p>
+
+          <p><strong>Laetoli Footprints (3.6 MYA):</strong> In 1978, a team led by Mary Leakey discovered a 25-meter trail of bipedal footprints at Laetoli, Tanzania — preserves actual footprints in hardened volcanic ash. Shows fully upright gait with heel strike and toe-off (not knuckle-walking like modern apes). Implies bipedalism was present ~200,000 years before Lucy. Fossils from same layer are A. afarensis, confirming that species was bipedal.</p>
+
+          <p><strong>Mosaic Evolution in Australopithecines:</strong> Australopithecines are textbook examples of <strong>mosaic evolution</strong> — different character complexes evolve at different rates. Bipedalism evolved early and completely; brain remained small for another 2 million years; canine teeth became human-like while molars remained ape-like. This explains why Australopithecus is sometimes called an "upright ape" — bipedal but brain remained ape-sized. This mosaic pattern is why early anthropologists were confused about classification.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "When answering about Australopithecus: (1) Emphasize BIPEDALISM as distinguishing feature, not large brain (brain was ~430–500 cc, only slightly larger than chimp 400 cc); (2) Cite LUCY as key example — give discoverer (Johanson), date (3.2 MYA), location (Hadar, Ethiopia); (3) Mention LAETOLI footprints as independent confirmation of bipedalism; (4) Note mosaic evolution — upright but ape-brained. Questions often ask why Australopithecus is considered hominin despite small brain — answer is BIPEDALISM, not brain size."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">RD</div>
+        <div>
+          <div class="scholar-name">Raymond Dart</div>
+          <div class="scholar-tag">Anatomist — University of Witwatersrand (South Africa) — Taung Child (1924)</div>
+          <div class="scholar-text">Discovered the Taung Child skull (A. africanus) in South Africa in 1924 — the first australopithecine recognized by Western science. His description was resisted for decades (many thought it was just an ape), but his insight that South African fossils represented an African human ancestor proved prescient. Helped establish Africa as center of human evolution.</div>
+          <div class="scholar-use">📝 Use for: Australopithecus africanus, South African fossils, early hominin discovery, Taung Child, gracile australopithecines.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#2d5016">ML</div>
+        <div>
+          <div class="scholar-name">Mary Leakey</div>
+          <div class="scholar-tag">Paleoanthropologist — Olduvai Gorge (Tanzania) — Laetoli Footprints (1978)</div>
+          <div class="scholar-text">Discovered the Laetoli footprints in volcanic ash dated to 3.6 MYA — physical evidence of bipedal gait. Her meticulous excavation at Olduvai Gorge over decades yielded numerous hominin fossils and stone tools from multiple time periods. Pioneered careful stratigraphic excavation techniques. Wife of L.S.B. Leakey; mentored her son Richard Leakey in paleoanthropology.</div>
+          <div class="scholar-use">📝 Use for: Laetoli footprints, bipedalism evidence, Olduvai Gorge, early tool industries, hominin fossils, excavation techniques.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Homo habilis & H. rudolfensis (2.5–1.5 MYA)</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔨 "Handy Man" — The Transition to Genus Homo</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Homo habilis ("Handy Man"):</strong> Named by L.S.B. Leakey in 1964 based on fossils from Olduvai Gorge. Brain size 600–700 cc — intermediate between Australopithecus (~430 cc) and H. erectus (~850 cc). Associated with <strong>Oldowan stone tool industry</strong> (2.6 MYA onwards) — the earliest known stone tools, consisting of simple pebble tools (choppers) and flakes. H. habilis shows mosaic features: larger brain and reduced prognathism (jaw projection) compared to Australopithecus, but still retained some ape-like characteristics (long arms relative to legs).</p>
+
+          <p><strong>Homo rudolfensis (KNM-ER 1470):</strong> Discovered by Richard Leakey at Lake Turkana (formerly Lake Rudolf), Kenya in 1972. Brain ~750 cc — larger and more modern-looking than H. habilis. Broader face than H. habilis. Some scholars argue H. rudolfensis is more likely direct ancestor to H. erectus. The taxonomic status is debated — some consider it H. habilis; others recognize it as separate species. The coexistence of two Homo species (habilis and rudolfensis) around 2–1.5 MYA in East Africa suggests early hominin diversity.</p>
+
+          <p><strong>Oldowan Tool Industry (2.6–1.6 MYA):</strong> Earliest stone tool technology. Simple manufacture: strike a hammerstone against a core (pebble) to produce sharp flakes. Tools include <strong>choppers</strong> (core tool with one working edge) and <strong>flakes</strong> (sharp byproducts). Few bones show butchering marks at early sites, suggesting primary diet was scavenging and plant foods with occasional small animal meat. By 1.9 MYA, evidence of larger animal hunting (bones with cut marks from stone tools) appears at sites like Turkana Boy fossil location. Oldowan technology persisted for 1 million years before being replaced by Acheulean tools at ~1.6 MYA.</p>
+
+          <p><strong>Significance of H. habilis:</strong> First undoubted member of genus Homo. Associated with stone tool manufacture — a cognitive leap. Larger brain relative to body size (high encephalization quotient). Reduction of canine teeth. Increased reliance on tool use rather than powerful jaws for processing food. However, H. habilis was not fully modern — jaw still somewhat prognathic, limb proportions partially ape-like, brain only 40% modern size.</p>
+
+          <p><strong>Taxonomic Controversy:</strong> Some scholars argue H. habilis is a "wastebasket taxon" — a grab-bag category for fossils that don't fit cleanly elsewhere. The mixture of primitive and derived features suggests possible mixture of lineages. By molecular clock standards, H. habilis appears too late (2.5 MYA) if Homo-Australopithecus divergence happened earlier. Some argue H. habilis should be classified as Australopithecus habilis, reserving Homo for later species (H. erectus onwards) with larger brains and more advanced technology.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "H. habilis questions test understanding of transition from Australopithecus to Homo. Key contrasts: H. habilis brain 600–700 cc (vs. australopithecine 430 cc; vs. H. erectus 850+ cc). ALWAYS mention Oldowan tools — this is diagnostic for H. habilis. Note the taxonomic debate: some consider it valid species, others a wastebasket. In answers, acknowledge this uncertainty while presenting the evidence."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#5b2c6f">LSB</div>
+        <div>
+          <div class="scholar-name">L.S.B. Leakey</div>
+          <div class="scholar-tag">Paleoanthropologist — Olduvai Gorge Excavations (Kenya/Tanzania)</div>
+          <div class="scholar-text">Pioneering archaeologist who excavated Olduvai Gorge for over 30 years, discovering multiple hominin fossils (Zinj/A. boisei in 1959, H. habilis in 1964) and stone tool sequences. Named H. habilis and proposed it as the first tool-maker. Established East Africa as the primary field site for hominin research. Mentored his children Richard and Mary in paleoanthropology.</div>
+          <div class="scholar-use">📝 Use for: H. habilis, Oldowan tools, Olduvai Gorge, early tool industries, East African fossils, hominin taxonomy.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Homo erectus & Archaic Homo sapiens (1.9–0.3 MYA)</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌍 Homo erectus — First Out-of-Africa Hominin</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Homo erectus:</strong> Represents major advance in hominin evolution. Brain 850–1100 cc (nearly modern). First hominin to leave Africa and spread to Asia. Date range 1.9–0.3 MYA. Key fossils and discoverers:</p>
+
+          <ul>
+            <li><strong>"Java Man" (Homo erectus):</strong> Discovered by Eugène Dubois in Java (Indonesia) in 1891. Femur (thigh bone) and skullcap found in Trinil formation. Brain ~850 cc. This was the first hominin found outside Africa, predating Lucy by 2 million years. Discovery initially met with skepticism but helped establish Asia as an early hominin range.</li>
+            <li><strong>"Peking Man" (Homo erectus):</strong> Excavated at Zhoukoudian site (Beijing) by Davidson Black, Franz Weidenreich, and others in 1920s–1930s. Multiple skulls and teeth recovered. Brain ~1000 cc. Clear evidence of <strong>fire use</strong> — charred bones, ash layers, burnt stones at site. Sophisticated tool use (Acheulean handaxes). This was considered very advanced for the time.</li>
+            <li><strong>H. ergaster (East Africa):</strong> Some scholars apply this name to early African H. erectus. "Turkana Boy" (skeleton ~1.5 MYA, Lake Turkana, Kenya) is key example. More gracile than later Asian H. erectus. Brain ~880 cc. Tall and long-limbed — almost modern body proportions. Some argue H. ergaster is ancestor to H. sapiens while Asian H. erectus is evolutionary dead-end (multiregional model).</li>
+          </ul>
+
+          <p><strong>H. heidelbergensis (700–200 KYA):</strong> Often considered late H. erectus or archaic H. sapiens (classification varies). Found in Europe, Africa, W. Asia. Brain 1200 cc — approaching modern size. Associated with <strong>Acheulean tools</strong> — large bifacially worked handaxes and cleavers (more sophisticated than Oldowan). Sites like Boxgrove (England) show sophisticated butchering of large animals (horse, rhino, elephant). May be common ancestor of Neanderthals (Europe) and modern humans (Africa).</p>
+
+          <p><strong>Narmada Man (India):</strong> Fossil cranium found at Narmada Valley, Central India, dated ~500 KYA. Brain ~1155 cc. Shows intermediate features between H. erectus and archaic H. sapiens. Large brow ridge but relatively modern cranial vault. Evidence of tool use and hunting. Demonstrates H. erectus/archaic sapiens presence in South Asia during Middle Pleistocene.</p>
+
+          <p><strong>Acheulean Tool Industry (1.6–0.3 MYA):</strong> Named after Acheuil, France. Dominated by <strong>handaxes</strong — large bifacially worked stones (~15–20 cm, symmetrical, pointed end, sharp edges). More sophisticated than Oldowan: requires more planning, 10+ blows to create tool, more versatile uses (butchering, digging, scraping). Persistence of same basic tool form for 1+ million years suggests cultural transmission and standardized concepts. Found across Africa, Europe, Asia — indicates widespread human migration and cultural exchange.</p>
+
+          <p><strong>Evidence of Fire Use:</strong> Earliest fire evidence at Koobi Fora (Kenya) ~1.5 MYA and Chesowanja (Kenya) ~1.4 MYA — possibly associated with H. erectus. Definite fire evidence at Zhoukoudian (Peking Man) ~500 KYA and Menez-Dregan (France) ~400 KYA. Fire provided: warmth, protection, cooking (improved digestibility, pathogen reduction, nutrient extraction), light for extended activity, social focus. Likely drove important behavioral changes.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "H. erectus questions usually ask about (1) key fossils and discoverers (Java Man–Dubois; Peking Man–Black; Turkana Boy; Narmada Man); (2) brain size progression (850–1100 cc); (3) geographic spread (Africa, Asia, Europe); (4) tool industries (Acheulean); (5) evidence of fire. Multiregional vs. Out-of-Africa debate hinges on whether Asian H. erectus (Java, China) is separate lineage or part of global population. Always note brain size is getting larger, tool sophistication increasing."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#8b4513">ED</div>
+        <div>
+          <div class="scholar-name">Eugène Dubois</div>
+          <div class="scholar-tag">Dutch Physician-Paleontologist — Java Man (1891)</div>
+          <div class="scholar-text">Discovered the first hominin fossil outside Africa — Java Man (H. erectus) in Trinil, Java (Indonesia). A visionary who traveled specifically to Java hoping to find "missing link." His discovery predated Lucy by 82 years and revolutionized understanding of human geographic distribution. Initially doubted by scientific community but his find proved prescient.</div>
+          <div class="scholar-use">📝 Use for: H. erectus, Java Man, out-of-Africa dispersal, early hominin discoveries, fossil evidence of human migration.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Neanderthals & Modern Homo sapiens</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🧠 Neanderthals (Homo neanderthalensis) — 200–40 KYA</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Neanderthals:</strong> Extinct hominin species found in Europe and West Asia (200–40 KYA). Brain 1200–1750 cc — actually larger than modern humans (1350 cc). Robust skeleton adapted to cold climate — short, stocky build, large muscle attachments, heavy bones. Powerful jaws and teeth. Large brow ridge. Receding chin. Named after Neander Valley, Germany where first specimen found (1856).</p>
+
+          <p><strong>Key Sites & Fossils:</strong></p>
+          <ul>
+            <li><strong>La Chapelle-aux-Saints (France):</strong> First "classic" Neanderthal skeleton described scientifically (1908). Old male with arthritis — shows interpersonal care (injured individual could not hunt or gather but group supported him). Described by Marcellin Boule.</li>
+            <li><strong>Shanidar Cave (Iraq):</strong> Multiple Neanderthal skeletons excavated by Ralph Solecki. <strong>Shanidar IV burial</strong> (60 KYA) surrounded by pollen of flowers — interpreted as "flower burial," suggesting emotional response to death, possible proto-religious behavior. However, pollen interpretation debated (could be natural accumulation).</li>
+            <li><strong>Spy (Belgium), Krapina (Croatia), Gibraltar:</strong> Multiple sites with skeletal remains showing consistent Neanderthal morphology and chronology. Evidence of hunt-related injuries (healed spear wounds) — shows dangerous large animal hunting.</li>
+          </ul>
+
+          <p><strong>Neanderthal Behavior & Culture:</strong></p>
+          <ul>
+            <li><strong>Mousterian Tools (80–40 KYA):</strong> Associated stone tool technology named after Le Moustier site (France). More sophisticated than Acheulean — includes scrapers, points, flakes with prepared platforms (Levallois technique). Some tools appear specialized for hunting. No clear evidence of bone tools or art.</li>
+            <li><strong>Hunting & Diet:</strong> Large animal hunting with spear thrusts (close-range combat). Injuries consistent with bull-rider injuries (close wrestling with large game). Isotopic evidence suggests primarily carnivorous diet (meat ~75–80%). Trade-off: high protein but dangerous prey.</li>
+            <li><strong>Burial Practices:</strong> Evidence of intentional burial (bodies interred in flexed position in pits). Shanidar flower burial is most famous. Suggests proto-religious or at least respectful treatment of dead — implies abstract thinking and emotional response.</li>
+            <li><strong>Language & Cognition:</strong> FOXP2 gene (language-associated) present in Neanderthals (sequenced by Pääbo). Hyoid bone (throat structure supporting speech) more human-like than ape. Suggests Neanderthals may have had language, though evidence is indirect and debated. No clear evidence of symbolic art or complex abstract thinking as found in early modern humans.</li>
+          </ul>
+
+          <p><strong>Neanderthal-Modern Human Overlap & Interbreeding:</strong> Neanderthals persisted in parts of Europe until ~40 KYA, while modern humans arrived ~45 KYA. ~5000–10,000 years of coexistence in western Europe. Archaeological evidence of contact (similar tools, possibly cultural exchange). <strong>Genetic evidence (Pääbo, 2010):</strong> DNA sequencing of Neanderthal remains proved interbreeding. Non-African modern humans carry 1–4% Neanderthal DNA. This DNA persists in specific populations — Europeans/Asians have more Neanderthal admixture than Africans. Pääbo's work earned Nobel Prize in Physiology/Medicine (2022) for discoveries on ancient genomes and human evolution.</p>
+
+          <p><strong>Extinction of Neanderthals:</strong> Debated. Possibilities: (1) Climate change (Last Glacial Maximum; Neanderthals were specialized for cold but could not adapt to rapid change); (2) Competition with modern humans; (3) Disease (introduced by modern humans); (4) Genetic drift in small populations; (5) Admixture (absorbed into modern human population). Most evidence suggests rapid replacement by modern humans ~40 KYA, though genetic admixture complicates "replacement" model. Some argue Neanderthals were maladapted to prey-switching when large animals went extinct ~40 KYA.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Neanderthal questions ask about: (1) Morphology (brain size, robust skeleton, cold adaptation); (2) Culture (Mousterian tools, hunting, burial); (3) Genetics (Pääbo's DNA work, 1–4% admixture in non-African moderns); (4) Relationship to moderns (coexistence, interbreeding, replacement vs. admixture). Always cite Pääbo as proof of interbreeding — this is recent, Nobel-worthy evidence. Note Neanderthal extinction ~40 KYA, leaving only modern humans."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌟 Modern Homo sapiens — Emergence & Global Expansion</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Anatomically Modern Humans (AMH):</strong> Characterized by: high, rounded skull; small brow ridges; prominent chin; small teeth and jaws; gracile bones; reduced prognathism. Brain size similar to moderns (1300–1400 cc but same efficiency due to reorganization).</p>
+
+          <p><strong>Earliest Evidence of Anatomical Modernity:</strong> Long debated whether anatomical modernity preceded behavioral modernity. <strong>Jebel Irhoud (Morocco)</strong> — cranium and bones dated 300 KYA (Hublin et al., Nature 2017) show modern anatomy emerging in North Africa significantly earlier than previously thought. <strong>Omo Kibish (Ethiopia)</strong> — skeleton ~195 KYA shows early modern anatomy in East Africa. However, earliest unambiguous anatomically modern skeletons are ~100–130 KYA.</p>
+
+          <p><strong>Out of Africa (OOA) Model:</strong> Modern humans originated in Africa ~300 KYA (anatomical modernity). Dispersal began ~100 KYA or earlier, reaching:</p>
+          <ul>
+            <li>Middle East ~100–90 KYA (Qafzeh, Skhul sites)</li>
+            <li>Australia ~50 KYA (Lake Mungo) — requires watercraft/maritime skills</li>
+            <li>Europe ~45 KYA (Cro-Magnon, Aurignacian tools)</li>
+            <li>Americas ~15 KYA (Clovis culture) — possible earlier migration ~20–25 KYA but debated</li>
+            <li>Asia by 40–30 KYA</li>
+          </ul>
+
+          <p><strong>Cro-Magnon (Europe, 40–10 KYA):</strong> Name given to early modern humans in Europe. Fossils from rock shelter in Les Eyzies, France (1868). Associated with Upper Paleolithic Aurignacian tool culture (40–26 KYA). More sophisticated tools than Mousterian (blade tools, bone tools, composite weapons). Clear art — caves (Chaucer, Lascaux — 30 KYA); portable art (Venus figurines, carved bone); beads, pendants suggesting aesthetic sense and symbolic behavior.</p>
+
+          <p><strong>Behavioral Modernity ("Great Leap Forward"):</strong> Emergence of symbolic behavior 50–40 KYA: (1) Art (cave paintings, portable art); (2) Blade tools (thin, sharp, hafted); (3) Bone/antler tools; (4) Beads and personal adornment; (5) Complex burials; (6) Trade networks (obsidian, shells transported 100+ km); (7) Linguistic complexity implied by above. This clustering around 40–50 KYA is sometimes called "behavioral revolution" but origins contested — some traits appear earlier; others emerge gradually.</p>
+
+          <p><strong>Out of Africa vs. Multiregional Debate (Now Settled):</strong> OOA model argues modern humans originated in Africa and spread globally, replacing archaic hominins (Neanderthals, H. erectus, Denisovans) with little genetic contribution. Multiregional model argued regional populations (Asian H. erectus, European Neanderthals) independently evolved toward modernity through gene flow. <strong>Genetic evidence (mtDNA, Y-chromosome, nuclear DNA) now overwhelmingly supports OOA</strong>. However, small amount of admixture (Neanderthal 1–4%, Denisovan ~5–6% in some Asian/Oceanic populations) suggests some genetic contribution from archaic populations. Current model: "Out of Africa with admixture."</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Modern human origins questions test understanding of: (1) Timeline — anatomical modernity ~300 KYA (Africa); behavioral modernity ~50–40 KYA; (2) Geographic expansion — Out of Africa routes and dates; (3) Neanderthal interaction — coexistence, interbreeding (Pääbo); (4) Behavioral modernity markers — art, tools, trade, burials; (5) Models — OOA now accepted over Multiregional, but genetic admixture complicates simple replacement story. Most exam questions ask to 'Discuss the Out of Africa hypothesis' or 'Evaluate evidence for modern human origins in Africa' — expect to cite genetic evidence, fossil dates, and archaeological markers."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c3aed">SP2</div>
+        <div>
+          <div class="scholar-name">Svante Pääbo</div>
+          <div class="scholar-tag">Swedish Molecular Geneticist — Nobel Prize 2022</div>
+          <div class="scholar-text">Pioneer of ancient DNA recovery and sequencing. First to successfully extract Neanderthal mtDNA (1997), then full Neanderthal genome (2010). Proved interbreeding between Neanderthals and anatomically modern humans through genetic evidence — 1–4% Neanderthal DNA in modern non-African humans. Also discovered Denisovans (sister group to Neanderthals) through ancient DNA. His work revolutionized human evolutionary studies by adding genetic dimension to fossil and archaeological records. Awarded Nobel Prize for discoveries concerning genomes of extinct hominins.</div>
+          <div class="scholar-use">📝 Use for: Ancient DNA, Neanderthal genetics, interbreeding evidence, modern human origins, molecular evidence of admixture, Denisovans, genetic approaches to human evolution.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p1c">PAST YEAR QUESTIONS</span><span>Representative PYQs — Phylogenetic Status of Hominids</span></div>
+
+      <div id="p1pyq">
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Australopithecus Phylogenetics (2023, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2023">2023</span>
+                <span>"Give an account of the phylogenetic position of Australopithecus and discuss its significance in human evolution."</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants comprehensive treatment: definition of phylogenetic position (transitional between apes and Homo); species overview (anamensis, afarensis, africanus, robust forms); key fossils and dates; morphological features; significance in evolutionary sequence.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (2 marks):</strong> Australopithecus as crucial transitional form between ape ancestors and genus Homo. Date range 4.2–1.2 MYA. East and South African fossils.</li>
+                  <li><strong>Phylogenetic Position (3 marks):</strong> Within Hominina (bipedal apes). Molecular clock shows chimp-human divergence 6–7 MYA; Australopithecus appears 4.2 MYA. Cannot be in modern human lineage before split, yet shows clear human features. Bridges ape-human gap chronologically and morphologically. Likely ancestor to genus Homo.</li>
+                  <li><strong>Species Overview (5 marks):</strong> A. anamensis (4.2 MYA, Kenya, oldest, most primitive); A. afarensis (3.9–2.9 MYA, Hadar, Ethiopia, LUCY 3.2 MYA, gracile, small brain, bipedal); A. africanus (3–2.1 MYA, South Africa, Taung Child, gracile, intermediate); Robust forms (A. robustus, A. boisei, 2.5–1 MYA, E. Africa/S. Africa, dead-end branches).</li>
+                  <li><strong>Key Features (4 marks):</strong> <strong>Bipedalism:</strong> Clear adaptation in pelvis, femur, foot (S-shaped spine, forward acetabulum). Laetoli footprints (3.6 MYA) confirm upright gait. <strong>Small Brain:</strong> 400–500 cc (only slightly above chimp 400 cc). <strong>Mosaic Evolution:</strong> Bipedal but retained ape-like cranium, long arms, curved fingers. <strong>Dentition:</strong> Reduced canines (more human-like) but molars still ape-like and large.</li>
+                  <li><strong>Significance in Evolution (4 marks):</strong> (1) Proves bipedalism preceded brain enlargement — refutes old assumption that large brain came first; (2) Establishes East Africa as cradle of human evolution (Lucy at Hadar, multiple East African sites); (3) Demonstrates mosaic evolution pattern — different systems evolve at different rates; (4) Chronologically bridges ape-human gap — presence of bipedal apes at 4 MYA explains transition from 6 MYA split to 2.5 MYA Homo habilis; (5) Shows clear link in chain: Australopithecus → H. habilis → H. erectus → moderns.</li>
+                  <li><strong>Lucy as Key Example:</strong> Most complete skeleton (40% preserved). Demonstrates bipedalism with definitiveness. Arboreal features indicate part-time tree dwelling. Small brain undermines brain-first theory. Iconic fossil symbolizing human ancestors.</li>
+                  <li><strong>Conclusion (2 marks):</strong> Australopithecus essential link in human evolutionary chain. Occupies critical position between ape ancestors and Homo. Evidence from fossils, footprints, molecular clock all support central role in human origins.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Australopithecus</span><span>bipedalism</span><span>phylogenetic position</span><span>Lucy</span><span>A. afarensis</span><span>Laetoli footprints</span><span>East Africa</span><span>Hadar</span><span>mosaic evolution</span><span>transitional form</span><span>small brain</span><span>gracile vs. robust</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> This is a classic 20-mark comprehensive question. 15/20 requires: phylogenetic definition + 4–5 species with dates + Laetoli footprints + significance (bipedalism-first insight + East Africa origin + mosaic evolution). 18–20/20 requires addition of detailed morphological comparisons and clear articulation of Australopithecus as essential bridge in evolutionary sequence.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Homo erectus Distribution & Features (2020, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2020">2020</span>
+                <span>"Discuss the salient features of Homo erectus and its distribution across the Old World."</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants morphological features + geographic distribution (Africa, Asia, Europe) + associated tool industries + behavioral/cultural evidence + significance for understanding human evolution.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Definition & Dating (2 marks):</strong> H. erectus — major evolutionary advance. 1.9–0.3 MYA. First hominin to leave Africa permanently and colonize Old World. Brain 850–1100 cc.</li>
+                  <li><strong>Morphological Features (5 marks):</strong> Brain size 850–1100 cc (50% larger than H. habilis, 67% of modern); Thick skull bones; Prominent brow ridge; Receding forehead; Large face and prognathic jaws; Reduced postcanine teeth; Limb proportions near modern (tall, long-legged); Robust skeleton with enhanced muscle attachment sites.</li>
+                  <li><strong>Geographic Distribution (4 marks):</strong> <strong>Africa:</strong> Turkana Boy (H. ergaster, 1.5 MYA, Kenya), East African sites; <strong>Asia:</strong> Java (Java Man, Dubois 1891); China (Peking Man/Zhoukoudian, Black 1920s); Presence in Asia by 1.6 MYA with rapid spread; <strong>Europe:</strong> H. heidelbergensis (possibly late H. erectus, 700–200 KYA, Boxgrove, Swanscombe); Some evidence of earlier presence (Atapuerca, Spain, 1.2 MYA) but sparse.</li>
+                  <li><strong>Tool Associations (3 marks):</strong> <strong>Early:</strong> Oldowan tools may continue with early H. erectus; <strong>Acheulean (1.6–0.3 MYA):</strong> Associated with H. erectus and later forms. Handaxes, cleavers — bifacial tools, more sophisticated than Oldowan. Suggests increased planning, sustained effort, more versatile function. Acheulean shows little change over 1+ million years — indicates cultural transmission and standard mental templates.</li>
+                  <li><strong>Fire Use Evidence (2 marks):</strong> Early sites (Koobi Fora, Kenya, ~1.5 MYA) show possible controlled fire. Definite evidence at Zhoukoudian (Peking Man, ~500 KYA) — ash layers, charred bones. Fire provided warmth in cold climate, cooking, protection, light, social focus.</li>
+                  <li><strong>Behavioral Implications (2 marks):</strong> Large animal hunting (Turkana Boy associated with large prey), butchering of megafauna (Boxgrove), sustained group cooperation for hunts, fire management suggesting complex cognition and planning, possible language emergence.</li>
+                  <li><strong>Significance (2 marks):</strong> First hominin to populate Eurasia — demonstrates human adaptability to diverse climates. Brain size approaching moderns — cognitive capacity sufficient for complex behavior. Tool sophistication indicates cultural advancement. Represents major step toward anatomical and behavioral modernity.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Homo erectus</span><span>1.9–0.3 MYA</span><span>brain size</span><span>geographic distribution</span><span>Java Man</span><span>Peking Man</span><span>Turkana Boy</span><span>Acheulean tools</span><span>handaxes</span><span>fire use</span><span>Out of Africa dispersal</span><span>Old World</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> 15/20 requires: morphology (brain ~900 cc, specific features) + three geographic examples (Java, China, Africa) + Acheulean tools. 18–20/20 requires addition of: H. ergaster/Turkana Boy details, fire evidence with specific sites, behavioral inferences, and explicit statement of significance (first out-of-Africa colonist, bridge to moderns).</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Neanderthals & Modern Humans (2018, 20 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2018">2018</span>
+                <span>"What are the distinguishing features of Neanderthal Man? Was he the direct ancestor of Modern Man? Substantiate your answer with evidence."</span>
+                <span class="pyq-marks">20 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> First part asks for morphological and behavioral features; second part is crucial — asks whether Neanderthals are direct ancestors. This requires discussion of genetic evidence, fossil evidence, coexistence, and current evolutionary models. Students who say "direct ancestor" without addressing evidence of interbreeding and replacement lose marks.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (2 marks):</strong> Homo neanderthalensis, 200–40 KYA, Europe and West Asia. Often called "Neandertal Man" (Neander Valley, Germany). Extinct hominin with own evolutionary trajectory, not direct ancestor. Modern understanding based on fossils + genetic evidence.</li>
+                  <li><strong>Morphological Features (4 marks):</strong> <strong>Skull:</strong> Large brow ridge, receding forehead, elongated braincase. <strong>Brain:</strong> 1200–1750 cc (larger than moderns!); but different shape and organization. <strong>Skeleton:</strong> Robust, stocky build; short limbs; thick bones; large muscle attachments; cold-adapted (Allen's rule). <strong>Jaws & Teeth:</strong> Powerful jaws, large front teeth (possibly used as tools); reduced postcanine teeth. <strong>Face:</strong> Large nose (cold/dry air adaptation), receding chin (key diagnostic feature distinguishing from moderns).</li>
+                  <li><strong>Behavioral & Cultural Features (3 marks):</strong> <strong>Mousterian Tools:</strong> Scraping tools, points, prepared flake technology (Levallois technique) more sophisticated than earlier forms. <strong>Hunting:</strong> Large animal hunting (close-range, spear thrusts) — injuries suggest bull-rider-type wrestling with prey. <strong>Burial Practices:</strong> Intentional burials, Shanidar flower burial suggests ritual/emotional response. <strong>Diet:</strong> Primarily carnivorous (~75–80%), isotopic evidence. <strong>Possible Language:</strong> FOXP2 gene present; hyoid bone modern-like; suggests language capacity, though no symbolic art.</li>
+                  <li><strong>Evidence Against Direct Ancestry (4 marks):</strong> <strong>Fossil Record:</strong> Neanderthals and moderns overlap 5000–10,000 years in Europe (~45–40 KYA); modern traits appear without Neanderthal evolution. Moderns appear suddenly in fossil record with full behavioral modernity (art, symbolic behavior), not gradually from Neanderthals. <strong>Genetic Evidence:</strong> Neanderthal DNA analyzed by Pääbo (2010) — shows Neanderthals diverged from modern human ancestors ~400 KYA, coevolved separately. Not in direct lineage. <strong>Different Adaptive Strategies:</strong> Neanderthals specialized for cold, large-game hunting; moderns more generalist diet, complex tools, art. Different ecological niches suggest separate populations.</li>
+                  <li><strong>Genetic Evidence for Admixture (3 marks):</strong> Pääbo's sequencing showed Neanderthals DID interbreed with moderns (proven through genetic analysis, not inference). Non-African moderns carry 1–4% Neanderthal DNA. This DNA has functional effects (immune system, metabolic genes). BUT small percentage indicates Neanderthals were NOT direct ancestors — rather, populations that met and mated briefly. Genetic evidence rules out "direct ancestor" interpretation.</li>
+                  <li><strong>Current Model (2 marks):</strong> "Out of Africa with admixture" — Moderns evolved in Africa separately from Neanderthals (who were European/W. Asian population). Moderns migrated out of Africa ~100–45 KYA, encountered Neanderthals, interbred briefly. Moderns then replaced/absorbed Neanderthals by ~40 KYA, but retained small percentage of Neanderthal genetic material.</li>
+                  <li><strong>Conclusion (2 marks):</strong> Neanderthals NOT direct ancestors to moderns. Separate species (Homo neanderthalensis ≠ Homo sapiens). Coexisted briefly, interbred, but modern humans originated independently in Africa with their own evolutionary trajectory. Genetic admixture does not make Neanderthals our ancestors — they are closest extinct relatives with whom we share small amount of DNA.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Neanderthal</span><span>morphology</span><span>Mousterian tools</span><span>burial practices</span><span>Shanidar</span><span>direct ancestor</span><span>Pääbo</span><span>genetic evidence</span><span>DNA admixture</span><span>Out of Africa</span><span>interbreeding</span><span>coexistence</span><span>behavioral modernity</span><span>Homo sapiens origins</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> This is a two-part question where many students lose marks by answering only the first part (features) comprehensively but treating the second part (ancestry) superficially. 12–14/20 typical if only features detailed. 18–20/20 requires: features (4 marks) + behavioral evidence (2–3 marks) + explicit fossil and genetic arguments against direct ancestry (3–4 marks) + clear statement of current model (admixture but not direct ancestors). Pääbo and "1–4% Neanderthal DNA" is essential evidence for this question.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Homo habilis vs. H. erectus (2015, 15 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2015">2015</span>
+                <span>"Give a comparative account of Homo habilis and Homo erectus, highlighting their evolutionary significance."</span>
+                <span class="pyq-marks">15 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Comparative format — wants side-by-side comparison of morphology, tool association, geographic distribution, and evolutionary role. Short answer (15 marks) — must be concise but comprehensive.</div>
+                <ol class="pyq-steps">
+                  <li><strong>Introduction (1 mark):</strong> H. habilis and H. erectus represent consecutive steps in human evolution. H. habilis (~2.5–1.5 MYA) → H. erectus (~1.9–0.3 MYA). Together they span roughly 1 million years of rapid evolutionary change.</li>
+                  <li><strong>Brain Size Comparison (2 marks):</strong> H. habilis: 600–700 cc (intermediate between Australopithecus ~430 cc and H. erectus). H. erectus: 850–1100 cc (60% increase from H. habilis). Progressive brain enlargement showing directional evolutionary trend.</li>
+                  <li><strong>Skeletal Features (2 marks):</strong> H. habilis: retained some ape-like features (relatively long arms, proportions intermediate); more prognathic face than H. erectus. H. erectus: limb proportions near modern (tall, long-legged, H. ergaster as example); reduced prognathism; robust skeleton.</li>
+                  <li><strong>Tool Industries (2 marks):</strong> H. habilis: Oldowan industry (simple pebble tools, flakes, choppers); associated with tool manufacture but still crude. H. erectus: Acheulean tools (handaxes, cleavers, bifacial, much more sophisticated); indicates increased planning and mental sophistication.</li>
+                  <li><strong>Geographic Distribution (2 marks):</strong> H. habilis: primarily East African (Olduvai, Lake Turkana); limited geographic range. H. erectus: widespread Old World (Africa, Asia, Europe by H. heidelbergensis); first hominin to leave Africa and establish successful Old World populations.</li>
+                  <li><strong>Evolutionary Significance (4 marks):</strong> H. habilis significance: First member of genus Homo; first tool-maker (Oldowan); marks emergence of larger-brained, more encephalized hominin; bridge between Australopithecus and H. erectus. H. erectus significance: Major adaptive radiation — successful colonization of diverse climates from Africa to Asia; brain approaching modern size; sophisticated technology (Acheulean); evidence of fire use; ancestor to later hominins (Neanderthals and moderns); represents critical threshold in human evolution. H. erectus represents emergence of human capabilities sufficient for global dispersal.</li>
+                  <li><strong>Conclusion (2 marks):</strong> H. habilis inaugurates genus Homo and tool-making; H. erectus demonstrates successful Old World adaptation and expanded cognitive capacity. Together they show rapid brain enlargement, technological sophistication, and geographic expansion leading to eventual global human domination.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Homo habilis</span><span>Homo erectus</span><span>brain size</span><span>Oldowan tools</span><span>Acheulean tools</span><span>East Africa</span><span>Old World distribution</span><span>evolutionary significance</span><span>tool-making</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> This is a shorter answer (15 marks vs. 20). Requires focused comparison: brain sizes (600–700 vs. 850–1100), tool types (Oldowan vs. Acheulean), range (Africa vs. Old World), plus evolutionary roles. 12/15 typical; 13–15/15 requires explicit evolutionary significance statement emphasizing H. erectus's successful global adaptation.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-section">
+          <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Out of Africa Hypothesis (2012, 15 marks)</span><span>▼</span></div>
+          <div class="pyq-body">
+            <div class="pyq-card">
+              <div class="pyq-card-head" onclick="togglePyqCard(this)">
+                <span class="pyq-year-badge y2012">2012</span>
+                <span>"Critically examine the Out of Africa hypothesis in light of fossil, archaeological, and genetic evidence."</span>
+                <span class="pyq-marks">15 marks</span>
+              </div>
+              <div class="pyq-card-body">
+                <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> "Critically examine" means present evidence for OOA + identify weaknesses/debates. Requires multi-disciplinary approach: fossils + archaeology + genetics. Students who present only one line of evidence lose marks. Currently OOA is mainstream but genetic admixture complicates simple "replacement" model.</div>
+                <ol class="pyq-steps">
+                  <li><strong>OOA Hypothesis Definition (1 mark):</strong> Modern humans (H. sapiens) originated in Africa ~300 KYA (anatomical modernity ~300 KYA, behavioral modernity ~50–40 KYA). Dispersed globally ~100–45 KYA, reaching all major continents by 15 KYA. Replaced or absorbed archaic hominins (Neanderthals, H. erectus) leaving only modern humans.</li>
+                  <li><strong>Fossil Evidence Supporting OOA (2 marks):</strong> Earliest anatomically modern skulls from Africa: Jebel Irhoud (Morocco, 300 KYA); Omo Kibish (Ethiopia, ~195 KYA). Progressive increase in modern traits in African fossil record before appearance in Eurasia. Rapid appearance of anatomically modern humans in Europe (45 KYA) without transitional forms in Neanderthal lineage suggests dispersal/replacement from elsewhere.</li>
+                  <li><strong>Archaeological Evidence Supporting OOA (2 marks):</strong> Behavioral modernity markers (art, bone tools, complex hunting) appear ~50–40 KYA in Africa (Blombos Cave, South Africa) or slightly earlier in some African sites. Then appear in Europe ~40 KYA with Cro-Magnon/Aurignacian (not in Neanderthal Mousterian). Tool technologies change rapidly in Europe at ~40 KYA (Mousterian → Upper Paleolithic), consistent with population replacement/cultural transmission from Africa.</li>
+                  <li><strong>Genetic Evidence Supporting OOA (2 marks):</strong> mtDNA studies show all modern humans descend from African "Eve" ~200 KYA. Y-chromosome studies show African "Adam" ~60 KYA. Nuclear DNA analysis confirms African origin and dispersal dates. Founder effects and genetic bottlenecks in non-African populations consistent with small group dispersals from Africa.</li>
+                  <li><strong>Critique 1 — Multiregional Complications (2 marks):</strong> Neanderthal DNA evidence (Pääbo 2010) shows interbreeding with moderns — 1–4% Neanderthal DNA in non-African moderns. Denisovan DNA evidence shows ~5–6% in some Asian/Oceanic populations. This admixture contradicts pure "replacement" model. Some ancient lineages contributed genetically to moderns.</li>
+                  <li><strong>Critique 2 — Timing Ambiguities (2 marks):</strong> Exact date of OOA dispersal unclear: some genetic models suggest ~100–120 KYA; archaeological evidence shows presence in Middle East ~100–90 KYA (Qafzeh, Skhul) but possible earlier. Early dispersal to Australia ~50 KYA requires maritime skills, suggesting OOA populations had capability earlier than typically cited 45 KYA Europe arrival.</li>
+                  <li><strong>Critique 3 — Multiregionalism Not Entirely Dismissed (1 mark):</strong> Some morphological features in regional populations (East Asian shovel-shaped incisors, indigenous Australian features) show continuity with archaic forms, suggesting gene flow or retention of features. Not purely replacement but partial admixture.</li>
+                  <li><strong>Current Consensus (2 marks):</strong> "Out of Africa with Admixture" model most supported. Moderns evolved in Africa separately from archaic hominins. Dispersed globally and became dominant. Small admixture with archaic populations (Neanderthals, Denisovans) occurred but did not derail replacement trajectory. Modern humans are essentially African in origin with minor genetic contributions from extinct archaic relatives.</li>
+                  <li><strong>Conclusion (1 mark):</strong> OOA hypothesis strongly supported by combined fossil, archaeological, and genetic evidence. Admixture evidence complicates but does not overturn OOA model. Currently best explanation for modern human origins and global distribution.</li>
+                </ol>
+                <div class="pyq-keywords">
+                  <span>Out of Africa</span><span>modern humans</span><span>Africa origin</span><span>dispersal</span><span>fossil evidence</span><span>archaeological evidence</span><span>genetic evidence</span><span>mtDNA</span><span>Y-chromosome</span><span>Neanderthal admixture</span><span>Denisovans</span><span>replacement</span><span>multiregional</span><span>behavioral modernity</span>
+                </div>
+                <div class="score-tip">💯 <strong>Score Tip:</strong> The word "critically" is key. 12/15 typical if you present only OOA evidence. 13–15/15 requires: OOA definition + evidence from 3 disciplines (fossils, archaeology, genetics) + at least 2 substantive critiques (admixture, timing issues, multiregional elements) + balanced conclusion acknowledging current model ("with admixture").</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p1c">QUIZ</span><span>Practice Questions — Phylogenetic Status of Hominids</span></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- ENRICHMENT: PDF-derived additions -->
+
+    <!-- Taung Child detailed 20-mark answer block -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>👶 The Taung Child — Discovery, Features &amp; Significance (20-Mark Answer)</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>The Taung Child</strong> (Australopithecus africanus) is one of the most consequential fossil discoveries in paleoanthropology — discovered in 1924, it provided the first evidence of an African hominin ancestor and fundamentally reshaped our understanding of where and how human evolution began.</div>
+        <div class="v-flow">
+          <div class="v-step"><div class="v-step-num">1</div><div class="v-step-body"><strong>Discovery:</strong> Found in 1924 by quarrymen at the Buxton-Norlim Limeworks near Taung, South Africa. The fossilised skull was brought to Raymond Dart, then Professor of Anatomy at the University of the Witwatersrand. Dart named it <em>Australopithecus africanus</em> — meaning "southern ape of Africa."</div></div>
+          <div class="v-step"><div class="v-step-num">2</div><div class="v-step-body"><strong>Physical Features:</strong> Age estimate: ~2.8 million years old (early Pleistocene). Cranial capacity: ~400–410 cc — similar to a modern chimpanzee's. Skull features: small face, large brow ridges, forward-projecting lower face. Foramen magnum: positioned more anteriorly than in apes — indicating upright posture/bipedalism. Deciduous teeth (milk teeth) with permanent first molars just erupting — the individual was approximately 3–4 years old at death.</div></div>
+          <div class="v-step"><div class="v-step-num">3</div><div class="v-step-body"><strong>Palaeoenvironmental Context:</strong> Associated fauna and limestone deposits indicate the Taung Child lived in a savannah-like habitat — dry, open grassland rather than dense forest. This was significant: it challenged the assumption that human ancestors were forest-dwelling apes. Bipedalism in open savannah would have offered survival advantages (long-distance travel, spotting predators).</div></div>
+          <div class="v-step"><div class="v-step-num">4</div><div class="v-step-body"><strong>Raymond Dart's Controversial Hypothesis:</strong> Dart controversially proposed that A. africanus was a direct ancestor of modern humans. He also argued (Osteodontokeratic culture hypothesis) that australopithecines used bones, teeth, and horns as tools. Both were contested at the time — the scientific establishment (British) was skeptical, largely because of the Piltdown Man fraud (large-brained, ape-jawed "fossil" accepted as authentic). Dart was vindicated when Piltdown was exposed as a forgery (1953) and more Australopithecus fossils appeared.</div></div>
+          <div class="v-step"><div class="v-step-num">5</div><div class="v-step-body"><strong>Significance in Anthropology:</strong> (a) <em>Africa as human cradle</em> — challenged Eurocentric/Asian-origin theories; established Africa as the primary site of human evolution. (b) <em>Bipedalism precedes large brain</em> — foramen magnum position showed Australopithecus was bipedal despite having an ape-sized brain; brain enlargement was NOT the first step in human evolution. (c) <em>Sparked further research</em> — led Robert Broom, Mary &amp; Louis Leakey, and others to search southern and eastern Africa, yielding dozens more hominid fossils. (d) <em>Cultural significance</em> — challenged Judeo-Christian frameworks for human origins; helped establish evolutionary biology as central to anthropology.</div></div>
+        </div>
+        <div class="v-highlight"><strong>UPSC 2023 (20 Marks):</strong> "Discuss major species of Australopithecus discovered from South and East Africa. Describe the discovery, physical features and significance of Taung baby." — This acc-item directly addresses the second part. Always end by stating: bipedalism before brain expansion is the key morphological lesson of Taung.</div>
+      </div>
+    </div>
+
+    <!-- Classical vs Progressive Neanderthal -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>❄️ Classical vs Progressive Neanderthals: La Chapelle-aux-Saints vs Mt. Carmel</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Two varieties of Neanderthals</strong> have been identified: Classical (European, cold-adapted) and Progressive (Middle Eastern, showing some modern features). The distinction reflects geographic and temporal variation within the Neanderthal lineage.</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Feature</div><div>La Chapelle-aux-Saints (Classical)</div><div>Mt. Carmel / Skhul-Qafzeh (Progressive)</div></div>
+          <div class="v-table-row"><div>Brow Ridges</div><div>Pronounced, heavy ridges over eye sockets</div><div>Less pronounced; transitional towards modern humans</div></div>
+          <div class="v-table-row"><div>Facial Features</div><div>Robust; large mid-facial projection</div><div>More modern; less prognathic</div></div>
+          <div class="v-table-row"><div>Nose Shape</div><div>Flat, broad nose</div><div>Less flat; more refined shape</div></div>
+          <div class="v-table-head"><div>Cranial Capacity</div><div>~1600 cc (larger than modern humans)</div><div>~1400–1600 cc (overlaps with modern humans)</div></div>
+          <div class="v-table-row"><div>Chin</div><div>Receding; lacks definition</div><div>Less receding; some chin development</div></div>
+          <div class="v-table-row"><div>Geographic Location</div><div>Europe (Corrèze, France)</div><div>Mt. Carmel region, Palestine / Middle East</div></div>
+          <div class="v-table-row"><div>Time Period</div><div>Late Pleistocene (~40,000 ya)</div><div>Earlier remains (~250,000–100,000 ya)</div></div>
+          <div class="v-table-row"><div>Tool Culture</div><div>Mousterian (scrapers, points)</div><div>Levalloiso-Mousterian; evidence of cultural sophistication (burials, ritual)</div></div>
+          <div class="v-table-row"><div>Interpretation</div><div>Fully adapted to Ice Age Europe's harsh climate; pronounced morphology</div><div>Some argue represents a transitional phase toward anatomically modern humans</div></div>
+        </div>
+        <div class="v-highlight"><strong>Case Study — "Tina" (Down's Syndrome Neanderthal):</strong> A child Neanderthal fossil showing skeletal markers consistent with Down's syndrome — severe hearing loss, vertigo, mobility challenges — survived for at least 6 years. This implies: (1) group care and compassion beyond mere reciprocity; (2) possible semi-sedentary lifestyle; (3) social diversity present even in prehistoric times. "Europeans are closer to Neanderthals" (UPSC 2019) — this refers to the 1–4% Neanderthal DNA in modern Europeans/Asians (absent in Africans), confirmed by Pääbo's ancient DNA sequencing.</div>
+      </div>
+    </div>
+
+    <!-- Rhodesian Man -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>💀 Rhodesian Man (Homo rhodesiensis) — Kabwe Cranium</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-cards">
+          <div class="v-card c1">
+            <div class="v-card-head">Discovery</div>
+            <div class="v-card-body">Found in 1921 near Kabwe (formerly Broken Hill), Zambia. The Kabwe cranium (Broken Hill skull) was the <strong>first premodern Homo fossil discovered in Africa</strong>. Often referred to as Rhodesian Man after the colonial name of the region.</div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">Physical Characteristics</div>
+            <div class="v-card-body">
+              <strong>Brain volume:</strong> 1212–1280 cc (average: ~1250 cc)<br>
+              <strong>Cranial form:</strong> Rounded parietal bones giving a barrel-like appearance<br>
+              <strong>Facial features:</strong> Prominent forward nasal spine (modern feature); midfacial prognathism (ape-like)<br>
+              <strong>Mandible:</strong> Retromolar gap (space behind last molar); inflation of maxillary bones<br>
+              <strong>Similarity to Neanderthals:</strong> Heavy brow ridges, robust build — but some features suggest a distinct African lineage
+            </div>
+          </div>
+          <div class="v-card c3">
+            <div class="v-card-head">Phylogenetic Status &amp; Significance</div>
+            <div class="v-card-body">
+              Closely resembles Neanderthal skull but has unique African features.<br>
+              Prominent forward nasal spine — characteristic of modern humans — suggests possible new species: <em>Homo rhodesiensis</em>.<br>
+              Significance: (1) Evidence of archaic Homo in sub-Saharan Africa; (2) Shows parallel evolution of Neanderthal-like features in Africa; (3) Prompted debate: are African and European archaic Homo the same species or parallel lineages? Currently classified variously as H. heidelbergensis or H. rhodesiensis.
+            </div>
+          </div>
+        </div>
+        <div class="v-highlight"><strong>Syllabus note:</strong> Rhodesian Man is explicitly listed in the UPSC syllabus under "Phylogenetic status, characteristics and geographical distribution." Mention: Kabwe, Zambia, 1921 discovery; brain 1212–1280 cc; resembles Neanderthal but with distinctively African features; possibly represents a parallel African archaic Homo population contemporary with European Neanderthals.</div>
+      </div>
+    </div>
+
+    <!-- Grimaldi and Chancelade -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🎨 Cro-Magnon, Grimaldi &amp; Chancelade — Early Homo sapiens in Europe</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-table">
+          <div class="v-table-head"><div>Group</div><div>Discovery Site</div><div>Date</div><div>Physical Features</div><div>Cultural Features</div></div>
+          <div class="v-table-row"><div><strong>Cro-Magnon Man</strong></div><div>Rock shelter, Les Eyzies, France (1868)</div><div>~33,000 ya</div><div>~180 cm tall; large skull; broad face; rounded forehead; narrow nose; prominent chin; NO brow ridges; cranial capacity ~1600 cc; robust but modern skeleton</div><div>Expert hunters; cave-dwelling; stone tools (high technological precision); cave art (Chauvet, Lascaux); ornaments; engravings; Aurignacian culture</div></div>
+          <div class="v-table-row"><div><strong>Grimaldi People</strong></div><div>France and Italy (cave sites)</div><div>~45,000–35,000 ya</div><div>Cranial capacity 1530 cc; physical affinities with Negroid populations; distinctive skull morphology</div><div>Cave art of animals; ceremonial burials; considered among earliest modern humans in Europe with sub-Saharan African morphological affinities</div></div>
+          <div class="v-table-row"><div><strong>Chancelade</strong></div><div>Chancelade, France</div><div>Upper Palaeolithic</div><div>Long and narrow skull; cranial capacity 1500–1700 cc; slightly marked supraorbital ridges; vertical forehead; resemblances to modern Eskimos (Inuit)</div><div>Upper Palaeolithic culture; associated with Magdalenian tool tradition; possible ancestor or relative of Arctic peoples</div></div>
+        </div>
+        <div class="v-highlight"><strong>Pattern to note:</strong> All three groups are fully anatomically modern Homo sapiens — they lack brow ridges, have prominent chins, rounded skulls. Their variation reflects early population diversity of modern humans entering Europe. Cro-Magnon is most famous (associated with Aurignacian cave art). Grimaldi shows morphological links to African populations — evidence of diverse African source populations colonising Europe. Chancelade's Eskimo-like features sparked theories of Arctic migration.</div>
+      </div>
+    </div>
+
+    <!-- Three Models of Modern Human Origin -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🌍 Three Models of Modern Human Origin: Complete Replacement, Partial Replacement &amp; Multiregional</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Complete/Total Replacement (OOA)</div>
+            <div class="v-compare-item"><strong>Proponents:</strong> Stringer &amp; Andrews (British, 1988)</div>
+            <div class="v-compare-item"><strong>Core argument:</strong> Homo sapiens evolved exclusively in Africa ~200,000 ya. Migrating Africans replaced (not interbred with) non-African archaic populations. Neanderthals, H. erectus etc. were separate species — no genetic contribution to moderns.</div>
+            <div class="v-compare-item"><strong>Evidence:</strong> mtDNA and Y-chromosome phylogenies showing African roots; fossil record of anatomically modern humans appearing first in Africa; consistent morphological modernity in African fossils before Eurasian ones.</div>
+            <div class="v-compare-item"><strong>Problem:</strong> Pääbo's 2010 sequencing proved ~1–4% Neanderthal DNA in modern non-African humans — disproving pure replacement without any interbreeding.</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Partial Replacement</div>
+            <div class="v-compare-item"><strong>Proponents:</strong> Günter Bräuer, John Relethford, Fred Smith</div>
+            <div class="v-compare-item"><strong>Core argument:</strong> Modern humans evolved in Africa and migrated out, but some interbreeding occurred between African emigrants and pre-modern populations (Neanderthals, Denisovans) in other regions. No speciation; all were members of H. sapiens.</div>
+            <div class="v-compare-item"><strong>Evidence:</strong> Genetic admixture data (1–4% Neanderthal DNA; ~5–6% Denisovan DNA in Melanesians); some morphological continuity in regional fossil records.</div>
+            <div class="v-compare-item"><strong>Status:</strong> Now the consensus view — "Out of Africa with admixture."</div>
+          </div>
+        </div>
+        <div class="v-highlight"><strong>Regional Continuity / Multiregional Model:</strong> Proponents (Wolpoff, Thorne) argued that local indigenous populations in Africa, Europe, and Asia evolved independently from Middle Pleistocene toward modern Homo sapiens through continuous gene flow preventing speciation. All hominins following H. erectus are H. sapiens (polytypic). Now largely rejected — molecular evidence (mtDNA, nuclear DNA) overwhelmingly supports African origin and dispersal, not independent multi-regional evolution. However, admixture data shows it wasn't pure replacement either. <em>Current consensus: African origin + dispersal + some admixture with archaic populations = Partial Replacement model.</em></div>
+      </div>
+    </div>
+
+    <!-- Master Comparative Table of All Hominids -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>📊 Master Hominid Comparison Table: All Key Species</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-table">
+          <div class="v-table-head"><div>Species</div><div>Date (ya)</div><div>Brain (cc)</div><div>Height</div><div>Key Features</div><div>Tools/Culture</div></div>
+          <div class="v-table-row"><div><strong>A. afarensis</strong></div><div>3.9–2.9 MYA</div><div>430</div><div>~107 cm (Lucy)</div><div>Bipedal; ape-like skull; long arms; Laetoli footprints</div><div>None confirmed</div></div>
+          <div class="v-table-row"><div><strong>A. africanus</strong></div><div>3–2.1 MYA</div><div>400–450</div><div>~130 cm</div><div>Taung Child; gracile; more humanlike face; S. Africa</div><div>None confirmed (Dart's osteodontkeratic debated)</div></div>
+          <div class="v-table-row"><div><strong>Homo habilis</strong> (small)</div><div>2.1–1.6 MYA</div><div>500–650</div><div>~150 cm</div><div>Relatively small face; transitional; E. Africa</div><div>Oldowan (pebble choppers)</div></div>
+          <div class="v-table-row"><div><strong>Homo habilis</strong> (large)</div><div>2.1–1.6 MYA</div><div>600–800</div><div>~150 cm</div><div>Larger, flatter face; robust skeleton; thick skull</div><div>Oldowan</div></div>
+          <div class="v-table-row"><div><strong>Homo erectus</strong></div><div>1.8 MYA–0.3 MYA</div><div>750–1250</div><div>~155–170 cm</div><div>First out of Africa; Java Man; Peking Man; brow ridge; prognathic</div><div>Acheulean (handaxe); fire; hunting</div></div>
+          <div class="v-table-row"><div><strong>Rhodesian Man</strong> (H. rhodesiensis)</div><div>~300,000 ya</div><div>1212–1280</div><div>Robust</div><div>Kabwe, Zambia; Neanderthal-like but African; barrel-like skull</div><div>Middle Stone Age Africa</div></div>
+          <div class="v-table-row"><div><strong>Neanderthals</strong></div><div>150,000–30,000 ya</div><div>1200–1750</div><div>~155–165 cm</div><div>Cold-adapted; robust; large nose; receding chin; 1–4% DNA in non-Africans</div><div>Mousterian; burial; fire; hunting</div></div>
+          <div class="v-table-row"><div><strong>Early modern H. sapiens</strong></div><div>130,000–60,000 ya</div><div>1200–1700</div><div>~165–185 cm</div><div>Small brow ridges; vertical forehead; prominent chin; rounded skull</div><div>Middle Stone Age; early symbolic behavior</div></div>
+          <div class="v-table-row"><div><strong>Cro-Magnon</strong></div><div>~33,000 ya</div><div>~1600</div><div>~180 cm</div><div>Broad face; no brow ridges; prominent chin; robust but modern</div><div>Aurignacian; cave art (Chauvet, Lascaux); ornaments</div></div>
+          <div class="v-table-row"><div><strong>Modern H. sapiens</strong></div><div>200,000 ya–present</div><div>1300–1500</div><div>~165–180 cm</div><div>Gracile; high rounded skull; small face; vertical forehead; chin</div><div>Upper Palaeolithic+; complex language; agriculture; civilization</div></div>
+        </div>
+        <div class="v-highlight"><strong>Trend summary:</strong> Brain capacity increases from ~430 cc (Australopithecus) → 650 cc (H. habilis) → 1000 cc (H. erectus) → 1500+ cc (Neanderthal) → 1400 cc (modern H. sapiens). Tool complexity increases from none → Oldowan choppers → Acheulean handaxes → Mousterian flake tools → Upper Palaeolithic blade tools. Height increases. Sexual dimorphism decreases. Brow ridges reduce. Chin develops. These are the directional trends examiners test.</div>
+      </div>
+    </div>
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-1-5-characteristics-primates.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Characteristics of Primates</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-1-7-biological-basis-life.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Biological Basis of Life</span>
+      </a>
+    </div>
+  </main>
+</div>
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"Lucy (Australopithecus afarensis) was discovered by which paleoanthropologist in which location and year?",opts:["Raymond Dart at Taung, South Africa (1924)","Donald Johanson at Hadar, Ethiopia (1974)","Mary Leakey at Laetoli, Tanzania (1978)","L.S.B. Leakey at Olduvai Gorge, Tanzania (1964)"],a:1,exp:"Lucy (A. afarensis) was discovered by Donald Johanson and Yves Coppens at Hadar, Ethiopia in November 1974. She was dated to 3.2 MYA and remains the most iconic hominin fossil due to her relatively complete skeleton (40% preserved) demonstrating clear bipedalism with ape-like features retained."},
+  {q:"The molecular clock evidence indicates that chimpanzees and humans shared a common ancestor approximately:",opts:["1–2 million years ago","4–5 million years ago","6–7 million years ago","10–12 million years ago"],a:2,exp:"DNA and protein sequence comparisons consistently show chimp-human divergence at approximately 6–7 million years ago (MYA). Gorilla divergence from the chimp-human clade occurred ~8–10 MYA. These molecular dates constrain fossil interpretation — any hominin fossil older than 7 MYA could not be from the human lineage after chimp split."},
+  {q:"Homo erectus was first discovered in Java (Indonesia) by which scientist, and the fossil was named:",opts:["Raymond Dart — Taung Child","Eugène Dubois — Java Man","Davidson Black — Peking Man","L.S.B. Leakey — Zinj"],a:1,exp:"Eugène Dubois discovered the first H. erectus fossils (femur and skullcap) in Java in 1891. The specimen became known as Java Man. This was the first hominin fossil found outside Africa, predating Lucy by 82 years, and proved humans had spread from Africa into Asia during the Pleistocene."},
+  {q:"What is the key significance of the Laetoli footprints discovered by Mary Leakey in Tanzania?",opts:["They show evidence of tool use by Australopithecus","They provide definitive physical evidence of bipedal gait at 3.6 MYA","They contain Homo habilis hand impressions showing tool grip","They demonstrate that Neanderthals reached Africa"],a:1,exp:"The Laetoli footprints (3.6 MYA) preserved in volcanic ash show a fully upright bipedal gait with heel strike and toe-off, independent of skeletal evidence. This 200-meter trail proves bipedalism was established and habitual in A. afarensis ~200,000 years before Lucy's 3.2 MYA timeframe."},
+  {q:"Svante Pääbo's genetic analysis of Neanderthal DNA revealed that:",opts:["Neanderthals were direct ancestors of all modern humans","Neanderthals and modern humans shared no genetic overlap","Neanderthals interbred with modern humans, and 1–4% Neanderthal DNA is present in non-African modern humans","Neanderthals were genetically identical to Homo erectus"],a:2,exp:"Pääbo sequenced Neanderthal DNA (2010) proving interbreeding between Neanderthals and anatomically modern humans. Non-African modern humans carry 1–4% Neanderthal DNA. This genetic admixture does not make Neanderthals our ancestors but shows populations met and mated during coexistence ~45–40 KYA in Europe. Pääbo received the Nobel Prize in 2022 for this work."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

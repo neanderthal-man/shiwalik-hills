@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demographic Profile of India · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<div class="app-shell">
+
+<nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Demographic Profile of India</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Racial & Ethnic Stocks</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Linguistic Families</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Population Structure & Distribution</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Demographic Factors & Transitions</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Demographic Transition</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Linguistic Groups</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Religious Composition</span><div class="freq-bar"><div class="freq-fill" style="width:65%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 2</div>
+  </nav>
+
+<main class="main-content">
+
+  <div class="chapter-accent-bar"></div>
+  <div class="breadcrumb u1">
+    <a href="dashboard.html">Neanderthals</a><span>/</span>
+    <span>Paper 2</span><span>/</span><span>Topic 2</span>
+  </div>
+
+  <section id="overview" style="scroll-margin-top:20px">
+    <span class="chapter-tag u1">Paper 2 · Topic 2</span>
+    <h1 class="chapter-title u2">Demographic Profile<br><em>of India</em></h1>
+    <p class="chapter-intro u3">Racial/ethnic stocks, linguistic diversity, population structure, demographic transitions. 1.44 billion people — world's most diverse nation. 4 pillars covering B.S. Guha classification, language families, census data, and population dynamics.</p>
+    <div class="tag-row u3">
+      <span class="chip chip-green">4 Pillars</span>
+      <span class="chip chip-gold">10 PYQs</span>
+      <span class="chip chip-coral">10–20 marks</span>
+      <span class="chip chip-blue">2016–2022</span>
+    </div>
+    <div class="callout gold u3">
+      <span class="callout-label">Key facts for exam</span>
+      <strong>Guha's 6 racial stocks (1944):</strong> Negrito, Proto-Australoid, Mongoloid, Mediterranean, Western Brachycephals, Nordic. <strong>4 language families:</strong> Indo-Aryan (74%), Dravidian (24%), Austro-Asiatic (1.2%), Sino-Tibetan (0.6%). <strong>Census 2011:</strong> 1.21 billion, sex ratio 943:1000, 31.2% urban. <strong>Demographic dividend 2020–2040.</strong>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="p1" style="scroll-margin-top:20px">
+    <div class="pillar-divider" id="p1">
+      <div class="pillar-badge p1c">1</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Racial & Ethnic Stocks <span class="section-pyq-tag">📋 2022, 2019, 2016</span></h2>
+        <p class="pillar-sub">Guha classification, modern genetics, admixture patterns</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+  </section>
+
+  <section id="p1-guha" style="scroll-margin-top:20px">
+    <h3 class="sub-title">B.S. Guha's racial classification (1944)</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Six racial stocks framework</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body"><strong>Negrito:</strong> Andamanese, Kadar, Irula. Sub-Saharan origin, earliest migrants ~70,000 BP. Dark skin, short stature, curly hair, prominent teeth. <strong>Proto-Australoid (Australoid):</strong> Santhal, Munda, Gond, Oraon, tribal communities. 40,000 BP migrants. Dark skin, moderate stature, wavy hair. Most tribal populations. <strong>Mongoloid:</strong> Bodo, Garo, Naga, Mizo, Khasi (NE India), Tibetans, Ladakhis. Central Asian origin. Features: yellowish skin, slant eyes, straight black hair. Concentrated NE and Himalayan regions. <strong>Mediterranean (Dravidian):</strong> South Indians, Tamil, Telugu, Kannada speakers. Mediterranean/West Asian origin. Features: medium brown skin, straight hair, narrow nose. Dravidian language speakers predominantly. <strong>Western Brachycephals:</strong> Parsis (Iran origin), Jats, Khatris (West/Central Asia). Features: broad head, varying skin color. <strong>Nordic/Alpine:</strong> Upper castes North India, Brahmins, Rajputs. Central/North European origin. Features: fair skin, tall stature, narrow face. Indo-Aryan language speakers predominantly. Guha's classification reflects migration history and geographical distribution of populations across India.</div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Modern genetic revisions & admixture</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Guha's racial classification faces modern criticism: race as biological category scientifically problematic. Genetic studies show continuous variation, not discrete categories. <strong>Genetic admixture:</strong> India shows one of world's most genetically diverse nations. Reich et al. (2009): Two ancient populations — ANI (Ancestral North Indians) and ASI (Ancestral South Indians) — mixed extensively. ANI ancestry linked to Iranian farmers (Neolithic dispersal). ASI ancestry more locally derived. <strong>Modern genetics (Davidski 2019, others):</strong> Harappan DNA shows ancestral South Asian component + later steppe migrations (Bronze Age, associated with Indo-European speakers). Current South Asians show ancestry proportions varying by geography: North Indians more ANI + steppe, South Indians more ASI. Genetic ancestry doesn't map cleanly onto Guha's racial categories. <strong>Caveats:</strong> Racial stocks useful as population descriptors of historical migration patterns, not fixed biological categories. Modern populations show continuous genetic variation, not discrete races. Multiple population movements, admixtures over 10,000+ years created contemporary genetic diversity.</div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- ENRICHMENT: Risley's 7-fold classification (PYQ 2022) -->
+  <section id="p1-risley" style="scroll-margin-top:20px">
+    <h3 class="sub-title">H.H. Risley's racial classification (1915) — PYQ 2022</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Seven racial types — nasal index method</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Method</span>
+            <span class="v-def-body">Risley based his classification on 9 anthropometric measurements from 5,748 individuals. The principal criterion was the <strong>Nasal Index (NI)</strong> — ratio of nasal breadth to nasal length × 100. He argued: purer the Aryan blood → lower the nasal index. He integrated caste with race, claiming anthropometric data (especially NI) could identify racial types, and that the caste system has its basis in race, not occupation.</span>
+          </div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>#</th><th>Racial Type</th><th>Physical Characteristics</th><th>Communities/Distribution</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td><strong>Turko-Iranian</strong></td><td>Fairly tall stature, fair complexion, broad head, dark eyes, medium nose</td><td>Afghans, Baluchis — NW frontier</td></tr>
+                <tr><td>2</td><td><strong>Indo-Aryan</strong></td><td>Tall stature, fair complexion, long head, dark eyes, narrow and long nose (lowest NI)</td><td>Kashmiri Brahmins, Khattris, Jats, Rajputs — NW India</td></tr>
+                <tr><td>3</td><td><strong>Scytho-Dravidian</strong></td><td>Medium stature, fair complexion, medium to broad head, medium nose</td><td>Maratha Brahmins, Kunbis, Coorgs — Western Deccan</td></tr>
+                <tr><td>4</td><td><strong>Aryo-Dravidian</strong></td><td>Light brown to black complexion, medium to long head, medium and broad nose</td><td>People of UP, Bihar, Eastern Rajasthan — Gangetic plains</td></tr>
+                <tr><td>5</td><td><strong>Mongolo-Dravidian</strong></td><td>Medium stature, dark complexion, broad and round head, medium nose</td><td>Bengali Brahmins, Bengali Kayasthas — East India</td></tr>
+                <tr><td>6</td><td><strong>Mongoloid</strong></td><td>Short stature, dark complexion with yellowish tinge, broad head, flat face, eyes with epicanthic fold</td><td>Lepchas, Limbus, Bodo, Gurungs — NE India, Himalayas</td></tr>
+                <tr><td>7</td><td><strong>Dravidian</strong></td><td>Short stature, very dark complexion, long head, dark curly hair, dark eyes, broad nose (highest NI)</td><td>Paniyans of Malabar, Santhals of Chotanagpur — South and Central India</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="v-highlight">
+            <strong>Risley's Aryan-Caste link:</strong> He found a direct relation between proportion of Aryan blood and the nasal index. He believed the caste system has its basis in race — upper castes are Indo-Aryan (narrow nose), lower castes/tribes are Dravidian (broad nose). The highest castes = Indo-Aryan race; tribes = Dravidian race.
+          </div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Criticisms of Risley's classification</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-title">Race vs. Caste Conflation</div>
+              <div class="v-card-body">Used caste as basis for racial classification — but caste conversions, social mobility, and laxity of social rules make caste-race equation invalid. Caste is a social/ritual category, not a genetic one.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">Methodological Flaws</div>
+              <div class="v-card-body">Anthropometric measurements (especially NI) show greater diversity <em>within</em> racial categories than between them. Small and unrepresentative samples for some groups. Questionable accuracy of measurements and calculations across multiple census operations.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Environmental Factors Neglected</div>
+              <div class="v-card-body">Ignored influence of climate, soil, food on physical traits. Nasal index changes with altitude and humidity — high-altitude populations have narrower noses regardless of ancestry. Environmental plasticity undermines fixed racial types.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">Aryan Invasion Theory Bias</div>
+              <div class="v-card-body">Heavily relied on Aryan invasion theory — neglected other migrations and historical interactions (Southeast Asian, Central Asian, African). Ignored Negrito elements in India. Geographic errors: Indo-Aryans not just restricted to NW India.</div>
+            </div>
+            <div class="v-card c5">
+              <div class="v-card-title">Modern Genetics (2001 Human Genome Project)</div>
+              <div class="v-card-body">Human Genome Project (2001) concluded all humans are genetically similar by 99.99%. The 0.01% genetic variation is insufficient for creating racial classifications. DNA admixture studies confirm populations are continuous, not discrete racial types. B.S. Sarkar's critique: caste is sociological, not racial.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p1-genetics" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Genetic diversity & population origins</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--green)"></span><span class="acc-name">Ancient DNA & archaeological genetics</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">Rakhigarhi (Harappan site, 2019 DNA): Shows Harappan ancestry from Iranian farmers + Southeast Asian hunter-gatherers. No massive steppe ancestry in mature Harappan period (contradicts Aryan invasion theory). Later (post-Harappan, Bronze Age) shows steppe ancestry introduction — associated with Indo-European language spread. Genetic timeline: ~4,000 years ago (2000 BCE), steppe ancestry began entering North India. Introduced with Bronze Age horses, chariots, Indo-Aryan languages. South India shows less steppe ancestry — remained predominantly ASI-descended until recent centuries. Genetic clock indicates human-chimp divergence 5–7 mya, supporting molecular evolution models. DNA polymorphism patterns support African origin of modern humans with regional admixture in Asia. Tribal populations show genetic distinctness from caste populations — confirmed genetic isolation despite geographic proximity. Genetic diversity highest in tribal populations — retained oldest ancestry lineages. Caste endogamy visible in genetic clustering — castes as reproductive isolates shown through DNA analysis.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p1-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">PYQs — Pillar 1</span>
+        <span class="pyq-header-count">1 question</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2022">2022</span><span class="pyq-marks">15M</span>
+            <div class="pyq-q-text">Discuss B.S. Guha's racial classification of Indian population.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern"><span class="examiner-pattern-label">Examiner expects</span>Define 6 stocks + geographic distribution + physical characteristics. Modern revisions (genetic admixture, ANI-ASI). Acknowledge limitations of race concept.</div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Guha's 6 racial stocks (1944)</div><div class="pyq-step-body">Negrito (Andamanese, 70,000 BP), Proto-Australoid (Santhal, Gond, 40,000 BP), Mongoloid (NE tribes), Mediterranean (South India), Western Brachycephals (Parsis), Nordic (upper-caste North Indians).</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Geographic distribution</div><div class="pyq-step-body">Negrito: Andaman islands + South forests. Proto-Australoid: central/eastern India. Mongoloid: NE India, Himalayas. Mediterranean: South India. Western/Nordic: North India, concentrated in upper-caste populations.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Modern genetic perspectives</div><div class="pyq-step-body">ANI-ASI admixture model (Reich et al.). Rakhigarhi DNA shows Iranian farmer ancestry + local ASI ancestry in Harappans. No evidence of massive Aryan invasion in mature Harappan. Later steppe migrations (2000 BCE) brought Indo-Aryan languages.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Limitations & revisions</div><div class="pyq-step-body">Race as biological category scientifically problematic. Genetic variation continuous, not discrete. Modern populations show continuous admixture. Guha's classification remains useful for describing population history/migrations, not biological taxonomy.</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">Guha</span><span class="pyq-kw">6 racial stocks</span><span class="pyq-kw">ANI-ASI</span><span class="pyq-kw">genetic admixture</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="p2" style="scroll-margin-top:20px">
+    <div class="pillar-divider" id="p2">
+      <div class="pillar-badge p2c">2</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Linguistic Families <span class="section-pyq-tag">📋 2021, 2018</span></h2>
+        <p class="pillar-sub">4 major families, Scheduled languages, endangerment, language policy</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+  </section>
+
+  <section id="p2-four" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Four major language families of India</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Indo-Aryan (74%), Dravidian (24%), Austro-Asiatic (1.2%), Sino-Tibetan (0.6%)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body"><strong>Indo-Aryan:</strong> 74% Indian population. Origin: Sanskrit derived → Prakrits → Apabhramsa → modern languages. Major languages: Hindi, Bengali, Punjabi, Marathi, Gujarati, Odia, Assamese, Kashmiri. 22 Scheduled languages + many unscheduled (Bhojpuri, Rajasthani demand inclusion). Distributed across North/Central/West India. Associated with Indo-European language family, Aryan migrations (Bronze Age, ~2000 BCE).<br><br><strong>Dravidian:</strong> 24% population. Pre-Aryan origin, no Sanskrit derivation. Four classical languages: Tamil, Telugu, Kannada, Malayalam. Also Gondi (tribal, MP/Telangana), Kurukh (Jharkhand), Brahui (Pakistani isolate). Concentrated South India. Linguistic isolate status — relationship to Sino-Tibetan or Austro-Asiatic debated. Pre-Aryan language layer — suggests Dravidian populations preceded Indo-Aryan speakers in South India.<br><br><strong>Austro-Asiatic:</strong> 1.2% population. Related to Mon-Khmer (Southeast Asia). Major: Santali (7.7 million, largest). Others: Mundari, Ho, Kharia. Concentrated Jharkhand, Odisha, Bengal. Tribal language family — suggests Southeast Asian origin, ancient migration into India. Santali added to Schedule 8 (2003) — official recognition.<br><br><strong>Sino-Tibetan:</strong> 0.6% population. NE India concentrated. Includes: Bodo, Garo, Manipuri, Naga dialects, Mizo, Tripuri. Related to Tibetan and Chinese languages. Geographic distribution suggests Tibetan/Central Asian origin. Bodo, Dogri, Maithili added to Schedule 8 — increasing recognition of minority languages.</div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- ENRICHMENT: Language family subgroups for PYQ 2019, 2020, 2022, 2023 -->
+  <section id="p2-dravidian" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Dravidian language subgroups — PYQ 2020, 2023</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">4 subgroups: South, South-Central, Central, North Dravidian</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Overview</span>
+            <span class="v-def-body">Dravidian languages are older than Aryan languages, spoken by ~20% Indians (237.8 million, Census 2011). Telugu is the most spoken; Tamil, Telugu, Malayalam, Kannada are considered classical languages. Several Dravidian languages show Sanskrit influence; more than a dozen Dravidian loanwords appear in the Rigveda — suggesting Aryan-Dravidian contact in the Indo-Gangetic Plain.</span>
+          </div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Subgroup</th><th>Languages</th><th>Key Features</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><strong>South Dravidian</strong><br>(South Dravidian I)</td>
+                  <td>Tamil, Malayalam, Kannada, Tulu, Kodava (Coorg), Kota, Toda, Badaga, Irula</td>
+                  <td>Richest literary heritage — Tamil oldest (Sangam literature 300 BCE). Tamil and Malayalam mutually unintelligible; Malayalam shows heavy Sanskrit influence. Toda and Kota are small tribal languages of Nilgiris. Classical language status: Tamil (2004), Kannada (2008), Malayalam (2013).</td>
+                </tr>
+                <tr>
+                  <td><strong>South-Central Dravidian</strong><br>(South Dravidian II)</td>
+                  <td>Telugu, Gondi (largest tribal Dravidian), Konda, Kui, Kuvi, Pengo, Manda, Mukha-Dora, Chenchu</td>
+                  <td>Telugu is most spoken Dravidian (classical status 2008). Gondi spoken by Gond tribes of MP, Chhattisgarh, Telangana — tribal Dravidian. Chenchu language of Chenchu tribe (AP/Telangana).</td>
+                </tr>
+                <tr>
+                  <td><strong>Central Dravidian</strong></td>
+                  <td>Kolami, Naiki, Gadaba, Ollari, Kondekor (Gondi subgroup), Duruwa, Parji</td>
+                  <td>Spoken mainly in Maharashtra, Telangana, Odisha. Tribal languages — smaller speaker populations. Several (Gadaba, Manda, Pengo) are endangered per UNESCO.</td>
+                </tr>
+                <tr>
+                  <td><strong>North Dravidian</strong></td>
+                  <td>Kurukh (Oraon/Kisan), Malto (Kumarbhag Paharia, Sauria Paharia), Brahui (Pakistan/Balochistan)</td>
+                  <td>Kurukh spoken by Oraon tribe (Jharkhand, Chhattisgarh). Malto spoken by Paharia tribal communities of Rajmahal Hills. Brahui in Balochistan (Pakistan) — isolated Dravidian isolate in Pakistan, suggests pre-Aryan Dravidian presence across wider region.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="v-highlight">
+            <strong>UPSC Key Point:</strong> Brahui (North Dravidian) in Balochistan is significant evidence for pre-Aryan Dravidian spread across the Indian subcontinent. South Dravidian — 4 classical languages: Tamil (oldest), Telugu, Kannada, Malayalam. Language-religion link: major Dravidian states are more socially developed than most Indo-Aryan states.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p2-austroasiatic" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Austroasiatic language (Nishada family) — PYQ 2022</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Munda branch + Mon-Khmer (Khasi) + Nicobarese</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Overview</span>
+            <span class="v-def-body">Austroasiatic is called "Nishada" family in Indian linguistic tradition. Spoken by 1.11% of India (13.5 million, Census 2011). Related to Mon-Khmer languages of Southeast Asia — suggests ancient Southeast Asian migration into India. Three branches in India: Munda, Khasian, and Nicobarese.</span>
+          </div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Branch</th><th>Languages</th><th>Location</th><th>Key Notes</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><strong>Munda</strong><br>(North Munda + South Munda)</td>
+                  <td>Santhali (7.3M — most spoken), Mundari, Ho, Birhor, Bhumij, Korwa, Korku, Kharia, Juang, Savara, Gadaba, Sora</td>
+                  <td>Jharkhand, Odisha, West Bengal, MP, Assam</td>
+                  <td>14 languages total; Kherwari group (Santhali, Mundari, Ho, Birhor, Bhumij, Korwa, Korku) is the major sub-group. Santhali added to Schedule 8 (2003). Rich oral literature — songs, mythological romantic stories. Santhali has Ol Chiki script (developed by Pandit Raghunath Murmu).</td>
+                </tr>
+                <tr>
+                  <td><strong>Khasian</strong><br>(Mon-Khmer branch)</td>
+                  <td>Khasi, Pnar (Jaintia), War</td>
+                  <td>Meghalaya (Khasi and Jaintia Hills)</td>
+                  <td>Khasi is matrilineal society — language belongs to Mon-Khmer branch, not Munda. Originally written in Bengali-Assamese script; Christian missionaries led to adoption of Roman alphabet. Khasi literature includes oral poetry and folklore.</td>
+                </tr>
+                <tr>
+                  <td><strong>Nicobarese</strong></td>
+                  <td>Car Nicobarese, Central Nicobarese, Southern Nicobarese</td>
+                  <td>Nicobar Islands (Andaman and Nicobar)</td>
+                  <td>Spoken by Nicobarese tribe — largely untouched till recent times. Classified within Austroasiatic family. Distinct from Andamanese (language isolate of different origin).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p2-sinotibetan" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Sino-Tibetan (Kirata) — Tibeto-Burman distribution — PYQ 2019</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--green)"></span><span class="acc-name">NE India concentration: Himalayish, Assam-Burmese, North Assam, Kamarupan</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Overview</span>
+            <span class="v-def-body">Called "Kirata" family in Indian tradition. Spoken by 1.01% of India (12.3 million, Census 2011). Concentrated in NE India and Himalayan region. Sub-family Tibeto-Burman is the major branch in India. Chinese (Sinitic) sub-family not spoken in India.</span>
+          </div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Branch/Group</th><th>Languages</th><th>Distribution</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><strong>Himalayish</strong></td>
+                  <td>Ladakhi, Tibetan, Balti, Kannauri (Bhutia), Sherpa, Dzongkha (Bhutan)</td>
+                  <td>Ladakh (J&K), Himachal Pradesh, Sikkim, Bhutan, Nepal — Himalayan belt</td>
+                </tr>
+                <tr>
+                  <td><strong>North Assam</strong></td>
+                  <td>Miri (Adi), Dafla (Nishi), Garo, Aka, Mishing</td>
+                  <td>Arunachal Pradesh, Assam — Brahmaputra valley</td>
+                </tr>
+                <tr>
+                  <td><strong>Assam-Burmese</strong></td>
+                  <td>Naga (Angami, Ao, Sema, Lotha, Rengma), Kuki-Chin (Mizo/Lushai), Manipuri (Meitei)</td>
+                  <td>Nagaland, Manipur, Mizoram — NE hill states</td>
+                </tr>
+                <tr>
+                  <td><strong>Kamarupan</strong></td>
+                  <td>Bodo, Dimasa, Tripuri, Garo, Kokborok</td>
+                  <td>Assam, Tripura, Meghalaya, Arunachal</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="v-highlight">
+            <strong>Key notes:</strong> Manipuri (Meitei) is in Schedule 8. Bodo and Dogri added to Schedule 8 in 2003. Kokborok (Tripura's major tribal language) demands inclusion in Schedule 8. Kashmiri — though historically classified as Dardic (Indo-Aryan), shows heavy Sanskrit/Prakrit influence. NE India is world's 4th-most linguistically diverse area — more than 200 languages in Arunachal Pradesh alone. Naga hill tribes speak mutually unintelligible languages across different valleys.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p2-sched" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Scheduled languages & language policy</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Schedule 8, language endangerment, policy</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body"><strong>Schedule 8 (Constitution):</strong> 22 official languages: Hindi, English (associate), Bengali, Gujarati, Kannada, Kashmiri, Konkani, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali (2003), Sindhi, Tamil, Telugu, Urdu, Bodo (2003), Dogri (2003), Maithili (2003). Demands for inclusion: Bhojpuri (~50 million speakers), Rajasthani (~10 million), Tulu (3 million, South), Kokborok (Tripuri, 1 million).<br><br><strong>Three-language formula:</strong> Educational policy — students learn: (1) regional language (mother tongue), (2) Hindi (or English if in non-Hindi state), (3) English/foreign language. Balances linguistic diversity with national communication.<br><br><strong>Official Language Act 1963:</strong> Hindi adopted as official language (replacing English, colonial language). Opposition from South (Tamil Nadu, especially) — 1965 agitation against Hindi imposition. South Indian states demand linguistic autonomy. Compromise: English retains associate official status indefinitely.<br><br><strong>Tribal languages:</strong> 250+ tribal languages without official script. 196 UNESCO-classified endangered languages. Tribal language endangerment due to: assimilation into Hindi/regional languages, education in majority languages, outmigration to cities. Loss of linguistic diversity represents loss of cultural knowledge. Efforts: UNESCO documentation, tribal language education programs, script development (Santali script officialized).</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p2-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">PYQs — Pillar 2</span>
+        <span class="pyq-header-count">1 question</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2021">2021</span><span class="pyq-marks">15M</span>
+            <div class="pyq-q-text">Discuss the linguistic diversity of India and its implications for national integration.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern"><span class="examiner-pattern-label">Examiner expects</span>4 families overview → geographic distribution → Schedule 8 → language policy (3-lang formula, Hindi agitation, English compromise) → integration challenges/benefits.</div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Linguistic diversity</div><div class="pyq-step-body">4 major families: Indo-Aryan (74%), Dravidian (24%), Austro-Asiatic (1.2%), Sino-Tibetan (0.6%). 22 Scheduled languages + 250+ tribal languages without script. North-South linguistic divide (Indo-Aryan vs Dravidian).</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Geographic distribution</div><div class="pyq-step-body">Indo-Aryan: North/Central/West. Dravidian: South (Tamil, Telugu, Kannada, Malayalam classical languages). Austro-Asiatic: Eastern tribes. Sino-Tibetan: NE India. Distribution reflects migrations, pre-Aryan populations (Dravidian, tribal languages).</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Language policy & national integration</div><div class="pyq-step-body">Three-language formula balances regional identity + national communication. Hindi adoption (1963) faced South opposition (1965 agitation). Compromise: English retains associate status. Linguistic federalism: states reorganized by language (1956 States Reorganization Act) — recognizes linguistic identity, enables regional self-determination.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Implications for integration</div><div class="pyq-step-body">Diversity challenge: unity-in-diversity model. Linguistic federalism accommodates regional identities while maintaining national integration. English as link language enables pan-India communication. Endangered tribal languages represent cultural loss. Integration requires balancing minority language preservation with majority communication needs.</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">4 language families</span><span class="pyq-kw">linguistic diversity</span><span class="pyq-kw">Schedule 8</span><span class="pyq-kw">3-language formula</span><span class="pyq-kw">Hindi agitation</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="p3" style="scroll-margin-top:20px">
+    <div class="pillar-divider" id="p3">
+      <div class="pillar-badge p3c">3</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Population Structure & Distribution <span class="section-pyq-tag">📋 2022, 2019</span></h2>
+        <p class="pillar-sub">Census 2011, sex ratio, age structure, religious composition, SC/ST, urban-rural</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+  </section>
+
+  <section id="p3-census" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Census 2011 demographic snapshot</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Total population, growth, structure</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body"><strong>Total population (2011):</strong> 1.21 billion. 2023 estimate: 1.44 billion (overtook China as world's most populous nation). Annual growth rate: ~1.2% (declined from 1.97% in 1991–2001). <strong>Sex ratio:</strong> 943 females per 1,000 males (2011). Declined since 1981 (934 then). Variation by state: Kerala 1084:1000 (female-majority), Punjab 895:1000 (male-majority skew due to selective abortion). <strong>Child sex ratio (0–6 years):</strong> 919 (2011), declining since 1981. Indicates son preference, female infanticide/selective abortion despite legal prohibition. <strong>Age structure:</strong> Median age 28 years (2011). 62% working-age population (2011–2041 demographic dividend window). Dependency ratio declining — favorable for economic growth if employment generated. <strong>Urban-rural:</strong> 31.2% urban (2011). Urban population growth 91.2 million 2001–2011. Urbanization accelerating — projected 40%+ urban by 2030. Metropolitan concentration: Delhi, Mumbai, Bangalore, Chennai, Kolkata, Hyderabad dominate.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p3-religion" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Religious composition & caste distribution</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Religion & social categories (2011)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body"><strong>Religious composition:</strong> Hindu 79.8% (965 million), Muslim 14.2% (172 million), Christian 2.3% (28 million), Sikh 1.7% (20 million), Buddhist 0.7% (8 million), Jain 0.4% (4 million). <strong>SC/ST:</strong> Scheduled Castes 16.6% (201 million), Scheduled Tribes 8.6% (104 million). Geographic variation: ST concentration in NE India, central India (Jharkhand, Odisha, MP, Chhattisgarh). SC widespread across North, South. <strong>OBC (Other Backward Classes):</strong> ~27% estimated (not enumerated in Census 2011, but based on Mandal Commission). <strong>Religious minorities:</strong> Muslim population concentrated in Kashmir, Assam, West Bengal, Kerala, Hyderabad. Christian concentration in NE India (Nagaland, Mizoram, Manipur). Sikh concentration in Punjab. Jain concentration in Gujarat, Rajasthan, MP. <strong>Implications:</strong> Religious plurality requires secular constitutional framework (Indian Constitution Article 25–28 guarantee freedom of religion). Minority rights protected — Muslim personal law, Christian/Sikh minority schools. Caste system overlaps religion — Hindu, Sikh, Muslim populations all have caste-like hierarchies despite egalitarian principles.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p3-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">PYQs — Pillar 3</span>
+        <span class="pyq-header-count">1 question</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2022">2022</span><span class="pyq-marks">15M</span>
+            <div class="pyq-q-text">Describe the demographic structure of Indian population based on Census 2011.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern"><span class="examiner-pattern-label">Examiner expects</span>Total population 1.21 billion → sex ratio 943 → age structure (28 years median, 62% working-age) → religious composition (Hindu 79.8%, Muslim 14.2%) → SC/ST 16.6%+8.6% → urban 31.2%.</div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Total population & growth</div><div class="pyq-step-body">1.21 billion (2011), now 1.44 billion (2023). Annual growth rate ~1.2% (declining). World's second-largest, now most populous nation.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Sex ratio & age structure</div><div class="pyq-step-body">Sex ratio: 943 females:1000 males (declined since 1981 — son preference). Child sex ratio 919 (very low). Median age 28 years. 62% working-age (demographic dividend 2011–2041). Dependency ratio declining.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Religious & social composition</div><div class="pyq-step-body">Hindu 79.8%, Muslim 14.2%, Christian 2.3%, Sikh 1.7%, Buddhist 0.7%, Jain 0.4%. SC 16.6%, ST 8.6%. Religious diversity requires secular framework. Regional variation in minority populations.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Settlement patterns</div><div class="pyq-step-body">Urban 31.2% (2011), rural 68.8%. Urbanization accelerating — 91.2 million added urban 2001–2011. Metro concentration. States Reorganization (1956) created linguistic states — federal accommodation of diversity.</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">Census 2011</span><span class="pyq-kw">1.21 billion</span><span class="pyq-kw">sex ratio</span><span class="pyq-kw">Hindu 79.8%</span><span class="pyq-kw">SC/ST</span><span class="pyq-kw">demographic dividend</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="p4" style="scroll-margin-top:20px">
+    <div class="pillar-divider" id="p4">
+      <div class="pillar-badge p4c">4</div>
+      <div style="flex:1">
+        <h2 class="pillar-title">Demographic Factors & Transitions <span class="section-pyq-tag">📋 2021, 2020</span></h2>
+        <p class="pillar-sub">Fertility, mortality, demographic transition theory, demographic dividend, Malthusian theory</p>
+      </div>
+      <div class="pillar-line"></div>
+    </div>
+  </section>
+
+  <section id="p4-trans" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Demographic transition theory & India's stage</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Demographic transition model (Thompson)</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body"><strong>Stage 1 (Pre-transition):</strong> High birth rate (~45/1000), high death rate (~40/1000). Population growth slow. Pre-industrial societies. <strong>Stage 2 (Early transition):</strong> High birth rate (~45/1000), declining death rate (~15/1000). Population growth rapid. Improved sanitation, medicine reduce mortality. Public health advances. India: 1950–2000 period. <strong>Stage 3 (Late transition):</strong> Declining birth rate (~25/1000), low death rate (~8/1000). Population growth moderate. Education, female employment, contraceptive access reduce fertility. <strong>Stage 4 (Post-transition):</strong> Low birth rate (~10/1000), low death rate (~10/1000). Population stable or declining. Developed nations. <strong>India's current stage:</strong> Late Stage 2/Early Stage 3. Birth rate ~20/1000 (declining), death rate ~7/1000. TFR (Total Fertility Rate) 2.0 (below replacement 2.1). Variation: Kerala TFR 1.7 (near developed), UP TFR 2.4 (still high). Regional variation in demographic transition — South India ahead of North in Stage 3.</div>
+      </item>
+    </div>
+  </section>
+
+  <section id="p4-factors" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Fertility, mortality, demographic dividend</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--blue)"></span><span class="acc-name">Declining mortality & fertility trends</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body"><strong>Infant mortality rate (IMR):</strong> 80 per 1,000 (2000) → 28 per 1,000 (2021). Declined dramatically through: vaccination programs (polio, measles), improved hygiene, antibiotic availability, prenatal care. <strong>Maternal mortality ratio (MMR):</strong> Declining trend — improved obstetric care, antenatal services, female education. <strong>Life expectancy:</strong> 35 years (1947 independence) → 70 years (2021). Public health infrastructure, nutritional improvements, disease control. <strong>Fertility decline mechanisms:</strong> Female education — inverse correlation with fertility (Kerala model: high female literacy → low TFR). Son preference → smaller families seeking sons (skewed sex ratio in Punjab, Haryana result). Child marriage prohibition → delayed childbearing. Contraceptive access → family planning programs (post-1970). Urbanization → smaller family norms, higher living costs favor smaller families. <strong>Regional variation:</strong> Kerala 1.7 TFR (female literacy 92%), Rajasthan 2.4 TFR (female literacy 52%). <strong>Demographic dividend:</strong> 2011–2041 window: high proportion working-age population, declining dependency ratio. IF employment generated, economic growth potential. IF not, unemployment/underemployment "demographic disaster." Education key — invest in youth skills/jobs to capture dividend. China's demographic crisis (aging, low fertility) demonstrates risks of over-rapid transition without addressing elder care.</div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--green)"></span><span class="acc-name">Malthusian theory & Green Revolution</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body"><strong>Malthus (1798):</strong> Population grows geometrically (2→4→8→16), resources arithmetically (1→2→3→4). Inevitable food shortages, misery, famine. Predictions: population would exceed food supply. <strong>India 1960s context:</strong> Malthusian fears acute — population 400 million, food shortages. Predicted famine by 1980s. <strong>Green Revolution (1960s):</strong> Norman Borlaug — hybrid wheat varieties, fertilizer, irrigation, mechanization. Wheat production increased 50 million tons (1960–70). Averted Malthusian famine. India became food self-sufficient by 1970s. <strong>Partial validation:</strong> Malthus correct that population growth exceeds food growth without technological innovation. Wrong about inevitability of famine — technology can change carrying capacity. <strong>Contemporary relevance:</strong> Climate change, groundwater depletion in Punjab/Haryana may threaten Green Revolution gains. Sustainable agriculture now required — Malthusian limits reappear in context of ecological sustainability. Neo-Malthusian concerns: population growth strains water, land, forests, even in technologically advanced societies.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p4-pyq" style="scroll-margin-top:20px">
+    <div class="pyq-section">
+      <div class="pyq-header" onclick="togglePyq(this)">
+        <span class="pyq-header-icon">📋</span>
+        <span class="pyq-header-title">PYQs — Pillar 4</span>
+        <span class="pyq-header-count">1 question</span>
+        <span class="pyq-header-toggle">▼</span>
+      </div>
+      <div class="pyq-body">
+        <div class="pyq-card">
+          <div class="pyq-card-header" onclick="togglePyqCard(this)">
+            <span class="pyq-year-badge y2021">2021</span><span class="pyq-marks">15M</span>
+            <div class="pyq-q-text">Discuss the factors influencing population structure and growth in India with reference to demographic transition theory.</div>
+            <span class="pyq-card-chev">▼</span>
+          </div>
+          <div class="pyq-answer-wrap">
+            <div class="examiner-pattern"><span class="examiner-pattern-label">Examiner expects</span>4-stage transition model → India's current stage (late 2/early 3) → fertility/mortality trends (IMR decline, TFR 2.0) → demographic dividend (2011–2041) → female education as key fertility factor → Green Revolution context → sustainability concerns.</div>
+            <div class="pyq-steps">
+              <div class="pyq-step"><div class="pyq-step-num">1</div><div><div class="pyq-step-title">Demographic transition stages</div><div class="pyq-step-body">Stage 1: High birth/death rates. Stage 2: High birth, declining death (rapid growth). Stage 3: Declining birth, low death (moderate growth). Stage 4: Low birth/death (stable/declining). India: late Stage 2/early Stage 3 (TFR 2.0, IMR 28, life expectancy 70 years).</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">2</div><div><div class="pyq-step-title">Mortality decline mechanisms</div><div class="pyq-step-body">Vaccination, sanitation, antibiotics reduced IMR from 80 (2000) to 28 (2021). Life expectancy 35 years (1947) to 70 (2021). Public health infrastructure, nutrition improvements, disease control.</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">3</div><div><div class="pyq-step-title">Fertility decline factors</div><div class="pyq-step-body">Female education (inverse correlation: Kerala 1.7 TFR, 92% female literacy; Rajasthan 2.4 TFR, 52% female literacy). Contraceptive access, urbanization, son preference. Delayed marriage (prohibition on child marriage). TFR decline from ~6 (1970) to ~2 (2020).</div></div></div>
+              <div class="pyq-step"><div class="pyq-step-num">4</div><div><div class="pyq-step-title">Demographic dividend & challenges</div><div class="pyq-step-body">2011–2041: 62% working-age, declining dependency ratio. IF employment generated → economic growth. IF not → unemployment/underemployment. Education investments key. Green Revolution averted Malthusian famine (1960s–70s). Now sustainability concerns: groundwater depletion, climate change threaten agricultural gains. Neo-Malthusian limits reappear in ecological context.</div></div></div>
+            </div>
+            <div class="pyq-keywords"><span class="pyq-kw">demographic transition</span><span class="pyq-kw">TFR 2.0</span><span class="pyq-kw">IMR decline</span><span class="pyq-kw">demographic dividend</span><span class="pyq-kw">female education</span><span class="pyq-kw">Green Revolution</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  
+  <!-- ENRICHMENT: Demographic challenges for next 50 years (PYQ 2024) -->
+  <section id="p4-challenges" style="scroll-margin-top:20px">
+    <h3 class="sub-title">Demographic challenges for India's next 50 years — PYQ 2024</h3>
+    <div class="acc-list">
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-dot" style="background:var(--coral)"></span><span class="acc-name">Aging population, dividend window closing, skewed distribution</span><span class="acc-chev">▼</span></div>
+        <div class="acc-body">
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-title">Aging Population (Post-2041)</div>
+              <div class="v-card-body">India's median age (28 in 2011) will rise to ~38 by 2050 as TFR falls below replacement level nationally. Population of elderly (60+) projected to reach 340 million (19.5%) by 2050. Increased burden of non-communicable diseases (diabetes, heart disease, dementia). Need for pension security, geriatric healthcare, elder-care infrastructure. Challenge: India will grow old before it grows rich — unlike Western nations that aged after industrialisation.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">Demographic Dividend Window Closing</div>
+              <div class="v-card-body">The demographic dividend (working-age 15–64 population at 68%) window opens until ~2041. After 2041, dependency ratio will begin rising. To capitalise, India must: create 8–10 million jobs/year, invest in skill development, improve female labour force participation (currently only 25%), and address regional imbalances. If dividend not captured → demographic burden instead of dividend.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Gender Imbalance</div>
+              <div class="v-card-body">Sex ratio at birth skewed in states like Punjab (900), Haryana (879), due to son preference and sex-selective abortions. Child sex ratio (0-6 years): 919 nationally (2011). NFHS-5 (2019-21): sex ratio at birth improved to 929. Long-term consequence: marriage squeeze for men, trafficking risk for women, social instability. Beti Bachao Beti Padhao (2015) addressing but not yet solved.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">Regional Population Imbalance</div>
+              <div class="v-card-body">North India (UP, Bihar, MP, Rajasthan) still has high TFR (2.3–2.7) while South India (Tamil Nadu, Kerala, Andhra, Karnataka) has TFR below replacement level (1.6–1.8). This creates: (1) mismatch between Lok Sabha seats and population growth (politically explosive), (2) labour migration from North to South, (3) pressure on southern resources/infrastructure from Northern migrants. Delimitation of Lok Sabha seats (due after 2026) will shift political power to high-growth Northern states.</div>
+            </div>
+            <div class="v-card c5">
+              <div class="v-card-title">Migration &amp; Urbanisation Challenges</div>
+              <div class="v-card-body">India's urban population projected to reach 600 million by 2031. Circular migration (seasonal movement for labour) strains urban infrastructure without permanent settlement. Slum populations in metros (55 million, Census 2011) lack services. Rural-urban migration creates: labour shortage in agriculture, overcrowded cities, disruption of village social structures. Internal migration from poorer states to richer ones creates integration pressures.</div>
+            </div>
+            <div class="v-card c6">
+              <div class="v-card-title">Language &amp; Cultural Diversity Challenges</div>
+              <div class="v-card-body">400 of 780 Indian languages face extinction (PLSI). Loss of tribal languages = loss of indigenous knowledge (medicinal plants, ecological knowledge, oral history). Census 2011: 96 languages with 10,000+ speakers; 117 languages below 10,000. UNESCO's Atlas of World Languages in Danger identifies 196 Indian languages as endangered. Need: community-based language revival, mother-tongue medium education in early years, digital preservation.</div>
+            </div>
+          </div>
+          <div class="v-highlight">
+            <strong>Anthropological perspective:</strong> Demographic challenges are not just statistical — they represent transformations in kinship systems, gender relations, intergenerational dependency, and cultural continuity. The shift from joint family to nuclear family, ageing without traditional family support systems, and linguistic homogenisation all have profound anthropological consequences.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz" style="scroll-margin-top:20px">
+    <div style="text-align:center;margin-bottom:20px">
+      <h3 class="sub-title">Knowledge check — Quick quiz</h3>
+      <p class="prose" style="opacity:0.8">4 questions on demographic India</p>
+    </div>
+    <div id="quiz-inner"></div>
+  </section>
+
+  <div style="height:60px"></div>
+
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-1-3-ethno-archaeology-india.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Ethno-Archaeology in India</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-3-1-traditional-indian-social-system.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Traditional Indian Social System</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+
+const QUIZ=[
+{q:"What was India's population according to Census 2011?",opts:["900 million","1.05 billion","1.21 billion","1.5 billion"],a:2,exp:"Census 2011 recorded 1.21 billion population. By 2023, this reached 1.44 billion (overtaking China as world's most populous)."},
+{q:"India is currently at which stage of demographic transition?",opts:["Stage 1 (high birth/death rates)","Stage 2 (high birth, declining death)","Stage 3 (declining birth, low death)","Stage 4 (low birth/death)"],a:2,exp:"India is in late Stage 2 transitioning to early Stage 3. TFR 2.0 (below replacement), IMR 28, life expectancy 70 years show progression."},
+{q:"What is India's sex ratio (females per 1000 males) according to Census 2011?",opts:["800","900","943","1000"],a:2,exp:"Census 2011: 943 females per 1000 males. Declined since 1981, indicating son preference and selective abortion. State variation: Kerala 1084, Punjab 895."},
+{q:"Which state shows the LOWEST Total Fertility Rate (TFR) in India?",opts:["Rajasthan (TFR 2.4)","Uttar Pradesh (TFR 2.3)","Tamil Nadu (TFR ~1.9)","Kerala (TFR 1.7)"],a:3,exp:"Kerala TFR 1.7 — lowest in India. Linked to high female literacy (92%), urbanization, and family planning. Achieved near-developed nation fertility transition."}
+];
+
+let qi=0,score=0;
+function showQ(i){if(i>=QUIZ.length){document.getElementById('quiz-inner').innerHTML=`<div class="quiz-score"><div class="score-big">${score}/${QUIZ.length}</div><div class="score-lbl">Quiz complete</div><button class="quiz-next show" onclick="qi=0;score=0;showQ(0)">Restart</button></div>`;return;}
+const q=QUIZ[i];document.getElementById('quiz-inner').innerHTML=`<div class="progress"><div class="progress-fill" style="width:${(i/QUIZ.length)*100}%"></div></div><p class="quiz-q">Q${i+1}. ${q.q}</p><div class="quiz-opts">${q.opts.map((o,j)=>`<button class="quiz-opt" onclick="checkAns(this,${j},${q.a})">${o}</button>`).join('')}</div><div class="quiz-fb" id="qfb"></div><button class="quiz-next" id="qnxt" onclick="qi++;showQ(qi)">Next →</button>`;}
+function checkAns(btn,chosen,correct){document.querySelectorAll('.quiz-opt').forEach(b=>b.disabled=true);const fb=document.getElementById('qfb');const nxt=document.getElementById('qnxt');if(chosen===correct){btn.classList.add('correct');score++;fb.textContent='✓ '+QUIZ[qi].exp;fb.className='quiz-fb ok show';}else{btn.classList.add('wrong');document.querySelectorAll('.quiz-opt')[correct].classList.add('correct');fb.textContent='✗ '+QUIZ[qi].exp;fb.className='quiz-fb no show';}nxt.classList.add('show');}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+
+</body>
+</html>

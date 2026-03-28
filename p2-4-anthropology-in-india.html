@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anthropology in India · Neanderthals</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p2-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Anthropology in India</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#ef4444"></span>Colonial Foundations of Indian Anthropology (1784-1947)</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#ef4444"></span>Founding Indian Anthropologists (1900s-1940s)</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#ef4444"></span>Major 20th-Century Indian Anthropologists (1930s-1980s)</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Institutions and Research Organizations (1945 to Present)</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#ef4444"></span>Applied Anthropology in India — Theory to Practice</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Founding Figures</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Colonial Anthropology</span><div class="freq-bar"><div class="freq-fill" style="width:70%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Institutions (TISS, ASI)</span><div class="freq-bar"><div class="freq-fill" style="width:65%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 2 · Unit 4</div>
+  </nav>
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 2 › Anthropology in India</div>
+
+    <section id="overview" class="section">
+      <h1>Anthropology in India: Development, Institutions, Colonial to Contemporary</h1>
+      <p>This comprehensive unit traces anthropology's evolution in India from colonial administrative tool to an independent discipline that has produced world-class scholarship on caste, tribes, villages, and applied development. Indian anthropology is distinctive for its focus on social change, village studies tradition, applied orientation, and critical engagement with colonial legacies.</p>
+      <div class="tag-row">
+        <span class="chip">Colonial Surveys</span>
+        <span class="chip">Ethnographic Documentation</span>
+        <span class="chip">Man in India Journal</span>
+        <span class="chip">Dominant Caste</span>
+        <span class="chip">Sanskritization</span>
+        <span class="chip">Tribal Policy Debates</span>
+        <span class="chip">Applied Anthropology</span>
+        <span class="chip">People of India Project</span>
+      </div>
+    </section>
+
+    <section id="p1" class="section">
+      <div class="pillar-divider" id="p1">
+        <span class="pillar-badge p4c">PILLAR 1</span>
+        <h2>Colonial Foundations of Indian Anthropology (1784-1947)</h2>
+      </div>
+
+      <div class="acc-item" id="p1a1">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Colonial Surveys and Ethnographic Projects</h3>
+        </div>
+        <div class="acc-body">
+<div class="v-timeline">
+          <div class="v-tl-item">
+            <div class="v-tl-year">1784</div>
+            <div class="v-tl-dot"></div>
+            <div class="v-tl-content">
+              <div class="v-tl-title">Asiatic Society of Bengal</div>
+              <div class="v-tl-text">Founded to advance European and Asian knowledge. Published Asiatic Researches documenting Indian societies, religions, languages. Created infrastructure for systematic ethnographic knowledge within colonial governance.</div>
+            </div>
+          </div>
+          <div class="v-tl-item">
+            <div class="v-tl-year">1871-1952</div>
+            <div class="v-tl-dot"></div>
+            <div class="v-tl-content">
+              <div class="v-tl-title">Criminal Tribes Act</div>
+              <div class="v-tl-text">Weaponized anthropological classification. Labeled 150+ communities as "criminal by birth." Used pseudo-scientific racial hierarchies to justify systematic discrimination.</div>
+            </div>
+          </div>
+          <div class="v-tl-item">
+            <div class="v-tl-year">1891-1911</div>
+            <div class="v-tl-dot"></div>
+            <div class="v-tl-content">
+              <div class="v-tl-title">Decennial Census as Ethnography</div>
+              <div class="v-tl-text">H.H. Risley: Census Commissioner. Systematic documentation through census apparatus. Pioneered detailed ethnographic classification while promoting scientific racism and racial hierarchies.</div>
+            </div>
+          </div>
+          <div class="v-tl-item">
+            <div class="v-tl-year">1909-1939</div>
+            <div class="v-tl-dot"></div>
+            <div class="v-tl-content">
+              <div class="v-tl-title">Comprehensive Regional Surveys</div>
+              <div class="v-tl-text">Edgar Thurston: Castes and Tribes of Southern India (7 volumes). Encyclopedic documentation of 300+ South Indian communities covering occupations, customs, religions, material culture.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="v-highlight"><strong>Colonial Paradox:</strong> Created detailed ethnographic knowledge while serving colonial governance and racial hierarchies.</div>
+<div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#991b1b"></div>
+        <div class="scholar-name">H.H. Risley (1851-1911)</div>
+        <div class="scholar-tag">Systematic Ethnographer & Scientific Racist</div>
+        <div class="scholar-text">Herbert Hope Risley, British administrator and ethnographer, served as Census Commissioner during crucial census operations (1891-1911). He pioneered systematic ethnographic documentation through census apparatus while simultaneously promoting scientific racism.</div>
+        <div class="scholar-use">Risley championed the "nasal index" — measuring nasal width-to-length ratios — claiming these measurements could classify Indian populations into racial types and racial hierarchies. This was pseudoscientific racism dressed in anthropometric language. His <em>People of India</em> (1908) attempted nationwide racial classification. Though his racial classifications are thoroughly discredited, his systematic ethnographic data collection was voluminous and detailed. For exams: emphasize the contradiction — genuine ethnographic documentation combined with deployment for racial hierarchy. Risley shows how anthropological data, collected systematically, can be misused to legitimate discrimination.
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#1e3a5f"></div>
+        <div class="scholar-name">Edgar Thurston (1855-1939)</div>
+        <div class="scholar-tag">Encyclopedic Southern Ethnography</div>
+        <div class="scholar-text">British ethnographer who spent three decades documenting South Indian communities. His <em>Castes and Tribes of Southern India</em> (7 volumes, 1909) remains the most comprehensive encyclopedic work on South Indian ethnic and caste communities.</div>
+        <div class="scholar-use">Thurston's seven-volume work collected ethnographic data on hundreds of castes and tribes covering occupations, social practices, marriage customs, religious beliefs, and material culture. Despite colonial framing and problematic hierarchical assumptions, Thurston's data remains an invaluable ethnographic reference even today. His work exemplifies both the ethnographic value of colonial-era documentation and the problematic nature of outsider-administrator perspectives. For exams: acknowledge systematic, detailed data collection while noting the colonial framework and epistemic limitations of outsider ethnography.
+        </div>
+      </div>
+    </section>
+
+    
+      <!-- ENRICHMENT: 3 Phases of Indian Anthropology + colonial scholar-admins -->
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>LP Vidyarthi's 3 Phases of Indian Anthropology</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Framework</span>
+            <span class="v-def-body">In his 1966 paper <em>"Researches in Social Sciences in India"</em>, LP Vidyarthi divided the growth of Indian anthropology into three phases, tracing its journey from colonial administration to independent analytical discipline.</span>
+          </div>
+          <div class="v-flow">
+            <div class="v-step">
+              <div class="v-step-icon">①</div>
+              <div class="v-step-body">
+                <strong>Formative Phase (1774–1919)</strong><br>
+                Establishment of Asiatic Society of Bengal (1776) by Sir William Jones with scope to study "man and nature" in India. Administrators, missionaries, travelers collected historical, geographical, ethnographic data published in <em>Journal of Asiatic Society of Bengal</em> (1784), <em>Journal of Bihar and Orissa Research Society</em> (1915), <em>Man in India</em> (1921). No trained Indian anthropologists yet — dominated by colonial scholar-administrators.
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-icon">②</div>
+              <div class="v-step-body">
+                <strong>Constructive Phase (1920–1949)</strong><br>
+                Indian anthropology matured under British influence. Anthropology entered university curricula — Bombay (Sociology 1919) and Calcutta (Anthropology 1921). Trained Indian scholars — Ghurye, Chattopadhyaya, Srinivas, Majumdar, Karve — undertook kinship, social organisation studies. 1938: Joint Congress of Indian Science Congress Association and British Association held. Problem-oriented tribal studies by Verrier Elwin (<em>The Baiga</em> 1939, <em>The Agaria</em> 1943, <em>Muria's Ghotul</em> 1947).
+              </div>
+            </div>
+            <div class="v-step">
+              <div class="v-step-icon">③</div>
+              <div class="v-step-body">
+                <strong>Analytical Phase (1950–present)</strong><br>
+                Post-independence, India came in contact with American social anthropology. American anthropologists visited India: Morris Opler (Cornell), Oscar Lewis (Illinois), David Mandelbaum (California). Focus on Indian villages to test hypotheses, refine methodological frameworks, assist Community Development Programmes. Key thematic streams: village &amp; caste studies (Majumdar, Elwin, Dube, Vidyarthi), socio-psychological research (Carstairs), folklore research (Elwin), power structure and leadership in rural society (Lewis, Vidyarthi), anthropology of religion (Elwin, Cohn, Vidyarthi), urban studies (Singer, Marriott, Bose, Majumdar, Vidyarthi).
+              </div>
+            </div>
+          </div>
+          <div class="v-highlight">
+            <strong>Kroeber's assessment:</strong> "India has listened to England, America and to herself — i.e., social anthropology in India continues to maintain 'Indianness' of its science." The focus today is to develop indigenous models combining theoretical and applied aspects.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Scholar-Administrators: Risley, Enthoven & the Ethnographic Survey</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Scholar-Administrator</th><th>Role &amp; Method</th><th>Key Contribution</th><th>Critique</th></tr></thead>
+              <tbody>
+                <tr><td><strong>H.H. Risley</strong></td><td>Census Commissioner; used nasal index (NI) &amp; cephalic index (CI)</td><td>Racial classification of Indian population — 7 types. <em>The Tribes and Castes of Bengal</em> (1891); <em>The People of India</em> (1908)</td><td>Racial hierarchy biased; equated caste with race — now discredited</td></tr>
+                <tr><td><strong>W.W. Hunter</strong></td><td>Director-General, Statistical Survey of India</td><td><em>The Annals of Rural Bengal</em> (1868); <em>The Imperial Gazetteer of India</em> — systematic compilation of ethnographic data</td><td>Primarily administrative/revenue purpose</td></tr>
+                <tr><td><strong>Edgar Thurston</strong></td><td>Superintendent, Madras Government Museum</td><td><em>Castes and Tribes of Southern India</em> (7 volumes, 1909) — comprehensive compilation for South India</td><td>Descriptive rather than analytical; relied on informants</td></tr>
+                <tr><td><strong>R.V. Russell</strong></td><td>ICS officer, Central Provinces</td><td><em>Tribes and Castes of Central Provinces of India</em> (1916)</td><td>Administrative lens; social hierarchies reinforced</td></tr>
+                <tr><td><strong>J.A. Sarkar / B. Sarkar</strong></td><td>Indian academic; opposed racial approach</td><td>Challenged Risley's racial classification; argued caste is social not racial. Compared to Risley's racial lens vs Sarkar's sociological lens (PYQ 2023)</td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="v-highlight">
+            <strong>Risley vs. Sarkar (PYQ 2023):</strong> Risley used anthropometric data (nasal index) to classify castes racially, arguing upper castes had finer features (Aryan descent) and lower castes had coarser features (Dravidian/pre-Aryan). Sarkar rejected the racial theory and argued caste is a product of social, economic and political processes — not biology. Sarkar's approach is now considered more accurate.
+          </div>
+        </div>
+      </div>
+
+    <section id="p2" class="section">
+      <div class="pillar-divider" id="p2">
+        <span class="pillar-badge p4c">PILLAR 2</span>
+        <h2>Founding Indian Anthropologists (1900s-1940s)</h2>
+      </div>
+
+      <div class="acc-item" id="p2a1">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>L.K. Ananthakrishna Iyer — South Indian Pioneer</h3>
+        </div>
+        <div class="acc-body">
+<div class="v-cards">
+          <div class="v-card c1">
+            <div class="v-card-head">The Cochin Tribes and Castes</div>
+            <div class="v-card-body"><strong>(2 volumes, 1909-12)</strong> Comprehensive ethnographic documentation of Kochi region. Social organization, kinship systems, rituals, occupations, marriage practices, religious beliefs. Methodologically sophisticated: interviews, observation, textual research.</div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">The Mysore Tribes and Castes</div>
+            <div class="v-card-body"><strong>(4 volumes, 1928-35)</strong> Extensive documentation of Karnataka region. 2,000+ pages. Systematic coverage of social organization, kinship, rituals, occupations, marriage, religious beliefs.</div>
+          </div>
+        </div>
+
+        <div class="v-section">Significance of Iyer's Work</div>
+        <div class="v-points">
+          <div class="v-point">
+            <div class="v-point-icon">🏆</div>
+            <div class="v-point-text"><strong>First Major Indian Ethnographer:</strong> Conducted ethnography as Indian scholar in own region, not colonial administrator</div>
+          </div>
+          <div class="v-point">
+            <div class="v-point-icon">💪</div>
+            <div class="v-point-text"><strong>Challenged Racial Theories:</strong> Unlike Risley, focused on social organization, not racial hierarchies</div>
+          </div>
+          <div class="v-point">
+            <div class="v-point-icon">🗣️</div>
+            <div class="v-point-text"><strong>Regional Expertise:</strong> Brahminical background + linguistic capabilities Western ethnographers lacked</div>
+          </div>
+          <div class="v-point">
+            <div class="v-point-icon">📊</div>
+            <div class="v-point-text"><strong>Detailed Documentation:</strong> Remarkable depth on South India's ethnic and social diversity</div>
+          </div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Strengths</div>
+            <div class="v-compare-body"><ul><li>Insider, regional perspective</li><li>Non-racial classification</li><li>Detailed ethnographic data</li><li>Established Indian tradition</li></ul></div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Limitations</div>
+            <div class="v-compare-body"><ul><li>Worked within colonial frameworks</li><li>Brahminical bias</li><li>Primarily descriptive</li><li>Lacked critical anti-colonial edge</li><li>Limited gender perspective</li></ul></div>
+          </div>
+        </div>
+<div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#065f46"></div>
+        <div class="scholar-name">S.C. Roy (1871-1942)</div>
+        <div class="scholar-tag">Father of Indian Anthropology</div>
+        <div class="scholar-text">Sarat Chandra Roy, lawyer, social reformer, and anthropologist based in Ranchi, Jharkhand. Universally recognized as the founder of Indian anthropology and the pioneering voice for tribal rights and welfare. His life embodied commitment to engaged, ethical anthropology.</div>
+        <div class="scholar-use">Roy founded Man in India (1921), India's oldest and most prestigious anthropology journal still publishing today. His monographs on Mundas, Oraons, and Birhors are exemplars of sympathetic, detailed ethnography that challenged colonial stereotypes of tribal communities. Roy uniquely combined academic anthropology with practical advocacy for tribal welfare — demonstrating that anthropologists could be both scholars and advocates. For exams: emphasize institutional innovation (Man in India journal as foundational for Indian anthropology), methodological innovation (long-term fieldwork, tribal languages, collaborative research), and ethical commitment (advocacy for tribal rights alongside scholarship).
+        </div>
+      </div>
+    </section>
+
+    
+      <!-- ENRICHMENT: Founding figures missing from existing content -->
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Sarat Chandra Roy (1871–1942) — Father of Indian Ethnography</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Background</span>
+            <span class="v-def-body">MA English, law degree. At Ranchi, was drawn towards the sad plight of the tribals and the way tribals were treated in court. Self-trained anthropologist — no formal anthropology training.</span>
+          </div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-title">Tribal Monographs — Pioneer</div>
+              <div class="v-card-body">First Indian anthropologist to publish a full-length monograph on a tribe: <em>Mundas and Their Country</em> (1912) — largely historical, traced tribe's origin from folklore, linguistics, prehistoric evidence. Further: <em>The Oraon of Chhota Nagpur</em> (1915), <em>Oraon Religion and Customs</em> (1928), <em>The Birhor</em> (1925), <em>Hill Bhuiya of Orissa</em> (1935), <em>The Kharia</em> (1937). Wrote on totemism among Asur, Khasi kinship terms, Khond human sacrifice, Lepcha funerals.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">Social Solidarity &amp; Tana Bhagat Movement</div>
+              <div class="v-card-body">Through study of Oraons, showed how feasts and festivals intensify village social solidarity. Explained how the <strong>Tana Bhagat movement</strong> among Oraons offered escape from socio-economic dissatisfaction — linked religious movements to structural grievances.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Youth Dormitory — First Discovery</div>
+              <div class="v-card-body">First person to draw attention to the existence of <strong>Dhumkuria</strong> — the youth dormitory institution among tribal communities. This was later made famous by Verrier Elwin's study of <em>Muria's Ghotul</em>.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">Man in India Journal (1921)</div>
+              <div class="v-card-body">Started the research journal <em>Man in India</em> in 1921 — the first Indian anthropology journal. Remains a premier outlet for Indian anthropological research. Caste, Race and Religion in India (1934): used ancient texts (Puranas, Samhitas) to trace caste origins; argued diverse ethnic interactions shaped caste system.</div>
+            </div>
+            <div class="v-card c5">
+              <div class="v-card-title">Physical Anthropology</div>
+              <div class="v-card-body">Provided anthropometric measurements of Mundas, Hill Bhuiyas, and Kharia in tribal monographs. Published <em>Principles and Methods of Physical Anthropology</em> (1920) — first systematic text on physical anthropology by an Indian.</div>
+            </div>
+            <div class="v-card c6">
+              <div class="v-card-title">Prehistoric Archaeology</div>
+              <div class="v-card-body">First Indian to study prehistoric sites in Ranchi. Collected stone implements and reported 46 sites in Ranchi — established stratigraphic sequence in collaboration with Dharani Sen for Paleolithic archaeology of Mayurbhanj.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Biraja Sankar Guha (1894–1961) — First Director of ASI</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-title">Racial Classification of India</div>
+              <div class="v-card-body">Best known for classifying Indian people into racial groups. <em>Racial Elements in the Population</em> (1944) — identified 6 racial types in India (Negrito, Proto-Australoid, Mongoloid, Mediterranean, Western Brachycephals, Nordic). Pioneered serological studies alongside anthropometric methods.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">ASI &amp; Institutional Legacy</div>
+              <div class="v-card-body">First Director of the <strong>Anthropological Survey of India</strong> (ASI). Pioneer in popularising scientific ideas in vernacular languages. Conducted first multidisciplinary field survey on social tensions among refugees of East Pakistan.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Environmental Anthropology</div>
+              <div class="v-card-body">Pioneer in environmental anthropology — argued tribal cultures have deep connection to land. Also researched North American Indians (<em>The Transfer of Anthropological Power in India</em>). Emphasized ecology-culture-humanity nexus predating modern political ecology.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>N.K. Bose (1901–1972) — Gandhian Anthropologist</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Background</span>
+            <span class="v-def-body">M.Sc Anthropology. Served as faculty of anthropology and human geography at various Indian universities. Called "Gandhian anthropologist" for his association with Gandhi during the Quit India movement. Used Malinowski's functional approach.</span>
+          </div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-title">Hindu Methods of Tribal Absorption (1941)</div>
+              <div class="v-card-body">Seminal paper providing insights into interplay of great and little traditions. Argued Hindu society absorbed tribal communities gradually through a process of cultural integration rather than conflict — tribes adopted Hindu deities, rituals while retaining tribal practices. Based on research among Juangs in Odisha; traced reasons for tribal separatist movements.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">Caste System — Functional Origin</div>
+              <div class="v-card-body">In "Caste in India" (1951) and "Some Aspects of Caste in Bengal" (1958), proposed root of caste is found in economic and cultural security provided by non-competitive, hereditary, vocation-based productive organisation in isolated village communities — a functionalist rather than religious explanation.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Calcutta: Urban Ethnography</div>
+              <div class="v-card-body"><em>Calcutta 1964: A Social Survey</em> — concluded diverse ethnic groups in the city bear the same relation to each other as castes in India as a whole. Pioneered urban anthropological surveys in India.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">Paleolithic Archaeology</div>
+              <div class="v-card-body">Carried out pioneering field research in Paleolithic archaeology of Mayurbhanj in collaboration with Dharani Sen to establish stratigraphic sequence. Exemplar of combining physical and cultural anthropology approaches.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>H.D. Sankalia (1908–1989) — Pioneer of Indian Prehistoric Archaeology</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-title">Training &amp; Early Fieldwork</div>
+              <div class="v-card-body">MA History, PhD Ancient Indian History from London University. Attended excavations at Maiden Castle under Mortimer Wheeler and Harappan site Chanhudaro under Ernest Mackay. Explored Gujarat — located new Paleolithic and Mesolithic sites in Sabarmati valley of Mehsana district.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">Key Excavations</div>
+              <div class="v-card-body">With Iravati Karve, excavated Langhnaj (Mesolithic site). Investigated Godavari valley — found flake tool industry of chert/jasper (Middle Paleolithic). Excavated Jorwe (1950, Ahmednagar, Prawara river), Maheshwar and Navdatoli (Narmada), Nevasa (Ahmednagar — disproved Bruce Foote's idea basalt areas had no human habitation). Sites: Sangankallu (Mesolithic, Bellary), Ahar (Chalcolithic, Udaipur), Inamgaon (Pune), Tripuri (Jabalpur).</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Classification Contributions</div>
+              <div class="v-card-body">Coined term <strong>neo-chalcolithic</strong> and developed new classification of Indian Neolithic culture. At Nevasa, found 3-tier chronology: Series-1 (Typical Acheulian — handaxes/cleavers), Series-2 (Small flake tools of chert/jasper), Series-3 (Blade tools).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <section id="p3" class="section">
+      <div class="pillar-divider" id="p3">
+        <span class="pillar-badge p4c">PILLAR 3</span>
+        <h2>Major 20th-Century Indian Anthropologists (1930s-1980s)</h2>
+      </div>
+
+      <div class="acc-item" id="p3a1">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>G.S. Ghurye (1893-1983) — Comparative Sociological Approach</h3>
+        </div>
+        <div class="acc-body">
+          <p>Govind Sadashiv Ghurye was the dominant figure in Indian social science for nearly five decades. As founding professor of sociology at Bombay University (later Delhi), Ghurye trained multiple generations of scholars and profoundly shaped Indian sociological and anthropological thinking. Though overshadowed by Srinivas in some accounts, Ghurye's influence on Indian social science is foundational.</p>
+
+          <h4>Career and Institutional Impact</h4>
+          <p>Ghurye spent 35 years as Professor at Bombay University (1923-1958), founding and heading the Department of Sociology. He was a formidable intellectual presence: prolific publisher, journal editor, mentor to leading scholars. Key students included M.N. Srinivas, Irawati Karve, Y.B. Damle, and many other important figures. Ghurye's approach was to develop an authentically "Indian" anthropology/sociology — understanding Indian civilization on its own terms rather than through borrowed Western frameworks.</p>
+
+          <h4>Major Works</h4>
+          <p>(1) <strong><em>Caste and Race in India</em></strong> (1932) — groundbreaking comparative analysis of caste systems and racial theories, decisively rejecting racial explanations of caste. (2) <strong><em>Indian Sadhus</em></strong> (1953) — ethnographic-textual study of Hindu ascetics combining fieldwork and classical textual sources. (3) <strong><em>Culture and Society</em></strong> (1947) — macro-level synthesis of Indian cultural patterns. (4) <strong><em>Tribes of Maharashtra</em></strong> (1963) — ethnographic documentation. (5) <strong><em>Family and Kinship</em></strong> (1975) — comparative synthesis of Indian kinship patterns. (6) Numerous journal articles and shorter works in <em>Sociological Bulletin</em> and other journals.</p>
+
+          <h4>Key Intellectual Positions</h4>
+
+          <p><strong>1. Anti-Isolation Stance on Tribals (Integration Position):</strong> Ghurye's most famous and controversial position concerned tribal development policy. He argued against Verrier Elwin's isolationist approach. Ghurye held that tribal communities should be integrated into mainstream Hindu civilization — he characterized tribals as "Backward Hindus" rather than fundamentally distinct groups. Ghurye believed isolation would perpetuate backwardness while integration would enable development and modernization. His position was influential in shaping post-independence tribal policy toward integration and assimilation. <strong>Critics argue:</strong> his position ignored tribal distinctiveness and autonomy, reflected Hindu-civilizational bias (marginalizing non-Hindu perspectives), and represented assimilationist ideology disguised as development.</p>
+
+          <p><strong>2. Anti-Racial, Historical-Cultural Analysis of Caste:</strong> Ghurye decisively rejected biological and racial explanations of caste origin — directly opposing Risley and other colonial theorists who mapped racial hierarchies onto caste systems. Ghurye argued for historical-cultural approaches: caste as a social institution with specific historical development rather than biological basis. This was a major intellectual advance correcting colonial pseudo-science.</p>
+
+          <p><strong>3. Comparative Method and Textual Scholarship:</strong> Unlike Srinivas's fieldwork-first approach, Ghurye was equally comfortable with classical texts and contemporary society. He drew extensively on Vedic, Puranic, and Sanskrit texts to understand Indian civilization's historical depth. This gave his work long temporal perspective but also over-emphasized textual/elite culture at expense of lived, contemporary reality.</p>
+
+          <h4>Criticisms and Limitations</h4>
+          <p>(1) <strong>Hindu-Civilizational Bias</strong> — Ghurye's framework emphasized Hindu (Brahminic) civilization as centerpiece, potentially marginalizing Muslim, Christian, and other perspectives. (2) <strong>Assimilationist on Tribals</strong> — call to integrate tribals erased distinctiveness and autonomy. (3) <strong>Limited Fieldwork</strong> — compared to Srinivas, Ghurye conducted less intensive village fieldwork. (4) <strong>Brahminical Over-Emphasis</strong> — heavy reliance on texts meant over-representation of Brahminical, elite perspectives.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> Ghurye vs. Srinivas represents two complementary styles: Ghurye's comparative macro-approach using texts vs. Srinivas's intensive village fieldwork and structural-functionalism. Both are important. Don't dismiss Ghurye as "old-fashioned." Emphasize that their different approaches generated different insights.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3a2">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Verrier Elwin (1902-1964) — Tribal Rights Advocate</h3>
+        </div>
+        <div class="acc-body">
+          <p>Verrier Elwin was a British-born anthropologist who became India's most influential voice for tribal distinctiveness, rights, and cultural preservation. Though born in Britain, Elwin naturalized as Indian citizen and devoted his life to understanding and advocating for tribal communities. He was Jawaharlal Nehru's principal adviser on tribal affairs, fundamentally shaping post-independence tribal policy.</p>
+
+          <h4>Life and Transformation</h4>
+          <p>Verrier Elwin (1902-1964) came to India in 1927, initially engaging in Christian missionary work among Adivasi communities in Madhya Pradesh. Over time, Elwin transitioned from missionary to anthropologist and ethnographer. He spent decades embedded in tribal communities — particularly Central and Northeast India — learning languages and customs, living according to tribal norms. Unlike colonial anthropologists who maintained professional distance, Elwin lived as community member, achieved acceptance, and developed deep understanding of tribal perspectives.</p>
+
+          <h4>Major Ethnographic Works</h4>
+          <p>(1) <strong><em>The Baiga</em></strong> (1939) — pioneering monograph on Baiga people of Central India documenting spiritual beliefs, healing practices, forest relationships, and sophisticated knowledge systems. (2) <strong><em>The Muria and Their Ghotul</em></strong> (1947) — famous study of Muria people and their youth dormitory system (ghotul) where unmarried youth lived communally with freedom for consensual relationships. This work was controversial for challenging Western sexual morality and celebrating tribal erotic practices. (3) <strong><em>The Religion of an Indian Tribe</em></strong> (1955) — analysis of tribal religious practices and spiritual systems. (4) <strong><em>A Philosophy for NFAI</em></strong> (1959) — his vision for tribal development philosophy. (5) <strong><em>The Art of the North-East Frontier of India</em></strong> (1959) — documentation of Northeast tribal art and aesthetic traditions.</p>
+
+          <h4>Tribal Policy Positions</h4>
+
+          <p><strong>1. "Leave Them Alone" — Initial Isolationism:</strong> Elwin's most famous and controversial position was that tribal communities should be isolated from mainstream civilization to protect their cultures. He opposed: (a) Christian and other missionary activity in tribal areas; (b) Mining and commercial exploitation; (c) Non-tribal migration into tribal areas; (d) Assimilationist education and social policies. Elwin argued that contact with mainstream civilization would destroy tribal cultures and that tribal autonomy and isolation were essential for welfare and cultural preservation.</p>
+
+          <p><strong>2. Modified "Museum Without Walls" Approach:</strong> Later, Elwin nuanced his position, proposing "museum without walls" — creating geographic zones where tribal cultures would be preserved and protected as living cultures while allowing selective modernization of tribal choice. This was less isolationist but remained preservationist.</p>
+
+          <p><strong>3. Nehru's Tribal Policy — The Five Principles (Panch Sheel):</strong> Elwin's thinking profoundly influenced Jawaharlal Nehru, making Elwin his principal tribal affairs adviser. The Five Principles (Panch Sheel) for tribal development, articulated in 1958 Tribes Advisory Council report (attributed to Elwin's influence), became official tribal policy philosophy: 
+          <ul style="margin-left:20px">
+            <li>(a) <strong>No Imposition</strong> — policies developed with tribal participation, not imposed from above</li>
+            <li>(b) <strong>Development from Tribal Initiative</strong> — tribal communities chart their own development paths with government support, not imposed development</li>
+            <li>(c) <strong>Respect Tribal Rights</strong> — tribal property rights, customary law, autonomy respected</li>
+            <li>(d) <strong>Avoid Over-Administration</strong> — state not over-regulate; communities maintain substantial self-governance</li>
+            <li>(e) <strong>Judge by Human Quality</strong> — development measured by human welfare, not administrative statistics</li>
+          </ul>
+          These principles represented more progressive tribal policy than colonial exploitation and remain influential in contemporary tribal discourse.</p>
+
+          <h4>Criticisms and Complex Legacy</h4>
+          <p>(1) <strong>Romantic Idealization</strong> — critics argue Elwin romanticized tribal life, overlooking internal inequalities and oppression. (2) <strong>Preservationist Paternalism</strong> — emphasis on isolation potentially denied tribals access to education, healthcare, economic opportunities. (3) <strong>Contradiction with Ghurye</strong> — Elwin-Ghurye debate defined tribal policy discourse for decades: integration vs. isolation. Both positions have merits and limitations. (4) <strong>Implementation Gaps</strong> — while Five Principles were enlightened on paper, actual policy often failed to respect them. (5) <strong>Gender Blindness</strong> — insufficient attention to women's perspectives and needs.</p>
+
+          <h4>Enduring Influence</h4>
+          <p>(1) Genuine commitment to tribal rights and cultural preservation. (2) Ethnographic documentation of tribal cultures with empathy and detail. (3) Policy influence in more progressive direction. (4) Preservationism critiqued but Five Principles remain influential framework. (5) His work shows anthropology can be explicitly politically engaged.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> The Ghurye-Elwin debate is THE foundational debate of Indian tribal policy — integration vs. isolation, modernization vs. preservation. Always mention both perspectives. Show you understand the appeal and limitations of each. Contemporary tribal policy literature still engages with this debate.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p3a3">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>M.N. Srinivas (1916-1999) — Structural-Functionalism and Conceptual Innovation</h3>
+        </div>
+        <div class="acc-body">
+          <p>Mysore Narasimhachar Srinivas is arguably India's greatest and most influential sociologist-anthropologist. Though initially overshadowed by Ghurye, Srinivas's work has proven far more enduring. His methodological innovations (intensive village fieldwork) and conceptual frameworks (dominant caste, Sanskritization) fundamentally transformed Indian anthropology and influenced global sociology.</p>
+
+          <h4>Education and Career Formation</h4>
+          <p>Srinivas studied under G.S. Ghurye at Bombay University and later went to Oxford University where he studied under A.R. Radcliffe-Brown, one of structural functionalism's founders. This dual training — Indian and British, macro-comparative and micro-intensive — gave Srinivas unique perspective. He brought structural-functionalist theory to India but Indianized it, making it responsive to Indian realities and less rigid than British structural functionalism. Srinivas spent most of his career at Delhi University, developing a highly influential school of Indian sociology. He profoundly shaped how Indian society, caste, and village life are understood.</p>
+
+          <h4>Major Monographs and Works</h4>
+          <p>(1) <strong><em>Religion and Society Among the Coorgs of South India</em></strong> (1952) — first major monograph, fieldwork-based study of Coorg (Kodava) community in Karnataka. (2) <strong><em>Caste in Modern India and Other Essays</em></strong> (1962) — collection including foundational essays on caste, Sanskritization, and social change. (3) <strong><em>Social Change in Modern India</em></strong> (1966) — macro-level analysis of modernization and change. (4) <strong><em>The Remembered Village</em></strong> (1976) — Rampura village reconstruction based on fieldwork and reconstructed memory. Srinivas lost his original field notes but brilliantly reconstructed this monograph, demonstrating extraordinary recall and commitment. (5) Multiple articles and shorter works establishing concepts and frameworks.</p>
+
+          <h4>Revolutionary Concepts and Theoretical Contributions</h4>
+
+          <p><strong>1. DOMINANT CASTE — Redefining Village Power:</strong> This is Srinivas's most influential and enduring concept. In any village, the dominant caste is one that combines THREE simultaneous characteristics: (a) Numerically large relative to other castes in the village; (b) Economically prosperous, usually through landholding; (c) Locally politically powerful. <strong>Revolutionary insight:</strong> ritual status (brahminical hierarchy) does NOT determine actual village power and dominance. A caste can have low ritual rank but numerical strength, economic wealth, and political power — making it dominant. <strong>Examples:</strong> Marathas (Kshatriya-ish ritual rank but regionally dominant), Patel/Patidars (merchant-farmer castes dominant in Gujarat), Kammas (non-Brahmin agriculturalist dominant in coastal Andhra Pradesh), Jats (landholding castes dominant in North India). This concept broke assumption that brahminical ritual hierarchy = actual power, showing Indian caste system is more complex than simple linear hierarchy.</p>
+
+          <p><strong>2. SANSKRITIZATION — Mechanism of Mobility Within Caste:</strong> The process by which lower-ranking castes attempt to achieve higher ritual and social status by emulating practices of upper castes. <strong>Examples:</strong> (a) Vegetarianism adoption — lower castes adopting vegetarianism (associated with upper castes) to claim higher status; (b) Ritual observances — adopting Brahminical rituals and ceremonies; (c) Dress and comportment — emulating upper-caste dress, etiquette, lifestyle. <strong>Key insight:</strong> Sanskritization shows mechanism of social mobility WITHIN caste system — lower castes can improve status not by rejecting caste but by Sanskritizing (becoming more Brahminical). This challenged ideas that caste is absolutely rigid.</p>
+
+          <p><strong>3. WESTERNIZATION — Modernization from Outside:</strong> Adoption of Western values, practices, institutions due to colonial rule and globalization. Westernization includes: (a) Democratic political institutions; (b) Constitutional and legal frameworks; (c) Scientific rationality; (d) Industrial economy; (e) Nuclear family ideals; (f) Consumption patterns. Srinivas distinguished Sanskritization from Westernization — showing modernization in India involves BOTH traditional emulation (Sanskritization) and adoption of Western modernity (Westernization).</p>
+
+          <p><strong>4. SECULARIZATION — Declining Religious Authority:</strong> Decline of religion's monopoly on authority and explanation in modern India. As education spreads, scientific worldviews expand, and modern institutions develop, religious traditions' authority declines. Doesn't mean loss of belief but rather that religion no longer provides primary explanatory framework.</p>
+
+          <p><strong>5. VILLAGE STUDIES METHODOLOGY — Intensive Long-Term Fieldwork:</strong> Srinivas pioneered intensive, long-term village fieldwork as Indian anthropology's primary methodology. His Rampura village study involved repeated visits over decades. Intensive engagement — learning language, understanding kinship, attending rituals — became model for Indian village ethnography. This methodological innovation was crucial in establishing that Indian anthropologists could conduct original ethnographic fieldwork rather than relying on census data or secondary sources.</p>
+
+          <h4>Theoretical Framework: Modified Structural Functionalism</h4>
+          <p>Srinivas's early work was deeply influenced by structural functionalism — analyzing how social institutions (kinship, caste, ritual, governance) function to maintain system integration. From Radcliffe-Brown, he learned functional analysis. However, Srinivas moved beyond pure structural functionalism toward dynamic understanding of change. His later work emphasized conflict, change, and agency alongside stability and function.</p>
+
+          <h4>Criticisms and Limitations</h4>
+          <p>(1) <strong>Structural Functionalism Critiqued</strong> — SF accused of overlooking conflict, power, and exploitation. Srinivas sometimes presented caste as functional rather than oppressive. (2) <strong>Gender Blindness</strong> — focus on public male life with insufficient attention to women. Student Susan Wadley's work on women in Indian villages showed what Srinivas missed. (3) <strong>Class Under-Analysis</strong> — emphasized caste but gave less attention to class and how capitalism was transforming rural India. (4) <strong>Upper-Caste Perspective</strong> — as Iyengar Brahmin, Srinivas's analysis sometimes reflected upper-caste viewpoints (though he transcended this more than some critics suggest).</p>
+
+          <h4>Enduring Influence and Legacy</h4>
+          <p>Despite critiques, Srinivas's concepts remain central to Indian and global understanding of India. "Dominant caste" is routinely used to understand village politics. "Sanskritization" appears in studies of social mobility. His methodological emphasis on intensive fieldwork set standard for Indian anthropology. His commitment to making Indian social science Indian rather than Western-derivative remains inspirational.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> Srinivas's concepts are ESSENTIAL for any exam answer on Indian villages, caste, or social change. "Dominant caste" and "Sanskritization" appear in nearly every exam question on modern India. Master these definitions and be ready with examples. Show you understand both their value and limitations.
+          </div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#7c3aed"></div>
+        <div class="scholar-name">M.N. Srinivas (1916-1999)</div>
+        <div class="scholar-tag">Dominant Caste & Sanskritization</div>
+        <div class="scholar-text">Mysore Narasimhachar Srinivas is arguably India's greatest sociologist-anthropologist. His Rampura village studies, conceptual innovations, and methodological contributions fundamentally shaped Indian anthropology and influenced global sociology of India.</div>
+        <div class="scholar-use">Srinivas's "dominant caste" concept revolutionized caste understanding by showing ritual rank and social power are OFTEN DIFFERENT. A non-brahminical caste can have numerical strength, economic power, and political dominance. His "Sanskritization" explained upward mobility through emulation of upper-caste practices — showing mechanism of mobility within caste hierarchy. His intensive village fieldwork methodology set standard for Indian anthropology. For exams: emphasize concepts (can give examples from your region), methodological innovation (long-term fieldwork), and role in making Indian social science independent rather than derivative from West.
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#b45309"></div>
+        <div class="scholar-name">G.S. Ghurye (1893-1983)</div>
+        <div class="scholar-tag">Integration & Comparative Sociology</div>
+        <div class="scholar-text">Govind Sadashiv Ghurye dominated Indian social science for 35 years. As founding professor of sociology at Bombay University, he shaped Indian sociological thinking and trained multiple generations including M.N. Srinivas.</div>
+        <div class="scholar-use">Ghurye's comparative macro-approach using classical texts and contemporary society contrasts with Srinivas's village-fieldwork approach. His "Backward Hindus" characterization of tribals and integration advocacy has been criticized as assimilationist. His debate with Elwin on tribal policy defined Indian anthropological discourse for decades. For exams: understand Ghurye's contributions while noting limitations of Hindu-civilizational framework. Show appreciation for both Ghurye and Srinivas's different but complementary approaches.
+        </div>
+      </div>
+    </section>
+
+    
+      <!-- ENRICHMENT: Missing 20th-century anthropologists -->
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>S.C. Dube (1922–1996) — Village Studies &amp; Community Development</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Background</span>
+            <span class="v-def-body">MA Political Science, PhD Anthropology. His doctoral dissertation was on the Kamar tribe (<em>The Kamar</em>, 1951). Became one of India's most cited social scientists.</span>
+          </div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Work</th><th>Year</th><th>Contribution</th></tr></thead>
+              <tbody>
+                <tr><td><em>Indian Village</em></td><td>1955</td><td>Holistic study of Shamirpet (Telangana) — village as social system; fundamental principle of caste ranking is ritual purity/pollution</td></tr>
+                <tr><td><em>India's Changing Villages</em></td><td>1958</td><td>Changes brought about by Community Development Programs in Indian villages; human factors in development</td></tr>
+                <tr><td>"Dominant Caste and Village Leadership"</td><td>1961</td><td>Critically evaluated MN Srinivas's concept of dominant caste — questioned its analytical utility and operational definition</td></tr>
+                <tr><td><em>Modernization and Development</em></td><td>1988</td><td>Critiqued both modernisation theory and dependency theory; advocated culturally-sensitive development approach</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="v-highlight">
+            <strong>UPSC Link:</strong> "Assess the contributions of S.C. Dube in Indian village studies" (PYQ 2022) and "Compare MN Srinivas and LP Vidyarthi" (PYQ 2024) — Dube bridges village studies and applied development anthropology.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Irawati Karve (1905–1970) — Kinship, Feminism &amp; Literature</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Background</span>
+            <span class="v-def-body">First female Indian sociologist/anthropologist. Studied anthropology and archaeology in Vienna. Essentially a diffusionist, inspired by W.H.R. Rivers. Founded Department of Anthropology at Poona University. Refused mangalsutra and kumkum — first woman in Pune to ride a scooter.</span>
+          </div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-title">Kinship Organization in India (1953)</div>
+              <div class="v-card-body">Comprehensive study of various social institutions — marriage, kinship, families — across different regions of India. Identified four kinship zones (Northern, Central, Southern, Eastern) based on rules of marriage and kinship terminology. Pioneered regional comparison of kinship systems.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">Hindu Society — An Interpretation (1961)</div>
+              <div class="v-card-body">Studied Hindu society based on extensive fieldwork. Challenged orientalist interpretations; argued for empirical, fieldwork-based understanding of caste over textual/Indological approach.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Yuganta (Sahitya Akademi Award)</div>
+              <div class="v-card-body">Literary-anthropological analysis of characters and events of the Mahabharata. Deconstructs the epic from a feminist and humanist perspective. Won the Sahitya Akademi Award — unique contribution bridging anthropology and literature.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">Archaeological Work</div>
+              <div class="v-card-body">With H.D. Sankalia, excavated Langhnaj (Mesolithic site). Exemplified interdisciplinary approach combining ethnography, archaeology, and textual analysis — rare for her era.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>D.N. Majumdar (1903–1960) — Village Studies &amp; Physical Anthropology</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-title">A Tribe in Transition (1937)</div>
+              <div class="v-card-body">PhD thesis — first scientific study of impact of modern civilization on an Indian tribal people. First Indian anthropologist to study impact of non-tribal culture on tribal ways of life. Influenced by Ruth Benedict's cultural pattern approach. Spent 22 summers with Khasas (Himalayan Polyandry, 1962) — all fieldwork through local dialect.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">Village &amp; Caste Studies</div>
+              <div class="v-card-body">Collaborated with Morris Opler (Cornell) on village studies near Lucknow (Lucknow-Cornell Project, 1953). <em>Caste and Communication in an Indian Village</em> (1958). Undertook ambitious city survey at Kanpur with Dr. NS Reddy.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Blood Group Studies — Pioneer</div>
+              <div class="v-card-body">Prof. Mourant regarded Majumdar as a pioneer in application of blood group testing to Indian anthropology. Conducted extensive anthropometric and serological studies in UP, Bengal, Gujarat — among the Ho of Singhbhum and Gond of Bastar.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>L.P. Vidyarthi (1931–1985) — Sacred Complex &amp; Nature-Man-Spirit</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Background</span>
+            <span class="v-def-body">MA Anthropology from Lucknow University, PhD from Chicago University under Robert Redfield. Conducted fieldwork among Sauria Paharia of Rajmahal hills (1957-58). Editor of journal <em>Folklore</em>.</span>
+          </div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-title">Nature-Man-Spirit Complex</div>
+              <div class="v-card-body">In <em>The Maler: Nature-Man-Spirit Complex in a Hill Tribe of Bihar</em> (1963) — developed a methodological framework of Nature-Man-Spirit in the life of tribals. Three interconnected spheres: nature (ecology/environment), man (social organisation), spirit (religion/cosmology) — each reinforcing the others in a holistic tribal worldview.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">Sacred Complex in Hindu Gaya (1961)</div>
+              <div class="v-card-body">Tested concepts of Robert Redfield and Milton Singer; conceived the concept of <strong>Sacred Complex</strong> — comprising sacred specialists (pandas, priests), sacred performances (pilgrimages, rituals), and sacred geography (pilgrimage sites). Applied to Gaya as a sacred centre of Hindu civilization.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Cultural Typology of Bihar Tribes</div>
+              <div class="v-card-body">In <em>Cultural Contours of Tribal Bihar</em> (1966), classified Bihar's tribes into 4 cultural types using 5 factors (ecology, subsistence, social organisation, religion, acculturation level). Explained concepts: unity/extension, sanskritisation, de-sanskritisation, tribalization, de-tribalization.</div>
+            </div>
+            <div class="v-card c4">
+              <div class="v-card-title">Harijan Today (1977)</div>
+              <div class="v-card-body">Studied Scheduled Castes of Bihar — analysed socio-cultural, religio-economic, and political aspects and changes. Also studied a Munda tribal village Ghaghra (census 1961) and Kharia (<em>The Kharia — Then and Now</em>, 1979).</td></div>
+            </div>
+          </div>
+          <div class="v-highlight">
+            <strong>PYQ 2024:</strong> "Compare and contrast the approaches of MN Srinivas and LP Vidyarthi to social change in village India." — Srinivas focused on caste mobility (Sanskritisation) and structural-functional village studies; Vidyarthi integrated tribal ecology, religion, and development in a Nature-Man-Spirit framework; Srinivas was Oxbridge-trained/British influence; Vidyarthi was Chicago-trained/American influence.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>B.K. Roy Burman — Buffer Zone Concept &amp; Ethnicity Studies</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Background</span>
+            <span class="v-def-body">IAS officer who served as Commissioner of Chotanagpur and Director-General of the Anthropological Survey of India. Unique among Indian anthropologists for combining administrative authority with rigorous scholarship.</span>
+          </div>
+          <div class="v-cards">
+            <div class="v-card c1">
+              <div class="v-card-title">Buffer Zone Concept (PYQ 2024)</div>
+              <div class="v-card-body">Conceptualised tribal territories as "buffer zones" — areas that should be neither fully integrated into mainstream Hindu society nor left in isolation. Buffer zones protect tribal identity while allowing gradual, controlled interaction with mainstream society. Applied especially to border/frontier tribal regions. The concept influenced tribal policy debates between Ghurye's assimilation model and Elwin's isolation model.</div>
+            </div>
+            <div class="v-card c2">
+              <div class="v-card-title">Birsa Munda Movement</div>
+              <div class="v-card-body">Thesis and first book on Birsa Munda movement: <em>The Dust Storm and the Hanging Mist</em>. Worked among Mundas while serving as Deputy Commissioner at Palamu (Chhotanagpur area). Published "Tribal Trilogy": <em>Tribal Movements in India</em>, <em>Economies of the Tribes and Their Transformation</em>, <em>Tribal Customary Laws</em>.</div>
+            </div>
+            <div class="v-card c3">
+              <div class="v-card-title">Ethnicity &amp; Nation-Building</div>
+              <div class="v-card-body">Facilitated ASI scholars to collaborate with Russian counterparts — led to publication of <em>Ethnicity, Caste and People</em>. Studied state formation among the Cheros. Remained General Editor of the People of India series until his death.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Surajit Sinha &amp; Tribe-Caste Continuum</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Background</span>
+            <span class="v-def-body">MA Anthropology, PhD Anthropology (published as <em>The Acculturation of the Bhumij</em>). Fellow of American Anthropological Association; VC of Vishwa Bharati University; Director of ASI; Editor of <em>Man in India</em>.</span>
+          </div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Key Concept/Work</th><th>Argument</th></tr></thead>
+              <tbody>
+                <tr><td>Tribe-Caste Continuum (1965)</td><td>Tribes and castes are not separate isolated social/cultural categories but parts of greater Indian civilization in an evolutionary scheme under which early state formation took place</td></tr>
+                <tr><td>State Formation &amp; Rajput Myth (1962)</td><td>Studied Bhumij tribals' integration into Hindu caste system — tribal chiefs adopted Rajput identity and myth to claim higher status</td></tr>
+                <tr><td>Bhumij-Kshatriya Movement (1959)</td><td>Documented how Bhumij tribe claimed Kshatriya status through Sanskritisation — classic case of tribe-caste continuum in practice</td></tr>
+                <tr><td>Indian Civilization Studies</td><td>Conducted anthropological study of Indian civilization and cultural evolution; all-India survey of weaker sections; studied organisation of ascetics of Kashi; social transformation of Rarh region (WB)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>P.K. Bhowmick, Andre Beteille &amp; Contemporary Anthropologists</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Anthropologist</th><th>Key Works &amp; Contributions</th><th>Distinctive Approach</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><strong>P.K. Bhowmick</strong><br><em>(Lodha tribe, Action Anthropology)</em></td>
+                  <td>Set up Samaj Sewak Sangha near Midnapur to change Lodha tribe from criminal tendencies to useful citizens (under NK Bose's guidance). Published <em>Mundas Life in Three Different Ecological Settings of WB</em>; studied pavement dwellers of Kolkata; Chenchus — interrelationship between ecology, culture, humanity.</td>
+                  <td><strong>Action Anthropology</strong> — practical application to decriminalise the Lodha tribe (PYQ 2024). Used two symbolic conflict-resolution mechanisms: Aeroplane symbol (quick, peaceful resolution) and Train symbol (structured, step-by-step negotiation for complex disputes). Premier center of Applied Anthropology in India.</td>
+                </tr>
+                <tr>
+                  <td><strong>Andre Beteille</strong><br><em>(Stratification &amp; Political Sociology)</em></td>
+                  <td><em>Caste, Class and Power</em> (1965) — classic study of Tanjore village; <em>The Backward Classes in Contemporary India</em> (1992); <em>Equality and Universality</em> (2003); <em>Marxism and Class Analysis</em> (2007). Received Padma Bhushan.</td>
+                  <td>Challenged both caste-determinism and class-reductionism; argued there is no single caste hierarchy — "multiple contending hierarchies" (after Dipankar Gupta 2000). Grounded in Weber-influenced stratification theory.</td>
+                </tr>
+                <tr>
+                  <td><strong>K.S. Singh</strong><br><em>(People of India Project)</em></td>
+                  <td>IAS officer; Commissioner of Chotanagpur; Director-General of ASI. Thesis on Birsa Munda movement (<em>The Dust Storm and the Hanging Mist</em>). People of India Project (4635 communities). Tribal Trilogy. <em>Ethnicity, Caste and People</em>.</td>
+                  <td>Largest ethnographic survey in the world — provided baseline data on every Indian community. Combined administrative authority with scholarship. PYQ 2020: "Contributions of K.S. Singh to Indian anthropology."</td>
+                </tr>
+                <tr>
+                  <td><strong>Leela Dube</strong><br><em>(Gender &amp; Kinship)</em></td>
+                  <td>PhD: Gond women of Chattisgarh — gender disparities; <em>Sociology of Kinship</em> (1974); <em>Matriliny and Islam: Religion and Society in the Laccadives</em> (1969); <em>Anthropological Explorations in Gender</em> (2001). Influenced by Irawati Karve, Malinowski, Katherine Gough.</td>
+                  <td>Interface between gender, kinship, and caste; showed women gain more power in matrilineal systems even within patriarchal religions. Article "On the Construction of Gender" (1988): rituals/ceremonies construct gendered identity for girls in patrilineal India. Stewardship of IAWS — global women's studies.</td>
+                </tr>
+                <tr>
+                  <td><strong>V.S. Wakankar (1919–1988)</strong><br><em>Father of Rock Art Studies</em></td>
+                  <td>Discovered Bhimbetka Rock Shelters (1957) — paintings spanning Upper Paleolithic to Medieval. Published <em>Bhimbetka: The Prehistoric Paradise</em>. Excavated Kayatha (Ujjain) — Chalcolithic culture. ASI collaborator; Padma Shri (1975). Bhimbetka UNESCO World Heritage Site (2003).</td>
+                  <td>Interdisciplinary: combined archaeology, anthropology, art history, ethnography. Linked prehistoric rock art with ethnographic parallels in contemporary tribal societies. Advocacy for cultural heritage preservation (INTACH). Rock art as window to prehistoric belief systems.</td>
+                </tr>
+                <tr>
+                  <td><strong>Arjun Appadurai</strong><br><em>(Globalization &amp; Scapes)</em></td>
+                  <td><em>Modernity at Large</em> (1996): globalization is primarily <strong>disjunctive, scalar, contextual</strong>. 5 scapes: Ethnoscapes (people/migration), Technoscapes (technology), Finanscapes (capital), Mediascapes (media images), Ideoscapes (ideologies). Essay: "Disjuncture and Difference in the Global Cultural Economy."</td>
+                  <td>Globalization occurs at <em>points of rupture and disjuncture</em> between landscapes — not smooth homogenisation. Imagination as a social practice — central to all globalization processes. Allows communities to envision different futures. Challenges compression-of-world narrative.</td>
+                </tr>
+                <tr>
+                  <td><strong>P.R.G. Mathur</strong><br><em>(Sacred Complex, Marine Anthropology)</em></td>
+                  <td>ASI scholar; seminal tribal studies in Attappady and Wayanad. Sacred Complex of Sabarimala Ayyappa Temple (2019); Sacred Complex of Guruvayur Temple. <em>The Khasi of Meghalaya: Study in Tribalism and Religion</em> (1979). <em>Ecology Technology and Economy: Fisherfolk of Kerala</em> — ecology/technology/economy of Mapilla, Hindu, Latin Christian fisherfolk.</td>
+                  <td>Regarded as pioneer of <strong>Marine Anthropology</strong> in India. Applied sacred complex framework to South Indian Hindu temples. Studied how fisherfolk adapt modern technology while maintaining cultural continuity.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    <section id="p4" class="section">
+      <div class="pillar-divider" id="p4">
+        <span class="pillar-badge p4c">PILLAR 4</span>
+        <h2>Institutions and Research Organizations (1945 to Present)</h2>
+      </div>
+
+      <div class="acc-item" id="p4a1">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Key Anthropological Institutions in India</h3>
+        </div>
+        <div class="acc-body">
+          <p>India has developed a rich institutional structure for anthropological research, training, and publication. These institutions have been crucial for developing and sustaining Indian anthropology as an independent discipline. Examining institutional development shows how anthropology became professionalized and institutionalized in India.</p>
+
+          <h4>1. Anthropological Survey of India (AnSI) — Government Research Body</h4>
+          <p><strong>Founded:</strong> 1945 as autonomous research institute under Ministry of Culture. <strong>Headquarters:</strong> Kolkata. <strong>Status:</strong> Most important government anthropological body in India. <strong>Functions:</strong> (1) Biological anthropology research — growth studies, human variation, skeletal analysis. (2) Cultural anthropology research — ethnographic documentation and analysis. (3) Museum and collections — maintaining anthropological materials and archives. (4) Training — providing research opportunities and scholarship. (5) Publishing — research monographs and journals. <strong>Major Projects:</strong> "People of India" project (1985-2004) under K.S. Singh — world's most comprehensive community documentation (discussed separately). AnSI also maintains important biological anthropology research laboratories and has produced significant work on human biological variation, skeletal anthropology, and forensic anthropology.</p>
+
+          <h4>2. Indian Council of Social Science Research (ICSSR) — Funding and Coordination</h4>
+          <p><strong>Established:</strong> 1969 as autonomous organization. <strong>Function:</strong> Funds, facilitates, and coordinates social science research across India. Though not exclusively anthropological, ICSSR has supported extensive anthropological research through: (1) Research grants and fellowships. (2) Seminars and workshops. (3) Publication support. ICSSR publishes journals and research monographs. ICSSR has regional centers coordinating research at state and regional levels, providing crucial funding infrastructure for Indian anthropology.</p>
+
+          <h4>3. Tribal Research Institutes (TRIs) and State-Level Bodies</h4>
+          <p><strong>Structure:</strong> Most Indian states maintain state-level Tribal Research Institutes (TRIs) or equivalent bodies conducting research on tribal communities within their borders. <strong>Examples:</strong> (1) Tribal Research and Training Institute (TRTI), Ahmedabad, Gujarat — researches tribal communities across Gujarat. (2) State Council for Scientific Research and Training (SCSTRTI), Cuttack, Odisha — researches scheduled castes and tribes. (3) Multiple TRIs in states with significant tribal populations (Jharkhand, Chhattisgarh, Madhya Pradesh, Maharashtra, etc.). <strong>Functions:</strong> Applied research on tribal welfare, health, education, and development. Publishing monographs and government reports. These TRIs are crucial bridges between academic anthropology and applied development work, ensuring research informs policy.</p>
+
+          <h4>4. University Departments and Academic Programs</h4>
+          <p><strong>Scope:</strong> Anthropology taught in most major Indian universities. <strong>Key departments:</strong> (1) University of Delhi — prominent Anthropology Department with strong faculty. (2) Banaras Hindu University — particular strength in tribal and applied anthropology. (3) Ranchi University — Institute of Tribal Culture and Development founded in response to S.C. Roy's legacy. (4) University of Pune — active anthropology program. (5) University of Mysore — historical center under Srinivas. (6) University of Hyderabad — contemporary strength in applied anthropology. (7) Delhi School of Economics — sociology-anthropology integration. <strong>Function:</strong> These departments produce most of India's professional anthropologists and maintain research programs across specializations.</p>
+
+          <h4>5. Tata Institute of Social Sciences (TISS) — Applied Anthropology</h4>
+          <p><strong>Location:</strong> Mumbai with centers in other cities. <strong>Specialty:</strong> India's leading institution for applied anthropology, social work, and development. <strong>Programs:</strong> School of Social Work and Anthropology trains applied anthropologists focused on development, health, and social welfare. <strong>Research:</strong> Conducts applied research on tribal development, health anthropology, urban livelihoods, and social policy. TISS bridges academic anthropology and development practice, training anthropologists for NGO and government development work.</p>
+
+          <h4>6. Regional and Specialized Institutes</h4>
+          <p>(1) <strong>Indian Institute of Advanced Study, Shimla</strong> — occasional anthropological studies and seminars. (2) <strong>G.B. Pant Social Science Institute, Allahabad</strong> — researches social change and governance. (3) <strong>National Institute of Rural Development (NIRD), Hyderabad</strong> — focuses on rural development with anthropological perspectives. (4) <strong>Multiple NGOs and Think Tanks</strong> — conduct anthropological research on health, environment, livelihoods, education, and social policy.</p>
+
+          <h4>7. Man in India Journal — Continuous Publication Since 1921</h4>
+          <p><strong>Founded:</strong> 1921 by S.C. Roy. <strong>Published from:</strong> Ranchi (where Roy founded it) by Man in India Society. <strong>Status:</strong> India's longest-running and most prestigious anthropology journal. <strong>Function:</strong> Publishes peer-reviewed anthropological research. Published work by all India's leading anthropologists. Achieved international recognition and citation. <strong>Significance:</strong> Over 100 years of continuous publication demonstrates institutionalization of Indian anthropology. Journal remains reference point for Indian anthropological community.</p>
+
+          <h4>Overall Contribution to Knowledge</h4>
+          <p>Indian anthropological institutions have produced distinctive scholarly contributions: (1) <strong>Caste Studies</strong> — world's most extensive literature on caste systems. (2) <strong>Tribal Anthropology</strong> — comprehensive documentation and study of India's tribal peoples. (3) <strong>Village Studies Tradition</strong> — distinctive methodological approach. (4) <strong>Religious Anthropology</strong> — detailed study of Hindu, Muslim, Sikh, Buddhist, Christian, Jain traditions. (5) <strong>Applied Anthropology</strong> — distinctive Indian tradition of anthropology directed toward tribal welfare, health, and development. (6) <strong>Kinship Studies</strong> — detailed documentation of Indian kinship systems. These institutions and their scholarly products constitute India's significant contribution to global anthropology.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> For questions on institutions, always mention AnSI and Man in India as most important — they represent government and independent scholarly infrastructure. TRIs show applied dimension. Never forget S.C. Roy's role founding Man in India — it's foundational to Indian anthropological independence.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="p4a2">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>The People of India Project — World's Most Ambitious Anthropological Survey</h3>
+        </div>
+        <div class="acc-body">
+          <p>The "People of India" (PoI) project (1985-2004), directed by K.S. Singh as Director General of Anthropological Survey of India, represents the most ambitious anthropological documentation project in Indian history — surpassing even colonial ethnographic surveys in scope and systematic methodology.</p>
+
+          <h4>Project Scope and Organization</h4>
+          <p><strong>Coverage:</strong> Documentation of ALL communities across all Indian states and union territories. <strong>Communities Identified and Documented:</strong> 4,635 distinct communities. <strong>Duration:</strong> 19 years (1985-2004) of continuous fieldwork and documentation. <strong>Personnel:</strong> Hundreds of anthropologists, sociologists, and research assistants worked on project across India. <strong>Budget:</strong> Substantial government funding allocated. <strong>Leadership:</strong> K.S. Singh provided remarkable organizational vision and direction. <strong>Scope:</strong> The project's ambition — complete enumeration of India's communities — was unprecedented in scale.</p>
+
+          <h4>Methodology — Multi-Method Approach</h4>
+          <p>The project employed systematic, standardized methodology: (1) <strong>Structured Questionnaire</strong> — common questionnaire administered to community representatives covering: (a) Social organization — kinship, hierarchy, leadership; (b) Occupations — traditional and contemporary; (c) Marriage practices — endogamy/exogamy, bride price, divorce; (d) Religious beliefs and practices — deities, rituals, festivals; (e) Language spoken and script; (f) Rituals and ceremonies; (g) Material culture — dress, artifacts; (h) History and mythic origins; (i) Demographic composition. (2) <strong>Biological Anthropometry</strong> — height, body measurements, blood groups documenting biological variation. (3) <strong>Photographic Documentation</strong> — professional photography of community members, traditional dress, artifacts, settlements, and ceremonies. (4) <strong>Language Documentation</strong> — linguistic information on languages spoken by each community. (5) <strong>Socio-Economic Profiling</strong> — occupational distribution, literacy, landlessness, economic status. (6) <strong>Genealogical Data</strong> — kinship information, family structures. This multi-method approach provided both breadth (systematic coverage) and depth (multiple data types).</p>
+
+          <h4>Major Findings About Indian Communities</h4>
+          <p>(1) <strong>ENDOGAMY PREVALENT:</strong> 91% of documented communities practice endogamy (marriage within community). Shows persistence of community-boundary maintenance in modern India despite globalization. (2) <strong>RELIGIOUS DIVERSITY:</strong> Documented religious practices across communities. 77% of Hindu communities claimed vegetarianism; diverse ritual practices across religious traditions. (3) <strong>OCCUPATIONAL CHANGE:</strong> 45% of communities reported significant occupational change over past two generations. Shows ongoing social mobility and economic transformation. (4) <strong>LITERACY VARIATION:</strong> Wide variation in literacy across communities — many tribal and backward caste communities show very low literacy. (5) <strong>CASTE MOBILITY:</strong> Contrary to rigid caste assumptions, most communities reported some caste/status mobility over generations. Supported Srinivas's Sanskritization ideas. (6) <strong>REGIONAL VARIATION:</strong> Enormous variation in social organization, marriage patterns, practices across regions. (7) <strong>DEMOGRAPHIC PATTERNS:</strong> Documented fertility, mortality, migration patterns across communities.</p>
+
+          <h4>Publications and Data Availability</h4>
+          <p>(1) <strong>43 Volume National Compilation</strong> — primary findings published in 43 volumes covering different aspects (communities, castes, tribes, religions, occupations, regional patterns). (2) <strong>State-Level Volumes</strong> — separate volumes for each state synthesizing state-specific findings. (3) <strong>Thematic Volumes</strong> — volumes on specific topics (tribals, castes, minorities, occupations, religions). (4) <strong>Journal Articles and Reports</strong> — findings published in academic journals and government reports. (5) <strong>Photographic Archives</strong> — extensive professional photographic documentation preserved in archives. (6) <strong>Online Databases</strong> — data gradually made available in electronic databases. The PoI publications constitute an invaluable resource for understanding India's communities and social diversity.</p>
+
+          <h4>Significance and Impact</h4>
+          <p>(1) <strong>LARGEST ANTHROPOLOGICAL DATABASE:</strong> Created world's most comprehensive anthropological database of any nation's communities. 4,635 communities documented represent complete enumeration of India's cultural diversity. (2) <strong>POLICY AND PLANNING USE:</strong> Government planners, social scientists, and policymakers use PoI data for understanding community needs, planning development programs, designing social policies. (3) <strong>SCHOLARLY RESOURCE:</strong> Project provides invaluable baseline for comparative research and tracking social change over time. (4) <strong>INSTITUTIONAL VALIDATION:</strong> Demonstrated India's capacity to conduct large-scale systematic anthropological research independently. (5) <strong>METHODOLOGICAL STANDARDIZATION:</strong> Common questionnaire and methodology created standardized, comparable data across regions enabling systematic comparative analysis.</p>
+
+          <h4>Criticisms and Limitations</h4>
+          <p>(1) <strong>CATEGORY PROBLEMS:</strong> 4,635 "communities" are not naturally discrete units. Communities are fluid, overlapping social identities. Classification itself may impose boundaries not reflecting lived reality. (2) <strong>COLONIAL CATEGORY INHERITANCE:</strong> PoI relied partly on census categories inherited from colonial times. These categories may not reflect how communities self-identify. (3) <strong>URBAN UNDER-REPRESENTATION:</strong> Project focused on rural and tribal communities; urban migrant and diaspora communities under-represented. (4) <strong>SNAPSHOT APPROACH:</strong> Data collection is essentially a temporal snapshot. Social change is rapid, making data dated. (5) <strong>LITERACY BIAS:</strong> Data collection depended on literate informants; non-literate perspectives potentially under-represented. (6) <strong>QUESTIONNAIRE UNIFORMITY:</strong> Common questionnaire across diverse communities may miss community-specific knowledge and practices. (7) <strong>DATA QUALITY VARIATION:</strong> With hundreds of researchers across India, quality and depth of data collection varied significantly across regions and teams.</p>
+
+          <h4>Legacy and Continuing Relevance</h4>
+          <p>Despite limitations, PoI remains landmark achievement in Indian anthropology demonstrating: (1) India's capacity for large-scale systematic anthropological research. (2) Commitment to comprehensive community documentation. (3) Value of combining multiple methodologies (survey, measurement, photography, interviews). (4) Importance of making anthropological data available for policy and planning. Project continues to be consulted by researchers, policymakers, and development organizations, influencing subsequent anthropological work.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> People of India frequently asked in exams. MUST KNOW: 4,635 communities, 1985-2004, K.S. Singh, multiple uses, major findings (caste mobility, endogamy, occupational change), and key limitations (category problems, snapshot approach, urban under-representation). Show you understand both significance and limitations.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+      <!-- ENRICHMENT: Synthesis of contributions to caste and tribal studies -->
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Indian Anthropologists' Contributions to Caste Studies — Synthesis</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Evolution</span>
+            <span class="v-def-body">Early anthropological caste studies were descriptive (colonial-era). Post-independence involvement of American anthropologists initiated analytical research on Indian villages and caste, inspiring Indian anthropologists to develop indigenous theoretical models.</span>
+          </div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Phase</th><th>Scholar</th><th>Work</th><th>Conceptual Contribution</th></tr></thead>
+              <tbody>
+                <tr><td rowspan="3"><strong>Pre-Independence</strong></td><td>S.C. Roy</td><td><em>Caste, Race and Religion in India</em> (1934)</td><td>Serological + anthropometric study of caste; traced caste origin through Puranas — diverse ethnic interaction shaped caste</td></tr>
+                <tr><td>B.S. Guha</td><td>1931 Census anthropometric study</td><td>Racial classification of castes using CI and NI — later disputed</td></tr>
+                <tr><td>G.S. Ghurye</td><td><em>Caste and Race in India</em> (1932)</td><td>6 features of caste system; comparative historical analysis; "tribes as backward Hindus"</td></tr>
+                <tr><td rowspan="5"><strong>Post-Independence</strong></td><td>M.N. Srinivas</td><td><em>Religion and Society Among Coorgs</em> (1952); <em>Dominant Caste in Rampura</em> (1959)</td><td>Sanskritisation (caste mobility), Westernisation, Dominant Caste, Secularisation — dynamic model of caste change</td></tr>
+                <tr><td>S.C. Dube</td><td><em>Indian Village</em> (1955)</td><td>Ritual purity/pollution as fundamental principle of caste ranking; caste as total social fact</td></tr>
+                <tr><td>D.N. Majumdar</td><td><em>Caste and Communication in an Indian Village</em> (1958)</td><td>Communication networks and caste interaction patterns; blood group studies</td></tr>
+                <tr><td>N.K. Bose, Surajit Sinha, L.P. Vidyarthi</td><td>Applied Redfield-Singer framework</td><td>Great/Little Traditions, Universalisation/Parochialization to understand caste dynamics in Indian civilizational context</td></tr>
+                <tr><td>Andre Beteille, Dipankar Gupta</td><td><em>Caste, Class and Power</em> (1965); <em>Caste and Politics</em> (2005)</td><td>Power relations, cooperation/conflicts, caste and politics; multiple contending hierarchies — no single ideological caste hierarchy</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="v-highlight">
+            <strong>Conclusion:</strong> Analytical anthropological work with "Indianness" in approach busted myths generated by orientalists and missionaries. Concepts of Sanskritisation, Tribe-Caste Continuum, Dominant Caste, Sacred Complex pointed towards dynamism of caste system — opposing the static, rigid view.
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Indian Anthropologists' Contributions to Tribal Studies — Synthesis</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Phase</th><th>Scholar</th><th>Contribution</th><th>Policy Impact</th></tr></thead>
+              <tbody>
+                <tr><td rowspan="3"><strong>Pre-Independence</strong></td><td>S.C. Roy</td><td>First full-length Indian tribal monograph (Munda, 1912); Youth dormitory (Dhumkuria); Tana Bhagat movement; 46 prehistoric sites in Ranchi</td><td>Established tribals as subjects worthy of serious scholarly attention, not just administrative management</td></tr>
+                <tr><td>D.N. Majumdar</td><td>First scientific study of impact of modern civilization on Indian tribes (1937); 22 summers with Khasas; blood group studies</td><td>Pioneered culture contact/acculturation studies; showed tribes respond dynamically to modern influences</td></tr>
+                <tr><td>Verrier Elwin (foreign)</td><td>Baiga (1939), Agaria (1943), Muria's Ghotul (1947) — problem-oriented ethnographies</td><td>Influenced Nehru's tribal panchsheel — isolation/national park model (later modified)</td></tr>
+                <tr><td rowspan="5"><strong>Post-Independence</strong></td><td>G.S. Ghurye vs Verrier Elwin</td><td>Assimilation (Ghurye) vs. Isolation (Elwin) debate</td><td>Led to middle path of "integration" policy — tribes develop along own genius</td></tr>
+                <tr><td>N.K. Bose</td><td>Hindu Methods of Tribal Absorption (1941); Juang research on separatist movements</td><td>Explained mechanism of gradual, non-coercive tribal integration into Hindu civilization</td></tr>
+                <tr><td>L.P. Vidyarthi</td><td>Nature-Man-Spirit complex; 4 cultural types of Bihar tribes; de/tribalization; Sacred Complex</td><td>TSP was formulated on advice of committees headed by Vidyarthi and Dube — family-oriented over infrastructural programmes</td></tr>
+                <tr><td>Surajit Sinha</td><td>Tribe-Caste Continuum; State Formation and Rajput Myth; Bhumij-Kshatriya movement</td><td>Showed tribes not isolated — part of wider Indian civilizational evolution</td></tr>
+                <tr><td>B.K. Roy Burman / K.S. Singh</td><td>Buffer Zone concept; Birsa Munda; People of India Project (4635 communities)</td><td>Buffer zones as policy framework; People of India data used for PVTG identification and TSP planning</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="v-highlight">
+            <strong>LP Vidyarthi's Conclusion:</strong> "The journey of Indian anthropology still continues. It has gone much ahead under the influence of and in collaboration with British and American anthropologists."
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Foreign Anthropologists' Contributions to Indian Anthropology</h3>
+        </div>
+        <div class="acc-body">
+          <div class="v-def">
+            <span class="v-def-term">Definition (Beteille, 1996)</span>
+            <span class="v-def-body">"Indian Anthropology" means the study of society and culture in India by anthropologists irrespective of nationality. Prof. D.N. Majumdar located the beginning in the establishment of the Asiatic Society of Bengal (1774) by Sir William Jones.</span>
+          </div>
+          <div class="v-table">
+            <table>
+              <thead><tr><th>Phase</th><th>Scholar</th><th>Nationality</th><th>Key Contribution to India</th></tr></thead>
+              <tbody>
+                <tr><td rowspan="4"><strong>Formative</strong><br>(1774-1919)</td><td>Sir William Jones</td><td>British</td><td>Founded Asiatic Society of Bengal (1784); comparative linguistics; established India as object of systematic scholarly inquiry</td></tr>
+                <tr><td>H.H. Risley</td><td>British</td><td>Racial classification of Indian people (7 types); nasal index; <em>The Tribes and Castes of Bengal</em> (1891); <em>People of India</em> (1908)</td></tr>
+                <tr><td>J. Shrott</td><td>British</td><td>First anthropometric study in Nilgiris (Tamilnadu) — 3 tribes using cephalic/nasal indices</td></tr>
+                <tr><td>W.H.R. Rivers</td><td>British</td><td>Classic study of Todas of Nilgiris; Torres Strait Expedition; kinship/genealogical method; influenced Irawati Karve</td></tr>
+                <tr><td rowspan="3"><strong>Constructive</strong><br>(1920-1949)</td><td>Verrier Elwin</td><td>British (naturalised Indian)</td><td>Baiga, Agaria, Muria's Ghotul — problem-oriented tribal ethnographies; National Park Theory; Nehru's tribal advisor; editor of <em>Man in India</em></td></tr>
+                <tr><td>C. von Fürer-Haimendorf</td><td>Austrian</td><td>4 decades in India: Naked Nagas (1939), Chenchus (1943), Raj Gonds of Adilabad (1948), Apatanis of Arunachal (1962); identified special tribal problems; separate developmental programmes</td></tr>
+                <tr><td>Mortimer Wheeler</td><td>British</td><td>Director-General ASI (1944-48); Wheeler Box method (grid excavation + stratigraphic layers); Harappa/Mohenjo-daro; Arikamedu (Roman trade port); Taxila; trained generation of Indian archaeologists; professionalized ASI</td></tr>
+                <tr><td rowspan="4"><strong>Analytical</strong><br>(1950-)</td><td>Morris Opler</td><td>American</td><td>Cornell University; Lucknow-Cornell Project (village studies with Majumdar); theme and counter-theme in cultural analysis</td></tr>
+                <tr><td>Robert Redfield</td><td>American</td><td>Little-Great Tradition framework; Folk-Urban Continuum; influenced Vidyarthi, LP Srinivas, Singer</td></tr>
+                <tr><td>McKim Marriott</td><td>American</td><td>Universalisation/Parochialization concepts (Kishangarhi study, 1955); network and centres to understand Indian civilization dimensions</td></tr>
+                <tr><td>Lewis Robert Binford</td><td>American</td><td>New Archaeology / Processual Archaeology; Middle Range Theory; ethnoarchaeology among Nunamiut Inuit and Kalahari San — links archaeological data to human behaviour; <em>Archaeology as Anthropology</em></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    <section id="p5" class="section">
+      <div class="pillar-divider" id="p5">
+        <span class="pillar-badge p4c">PILLAR 5</span>
+        <h2>Applied Anthropology in India — Theory to Practice</h2>
+      </div>
+
+      <div class="acc-item" id="p5a1">
+        <div class="acc-head" onclick="acc(this)">
+          <span class="acc-toggle">▶</span>
+          <h3>Action Anthropology and Development</h3>
+        </div>
+        <div class="acc-body">
+          <p>Applied anthropology in India has been closely tied to tribal development policy, health programs, and development initiatives. India has developed distinctive tradition of "action anthropology" — putting anthropological knowledge to practical work for community benefit. This represents shift from pure academic study toward engaged scholarship.</p>
+
+          <h4>Conceptual Approaches to Applied Anthropology</h4>
+
+          <p><strong>1. Action Anthropology Approach:</strong> This approach, articulated by Sol Tax and adapted in Indian context, views anthropologist as catalyst for community self-determination rather than external expert. Key principles: (a) Anthropologists engage communities in identifying problems and solutions. (b) Communities participate in program design and implementation. (c) Communities themselves direct development rather than having it imposed. (d) Anthropologist role is facilitator, not director. In Indian context, action anthropology applied to tribal development, health programs, livelihood initiatives.</p>
+
+          <p><strong>2. Participatory Rural Appraisal (PRA) Methodology:</strong> Developed by Robert Chambers, PRA is methodology where rural communities assess resources, problems, and priorities, planning their own development. Facilitator (anthropologist or development worker) uses tools: (a) Community mapping — physical and social mapping. (b) Timeline construction — historical narratives. (c) Wealth-ranking — understanding economic differentiation. (d) Group discussion and analysis. (e) Seasonal diagrams — understanding agricultural and livelihood cycles. PRA emphasizes local knowledge and community participation, aligning with anthropological principles. Widely used in India for village development, water management, livelihood programs.</p>
+
+          <p><strong>3. Community-Based Natural Resource Management:</strong> Applied anthropology engages conservation issues (forests, water, agriculture) through understanding community knowledge and practices. Anthropologists: (a) Document indigenous ecological knowledge. (b) Study community tenure systems and customary resource management. (c) Analyze how communities sustainably manage resources. This knowledge informs conservation policy respecting both ecology and human rights. Applied anthropologists bridge conservation and livelihood needs.</p>
+
+          <h4>Key Application Areas in Indian Development</h4>
+
+          <p><strong>1. Tribal Development Programs:</strong> Major area of applied anthropology. Key programs: (a) <strong>Tribal Sub-Plan (TSP)</strong> — constitutional provision for special development efforts for scheduled tribes. Anthropologists contribute to needs assessment, program design, evaluation. (b) <strong>Primitive Tribal Groups (PTG) / Particularly Vulnerable Tribal Groups (PVTG) Program</strong> — for most marginalized tribal groups needing special protection. (c) <strong>Individual and Household Programs</strong> — education scholarships, health programs, land rights. Anthropologists study effectiveness and limitations of tribal development interventions.</p>
+
+          <p><strong>2. Resettlement and Rehabilitation Anthropology:</strong> Large development projects (dams, roads, mines) displace tribal and other communities. Applied anthropologists: (a) Study displacement impacts and social consequences. (b) Document affected communities. (c) Advocate for resettlement rights. (d) Design rehabilitation programs. <strong>Notable case:</strong> Narmada dam controversy brought anthropological perspectives to resettlement justice. Anthropologists contributed to global discourse on rights-based resettlement.</p>
+
+          <p><strong>3. Health Anthropology — Medical Anthropology Applied:</strong> Applied to: (a) Integration of ethnomedicine and traditional healing with primary healthcare. (b) Understanding health-seeking behavior of communities. (c) Designing culturally appropriate health programs. (d) Addressing health disparities of marginalized communities. (e) Public health interventions (malaria, tuberculosis, HIV/AIDS) adapted to community contexts. Health anthropologists work with public health programs to ensure cultural appropriateness.</p>
+
+          <p><strong>4. Agricultural Extension and Rural Development:</strong> Anthropological knowledge of local farming systems informs agricultural extension. Rather than imposing technology top-down, extension workers informed by anthropological understanding can engage farmers collaboratively in sustainable agriculture and livelihood improvement. Anthropologists study indigenous farming knowledge and traditional crop varieties.</p>
+
+          <p><strong>5. Education and Literacy Programs:</strong> Applied anthropology informs educational policy for tribal and marginalized communities. Understanding community educational needs, learning styles, and cultural values helps design education serving communities rather than alienating them. Anthropologists advocate for: (a) Mother-tongue education. (b) Culturally appropriate curriculum. (c) Community participation in education planning.</p>
+
+          <h4>Leading Applied Anthropologists and Their Contributions</h4>
+          <p>(1) <strong>Surajit Sinha</strong> — pioneered development anthropology in India; advocated for integrated tribal development through anthropological research. (2) <strong>L.P. Vidyarthi</strong> — contributed to tribal cultural policy and applied anthropology, especially archaeological and cultural heritage dimensions. (3) <strong>Virginius Xaxa</strong> — contemporary applied anthropologist working on tribal rights, marginalization, and empowerment. (4) Multiple other anthropologists working through NGOs, government agencies, and academic institutions on applied development work.</p>
+
+          <h4>The Five Principles (Panch Sheel) — Elwin-Nehru Tribal Development Philosophy</h4>
+          <p>The Five Principles for tribal development, articulated in 1958 Tribes Advisory Council report (attributed to Elwin's influence on Nehru), represent philosophical framework for post-independence tribal development:
+          <ol>
+            <li><strong>No Imposition:</strong> Policies developed with tribal participation, not imposed from above.</li>
+            <li><strong>Development Through Tribal Initiative:</strong> Tribal communities chart their own development paths with government support.</li>
+            <li><strong>Respect Tribal Rights:</strong> Tribal property rights, customary law, cultural autonomy, self-determination respected.</li>
+            <li><strong>Avoid Over-Administration:</strong> State not over-regulate; communities maintain substantial self-governance.</li>
+            <li><strong>Judge Results by Human Quality Not Statistics:</strong> Development measured by human welfare and wellbeing, not administrative metrics.</li>
+          </ol>
+          These principles remain influential in contemporary tribal policy discourse, though implementation often partial or compromised.</p>
+
+          <h4>Challenges in Applied Anthropology</h4>
+          <p>(1) <strong>Implementation Gaps:</strong> Gap between enlightened policy and ground reality is vast. Communities often experience top-down development, displacement, rights violation. (2) <strong>Conflicting Development Goals:</strong> Tribal welfare development may conflict with national development (mining, infrastructure, industry). (3) <strong>Community Heterogeneity:</strong> Tribal communities not homogeneous; development benefiting some may harm others (gender, wealth inequality within tribes). (4) <strong>Sustainability Questions:</strong> Ensuring development environmentally and economically sustainable over time. (5) <strong>Rights vs. Welfare Trade-offs:</strong> Sometimes tribal autonomy may limit access to services or economic opportunities.</p>
+
+          <div class="acc-eg">
+            <strong>Examiner Insight:</strong> Applied anthropology increasingly asked in exams. Connect theory (Ghurye, Elwin, Five Principles) to practice (TSP, PVTG programs, resettlement, health anthropology). Show understanding of both anthropological knowledge AND real-world constraints in implementation. Avoid treating applied work as simply technical — it always involves political and ethical dimensions.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pyq" class="section">
+      <h2>Previous Year Questions — Model Answers</h2>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)">
+          <span class="pyq-toggle">▶</span>
+          <h3>"Discuss the contribution of Indian anthropologists to the study of Indian tribes." (2023, 15 marks)</h3>
+        </div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="examiner-pattern">
+              <strong>Pattern:</strong> Asks for Indian anthropologists' contributions (not colonial), focusing on tribal studies. Expects discussion of multiple scholars and their different approaches. 15 marks suggests 250-300 words with specific examples.
+            </div>
+            <ol class="pyq-steps">
+              <li><strong>S.C. Roy as Pioneer:</strong> Begin with S.C. Roy (1871-1942) — Jharkhand lawyer-anthropologist, foundational figure. Monographs on Mundas, Oraons, Birhors pioneering for sympathetic, insider understanding. Founded Man in India (1921) — crucial institutional creation. Combined academic research with advocacy. Established model for engaged tribal anthropology.</li>
+              <li><strong>Ghurye-Elwin Debate on Tribal Policy:</strong> Post-Independence foundational debate: Ghurye argued integration ("Backward Hindus"), Elwin advocated preservation ("leave them alone"). This debate defined tribal policy for decades — showing anthropological ideas directly influence development policy.</li>
+              <li><strong>M.N. Srinivas's Methodological Innovation:</strong> Srinivas brought intensive village fieldwork to Indian anthropology (Rampura studies). Though focused on caste villages rather than purely tribal, his methodological innovations (dominant caste, Sanskritization) influenced understanding of Indian society broadly. Demonstrated Indian anthropologists' capacity for original ethnographic research.</li>
+              <li><strong>Institutional Framework:</strong> Anthropological Survey of India (AnSI) founded 1945 — systematic documentation and research on communities including tribes. Tribal Research Institutes (TRIs) — applied research on tribal welfare. Institutions created space for Indian tribal anthropology.</li>
+              <li><strong>People of India Project (1985-2004):</strong> K.S. Singh's comprehensive documentation of 4,635 communities including tribal groups. Demonstrated India's capacity for large-scale systematic research. Findings on tribal occupational change, social mobility informed policy.</li>
+              <li><strong>Applied Work and Contemporary Relevance:</strong> Indian anthropologists contributed to tribal development policy (TSP, PVTG programs), resettlement studies, health programs, education policy. Applied anthropology demonstrated anthropological knowledge directed toward tribal welfare. Contemporary: denotified tribes, tribal rights, environmental conservation, livelihood sustainability.</li>
+            </ol>
+            <div class="pyq-keywords">
+              <span class="kw-tag">S.C. Roy</span>
+              <span class="kw-tag">Man in India</span>
+              <span class="kw-tag">Ghurye integration</span>
+              <span class="kw-tag">Elwin preservation</span>
+              <span class="kw-tag">Srinivas fieldwork</span>
+              <span class="kw-tag">AnSI</span>
+              <span class="kw-tag">People of India</span>
+              <span class="kw-tag">Applied anthropology</span>
+              <span class="kw-tag">Tribal policy</span>
+              <span class="kw-tag">Five Principles</span>
+            </div>
+            <div class="score-tip">
+              <strong>Scoring:</strong> Start with S.C. Roy (shows early Indian contribution). Include Ghurye-Elwin debate (major theoretical contribution). Mention Srinivas (methodological innovation). Conclude with applied work. Shows historical depth and understanding of how anthropology shapes policy. Avoid list-making — explain actual contributions and impact. Include at least one conceptual innovation or specific example per scholar.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)">
+          <span class="pyq-toggle">▶</span>
+          <h3>"Examine the development of anthropology as a discipline in India." (2018, 20 marks)</h3>
+        </div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="examiner-pattern">
+              <strong>Pattern:</strong> Asks for historical development of anthropology as discipline (not just tribal). Wants show of how anthropology evolved from colonial tool to independent Indian discipline. 20 marks allows deeper institutional and theoretical analysis (400-500 words).
+            </div>
+            <ol class="pyq-steps">
+              <li><strong>Colonial Origins (1784-1947):</strong> Asiatic Society of Bengal (1784) — early scholarly institution. Census operations (1871, 1891) under Risley — ethnographic data. Ethnographic Survey of India (1901) — systematic documentation. Early ethnographers: Dalton, Thurston. Colonial anthropology served administration AND contained scientific racism. Created ethnographic knowledge but for governance purposes.</li>
+              <li><strong>Transition to Indian Anthropology (1900s-1950s):</strong> L.K. Ananthakrishna Iyer — first major Indian ethnographer. S.C. Roy (1871-1942) — "Father" — founded Man in India (1921). Roy showed Indian scholars produce world-class anthropology and combined research with advocacy. Marks shift from colonial to Indian anthropology.</li>
+              <li><strong>Post-Independence Institutionalization (1950s-1970s):</strong> G.S. Ghurye at Bombay University — dominant figure training scholars. AnSI established 1945. University departments established (Delhi, Ranchi, Pune, Mysore, Hyderabad). M.N. Srinivas's methodological contributions — intensive fieldwork became standard. Shows professionalization and institutionalization.</li>
+              <li><strong>Diversification and Specialization (1970s-2000s):</strong> Sub-disciplines developed: medical anthropology, applied anthropology, urban anthropology, ethnography of modernity, feminist anthropology, historical anthropology. Institutional expansion — more universities, research centers, funding. Continued Man in India publication. Growth of regional traditions (South, Northeast, tribal-focused).</li>
+              <li><strong>Institutional Contributions:</strong> Man in India journal (S.C. Roy, 1921-present) — continuous presence demonstrating institutionalization. AnSI — government research body. University departments — training ground. TRIs — applied research. TISS — applied anthropology. Institutions created infrastructure for sustained anthropological work.</li>
+              <li><strong>Distinctive Characteristics of Indian Anthropology:</strong> (a) Caste as central institution; (b) Village studies tradition; (c) Emphasis on social change; (d) Applied orientation; (e) Comparativism; (f) Integration with sociology; (g) Explicit engagement with colonial legacy.</li>
+              <li><strong>Contemporary Challenges:</strong> Decolonizing anthropology further; adequate funding; academic vs. applied balance; digital transformation; global engagement while maintaining local relevance.</li>
+            </ol>
+            <div class="pyq-keywords">
+              <span class="kw-tag">Colonial anthropology</span>
+              <span class="kw-tag">Asiatic Society</span>
+              <span class="kw-tag">Risley</span>
+              <span class="kw-tag">Ethnographic Survey</span>
+              <span class="kw-tag">Criminal Tribes Act</span>
+              <span class="kw-tag">S.C. Roy</span>
+              <span class="kw-tag">Man in India</span>
+              <span class="kw-tag">G.S. Ghurye</span>
+              <span class="kw-tag">Srinivas</span>
+              <span class="kw-tag">AnSI</span>
+              <span class="kw-tag">Village studies</span>
+              <span class="kw-tag">Applied anthropology</span>
+              <span class="kw-tag">Institutionalization</span>
+            </div>
+            <div class="score-tip">
+              <strong>Scoring:</strong> Structure answer chronologically: Colonial (1784-1947) → Transition (1900-1950) → Post-independence institutionalization (1950-1970) → Diversification (1970-2000) → Contemporary. For each period discuss: key scholars, major works, institutional developments, theoretical contributions. Conclude noting distinctive characteristics of Indian anthropology (caste focus, village studies, applied orientation, explicit anti-colonial positioning). This shows both historical knowledge and analytical understanding. Avoid pure narration — analyze how Indian anthropology transformed colonial tool into independent discipline with distinctive character.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <h2>Practice Quiz — Test Your Knowledge</h2>
+      <div class="quiz-container">
+        <div class="quiz-header">
+          <span id="qctr">1/4</span>
+          <button onclick="score=0;qi=0;showQ(0)" style="padding:6px 12px;background:#ff6b35;color:white;border:none;cursor:pointer;border-radius:4px">Reset</button>
+        </div>
+        <div id="qbox"></div>
+        <div style="display:flex;gap:8px;margin-top:16px">
+          <button onclick="if(qi>0){qi--;showQ(qi)}" style="padding:6px 12px;background:#ddd;cursor:pointer;border:none;border-radius:4px">← Prev</button>
+          <button onclick="if(qi<QUIZ.length-1){qi++;showQ(qi)}" style="padding:6px 12px;background:#ddd;cursor:pointer;border:none;border-radius:4px">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="callout coral">
+      <strong>Key Takeaway:</strong> Indian anthropology evolved from colonial ethnographic documentation (Risley, Thurston) into a distinctive discipline led by Indian scholars (S.C. Roy, Ghurye, Srinivas). Characterized by focus on caste and village studies, applied orientation toward development and tribal welfare, and explicit positioning against colonial frameworks. The Ghurye-Elwin debate on tribal policy demonstrates how anthropological ideas directly influence social policy. Contemporary challenges include decolonization, adequate funding, and balancing academic and applied work.
+    </div>
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p2-3-4-world-religions-indian-society.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">World Religions & Indian Society</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p2-5-1-indian-village.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Indian Village</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);if(!el)return;const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+const QUIZ=[{q:"Who is considered the 'Father of Indian Anthropology' and founded Man in India?",opts:["G.S. Ghurye","L.K. Ananthakrishna Iyer","S.C. Roy","M.N. Srinivas"],a:2,exp:"Sarat Chandra Roy (1871-1942) was a Jharkhand-based lawyer-anthropologist who founded Man in India in 1921. Roy's monographs on tribal communities and his advocacy combined academic work with social reform. He established the model for Indian anthropology independent from colonial frameworks."},{q:"The Ghurye-Elwin debate centered on:",opts:["Methods of ethnographic documentation","Tribal policy: integration vs. isolation","Caste origin theories","Urban anthropology in modern India"],a:1,exp:"G.S. Ghurye favored integration of tribes into mainstream Hindu civilization. Verrier Elwin initially advocated isolation to preserve tribal cultures. This fundamental debate defined Indian tribal policy for decades and remains influential in contemporary discourse."},{q:"The People of India project documented:",opts:["1,200 communities","2,800 communities","4,635 communities","6,000+ communities"],a:2,exp:"K.S. Singh's People of India (1985-2004) documented 4,635 communities — the world's most comprehensive anthropological database. Published in 43 volumes plus state and thematic volumes."},{q:"M.N. Srinivas's concept of 'Dominant Caste' requires:",opts:["Highest ritual rank","Numerical strength AND economic power AND local political dominance","Government recognition","Historical land grants"],a:1,exp:"Dominant Caste requires THREE characteristics: numerically large + economically prosperous + locally politically powerful. Revolutionary because ritual rank and actual power are often DIFFERENT — showing caste system more complex than simple hierarchy."}];
+let qi=0,score=0;function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q" style="font-weight:bold;margin-bottom:16px">'+Q.q+'</div>'+'<div class="quiz-opts" style="display:flex;flex-direction:column;gap:8px">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')" style="padding:10px;background:#f5f5f5;border:1px solid #ddd;cursor:pointer;border-radius:4px;text-align:left">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none;margin-top:16px;padding:12px;background:#f0f8ff;border-left:4px solid #2563eb;border-radius:4px">'+Q.exp+'</div>';}function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct){b.style.background='#d4edda';b.classList.add('correct');}else if(j===chosen){b.style.background='#f8d7da';b.classList.add('wrong');}});document.getElementById('qexp').style.display='block';}document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

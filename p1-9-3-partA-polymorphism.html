@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.3A — Polymorphism &amp; Hardy-Weinberg · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;--tmid:#0d9488;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#0f766e,#1d4ed8,#6d28d9,#b45309,#0f766e);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--t)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--tbg);border-left-color:var(--t)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--t)}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px 5px 22px;font-size:12px;color:var(--tx3);text-decoration:none}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--t);font-weight:500}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px+820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--t),var(--b),var(--p),var(--o));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--t);text-decoration:none}
+.part-nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);margin-bottom:32px}
+.part-btn{padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bdr);color:var(--tx2);background:var(--bg);transition:all .15s}
+.part-btn:hover,.part-btn.active{background:var(--t);color:#fff;border-color:var(--t)}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--t);background:var(--tbg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--tbdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(22px,4vw,34px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{color:var(--t);font-style:italic}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:640px;margin-bottom:28px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--tbdr),var(--bbdr),transparent) 1}
+.div{height:2px;background:linear-gradient(90deg,var(--tbg),var(--bbg),var(--gbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+blockquote.sq{border-left:3px solid var(--t);margin:20px 0;padding:12px 20px;background:var(--white);border-radius:0 var(--rr) var(--rr) 0}
+blockquote.sq .qt{font-family:var(--fh);font-style:italic;font-size:16px;line-height:1.6;margin-bottom:5px}
+blockquote.sq .qa{font-size:12px;color:var(--tx3)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:14px}
+/* HW calculator */
+.hw-calc{background:var(--white);border:1.5px solid var(--tbdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.hw-title{font-size:14px;font-weight:600;color:var(--t);margin-bottom:14px}
+.hw-row{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.hw-lbl{font-size:13px;color:var(--tx2);min-width:180px}
+.hw-inp{padding:7px 12px;border:1px solid var(--bdr);border-radius:8px;font-size:14px;font-family:var(--fb);width:120px;background:var(--bg);color:var(--tx)}
+.hw-inp:focus{outline:none;border-color:var(--t)}
+.hw-btn{padding:9px 22px;background:var(--t);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.hw-btn:hover{background:var(--tmid)}
+.hw-result{margin-top:14px;padding:16px;background:var(--tbg);border:1px solid var(--tbdr);border-radius:var(--rr);font-size:13.5px;color:#134e4a;line-height:2;display:none}
+.hw-result.show{display:block}
+.hw-result .big{font-size:22px;font-weight:700;color:var(--t);font-family:var(--fh)}
+.sec-pt{display:inline-flex;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}.sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+}
+
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')">☰</button>
+<div class="ovl" id="ovl" onclick="document.getElementById('sb').classList.toggle('open');this.classList.toggle('on')"></div>
+<div class="shell">
+
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Polymorphism & Hardy-Weinberg</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Topic 9.3 — Population Genetics</div>
+    <div class="tr active"><a href="#top">Part A — Polymorphism &amp; H-W</a></div>
+    <div class="tr"><a href="p1-9-3-partB-forces.html">Part B — Evolutionary Forces</a></div>
+    <div class="tr"><a href="p1-9-3-partC-consanguinity.html">Part C — Consanguinity &amp; Load + PYQs</a></div>
+    <div class="sb-lbl" style="margin-top:6px">On this page</div>
+    <a class="tch" href="#polymorphism">① Genetic polymorphism</a>
+    <a class="tch" href="#ford-def">Ford's definition &amp; 1% rule</a>
+    <a class="tch" href="#poly-types">3 types of polymorphism</a>
+    <a class="tch" href="#mendelian-pop">Mendelian population</a>
+    <a class="tch" href="#poly-table">Human polymorphisms table</a>
+    <a class="tch" href="#hw">② Hardy-Weinberg Law</a>
+    <a class="tch" href="#hw-assumptions">Law &amp; 5 assumptions</a>
+    <a class="tch" href="#hw-derivation">Mathematical derivation</a>
+    <a class="tch" href="#hw-calc">Interactive calculator</a>
+    <a class="tch" href="#hw-apps">Applications</a>
+    <a class="tch" href="#hw-significance">Anthropological significance</a>
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-2-mendelian-genetics.html">← Topic 9.2</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">9.3 Part A of 3<br>Polymorphism · Hardy-Weinberg</div>
+</nav>
+
+<main class="main" id="top">
+<div class="cbar"></div>
+<div class="bc"><a href="dashboard.html">Neanderthals</a><span>/</span><span>Paper 1</span><span>/</span><span>9.3</span><span>/</span><span>Part A</span></div>
+
+<!-- Part navigation -->
+<div class="part-nav">
+  <span style="font-size:12px;font-weight:600;color:var(--tx3);align-self:center">Topic 9.3:</span>
+  <a href="#top" class="part-btn active">Part A — Polymorphism &amp; H-W</a>
+  <a href="p1-9-3-partB-forces.html" class="part-btn">Part B — Evolutionary Forces</a>
+  <a href="p1-9-3-partC-consanguinity.html" class="part-btn">Part C — Consanguinity, Load &amp; PYQs</a>
+</div>
+
+<span class="ctag">Paper 1 · Topic 9.3 · Part A</span>
+<h1 class="cht">Population Genetics —<br><em>Polymorphism &amp; Hardy-Weinberg</em></h1>
+<p class="ch-intro">Before studying what changes allele frequencies, we must understand what keeps them stable. The Hardy-Weinberg law defines genetic equilibrium — the null model. Genetic polymorphism defines what kind of variation exists. Together these form the foundation of population genetics.</p>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 1: POLYMORPHISM ═══ -->
+<section id="polymorphism" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--tbg),#99f6e4);color:#085041">①</div>
+    <div style="flex:1"><h2 class="stitle">Genetic Polymorphism <span class="sec-pt">📋 2015 · 1991</span></h2>
+    <p class="ssub">Heritable variation maintained in a population above the threshold that mutation alone could explain</p></div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<section id="ford-def" style="scroll-margin-top:20px">
+  <h3 class="sub">Ford's definition and the 1% threshold</h3>
+  <blockquote class="sq">
+    <div class="qt">"Polymorphism is the occurrence together in the same habitat of two or more discontinuous forms of a species in such proportions that the rarest of them cannot be maintained merely by recurrent mutation."</div>
+    <div class="qa">— E.B. Ford, Genetics for Medical Students (1940) — the standard definition</div>
+  </blockquote>
+
+  <div class="call tv">
+    <span class="call-lbl">The 1% rule — why it matters</span>
+    <strong>Polymorphism threshold:</strong> An allele is polymorphic if its frequency ≥ 1% in the population.<br>
+    <strong>If &lt;1%:</strong> The allele is a rare variant — maintainable by recurrent mutation alone at a typical mutation rate of ~10⁻⁵ per locus per generation.<br>
+    <strong>If ≥1%:</strong> Too frequent to be maintained by mutation alone — some other force (selection, drift, or past founder event) must be or have been operating to bring it to this frequency.<br><br>
+    <strong>Why mutation alone can't maintain 1%:</strong> At a mutation rate of 10⁻⁵, it would take ~100,000 generations to accumulate a 1% frequency purely from mutation. No evolutionary force acting = no polymorphism above 1%.
+  </div>
+</section>
+
+<section id="poly-types" style="scroll-margin-top:20px">
+  <h3 class="sub">Three types of genetic polymorphism</h3>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Three types of polymorphism — mechanism and stability</div>
+    <svg width="100%" viewBox="0 0 680 210" style="display:block">
+      <!-- Balanced -->
+      <rect x="10" y="10" width="202" height="190" rx="10" fill="#ccfbf1" stroke="#5eead4" stroke-width="0.5"/>
+      <text x="111" y="32" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#085041">Balanced polymorphism</text>
+      <text x="111" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0f766e">Maintained by selection</text>
+      <text x="111" y="64" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0f766e">(heterozygote advantage)</text>
+      <text x="111" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="26" fill="#0f766e">⇌</text>
+      <text x="111" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#085041">Stable equilibrium</text>
+      <text x="111" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0f766e">Both alleles maintained</text>
+      <text x="111" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#085041">Examples:</text>
+      <text x="111" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0f766e">HbS/HbA — malarial selection</text>
+      <text x="111" y="184" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#0f766e">ABO, HLA systems</text>
+
+      <!-- Transient -->
+      <rect x="239" y="10" width="202" height="190" rx="10" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="340" y="32" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#1e3a8a">Transient polymorphism</text>
+      <text x="340" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">One allele replacing another</text>
+      <text x="340" y="64" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">(directional selection)</text>
+      <text x="340" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="26" fill="#1d4ed8">→</text>
+      <text x="340" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#1e3a8a">Temporary — ends when</text>
+      <text x="340" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">favoured allele reaches 100%</text>
+      <text x="340" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#1e3a8a">Examples:</text>
+      <text x="340" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">Industrial melanism (peppered moth)</text>
+      <text x="340" y="184" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">Lactase persistence (LCT gene)</text>
+
+      <!-- Neutral -->
+      <rect x="468" y="10" width="202" height="190" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="569" y="32" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#3b0764">Neutral polymorphism</text>
+      <text x="569" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">No selection — drift maintains</text>
+      <text x="569" y="64" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">(Kimura neutral theory 1968)</text>
+      <text x="569" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="26" fill="#6d28d9">≈</text>
+      <text x="569" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#3b0764">Frequencies drift randomly</text>
+      <text x="569" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">No fitness difference between alleles</text>
+      <text x="569" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#3b0764">Examples:</text>
+      <text x="569" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">Most SNPs (majority of human</text>
+      <text x="569" y="184" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">genetic variation)</text>
+    </svg>
+  </div>
+
+  <div class="call gv">
+    <span class="call-lbl">Kimura's neutral theory — the most important idea in molecular evolution</span>
+    Motoo Kimura (1968) proposed that the vast majority of genetic polymorphisms at the molecular level are selectively neutral — neither beneficial nor harmful. They persist in populations because drift is too weak to rapidly eliminate them, and selection is not strong enough to act on them.<br><br>
+    <strong>Implications:</strong> (1) Neutral mutations accumulate at a constant rate = the mutation rate → "molecular clock" for dating population divergences. (2) Most human SNPs (~10 million in the genome) are neutral and can be used as unbiased population-genetic markers. (3) The amount of neutral variation in a population reflects its effective population size and history — not its selective environment.
+  </div>
+</section>
+
+<section id="mendelian-pop" style="scroll-margin-top:20px">
+  <h3 class="sub">The Mendelian population — the unit of population genetics</h3>
+  <p class="pr">A <strong>Mendelian population</strong> is a group of sexually reproducing individuals who share a common gene pool and interbreed with one another. It is the unit at which allele frequencies are measured and evolution is studied.</p>
+  <div class="call bv">
+    <span class="call-lbl">Key properties of a Mendelian population</span>
+    <strong>Gene pool:</strong> The totality of all alleles at all loci across all individuals. The gene pool defines the population's genetic potential and evolves through time.<br>
+    <strong>Random mating (panmixia):</strong> In the ideal Mendelian population, every individual has an equal probability of mating with any other. Departures from this (caste endogamy, assortative mating, geographic isolation) have measurable genetic consequences.<br>
+    <strong>Deme (local population):</strong> Humans naturally form local interbreeding groups (demes) within larger populations — defined by geography, culture, or social rules. Population genetics studies demes and the forces that differentiate them.<br>
+    <strong>Effective population size (Ne):</strong> The size of an ideal (random-mating) population that would show the same rate of genetic drift as the real population. Ne is usually smaller than census size because: unequal sex ratios, variance in reproductive success, population size fluctuations, and non-random mating all reduce Ne. In human populations, Ne ≈ 10,000–30,000 historically.
+  </div>
+</section>
+
+<section id="poly-table" style="scroll-margin-top:20px">
+  <h3 class="sub">Major human genetic polymorphisms — anthropological reference table</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Polymorphism</th><th>Gene/locus</th><th>Type</th><th>India frequency</th><th>Anthropological use</th></tr>
+      <tr><td><strong>ABO blood groups</strong></td><td>ABO (chr 9) — 3 alleles: I<sup>A</sup>, I<sup>B</sup>, i</td><td>Balanced / neutral</td><td>O~34%, A~24%, B~38%, AB~8% (varies: higher B in North India)</td><td>First human polymorphism discovered. Hirszfeld brothers (1919) first population survey. Maps migration routes. Disease associations (O vs cholera, B vs pancreatic cancer).</td></tr>
+      <tr><td><strong>Sickle-cell (HbS)</strong></td><td>HBB (chr 11) — Glu→Val codon 6</td><td>Balanced polymorphism (heterozygote advantage)</td><td>HbS allele 1–30% in tribal belts (Odisha, CG, MP, Jharkhand)</td><td>Classic balanced polymorphism maintained by malarial selection. Maps tribal migration. National Sickle Cell Elimination Mission (2023). HbAS protected against P. falciparum.</td></tr>
+      <tr><td><strong>G6PD deficiency</strong></td><td>G6PD (X chromosome)</td><td>Balanced (malaria selection)</td><td>~7.5% of males; higher in tribal / coastal populations</td><td>X-linked polymorphism. Maintained by malarial selection. Critical for anti-malarial treatment (avoid primaquine). Maps pre-agricultural malaria geography.</td></tr>
+      <tr><td><strong>HLA system</strong></td><td>MHC chr 6 — Class I, II, III genes</td><td>Balanced (pathogen-diversity selection)</td><td>Extreme polymorphism — 13,000+ alleles; Indian populations have distinctive haplotype profiles</td><td>Most polymorphic human system. Disease associations (HLA-B27 / ankylosing spondylitis). Transplant matching. Population-specific haplotypes trace ancient migrations.</td></tr>
+      <tr><td><strong>Lactase persistence</strong></td><td>LCT enhancer (chr 2) — C/T-13910 SNP</td><td>Transient (positive selection in progress)</td><td>Low in South India (~20%), higher in North (~60–70%)</td><td>Clearest example of recent positive selection in humans. Arose ~7,000 ya in European pastoralists. Still spreading globally. North-South gradient in India reflects dairy history.</td></tr>
+      <tr><td><strong>Skin colour (SLC24A5)</strong></td><td>SLC24A5 (chr 15) — A111T variant</td><td>Transient / adaptive cline</td><td>Mixed — frequency gradient from darker South to lighter North, mirroring UV latitude</td><td>Adaptive polymorphism. UV-latitude selection. Used to detect population admixture in South Asia. Rakhigarhi data uses SLC24A5 frequencies to track steppe migration.</td></tr>
+      <tr><td><strong>CCR5-Δ32</strong></td><td>CCR5 (chr 3) — 32 bp deletion</td><td>Transient (positive selection — past smallpox?)</td><td>Very rare in India (&lt;1%); ~10–15% in Northern Europeans</td><td>HIV coreceptor — homozygous deletion confers HIV resistance. Near absent in Asian and African populations. European-specific frequency suggests selection during historical European epidemics.</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 2: HARDY-WEINBERG ═══ -->
+<section id="hw" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--bbg),#bfdbfe);color:#0C447C">②</div>
+    <div style="flex:1"><h2 class="stitle">The Hardy-Weinberg Law <span class="sec-pt">📋 2017 · 2014</span></h2>
+    <p class="ssub">The null model of population genetics — what happens when nothing evolutionary is happening</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <blockquote class="sq">
+    <div class="qt">"In a large, randomly mating population free from disturbing forces, allele and genotype frequencies remain constant from generation to generation."</div>
+    <div class="qa">— G.H. Hardy (mathematician) and W. Weinberg (physician) — independently derived in 1908. Hardy wrote it in a letter to Science to correct a mistake in a genetics paper; Weinberg proved it rigorously independently.</div>
+  </blockquote>
+</section>
+
+<section id="hw-assumptions" style="scroll-margin-top:20px">
+  <h3 class="sub">The law and its 5 assumptions</h3>
+  <div class="call tv">
+    <span class="call-lbl">The 5 conditions for Hardy-Weinberg equilibrium — each is an evolutionary force when violated</span>
+    <strong>1. Large population size</strong> → No genetic drift (random sampling error negligible)<br>
+    <strong>2. Random mating (panmixia)</strong> → No preferential mating (no endogamy, no assortative mating)<br>
+    <strong>3. No mutation</strong> → Allele frequencies not altered by new mutations<br>
+    <strong>4. No migration</strong> → No gene flow into or out of the population<br>
+    <strong>5. No natural selection</strong> → All genotypes have equal fitness<br><br>
+    <strong>Key point:</strong> These 5 assumptions correspond exactly to the 5 evolutionary forces studied in Part B. Each force violates one assumption and drives the population away from HWE.
+  </div>
+</section>
+
+<section id="hw-derivation" style="scroll-margin-top:20px">
+  <h3 class="sub">Mathematical derivation — the formula every UPSC student must know</h3>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Deriving p² + 2pq + q² = 1 from first principles</div>
+    <svg width="100%" viewBox="0 0 680 320" style="display:block">
+      <defs><marker id="arrd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <rect x="10" y="8" width="660" height="55" rx="8" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="340" y="28" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#085041">Step 1 — Allele frequencies</text>
+      <text x="340" y="46" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" fill="#0f766e">Let p = freq(A allele) and q = freq(a allele).  Since only 2 alleles: p + q = 1</text>
+      <text x="340" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478">Example: If 70% of alleles are A → p = 0.7, so q = 0.3</text>
+
+      <line x1="340" y1="63" x2="340" y2="78" stroke="#5DCAA5" stroke-width="1.5" marker-end="url(#arrd)"/>
+      <rect x="10" y="78" width="660" height="50" rx="8" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="340" y="98" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#085041">Step 2 — Gamete pool frequencies (= allele frequencies)</text>
+      <text x="340" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" fill="#0f766e">Proportion of A gametes = p    Proportion of a gametes = q</text>
+      <text x="340" y="126" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Under random mating, gametes combine at random — like drawing from a bag containing p fraction A and q fraction a</text>
+
+      <line x1="340" y1="128" x2="340" y2="143" stroke="#5DCAA5" stroke-width="1.5" marker-end="url(#arrd)"/>
+      <rect x="10" y="143" width="660" height="88" rx="8" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="340" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#085041">Step 3 — Random union of gametes (a 2×2 probability table)</text>
+      <text x="88" y="186" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#0f766e">♀ gamete A (p)</text>
+      <text x="88" y="204" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#0f766e">♀ gamete a (q)</text>
+      <text x="220" y="174" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#0f766e">♂ A (p)</text>
+      <text x="310" y="174" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#0f766e">♂ a (q)</text>
+      <rect x="165" y="178" width="80" height="24" rx="3" fill="#fff" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="205" y="194" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#085041">AA = p²</text>
+      <rect x="260" y="178" width="80" height="24" rx="3" fill="#fff" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="300" y="194" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#085041">Aa = pq</text>
+      <rect x="165" y="206" width="80" height="24" rx="3" fill="#fff" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="205" y="222" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#085041">Aa = pq</text>
+      <rect x="260" y="206" width="80" height="24" rx="3" fill="#fff" stroke="#5DCAA5" stroke-width="0.5"/>
+      <text x="300" y="222" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#085041">aa = q²</text>
+      <text x="500" y="192" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#085041">Genotype frequencies:</text>
+      <text x="500" y="210" text-anchor="middle" font-family="monospace" font-size="13" fill="#085041">AA = p²   Aa = 2pq   aa = q²</text>
+
+      <line x1="340" y1="231" x2="340" y2="248" stroke="#5DCAA5" stroke-width="1.5" marker-end="url(#arrd)"/>
+      <rect x="80" y="248" width="520" height="64" rx="12" fill="#085041"/>
+      <text x="340" y="272" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="14" font-weight="600" fill="#fff">The Hardy-Weinberg equation</text>
+      <text x="340" y="298" text-anchor="middle" font-family="monospace" font-size="20" font-weight="700" fill="#5DCAA5">p² + 2pq + q² = 1</text>
+    </svg>
+    <div style="font-size:12px;color:var(--tx3);text-align:center;margin-top:8px">This equilibrium is reached in exactly ONE generation of random mating and maintained indefinitely thereafter — provided all 5 H-W assumptions hold.</div>
+  </div>
+
+  <div class="call ov">
+    <span class="call-lbl">The worked example every UPSC answer must include</span>
+    <strong>Question:</strong> Sickle-cell disease (HbSS, genotype aa) occurs at 4% frequency in a tribal community in Odisha. What proportion of the community are carriers?<br><br>
+    <strong>Step 1:</strong> q² = 0.04 (frequency of affected individuals)<br>
+    <strong>Step 2:</strong> q = √0.04 = 0.20<br>
+    <strong>Step 3:</strong> p = 1 - q = 1 - 0.20 = 0.80<br>
+    <strong>Step 4:</strong> Carrier frequency = 2pq = 2 × 0.80 × 0.20 = <strong>0.32 = 32%</strong><br><br>
+    <strong>Interpretation:</strong> For every 1 person with sickle-cell disease, there are 8 carriers in this community. Carriers are clinically normal and cannot be identified without testing — but they can pass the allele on. This is why carrier screening is essential: the disease burden is far larger than the visible affected individuals suggest.
+  </div>
+</section>
+
+<section id="hw-calc" style="scroll-margin-top:20px">
+  <h3 class="sub">Interactive Hardy-Weinberg calculator</h3>
+
+  <div class="hw-calc">
+    <div class="hw-title">Calculate allele and carrier frequencies from disease prevalence</div>
+
+    <div class="hw-row">
+      <label class="hw-lbl">Disorder (optional)</label>
+      <input class="hw-inp" id="hw-name" placeholder="e.g. Thalassaemia" style="width:200px">
+    </div>
+    <div class="hw-row">
+      <label class="hw-lbl">Disease frequency (q²)</label>
+      <input class="hw-inp" id="hw-q2" type="number" placeholder="0.0001" step="0.00001" min="0" max="1">
+      <span style="font-size:12px;color:var(--tx3)">e.g. 1 in 10,000 = 0.0001</span>
+    </div>
+    <div style="font-size:12px;color:var(--tx3);margin:4px 0 8px;padding-left:190px">OR enter allele frequency directly (if known):</div>
+    <div class="hw-row">
+      <label class="hw-lbl">Recessive allele freq. (q)</label>
+      <input class="hw-inp" id="hw-q" type="number" placeholder="0.01" step="0.001" min="0" max="1">
+    </div>
+    <button class="hw-btn" onclick="calcHW()">Calculate →</button>
+
+    <div class="hw-result" id="hw-result"></div>
+  </div>
+
+  <!-- Preset examples -->
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+    <span style="font-size:12px;color:var(--tx3);align-self:center">Try a preset:</span>
+    <button onclick="setPreset(0.04,'')" style="padding:5px 12px;border-radius:6px;border:1px solid var(--bdr);background:var(--bg);font-size:12px;cursor:pointer;font-family:var(--fb)">Sickle-cell 4%</button>
+    <button onclick="setPreset(0.01,'')" style="padding:5px 12px;border-radius:6px;border:1px solid var(--bdr);background:var(--bg);font-size:12px;cursor:pointer;font-family:var(--fb)">Thalassaemia 1%</button>
+    <button onclick="setPreset(0.0001,'')" style="padding:5px 12px;border-radius:6px;border:1px solid var(--bdr);background:var(--bg);font-size:12px;cursor:pointer;font-family:var(--fb)">PKU 1:10,000</button>
+    <button onclick="setPreset(0.0025,'')" style="padding:5px 12px;border-radius:6px;border:1px solid var(--bdr);background:var(--bg);font-size:12px;cursor:pointer;font-family:var(--fb)">Cystic fibrosis</button>
+  </div>
+</section>
+
+<section id="hw-apps" style="scroll-margin-top:20px">
+  <h3 class="sub">Applications of the Hardy-Weinberg law</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">1. Calculating carrier frequencies for genetic counselling</span><span class="acv">▼</span></div>
+      <div class="acb">
+        The most important practical application — discussed above. If a genetic disease's frequency is known from population surveys, H-W allows calculation of the carrier frequency without testing everyone individually.<br><br>
+        <strong>Key ratio:</strong> For a recessive disorder at frequency q², the ratio of carriers (2pq) to affected (q²) = 2p/q. When q is small (rare disorder), p ≈ 1, so carriers ≈ 2/q × affected. At q = 0.01 (disease = 1 in 10,000), carriers = 200 per affected person.<br><br>
+        <strong>Counselling application:</strong> Pre-marital screening programmes in India use H-W calculations to determine which communities require universal carrier screening vs targeted screening.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">2. Testing whether evolutionary forces are acting on a population</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>The chi-square test for HWE:</strong> From observed genotype frequencies, calculate expected H-W frequencies (p², 2pq, q²). Apply chi-square test. If the difference is statistically significant → the population is NOT in HWE → some evolutionary force is acting.<br><br>
+        <strong>What departures tell us:</strong><br>
+        • Excess homozygotes (relative to H-W prediction) → inbreeding or population subdivision<br>
+        • Deficit of heterozygotes → selection against heterozygotes (rare)<br>
+        • Excess of one genotype → positive selection for that genotype<br>
+        • Allele frequencies differ between adjacent populations → gene flow barrier or local selection<br><br>
+        <strong>India:</strong> ABO blood group frequencies differ significantly between castes within the same village — a direct demonstration that endogamy (non-random mating) causes departure from H-W expectations.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">3. Estimating mutation rates for dominant lethal alleles</span><span class="acv">▼</span></div>
+      <div class="acb">
+        For a dominant lethal allele — where all affected individuals die before reproducing — no copies can be transmitted. Any allele present in the population must be due to fresh mutation in that generation.<br><br>
+        Therefore: <strong>mutation rate (μ) ≈ frequency of affected individuals</strong><br><br>
+        <strong>Achondroplasia example:</strong> Frequency in newborns ≈ 1 in 15,000–25,000. Therefore μ (FGFR3 achondroplasia mutation) ≈ 4–7 × 10⁻⁵ per gamete per generation. This is unusually high for a single point mutation — explained by the FGFR3 Gly380Arg mutation being in a "hotspot" of the genome that is prone to replication errors.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">4. Comparing gene frequencies across populations</span><span class="acv">▼</span></div>
+      <div class="acb">
+        By comparing H-W equilibrium allele frequencies across different human populations, anthropologists can:<br><br>
+        (1) Measure genetic distance between populations — populations that have been separated longer or had less gene flow have more different allele frequencies<br>
+        (2) Reconstruct migration routes — clinal patterns of allele frequency change across geography reveal the direction and timing of human movements<br>
+        (3) Detect natural selection — if a specific allele is at very different frequencies in different populations exposed to different environments (e.g., HbS in malarial vs non-malarial populations), selection is the likely cause<br>
+        (4) Document population structure in India — Fst (a measure of between-population variation) between Indian castes is measurable and reflects millennia of endogamy
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hw-significance" style="scroll-margin-top:20px">
+  <h3 class="sub">The deep significance of H-W law</h3>
+  <div class="call bv">
+    <span class="call-lbl">H-W as the null hypothesis of population genetics</span>
+    The Hardy-Weinberg law proves mathematically that genetic variation is <strong>not naturally self-eliminating</strong>. Before 1908, some biologists thought dominant alleles would "swamp out" recessive ones over time — making evolution a one-way ratchet toward dominance. H-W proved this wrong: in the absence of evolutionary forces, genetic variation is preserved indefinitely.<br><br>
+    This is why H-W is the null hypothesis: if you want to claim that evolution is occurring in a population, you must show that the population departs significantly from H-W predictions. The law defines what "nothing is happening" looks like — any departure signals that something (selection, drift, migration, or inbreeding) IS happening.
+  </div>
+
+  <div style="margin-top:28px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+    <div style="font-size:13px;color:var(--tx2);flex:1">Continue to <strong>Part B</strong> — the 5 forces that break Hardy-Weinberg equilibrium: mutation, natural selection, migration, genetic drift, and inbreeding.</div>
+    <a href="p1-9-3-partB-forces.html" style="padding:10px 22px;border-radius:8px;background:var(--t);color:#fff;text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap">Part B — Evolutionary Forces →</a>
+  </div>
+</section>
+
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-9-2-mendelian-genetics.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous Chapter</span>
+        <span class="chapter-nav-title">Mendelian Genetics in Man</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-9-4-partA-numerical-sex.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next Chapter</span>
+        <span class="chapter-nav-title">Chromosomal Aberrations</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function acc(h){h.parentElement.classList.toggle('open')}
+
+function calcHW(){
+  let q2 = parseFloat(document.getElementById('hw-q2').value);
+  let qDirect = parseFloat(document.getElementById('hw-q').value);
+  let name = document.getElementById('hw-name').value || 'the disorder';
+  let q, p;
+
+  if (!isNaN(qDirect) && qDirect > 0) {
+    q = qDirect; q2 = q * q;
+  } else if (!isNaN(q2) && q2 > 0) {
+    q = Math.sqrt(q2);
+  } else {
+    alert('Please enter a disease frequency or allele frequency.'); return;
+  }
+
+  p = 1 - q;
+  const carrier = 2 * p * q;
+  const homNorm = p * p;
+  const ratio = carrier / q2;
+
+  const res = document.getElementById('hw-result');
+  res.innerHTML = `
+    <div style="font-weight:600;margin-bottom:8px;font-size:15px">Results for ${name}</div>
+    <div>Recessive allele frequency: <span class="big">q = ${q.toFixed(4)}</span></div>
+    <div>Dominant allele frequency: <span style="font-weight:600">p = ${p.toFixed(4)}</span></div>
+    <hr style="border:none;border-top:1px solid var(--tbdr);margin:10px 0">
+    <div>Homozygous normal (AA) = <strong>p² = ${(homNorm*100).toFixed(2)}%</strong></div>
+    <div>Carriers (Aa) = <strong>2pq = ${(carrier*100).toFixed(2)}%</strong> &nbsp;← this is the key number for counselling</div>
+    <div>Affected (aa) = <strong>q² = ${(q2*100).toFixed(4)}%</strong></div>
+    <hr style="border:none;border-top:1px solid var(--tbdr);margin:10px 0">
+    <div style="font-size:12px;color:#134e4a">For every 1 person affected, there are approximately <strong>${ratio.toFixed(0)} carriers</strong> in the population — all phenotypically normal and undetectable without testing. This is why carrier screening programmes are essential.</div>
+  `;
+  res.classList.add('show');
+}
+
+function setPreset(q2val, name){
+  document.getElementById('hw-q2').value = q2val;
+  document.getElementById('hw-q').value = '';
+  if(name) document.getElementById('hw-name').value = name;
+  calcHW();
+}
+
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+</script>
+</body>
+</html>

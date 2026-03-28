@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marriage · UPSC Anthropology</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Marriage</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Definitions & Universal Nature</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Forms of Marriage</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Marriage Rules: Endogamy & Exogamy</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Levirate, Sororate & Exchange</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Theories & Contemporary Issues</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Forms of Marriage</span><div class="freq-bar"><div class="freq-fill" style="width:90%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Marriage Rules</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Alliance Theory</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Toda Polyandry</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 2.3</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Marriage</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 2.3</span>
+      <h1 class="chapter-title">Marriage<br><em>Definition · Forms · Rules · Functions · Theories & Contemporary Issues</em></h1>
+      <p class="chapter-intro">Marriage is the most frequently tested topic in UPSC Anthropology Paper 1 — appearing in 90%+ of exams. This unit covers the classic definitions (Westermarck, Gough), the universality debate (including the Nayar challenge), forms of marriage (monogamy, polygyny, polyandry, group marriage), marriage rules (exogamy, endogamy, cross-cousin preference), theories of alliance (Lévi-Strauss), and contemporary issues (same-sex marriage, love marriages in India). The Toda polyandry case study and the Nayar sambandham are exam perennials.</p>
+      <div class="tag-row">
+        <span class="chip">Definitions</span>
+        <span class="chip">Universality</span>
+        <span class="chip">Forms & Functions</span>
+        <span class="chip">Exogamy & Endogamy</span>
+        <span class="chip c-gold">⭐ Forms Asked 90%</span>
+        <span class="chip c-coral">Toda Polyandry</span>
+        <span class="chip">Alliance Theory</span>
+        <span class="chip">Cross-Cousin Marriage</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Pillars 1–2 (Definitions, Forms) are foundational. Pillar 3 (Rules) requires memorizing cross-cousin vs. parallel distinctions. Pillar 4 (Levirate/Sororate) is less frequently asked but often combined with other topics. Pillar 5 (Theories) includes Lévi-Strauss alliance theory — know the "traffic in women" concept and feminist critiques. PYQ panels cover all major question types.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><h2>Definitions & Universal Nature of Marriage</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📜 Classic Definitions — Westermarck, Gough & the Universality Question</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Edward Westermarck (1891):</strong> "A more or less durable connection between male and female lasting beyond the mere act of propagation till after the birth of the offspring." This classic definition encodes several assumptions: (1) marriage involves an adult male and female; (2) it is more than momentary — "durable connection"; (3) it extends beyond reproduction into child-rearing; (4) it is recognized by society. Westermarck's definition assumes monogamy and male-female pairing as the normative case.</p>
+
+          <p><strong>Kathleen Gough's Challenge (1959):</strong> The Nayar case of Kerala shattered universality claims. Among the Nayar (a matrilineal warrior caste), the sambandham (visiting union) custom meant: (1) women had multiple visiting husbands simultaneously; (2) the "father" was ceremonial — the legal husband played no economic or domestic role; (3) biological paternity was unimportant — maternal uncles were the key male figures; (4) group marriage elements existed. Gough concluded that marriage varies so widely across cultures that a single definition is impossible. Instead, she proposed looking at what FUNCTIONS marriage performs (establishing social parentage, legitimizing children, regulating sexuality) rather than seeking a universal form.</p>
+
+          <p><strong>Murdock's Universalist Claim (1949):</strong> George Peter Murdock, in his cross-cultural study of 250 societies, argued marriage is indeed universal — defined as "a relationship between man and woman recognized by society which permits sexual relations and childbearing." Murdock's universalism has been questioned but remains influential in debates.</p>
+
+          <p><strong>Adams (1960s) — Functional Universality Compromise:</strong> Not all societies have the same FORM of marriage, but all perform similar FUNCTIONS through whatever marital arrangements exist. This bridges universalism (functions) with relativism (forms vary).</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked 'Is marriage universal?' — answer YES to functions (all societies regulate sexual behavior, establish parentage, create alliances) but NO to forms (they vary enormously). Cite Westermarck for classic definition, Gough for Nayar challenge, Adams for functional compromise. This shows sophisticated understanding."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>⚙️ Functions of Marriage — Regulation, Reproduction, Parentage, Alliance</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>1. Regulates Sexual Behavior:</strong> Marriage defines who is sexually accessible to whom. Incest taboo prohibits sex with close kin (nuclear family taboo universal; beyond that varies). Adultery rules define extramarital sex as forbidden/sanctionable. However, NOT all sex is restricted to marriage — premarital liaisons in many societies are tolerated, and extramarital sex carries varying penalties across cultures. So marriage CHANNELS but does not monopolize sexual access.</p>
+
+          <p><strong>2. Biological and Social Reproduction:</strong> Marriage provides a socially legitimate framework for reproduction. Legitimate children born within marriage have higher status than illegitimate offspring. In property-owning societies, this is crucial for inheritance. Many societies allow illegitimate children to be adopted into the wife's lineage through marriage customs (see Levirate section).</p>
+
+          <p><strong>3. Establishes Social Parentage (Pater vs. Genitor):</strong> This is the most universally emphasized function. BIOLOGICAL father (genitor) and SOCIAL father (pater) can differ. Among the Nayar, the ceremonial husband is the legal pater even if he plays no reproductive role. In many African pastoralist societies, a barren woman can take a "female husband" role while another man is the biological genitor — the child belongs to the female husband's lineage. This shows that marriage primarily establishes LEGAL parentage (pater) rather than biological parentage.</p>
+
+          <p><strong>4. Economic Cooperation & Domestic Unit:</strong> Marriage creates an economic partnership — household production, consumption, property management. In agricultural societies, the family is the productive unit. In industrial societies, households still manage consumption, childcare, and domestic labor. Even with wage work, marriage creates economic pooling.</p>
+
+          <p><strong>5. Alliance Between Groups:</strong> Marriage creates affinal kinship — relationships between families. In societies with exogamous clans, marriage creates political/economic alliances. Bride price or dowry are transactions between groups, not just between individuals. This alliance function is central to Lévi-Strauss's theory (see Pillar 5).</p>
+
+          <p><strong>6. Social Status and Legitimacy:</strong> Marriage legitimizes children, giving them social status. Children of unmarried women may face stigma in some societies. Marriage marks full adult status (especially for women). In some societies, adult personhood is only achieved through marriage.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Functions question: give all 6 with brief examples. The pater-genitor distinction often appears in 'trick' questions — know that marriage establishes the SOCIAL father (pater) not the biological father. Nayar and woman-marriage examples demonstrate this powerfully."</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">EW</div>
+        <div>
+          <div class="scholar-name">Edward Westermarck</div>
+          <div class="scholar-tag">Finnish Sociologist (1862–1939) — Pioneer of Marriage Studies</div>
+          <div class="scholar-text">Provided the classic definition of marriage that dominated anthropology for decades: "a more or less durable connection between male and female lasting beyond the mere act of propagation till after the birth of the offspring." His evolutionary theory of monogamy (natural primordial state, sexual aversion among cohabitants) is now largely discredited, but his definitional work remains foundational.</div>
+          <div class="scholar-use">📝 Use for: Defining marriage, monogamy as natural (for historical context), critiquing teleological evolution of marriage forms.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">KG</div>
+        <div>
+          <div class="scholar-name">Kathleen Gough</div>
+          <div class="scholar-tag">Anthropologist — Nayar Sambandham Challenge (1959)</div>
+          <div class="scholar-text">Challenged marriage universality by presenting the Nayar case: multiple visiting husbands, ceremonial husband (pater) distinct from reproductive males, matrilineal succession. Her critique forced a shift from seeking universal FORMS to identifying universal FUNCTIONS. Proposed that marriage should be understood through what it does (legitimize children, regulate sexuality, establish parentage) rather than what it looks like.</div>
+          <div class="scholar-use">📝 Use for: Universality debate, Nayar case study, functionalist approach to marriage, challenging essentialist definitions.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#d97706">WRM</div>
+        <div>
+          <div class="scholar-name">W.H.R. Rivers</div>
+          <div class="scholar-tag">British Ethnologist (1864–1922) — Toda Kinship & Polyandry Specialist</div>
+          <div class="scholar-text">Conducted fieldwork among the Toda of the Nilgiri Hills and documented their fraternal polyandry system in meticulous detail. His work established polyandry not as pathological but as a systematic social institution with clear inheritance and paternity rules. His kinship diagrams and kin terminology analysis remain exemplary ethnographic work. His theories on polyandry's relationship to female infanticide and resource scarcity are still debated.</div>
+          <div class="scholar-use">📝 Use for: Toda polyandry case study, fraternal polyandry structures, justifications for rare marriage forms, kinship analysis.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><h2>Forms of Marriage (By Number of Spouses)</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>1️⃣ Monogamy — One Spouse Marriage & Its Variations</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Marriage of one man to one woman at a time. Most common form globally in modern industrial societies (nearly universal in law if not always in practice).</p>
+
+          <p><strong>Variations:</strong></p>
+          <ul>
+            <li><strong>Simple Monogamy:</strong> One lifelong union (rarer — most monogamous societies allow divorce and remarriage).</li>
+            <li><strong>Serial Monogamy:</strong> Successive marriages after death or divorce. Most "monogamous" modern societies practice serial monogamy — remarriage is common.</li>
+            <li><strong>Serial Polygamy:</strong> Some individuals marry multiple times sequentially while others remain monogamous — creates statistical polygamy (multiple marriage events across individual lifetime).</li>
+          </ul>
+
+          <p><strong>Westermarck's "Natural Monogamy" Theory:</strong> Westermarck argued monogamy is primordial and natural in humans. Sexual aversion develops between longtime cohabitants (Westermarck effect — confirmed in modern studies of Israeli kibbutzim and Taiwanese shim-pua marriages). This theory is now partially supported by biological evidence but is ethnocentric — ignores that 75% of societies permit polygyny.</p>
+
+          <p><strong>Why Monogamy Predominates in Industrial Societies:</strong> (1) Economic — one wage-earner, monogamous household unit fits industrial capitalism; (2) Ideological — Christian doctrine (though not universal); (3) Legal — monogamy enforced by law; (4) Demographic — sex ratio approximately 1:1 makes polygyny mathematically impossible at scale.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If comparing forms, note: monogamy is MOST COMMON in law and modern states but LEAST COMMON historically and cross-culturally. About 75% of pre-industrial/traditional societies permit polygyny. This shows monogamy is culturally contingent, not natural."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>2️⃣ Polygyny — One Man, Multiple Wives & Subtypes</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> One man married to multiple women simultaneously. Most common non-monogamous form — approximately 75% of societies in ethnographic samples permit polygyny (though not all practice it).</p>
+
+          <p><strong>Sororal Polygyny:</strong> Wives are sisters. Reduces wife jealousy (sisters have existing bonds, property relations). Hopi, Navajo, many African pastoralist societies. If the senior wife dies, her sister may be inherited (related to Sororate).</p>
+
+          <p><strong>Non-Sororal Polygyny:</strong> Wives are unrelated. More common overall. Creates complex household dynamics and property divisions. First wife often has higher status. New wives may face junior status and hierarchy.</p>
+
+          <p><strong>Economic Rationales:</strong></p>
+          <ul>
+            <li><strong>Agricultural Labor:</strong> In societies with hoe agriculture, each wife and her children represent productive labor. Multiple wives = multiple fields = greater production.</li>
+            <li><strong>Pastoralist Societies:</strong> Wives = herders. More wives = more animals managed = greater wealth (cattle are both wealth and means of production). Maasai, Samburu, many East African pastoralist systems.</li>
+            <li><strong>Brideprice Recovery:</strong> In societies with bridewealth exchange, taking multiple wives allows a wealthy man to recoup bride payments through his sons' marriages.</li>
+            <li><strong>Status and Prestige:</strong> Polygyny marks high status. Number of wives signals wealth and fertility. Islamic societies: Quran permits up to 4 wives "if you can treat them equally" — implicitly recognizing resource constraints.</li>
+          </ul>
+
+          <p><strong>Biblical and Historical Examples:</strong> Solomon had 700 wives (1 Kings 11:3) — exaggerated but illustrating prestige dimension. Moroccan kings, Ottoman sultans, Indian rajas practiced polygyny. Today, polygyny is legal in 58 countries (mostly Islamic), permitted in many African nations.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Polygyny question: distinguish sororal (sisters — lower conflict) from non-sororal (unrelated — more complex). Give economic rationale (labor, pastoralism, prestige). Mention it's permitted in 75% of societies but practiced by only 5–10% of men (resource constraints). This shows distinction between permitted and practiced."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>3️⃣ Polyandry — One Woman, Multiple Husbands & THE TODA CASE</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> One woman married to multiple men simultaneously. RARE — only ~1% of societies permit polyandry. Yet extremely important in UPSC exams because it challenges evolutionary "progress" narrative and reveals complexity of marriage systems.</p>
+
+          <p><strong>Fraternal (Adelphic) Polyandry:</strong> Brothers share one wife. Most common form of polyandry. Reduces household division — brothers remain co-resident, property stays undivided. Found among Toda of Nilgiris (India), Sherpa and Tibetan communities, some Himalayan groups.</p>
+
+          <p><strong>Non-Fraternal Polyandry:</strong> Unrelated men share a wife. Extremely rare. Creates complex property and inheritance issues (who are the heirs? whose surname?).</p>
+
+          <p><strong>THE TODA CASE STUDY — CRITICAL FOR EXAM:</strong></p>
+          <p>The Toda of the Nilgiri Hills (Tamil Nadu, South India) practice fraternal polyandry — studied intensively by W.H.R. Rivers (1906) and later ethnographers. Key features:</p>
+          <ul>
+            <li><strong>Household Structure:</strong> Brothers co-reside with one wife; the youngest brother's son is recognized as the heir regardless of biological paternity.</li>
+            <li><strong>Paternity Norms:</strong> The first brother to "cohabit" (ritually establish union) is considered the legal father. Other brothers have sexual access but are not recognized as biological fathers — lineage is established through the first brother.</li>
+            <li><strong>Child Legitimacy:</strong> All brothers are socially responsible for children; all contribute to their upbringing and inherit jointly.</li>
+            <li><strong>Economic Benefit:</strong> Keeps property undivided — the buffalo herds (Toda primary wealth) remain intact across generations rather than fragmenting through divided inheritance.</li>
+            <li><strong>Female Autonomy:</strong> The wife has high status and often controls domestic decisions. Polyandry does NOT necessarily reduce female status (contra stereotypes).</li>
+            <li><strong>Historical Rationale:</strong> Female infanticide (due to harsh Nilgiri environment and bride price costs) created female scarcity. Polyandry adjusted sex ratio by allowing multiple men to have wives when fewer women were available.</li>
+          </ul>
+
+          <p><strong>Explanations for Polyandry (Rivers' Theory):</strong> (1) <strong>Female Scarcity:</strong> Female infanticide (practiced by Toda historically) reduced female population, making it impossible for all men to have monogamous wives. (2) <strong>Inheritance Prevention:</strong> Keeps ancestral property (buffalo) undivided — critical in harsh mountain environments. (3) <strong>Environmental Stress:</strong> Harsh Nilgiri ecology limits population growth; polyandry prevents household proliferation.</p>
+
+          <p><strong>Other Polyandrous Societies:</strong> Sherpa and Tibetan Buddhists (fraternal polyandry common in agricultural communities), Marquesas Islands, Trobriand Islands (some evidence for group marriage with polyandrous elements), Na of Yunnan China ("walking marriage" — no husbands at all, matrilineal with multiple male partners).</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Toda polyandry is a PERENNIAL exam topic (75% frequency). Know: (1) Definition — brothers share wife; (2) Paternity — first brother is legal father; (3) Function — preserves property (buffalo), prevents division; (4) Rationale — female scarcity + harsh ecology; (5) Female agency — wife has high status. Rivers' study is the ethnographic foundation. This 5-point answer scores 12–15/15 marks."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>👥 Group Marriage & The Na 'Walking Marriage' — Challenging Core Concepts</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Group Marriage Definition:</strong> Multiple men married to multiple women simultaneously — all men have marital rights with all women. Theoretically proposed by Lewis Henry Morgan (1877) in his evolutionary schema as an ancient stage: Promiscuity → Punaluan (Group) Family → Pairing Family → Monogamous Family. However, NO clear documented cases of true group marriage exist in the ethnographic record.</p>
+
+          <p><strong>Morgan's Evolution of Marriage (Now Discredited):</strong> Morgan speculated an ancient stage of promiscuity (no marriage restrictions) → Consanguine family (siblings could marry) → Punaluan family (group marriage of related individuals) → Pairing family (one couple + children) → Monogamous family (man + woman + property). This evolutionary scheme has NO empirical support and reflects 19th-century biases (assuming "savages" less sexually restrained than moderns).</p>
+
+          <p><strong>THE NA OF YUNNAN, CHINA — "WALKING MARRIAGE" (Tisese):</strong></p>
+          <p>The Na (Daba) people of Yunnan Province practice tisese (walking marriage) — arguably the closest anthropological example to group marriage or "marriage-less" society. Key features:</p>
+          <ul>
+            <li><strong>No Husband-Wife Pairs:</strong> Men and women do not marry; they maintain separate residences in their natal homes (lineage houses, dabu).</li>
+            <li><strong>Visiting Liaisons:</strong> Men visit women's houses for sexual relations; the woman can accept multiple partners sequentially or simultaneously. No exclusivity required.</li>
+            <li><strong>Matrilineal Residence & Property:</strong> Children remain with mother in her house. Property (house, land) descends through the female line.</li>
+            <li><strong>Maternal Uncle as Father-Figure:</strong> The mother's brother (maternal uncle) is the key male in children's lives — provides discipline, guidance, inheritance — NOT the biological father (who may be unknown or one of several).</li>
+            <li><strong>No Concept of Illegitimacy:</strong> All children are equally legitimate regardless of number of partners. No stigma attaches to multiple paternity.</li>
+            <li><strong>Female Economic Independence:</strong> Women own and control property; do not depend on husbands. High female autonomy.</li>
+          </ul>
+
+          <p><strong>Why Na Tisese Challenges Marriage Concepts:</strong> The na case shows: (1) Marriage is NOT universal (Na function without husband-wife pairs); (2) Legitimacy can be established through matrilineal kinship without marriage; (3) Property transmission, residence, and sexual regulation can occur outside marriage framework; (4) Female autonomy and inheritance can coexist with multiple male partners (contra patriarchal assumptions).</p>
+
+          <p><strong>Debate on Na Classification:</strong> Some anthropologists argue Na tisese IS a form of group marriage (multiple partners, no exclusive pair bonds). Others argue it's NOT marriage at all (no legal spouse status, no ceremony, no contract). This debate illuminates how "marriage" is culturally defined — the Na challenge the boundary of the concept itself.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Na case is NEWER to UPSC but gaining traction. Answer: (1) No husband-wife residence; (2) Visiting liaisons, multiple partners permitted; (3) Matrilineal — mother's brother key role; (4) Challenges universality of marriage concept. If asked 'Is marriage universal?' — cite Na as case where marriage is absent and society functions. Shows marriage is culturally constructed, not biologically necessary."</div>
+        </div>
+      </div>
+
+      <div class="compare-table">
+        <table class="compare">
+          <thead>
+            <tr><th>Form</th><th>Structure</th><th>Frequency in Cultures</th><th>Key Rationale</th><th>Example Societies</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Monogamy</strong></td><td>1 man + 1 woman</td><td>~25% of societies (legally, 90%+ modern states)</td><td>Industrial economy, Christian law, sex ratio 1:1</td><td>Most modern nations, some tribal (!Kung)</td></tr>
+            <tr><td><strong>Serial Monogamy</strong></td><td>Sequential marriages after death/divorce</td><td>High in modern societies (most "monogamous")</td><td>Legal monogamy + divorce availability</td><td>USA, Europe, modern India</td></tr>
+            <tr><td><strong>Sororal Polygyny</strong></td><td>1 man + multiple sister wives</td><td>~20% of societies</td><td>Reduces jealousy, sister bonds pre-exist</td><td>Hopi, Navajo, some African pastoralists</td></tr>
+            <tr><td><strong>Non-Sororal Polygyny</strong></td><td>1 man + multiple unrelated wives</td><td>~55% of societies (permitted, 5–10% practiced)</td><td>Labor, pastoralism, prestige, wealth</td><td>Islamic societies, African kingdoms, Maasai</td></tr>
+            <tr><td><strong>Fraternal Polyandry</strong></td><td>Brothers + 1 woman wife</td><td>&lt;1% (RARE)</td><td>Property undivision, female scarcity</td><td>Toda, Sherpa, Tibet, some Himalayan groups</td></tr>
+            <tr><td><strong>Non-Fraternal Polyandry</strong></td><td>Unrelated men + 1 woman</td><td>Extremely rare (&lt;0.1%)</td><td>Complex inheritance issues (rarely justified)</td><td>Some Marquesas groups</td></tr>
+            <tr><td><strong>Group Marriage</strong></td><td>Multiple men + multiple women</td><td>No documented cases (Morgan theoretical only)</td><td>Speculative (Morgan's evolution disproven)</td><td>None clearly documented; Na tisese debated</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><h2>Marriage Rules: Endogamy & Exogamy</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>↔️ Exogamy — Marriage Outside the Group & Alliance Theory</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Rule requiring marriage OUTSIDE a defined social group (clan, lineage, moiety, totem clan, village). Exogamy is a prohibition on endogamy — "you must marry out."</p>
+
+          <p><strong>Examples of Exogamous Groups:</strong></p>
+          <ul>
+            <li><strong>Clan Exogamy:</strong> Australian Aboriginal totemic clans (e.g., "eagle" clan members cannot marry each other, must marry into other clans). Widespread in tribal societies.</li>
+            <li><strong>Lineage Exogamy:</strong> Many African pastoralist and agricultural societies require marriage outside the patrilineage (but within the tribe). Creates networks of affinal kinship.</li>
+            <li><strong>Moiety Exogamy:</strong> Some societies divide into two halves (moieties) — marriage must be between moieties (e.g., Tlingit, some Australian Aboriginals). Clear rule: "marry the opposite half."</li>
+            <li><strong>Village Exogamy:</strong> Classical North Indian pattern — women marry out of their village into the husband's village, creating inter-village alliances.</li>
+          </ul>
+
+          <p><strong>Lévi-Strauss's Alliance Theory:</strong> Exogamy is not just a rule but a mechanism for creating ALLIANCES between groups. When a clan gives a woman in marriage to another clan, the receiving clan becomes allied to the giving clan. Over generations, repeated marriages create networks of reciprocal obligation. <em>This is the theory of marriage as exchange of women between groups.</em> Elementary structures (with prescriptive/preferential rules like cross-cousin marriage) create predictable alliance patterns. Complex structures (with no positive marriage rules) allow more flexible alliance formation.</p>
+
+          <p><strong>Connection to Incest Taboo:</strong> Exogamy and the incest taboo are related but distinct. The incest taboo is a PROHIBITION (you cannot marry certain kin). Exogamy is a REQUIREMENT (you must marry someone from outside the group). Exogamy is often justified by reference to incest taboo ("you cannot marry your clan because they are like siblings"), but exogamy extends beyond incest — it creates alliances with distant, unrelated groups.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Exogamy + Lévi-Strauss combo is a high-value answer. Show: (1) Definition — marry outside; (2) Examples (clans, lineages, villages); (3) Alliance Theory — creates reciprocal networks; (4) Distinction from incest taboo. This demonstrates structural understanding."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>↔️ Endogamy — Marriage Within the Group & Caste/Religious Examples</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Rule requiring marriage WITHIN a defined group. Endogamy ensures group boundaries, maintains property within group, preserves religious/ethnic identity.</p>
+
+          <p><strong>Types of Endogamy:</strong></p>
+          <ul>
+            <li><strong>Caste Endogamy (India):</strong> The most famous form. Each Jati is rigidly endogamous — you must marry within your caste. Violations are severely sanctioned. Caste endogamy is central to caste system reproduction across generations.</li>
+            <li><strong>Religious Endogamy:</strong> Many religious groups require marriage within the faith — Jews, Muslims, Christians (historically). Maintains religious identity and community cohesion.</li>
+            <li><strong>Tribal/Ethnic Endogamy:</strong> Some tribal groups have strict endogamy — "we marry among ourselves." Creates in-group solidarity.</li>
+            <li><strong>Royal/Noble Endogamy (Ancient Egypt, Inca):</strong> Royal families sometimes practiced sibling marriage to keep bloodlines "pure" and prevent property division (e.g., Ptolemaic Egypt — Cleopatra married her brother). Contradicts rules for commoners.</li>
+            <li><strong>Class/Occupational Endogamy:</strong> Blacksmiths' families (many African societies), merchant guilds (medieval Europe, India) marry within occupational groups.</li>
+          </ul>
+
+          <p><strong>Functions of Endogamy:</strong> (1) Property preservation — land stays within family/caste; (2) Status maintenance — social rank preserved; (3) Religious/cultural continuity — group identity maintained; (4) Power consolidation — lineages control wealth and influence.</p>
+
+          <p><strong>Critique — Patriarchal Control:</strong> Caste endogamy, particularly in India, serves to control women's sexuality and reproduction. By restricting women's marriage choices, the patriarchal system ensures: (1) Paternity certainty (knowing biological father for inheritance); (2) Control of women's dowry/property; (3) Maintenance of family honor (women's sexual purity). Ambedkar's critique of caste emphasized how endogamy locks women into hierarchical relationships.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Endogamy in India: Always mention caste as primary example. Contrast with exogamy — exogamy disperses women to create alliances (inter-group); endogamy concentrates women within group (intra-group solidarity). Connect to property preservation and patriarchal control for full critical answer."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>👥 Cross-Cousin vs. Parallel-Cousin Marriage — Dravidian South Indian Pattern</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Cousin Terminology — Critical to Understand:</strong></p>
+          <ul>
+            <li><strong>CROSS-COUSINS:</strong> Children of opposite-sex siblings. If your mother has a brother, his children are your cross-cousins. If your father has a sister, her children are your cross-cousins. In kinship: mother's brother's children (MBC), father's sister's children (FSC).</li>
+            <li><strong>PARALLEL-COUSINS:</strong> Children of same-sex siblings. If your mother has a sister, her children are your parallel-cousins. If your father has a brother, his children are your parallel-cousins. In kinship: mother's sister's children (MSC), father's brother's children (FBC).</li>
+          </ul>
+
+          <p><strong>Terminology is KEY because marriage rules regulate who you CAN marry:</strong></p>
+          <ul>
+            <li><strong>Cross-Cousin Marriage (Preferred):</strong> Many societies prefer you marry your cross-cousin. Especially common in South Indian societies (Dravidian kinship zone). Example: A man marrying mother's brother's daughter (MBD) or father's sister's daughter (FSD). Dravidian kinship terminology treats cross-cousins as potential spouses (in same category as spouse).</li>
+            <li><strong>Parallel-Cousin Marriage (Prohibited or Different):</strong> Many societies prohibit parallel-cousin marriage because they are treated as "siblings" — the incest taboo extends to them. However, ARAB societies (particularly Gulf Arabs and North African Arabs) prefer FBD (father's brother's daughter) marriage — a form of parallel-cousin marriage. This keeps property within the patrilineage.</li>
+          </ul>
+
+          <p><strong>SOUTH INDIAN DRAVIDIAN PATTERN (Classic Example):</strong></p>
+          <p>South Indian societies (Tamil, Telugu, Kannada, Malayalam regions) show: (1) <strong>Cross-cousin preference:</strong> Prescriptive — you should marry your cross-cousin; (2) <strong>Village endogamy:</strong> Marriages concentrated within the village/region, not dispersed to distant areas (contra North India); (3) <strong>Terminology reflects marriage rule:</strong> Kinship terms call cross-cousins by spouse terms (potential partners), parallel-cousins by sibling terms (prohibited); (4) <strong>Matrilateral cross-cousin (MBC):</strong> Mother's brother's daughter marriage is particularly preferred — this creates matrilateral exchange (men in ego's lineage marry women from mother's brother's lineage, and in the next generation, reciprocal marriage occurs).</p>
+
+          <p><strong>NORTH INDIAN ARYAN PATTERN (Contrast):</strong></p>
+          <p>North Indian societies (Hindi belt, Brahmin North) show: (1) <strong>Cousin prohibition:</strong> Marriage to any cousin (parallel or cross) is prohibited; (2) <strong>Village exogamy:</strong> Marriages dispersed over wide area; (3) <strong>Terminology treats all cousins as siblings:</strong> Incest taboo extended to all cousins; (4) <strong>Hypergamy possible:</strong> Bride's family may marry daughter "up" to slightly higher sub-caste (rare reverse marriages).</p>
+
+          <p><strong>Significance:</strong> Dravidian cross-cousin marriage creates ENDOGAMOUS regional networks — you marry within the region but specifically to cross-cousins, creating predictable alliance patterns. Aryan village exogamy creates DISPERSED alliances — women scattered to distant villages, creating wider networks but weaker regional concentration.</p>
+
+          <p><strong>ARAB FBD (Father's Brother's Daughter) MARRIAGE:</strong> A parallel-cousin marriage form rare outside Arab and Iranian societies. Keeps property undivided within the patrilineage (brothers' sons marry brothers' daughters). Wealth stays in the family. Differs from South Indian cross-cousin marriage, which disperses property across lineages (patrilineage marries into matrilateral lineage each generation).</p>
+
+          <div class="compare-table">
+            <table class="compare">
+              <thead>
+                <tr><th></th><th>Cross-Cousin (South India)</th><th>Parallel-Cousin (Prohibited North India)</th><th>FBD (Arab)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Relatives</strong></td><td>Mother's brother's children; Father's sister's children</td><td>Mother's sister's children; Father's brother's children</td><td>Father's brother's daughter (patri-parallel)</td></tr>
+                <tr><td><strong>Marriage Rule</strong></td><td>PREFERRED — should marry</td><td>PROHIBITED — cannot marry (treated as siblings)</td><td>PREFERRED — keeps patrilineage property undivided</td></tr>
+                <tr><td><strong>Kinship Term</strong></td><td>Called by spouse-term (MBD = potential bride)</td><td>Called by sibling-term (cousin = like sister/brother)</td><td>Called by sibling-term but marriage preferred</td></tr>
+                <tr><td><strong>Residence Pattern</strong></td><td>Village/regional endogamy</td><td>Village exogamy (marry distance away)</td><td>Patrilocal, patrilineal — stay in father's house</td></tr>
+                <tr><td><strong>Exchange Type</strong></td><td>Matrilateral exchange — men of lineage A marry women of lineage B; next generation reciprocal</td><td>Generalized exchange — dispersed alliances</td><td>No exchange — property concentration within patri-lineage</td></tr>
+                <tr><td><strong>Example Societies</strong></td><td>Tamil, Telugu, Kannada, Malayalam; some tribal (Munda)</td><td>Hindi belt Brahmins, Rajputs, most North India</td><td>Arabs, Iranians, some Mediterranean groups</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Cross-cousin marriage is HEAVILY tested. Know: (1) Definition — children of opposite-sex siblings; (2) Preferred in South India (Dravidian); (3) Kinship terminology supports it (spouse-terms used for cross-cousins); (4) Parallel-cousin (same-sex siblings' children) PROHIBITED in North India but FBD preferred in Arab; (5) Why difference — South = matrilateral exchange + village endogamy, North = cousin prohibition + village exogamy. This nuanced answer scores 12–15/15 marks."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🚫 Incest Taboo — Universal Scope & Anthropological Theories</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Prohibition on sexual relations and marriage with close kin. Nuclear family incest taboo (parent-child, sibling) is UNIVERSAL — present in all known societies. Beyond nuclear family scope varies enormously.</p>
+
+          <p><strong>Universal Scope — Nuclear Family:</strong> (1) Parent-child sex always prohibited; (2) Sibling sex always prohibited; (3) Prohibits marriage with these relatives. This is truly universal — no exceptions.</p>
+
+          <p><strong>Variable Scope — Beyond Nuclear Family:</strong> (1) Some societies extend taboo to all cousins; (2) Some allow cross-cousin marriage but prohibit parallel-cousin marriage; (3) Some allow FBD (father's brother's daughter) but not MBD; (4) Some prohibit marriage with all matrilateral kin; (5) Some extend to adoptive kin, ritual kin (godparents), affinal kin (in-laws).</p>
+
+          <p><strong>Theories of Incest Taboo — Major Explanations:</strong></p>
+          <ul>
+            <li><strong>Biological Inbreeding Avoidance (Westermarck):</strong> Inbreeding causes genetic defects. Humans evolved aversion to sexual relations with co-resident kin (Westermarck effect). Evidence: Israeli kibbutz children raised together showed no sexual interest in each other; Taiwanese shim-pua marriages (adopted daughters raised as sisters) had low fertility and high divorce. BUT: taboo extends far beyond genetic cost (prohibits first-cousin marriage even where genetic risk is low; allows unrelated adoptive siblings).</li>
+            <li><strong>Family Disruption Theory (Malinowski):</strong> Sexual relations within family would disrupt role differentiation and emotional bonds necessary for child socialization. Parents as authorities, siblings as peers — sexual relations blur these roles. Testable: predictions about which kin are prohibited (those whose sexual relations would disrupt family) partly supported.</li>
+            <li><strong>Alliance Theory (Lévi-Strauss):</strong> Incest taboo is not just prohibition but positive rule — it REQUIRES marriage with outsiders, forcing exchange of women between groups and creating alliances. Taboo is about creating society (inter-group exchange) not merely preventing inbreeding. Powerful anthropological insight — explains why scope of prohibition varies (prohibitions structure different alliance systems).</li>
+            <li><strong>Patriarchal Control Theory (Engels, Feminist Critique):</strong> Incest taboo emerges with private property to control women's sexuality and ensure paternity for inheritance. Father's authority over daughter's sexuality becomes legalized through incest prohibition. Variable scope reflects different property systems (patrilineal societies extend prohibition more broadly to control female sexuality in kinship group).</li>
+          </ul>
+
+          <p><strong>Critical Observation — Incest Prohibition ≠ Exogamy:</strong> Some societies with strict exogamy have looser incest rules beyond nuclear family. Some allow marriage to distant relatives prohibited by incest taboo. The two systems serve different functions — incest taboo regulates sexuality/family, exogamy creates alliances. They overlap but are not identical.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked 'Is incest taboo universal?' — Answer: YES for nuclear family, VARIABLE beyond it. Know 3–4 theories and their evidence. The Westermarck effect (kibbutz evidence) is strong but limited. Lévi-Strauss (alliance function) and Malinowski (family disruption) are equally defensible. Feminist critique adds gender dimension. No single theory is completely satisfactory — this is appropriate for a 10–15 mark essay."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><h2>Levirate, Sororate & Marital Exchange Systems</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>♻️ Levirate — Widow Inheritance & Fraternal Obligation</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Custom requiring a widow to marry her deceased husband's brother (or brother-in-law). Found in ~15–20% of societies, especially patrilineal societies with inheritance through males.</p>
+
+          <p><strong>Types:</strong></p>
+          <ul>
+            <li><strong>Junior Levirate:</strong> Widow marries the next younger brother. Most common form.</li>
+            <li><strong>Senior Levirate:</strong> Widow marries the eldest brother (less common, can create complex hierarchies).</li>
+            <li><strong>Sororal Levirate:</strong> When combined with Sororate — widow's sister may also be given to the dead husband's brother.</li>
+          </ul>
+
+          <p><strong>Biblical Example:</strong> Deuteronomy 25:5-10 prescribes levirate — "If brothers dwell together and one dies without children, the widow shall not marry outside the family; the dead man's brother shall take her as his wife and raise up offspring for his dead brother." This was Jewish law and reflects patrilineal property concerns (ensuring heirs).</p>
+
+          <p><strong>Functions of Levirate:</strong></p>
+          <ul>
+            <li><strong>Keeps Widow Within Lineage:</strong> Prevents widow from marrying outside the family and taking her bride price/property with her. Keeps wealth (bridewealth paid for her) in the patrilineage.</li>
+            <li><strong>Legitimizes Children:</strong> Children of the widow are recognized as heirs of the dead brother — legal paternity is maintained. The levir (surviving brother) becomes the legal father (pater).</li>
+            <li><strong>Protects Widow's Status:</strong> Widow remains married (socially secure) rather than becoming a burden. In societies with strong gender roles, unmarried widows have low status.</li>
+            <li><strong>Maintains Alliance:</strong> The original bride price paid for her continues to serve — the exchange is not reversed when husband dies. Wife-giving family does not have to return bride price.</li>
+          </ul>
+
+          <p><strong>Levirate in India:</strong> Found among some North Indian communities (Jats, Marathas) and some tribal groups (Nagas). Not universally practiced even in societies where "allowed." Modern India — Special Marriage Act 1954 and Hindu Succession Amendment make levirate obsolete (widow can inherit in her own right, remarry freely).</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Levirate: Know definition, biblical precedent, and 3 key functions (lineage retention, child legitimization, alliance maintenance). If combined question on levirate + sororate, show they are reciprocal — levirate keeps widow in husband's family, sororate gives bride's sister to compensate bride-taking family. Both maintain exchange equilibrium."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>♻️ Sororate — Widow Compensation & Sister Exchange</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Definition:</strong> Custom requiring a widower to marry his deceased wife's sister, OR allowing him to receive the wife's sister as compensation when his wife dies.</p>
+
+          <p><strong>Related Practice — Sororal Polygyny:</strong> When a man can marry sisters (both simultaneously, not after death). Reduces jealousy (sisters pre-exist bonds). Often connected to sororate — if first wife dies, her sister may continue the marriage partnership.</p>
+
+          <p><strong>Functions of Sororate:</strong></p>
+          <ul>
+            <li><strong>Compensates Bride-Taking Group:</strong> If the bride dies, the bride's family offers her sister to the widower as replacement — restores wife-taking family's loss without requiring bride price return.</li>
+            <li><strong>Maintains Alliance:</strong> Prevents dissolution of the affinal bond. The original bride price (or bride service) was paid for a WIFE; if she dies, replacement sister fulfills that exchange obligation.</li>
+            <li><strong>Ensures Continuity:</strong> New wife (sister) is already familiar with the household, speaks same language, shares same cultural background. Easier household integration than unrelated woman.</li>
+            <li><strong>Protects Motherless Children:</strong> Sister (aunt) is better foster-mother for dead woman's children than unrelated bride. Maternal care continuity.</li>
+          </ul>
+
+          <p><strong>Sororate in Practice:</strong> Common in African pastoral societies, some American Indian groups. Like levirate, requires agreement from both parties' families but often expected rather than legally coercive.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Sororate is reciprocal to levirate. If asked both together: Levirate keeps widow in deceased husband's family; Sororate gives widow's sister to widower from deceased wife's family. Both maintain alliance and prevent bride price reversal. Together they show how affinal exchange is PERMANENT — even death does not dissolve the obligation."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>💰 Bridewealth, Bride Price & Dowry — Economic Dimensions of Marriage</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Bridewealth (Bride Price, Lobola in Zulu):</strong> Goods/money transferred from groom's family to bride's family at marriage. Most common in patrilineal, pastoral societies. Common in sub-Saharan Africa, some Asian societies.</p>
+
+          <p><strong>Amount & Form:</strong> Often specified in cattle (East African pastoralists — Maasai, Samburu: 15–30 cattle for bride). Can be money, goods, labor service (bride service — groom works in bride's family's fields).</p>
+
+          <p><strong>Functions of Bridewealth:</strong></p>
+          <ul>
+            <li><strong>Legitimizes Children:</strong> Payment establishes legal paternity (pater). Children belong to groom's patrilineage because bride price was paid. WITHOUT bride price payment, children belong to bride's family (matrilineal).</li>
+            <li><strong>Establishes Marital Rights:</strong> Groom gains sexual and reproductive rights. Wife is his (sexually exclusive to him in ideal).</li>
+            <li><strong>Compensation to Bride's Family:</strong> Bride's family loses productive labor (bride leaves, works for groom's family). Bride price compensates for this loss.</li>
+            <li><strong>Creates Alliance & Obligation:</strong> Bride price creates affinal debt — bride-giving family's status is enhanced (they received valuables), bride-taking family is in debt. Obligations continue — if bride dies, brother-in-law may claim her sister (sororate) without paying additional price.</li>
+            <li><strong>Transfers Reproductive Rights:</strong> Groom gains rights to wife's reproductive capacity — children she bears belong to groom's patrilineage.</li>
+          </ul>
+
+          <p><strong>Dowry (Dahej in Hindi):</strong> Property/goods transferred from BRIDE's family to groom's family (or bride + groom) at marriage. Common in South Asia (India), parts of Europe.</p>
+
+          <p><strong>Dowry Functions & Problems:</strong></p>
+          <ul>
+            <li><strong>Inheritance Mechanism:</strong> Bride's family gives daughter a share of property at marriage rather than at inheritance. Keeps property within the conjugal unit (bride + groom + children).</li>
+            <li><strong>Compensates Groom's Family:</strong> For accepting bride, groom's family receives property. Wife is "bought" (dowry framing).</li>
+            <li><strong>Marital Status Marker:</strong> Dowry marks bride's status — higher dowry = higher status match (hypergamy). Bride marries "up" if dowry is large.</li>
+            <li><strong>CRITICAL PROBLEM — DOWRY VIOLENCE:</strong> In modern India, insufficient dowry leads to bride harassment, torture, or death (dowry deaths). Indian government has criminalized dowry (Dowry Prohibition Act 1961) but practice continues because it serves patriarchal inheritance interests. The groom's family may demand additional dowry after marriage — if not paid, bride is killed, and groom remarries for another dowry (serial dowry murders). Major human rights issue in South Asia.</li>
+          </ul>
+
+          <p><strong>Comparative Analysis:</strong></p>
+          <ul>
+            <li><strong>Bridewealth:</strong> Bride's family receives; groom's family pays. Property flows FROM bride-taker TO bride-giver. Bride becomes valuable to her birth family (they gain wealth from her marriage). Mother-in-law's mistreatment is less common (why mistreat valuable daughter-in-law if she cost high bride price?).</li>
+            <li><strong>Dowry:</strong> Bride's family gives; groom's family receives. Property flows FROM bride-giver TO bride-taker. Bride becomes burden to her birth family (they lose property). Wife is viewed as acquired through payment. Bride becomes less valuable to her birth family. In-law mistreatment more common (she came with dowry, what more can be extracted?).</li>
+          </ul>
+
+          <p><strong>Anthropological Assessment:</strong> Bridewealth in patrilineal African societies is systematic but economically extractive (bride's productive labor is transferred). Dowry in South Asia is patriarchal and violent. Neither system is "good" or "fair," but they have different structures and consequences.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Bridewealth vs. Dowry question: Give definition, direction of flow, and functions. CRITICAL ADDITION — mention dowry violence in India (requires gender awareness). Bridewealth makes bride valuable to birth family; dowry makes her burden. This explains differential treatment by in-laws. The ethics of both systems are questioned by feminist anthropologists."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>📋 Preferential & Prescriptive Marriage — Kinship Classes</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Preferential Marriage:</strong> Some marriages are PREFERRED (encouraged, considered ideal) but not REQUIRED. Example: South Indian cross-cousin marriage is preferred but exceptions exist (marry non-cross-cousin and it's recognized, though less ideal). Gives society flexibility.</p>
+
+          <p><strong>Prescriptive Marriage:</strong> Some marriages are REQUIRED (you must marry this category). Example: Australian Aboriginal section systems — Kariera, Aranda — have 4 or 8 sections; you can ONLY marry into your designated section. Marrying outside your section is not tolerated.</p>
+
+          <p><strong>Australian Aboriginal Section Systems — Kariera Example:</strong> The Kariera of Western Australia have 4 sections (Banaka, Karimera, Palyeri, Burung). Rule: A man of section X must marry woman of section Y (say). His children belong to section Z. His grandchildren to section W. The system cycles through sections across generations. Kinship terminology and section membership determine your eligible marriage partners — you CANNOT marry outside your section.</p>
+
+          <p><strong>Eight-Section (Aranda-Type) System:</strong> More complex — combines patrilineal descent with section divisions. Creates prescriptive marriage rules that automatically determine who you can marry based on your father's section and mother's section.</p>
+
+          <p><strong>Functions of Prescriptive Systems:</strong> (1) Ensures kinship regularity — everyone knows their appropriate spouse category; (2) Facilitates genealogical depth — the system is designed to cycle predictably across generations; (3) Integrates kinship, residence, and ritual functions; (4) Can redistribute women across groups according to section rule.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Preferential vs. Prescriptive: Preferential = culturally encouraged but exceptions allowed (South India cross-cousin). Prescriptive = rigid rule, no exceptions (Aboriginal sections). The Australian Aboriginal systems show how marriage can be completely determined by kinship algebra — you are born into a section and your eligible partner is already determined. This illustrates how kinship organizes society at a fundamental level."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><h2>Theories of Marriage & Contemporary Issues</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🏛️ Speculative Theories of Marriage Origin — Morgan, Bachofen, McLennan</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Critical Caveat:</strong> All 19th-century evolutionary theories of marriage origin are NOW DISCREDITED. They are speculative ("just-so stories"), have NO empirical basis (no fossil record for marriage), and reflect ethnocentric biases (assuming "primitives" were promiscuous, "civilized" are monogamous). However, they appear in UPSC exams for HISTORICAL context — know them to critique them.</p>
+
+          <p><strong>Lewis Henry Morgan (1877) — Evolutionary Sequence:</strong> Proposed stages: (1) <strong>Promiscuity:</strong> No marriage restrictions; anyone could have sex with anyone (only speculative, no evidence). (2) <strong>Consanguine Family:</strong> Siblings could marry (based on Hawaiian kinship terminology he misinterpreted). (3) <strong>Punaluan Family:</strong> Group marriage — siblings of one sex could marry siblings of opposite sex (cross-sibling marriages). (4) <strong>Pairing Family:</strong> One-couple households emerge but unstable, high divorce. (5) <strong>Monogamous Family:</strong> Stable one-couple + children, comes with private property and inheritance system. This sequence is NO LONGER ACCEPTED — Hawaiian terminology was misread, and no societies show these stages.</p>
+
+          <p><strong>Friedrich Engels (1884) — Materialist Critique of Morgan:</strong> Built on Morgan but added: Monogamous marriage arises with PRIVATE PROPERTY to ensure paternity for inheritance purposes. "The world historic defeat of the female sex" — monogamy controls women's sexuality to ensure men know their heirs. Women were oppressed when private property emerged (surplus production allowing accumulation). Solution: women's participation in social production (wage labor) and communal property systems. INFLUENCE: Marxist feminism, still influential.</p>
+
+          <p><strong>Johann Jakob Bachofen (1861) — Matriarchal Theory:</strong> Speculated an ancient matriarchal stage where women ruled and property descended through mothers (matriliny). This gave way to patriarchal systems. No evidence — based on myth interpretation (misreading of classical texts). Contemporary matriarchal societies (if any) are NOT surviving relics of ancient matriarchy (they're independent developments or responses to ecological/demographic factors).</p>
+
+          <p><strong>John Ferguson McLennan (1865) — Marriage by Capture:</strong> Speculated marriage originated in men CAPTURING women from other groups (marriage by capture, marriage by purchase). Leftover "bride theft" customs are relics of this stage. Again, speculative and discredited — bride capture appears in some societies but as PERFORMANCE or RITUAL (symbolic), not historical survival.</p>
+
+          <p><strong>Why These Theories Persisted:</strong> They offered a NARRATIVE of progress from "primitive" (promiscuous, matriarchal) to "civilized" (monogamous, patriarchal). Ethnocentric — assumed European middle-class marriage was the goal and pinnacle. Provided pseudo-scientific justification for colonialism ("we are educating savages toward civilization").</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "If asked about marriage origin theories — DO NOT present them as valid. Say 'speculative, no empirical evidence, discredited.' But EXPLAIN each theory for historical context. Then CRITIQUE: no fossil record, ethnocentric assumptions, reductionist. Use to show how modern anthropology has moved AWAY from unilineal evolution toward understanding SYNCHRONIC diversity. This demonstrates critical thinking."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔄 Lévi-Strauss's Alliance Theory — Marriage as Exchange & Feminist Critique</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Claude Lévi-Strauss — Structural Anthropology of Kinship:</strong> His <em>Elementary Structures of Kinship</em> (1949) revolutionized marriage studies by analyzing marriage NOT as creating families (function approach) but as EXCHANGE systems between groups.</p>
+
+          <p><strong>Core Argument — The Incest Prohibition as Exchange Law:</strong></p>
+          <p>Lévi-Strauss argued the incest taboo is not just a prohibition (you cannot marry kin) but a POSITIVE LAW (you must exchange women with other groups). The prohibition forces exogamy — marriage outside the group. This creates ALLIANCE because when group A gives a woman to group B, group B incurs a debt to group A. That debt is repaid in future — group B gives a woman back to group A, or creates ongoing alliance obligations.</p>
+
+          <p><strong>Elementary Structures — Prescriptive Marriage Rules:</strong> When societies have PRESCRIPTIVE rules (cross-cousin marriage must occur, for example), they create predictable exchange patterns. Lévi-Strauss identified two types: (1) <strong>Restricted Exchange (Direct Reciprocity):</strong> Group A ↔ Group B exchange women directly — A gives to B, B gives to A in return. Cross-cousin marriage creates this. (2) <strong>Generalized Exchange (Indirect Reciprocity):</strong> Group A gives to B, B gives to C, C gives to A — a cycle of exchange with delayed reciprocity.</p>
+
+          <p><strong>Elementary vs. Complex Structures:</strong> (1) <strong>Elementary Structures:</strong> Societies with POSITIVE marriage rules (you must marry X category) — predictable, closed systems. Example: Toda (polyandry rule), cross-cousin marriage systems. (2) <strong>Complex Structures:</strong> Societies with NO positive rules, only prohibitions (you cannot marry kin, but otherwise freedom) — open systems. Examples: Modern Western societies, industrial nations. Women can marry anyone who is not prohibited relative.</p>
+
+          <p><strong>The Crow-Omaha Systems:</strong> Lévi-Strauss used these American Indian kinship systems as examples. The Crow and Omaha have SKEWED exchange patterns where one lineage gives women across generations but does not receive back equally — creating hierarchical alliances rather than reciprocal partnerships.</p>
+
+          <p><strong>Women as 'Signs' in Exchange — Gayle Rubin's Feminist Critique (1975):</strong> Rubin's "The Traffic in Women" argued Lévi-Strauss treats women as OBJECTS of exchange, not as subjects with agency. In his model, men exchange women like they exchange commodities — women are signs (symbols) in a system of male alliance-making. Women have no choice, no voice — they are exchanged. THIS IS ACCURATE to Lévi-Strauss's model (he does treat women as circulating valuables). Rubin's critique: (1) Shows how kinship systems perpetuate male dominance — women's sexuality and reproduction are CONTROLLED through marriage rules; (2) Questions whether liberation requires exiting kinship systems entirely or reforming them; (3) Connects to Marxist critique (like Engels) — kinship oppression parallels class oppression.</p>
+
+          <p><strong>Implications — Alliance Creates Male Dominance:</strong> In societies where men control marriage exchanges (arrange women's marriages), men control women. The alliance between groups (forged by exchanging women) is simultaneously an OPPRESSION of women. Women's value is in their reproductive capacity; their agency is restricted.</p>
+
+          <p><strong>Continuing Influence & Debates:</strong> Lévi-Strauss's alliance theory remains foundational but critiqued. Later anthropologists (Bernard Chapais, etc.) have shown: (1) Women are not passive — they sometimes negotiate, sometimes refuse; (2) Alliance creation is sometimes matrilineal or matrifocal — not always patrilineal male exchange; (3) The theory's elegant mathematics may overfit the data — real societies are messier than the models.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Alliance Theory + Feminist Critique is a high-value combo. Show: (1) Lévi-Strauss core — incest taboo as exchange law; (2) Elementary structures — prescriptive rules create predictable alliance; (3) Rubin's critique — women treated as objects, not subjects; (4) Implication — kinship systems perpetuate patriarchy and female control. This demonstrates theoretical sophistication AND critical gender awareness. Score: 15–18/20 marks."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔥 Feminist Critique of Marriage — Engels, Rubin, Patriarchy & Domestic Violence</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Engels's Materialist Feminist Analysis (1884):</strong> Marriage is not a love partnership but an institution of PATRIARCHAL CONTROL emerging with PRIVATE PROPERTY. Monogamous marriage became mandatory when men accumulated surplus and wanted to ensure paternity of heirs (to know who inherits their property). Solution: monopolize women's sexuality. "The world historic defeat of the female sex" occurs when private property emerges — women become property of men.</p>
+
+          <p><strong>Solution in Engels's Framework:</strong> (1) Abolish private property — communal ownership removes inheritance concern, women no longer need to be controlled; (2) Women participate in social production — economic independence reduces dependence on husbands.</p>
+
+          <p><strong>Gayle Rubin's 'Traffic in Women' (1975):</strong> Applied Lévi-Strauss + Engels to show how kinship systems (the exchange of women) are foundational to PATRIARCHY. Kinship does not just serve reproduction — it serves male dominance. Women are:
+            <ul>
+              <li>Removed from their birth families (patrilocal residence).</li>
+              <li>Depend economically on husband's family (patriarchal property control).</li>
+              <li>Have children who belong to husband's lineage (patrilineal descent = men's lineages continue).</li>
+              <li>Have restricted sexual access (incest taboo + monogamy = women's sexuality controlled; men's less controlled).</li>
+            </ul>
+          </p>
+
+          <p><strong>Contemporary Feminist Issues — Marriage, Autonomy, Violence:</strong></p>
+          <ul>
+            <li><strong>Marital Rape:</strong> Historically, rape within marriage was not recognized as crime (wife's sexuality assumed to be husband's property). Modern movement to criminalize marital rape (India: Section 375 IPC, 2013 amendment criminalized marital rape in cases of separation; still contested in courts).</li>
+            <li><strong>Domestic Violence:</strong> Wife beating sanctioned or tolerated in many patriarchal systems (Quranic verse 4:34 — "beat them" — misinterpreted to justify violence). High rates in South Asia, Africa, parts of Middle East. Indian Protection of Women from Domestic Violence Act (2005) provides legal recourse but enforcement is weak.</li>
+            <li><strong>Compulsory Marriage:</strong> In some societies, women cannot refuse marriage — parents decide. "Honour" killings of women who refuse marriage or marry outside approved family/religion. Pakistan, Afghanistan, parts of Middle East, parts of India.</li>
+            <li><strong>Dowry Death:</strong> As mentioned earlier — demands for increasing dowry after marriage lead to bride harassment, torture, murder. Legal prohibition (India Dowry Prohibition Act 1961) but widespread because serves patriarchal interests.</li>
+            <li><strong>Child Marriage:</strong> Marriage of girls before age 18 (often before age 13). Removes girls from school, reduces autonomy, creates health risks (teenage pregnancy complications). High in sub-Saharan Africa, South Asia. Pushes include poverty (parents cannot feed daughters) and desire to control female sexuality.</li>
+          </ul>
+
+          <p><strong>Feminist Reassessment of Marriage Institution:</strong> Feminist scholars debate: (1) Can marriage be reformed to be egalitarian within patriarchal systems? (2) Or must women exit marriage institution entirely? (3) Do same-sex marriages, cohabitation, poly relationships challenge patriarchal structures?</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Feminist critique is CRITICAL for contemporary relevance. Show Engels + Rubin on origins of patriarchal marriage. Then connect to CONTEMPORARY ISSUES: marital rape, domestic violence, dowry death in India. Mention legal reforms (2013 marital rape amendment, 2005 DV Act) but note enforcement problems. This demonstrates awareness of marriage as power relation, not just structure. Examiners value gender-conscious answers highly."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🌏 Contemporary Issues in Marriage — India, Global Trends & Legal Changes</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+          <p><strong>Changing Marriage Patterns in India:</strong></p>
+          <ul>
+            <li><strong>Love Marriages vs. Arranged Marriages:</strong> Urban India increasingly sees love marriages (couple decides, informs parents). Rural India still predominantly arranged (parents choose). But categories blur — "assisted arranged marriage" (parents make introductions; couple decides) is growing. Data: ~70% of urban marriages are love-based; ~70% of rural remain arranged.</li>
+            <li><strong>Inter-Caste Marriage:</strong> Legal since Special Marriage Act (1954) which allows marriage outside caste/religion. But social resistance strong — "honor killings" of inter-caste couples reported (e.g., Khap Panchayat judgments, extrajudicial executions). Urban areas more accepting; rural areas enforce caste endogamy violently.</li>
+            <li><strong>Inter-Religious Marriage:</strong> Special Marriage Act (1954) allows Hindu-Muslim, Hindu-Christian, etc. Legal framework in place but social hostility and communal violence remain (e.g., "Love Jihad" rhetoric in Hindu nationalism — portrayal of Christian/Muslim men as seducing Hindu women for conversion).</li>
+            <li><strong>Age at Marriage:</strong> Marriageable age raised — Prohibition of Child Marriage Act (2006). Minimum age 18 (female), 21 (male). Enforcement weak in rural areas; child marriage still occurs.</li>
+            <li><strong>Declining Marriage Rates in Urban Areas:</strong> More women pursuing higher education, employment. Greater financial independence reduces need for marriage. Rise of cohabitation without marriage — still legally ambiguous but increasingly practiced.</li>
+            <li><strong>Divorce & Remarriage:</strong> Hindu Marriage Act allows divorce; higher rates in urban areas. Social stigma on divorced women (less so men) — remarriage prospects worse for women. Alimony and child custody laws evolving but gender bias remains.</li>
+          </ul>
+
+          <p><strong>Global Trends — Same-Sex Marriage & Alternative Forms:</strong></p>
+          <ul>
+            <li><strong>Same-Sex Marriage Legalization:</strong> Over 35 countries legally recognize same-sex marriage (Netherlands, Canada, Germany, USA, UK, Australia, Brazil, Mexico, etc.). Challenges traditional definition (assumes opposite-sex pair). Creates inheritance, adoption, property rights for LGBTQ+ couples. India: Supreme Court decriminalized consensual same-sex relations (Section 377 judgment, 2018) but still no legal marriage — ongoing debate.</li>
+            <li><strong>Live-In Relationships / Cohabitation:</strong> Couples cohabiting without legal marriage, especially in urban areas and modern societies. Creates legal ambiguities — inheritance rights, succession rights, parental rights of children born in cohabitation. Gradually being recognized (some countries grant succession rights to cohabiting partners).</li>
+            <li><strong>LAT (Living Apart Together):</strong> Married or partnered couples maintaining separate residences — for career reasons, individual autonomy, etc. Increasingly common in modern societies.</li>
+            <li><strong>Polyamorous Relationships:</strong> Multiple consensual partners (not just polygyny of patriarchal type, but negotiated multi-partner unions). Legal status remains ambiguous; not recognized in most legal systems. Challenges monogamy assumption.</li>
+            <li><strong>Child-Free Partnerships:</strong> Couples choosing not to have children — challenges reproductive function of marriage. Once seen as deviant, now recognized as valid choice.</li>
+          </ul>
+
+          <p><strong>Legal & Social Implications:</strong> Modern marriage is increasingly SEPARATED from reproduction (contraception, same-sex marriage), from GENDER ROLES (dual-income couples, shared homemaking), and from ECONOMIC DEPENDENCE (women's employment). These changes challenge traditional marriage functions — questions whether "marriage" is still the institution it was.</p>
+
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Contemporary issues question — show: (1) India: love marriages increasing, inter-caste marriage legal but resisted, declining rates in urban areas; (2) Global: same-sex marriage legalized (35+ countries), India still debating; (3) Implications — marriage decoupled from reproduction, gender roles, and economic dependence. This shows how marriage as an institution is TRANSFORMING in response to women's agency, LGBTQ+ rights, and modernization. Demonstrates capacity to connect anthropological analysis to current events."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PYQs -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p5c">PAST YEAR QUESTIONS</span><h2>Previous UPSC Mains Questions — Marriage</h2></div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Universality of Marriage & Social Functions (2023, 20m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2023">2023</span>
+              <span>"Discuss the universality of marriage and its social functions."</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants both SIDES of the universality debate (Murdock YES, Gough NO) + comprehensive list of functions + implications. Students who only cite Westermarck or Murdock without Gough's Nayar challenge lose 5–7 marks.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (2 marks):</strong> Marriage appears in all known societies BUT DEFINITION varies. Present the core question: Is marriage universal in FORM or only in FUNCTION?</li>
+                <li><strong>Universalist Position (4 marks):</strong> Murdock's cross-cultural study of 250 societies — marriage present in all. Westermarck's classic definition. Adams's functional compromise — all societies regulate sexuality and establish parentage, even if mechanisms differ.</li>
+                <li><strong>Relativist Challenge (3 marks):</strong> Gough's Nayar case (1959) — multiple visiting husbands, ceremonial husband (pater) not reproductive, matrilineal succession. BREAKS Westermarck's definition. This forced shift from form to function.</li>
+                <li><strong>Functions (5 marks) — THE CORE OF ANSWER:</strong> (a) Regulates sexuality (establishes boundaries, incest taboo, adultery rules); (b) Establishes social parentage (pater vs. genitor distinction); (c) Economic cooperation (household unit, property management); (d) Biological and social reproduction (legitimizes children, ensures heirs); (e) Creates alliances (bride price, bride service, affinal kinship); (f) Provides social status (legitimacy, adult personhood).</li>
+                <li><strong>Critical Assessment (3 marks):</strong> Forms vary (monogamy to polyandry, bride price to dowry); FUNCTIONS universal (all societies solve same problems through marriage). Conclude: Marriage is FUNCTIONALLY universal but FORMALLY diverse.</li>
+                <li><strong>Contemporary Relevance (3 marks):</strong> Same-sex marriage, cohabitation, child-free partnerships challenge traditional definitions. But still perform marriage FUNCTIONS (legal recognition, property rights, inheritance, social legitimacy). Shows adaptability of institution.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>universality</span><span>Murdock</span><span>Westermarck</span><span>Gough</span><span>Nayar sambandham</span><span>functions</span><span>social parentage</span><span>pater-genitor</span><span>alliance</span><span>contemporary marriage</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> The Gough critique + 6 functions comprehensively listed + contemporary examples = 18–20/20. Most students score 12–15 by missing Nayar case or listing only 3 functions.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Forms of Marriage & Governing Rules (2021, 20m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2021">2021</span>
+              <span>"Describe the various forms of marriage and the rules governing them."</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants: (1) All 4 major forms (monogamy, polygyny, polyandry, group marriage) with definitions + examples; (2) Rules (exogamy, endogamy, incest taboo, cross-cousin preference); (3) Tables/comparisons preferred. This is a structural question — organization with tables scores higher.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (2 marks):</strong> Marriage is culturally specific form but performs universal functions. Forms vary by number of spouses and rules vary by preferred partners.</li>
+                <li><strong>Monogamy (3 marks):</strong> Definition, serial monogamy, Westermarck's theory, why dominant in industrial societies (economics, law, sex ratio).</li>
+                <li><strong>Polygyny (3 marks):</strong> One man + multiple women; sororal (sisters) vs. non-sororal. Economic rationale (labor, pastoralism), prestige, biblical examples. 75% of societies permit, <10% practice.</li>
+                <li><strong>Polyandry (3 marks):</strong> One woman + multiple men; RARE (<1%). Fraternal (brothers) most common — Toda case study. Functions (property undivision, female scarcity), female autonomy.</li>
+                <li><strong>Group Marriage (2 marks):</strong> Multiple men + multiple women — theorized by Morgan (no clear cases). Na 'walking marriage' as near-example. Shows marriage concept's limits.</li>
+                <li><strong>Rules Section (5 marks):</strong> (a) Exogamy — marry outside group, create alliances (Australian clans, North Indian villages); (b) Endogamy — marry within group, maintain group (caste in India, religious groups); (c) Cross-cousin preference (South India — preferred, called by spouse-term); (d) Parallel-cousin prohibition/FBD (North India prohibition, Arab FBD preference); (e) Incest taboo (nuclear family universal, beyond varies).</li>
+                <li><strong>Comparison Table (2 marks):</strong> Use table format (forms across columns, features like frequency/economic rationale/examples across rows) — shows organization.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>monogamy</span><span>serial monogamy</span><span>polygyny sororal</span><span>polyandry Toda</span><span>group marriage</span><span>exogamy</span><span>endogamy</span><span>cross-cousin</span><span>incest taboo</span><span>marriage rules</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Cover all 4 forms + 5 rules + provide table = 18–20/20. Missing any form or rule = 2–3 mark deduction. Organization and examples (Toda, Australian clans, India) critical.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Alliance Theory of Lévi-Strauss (2019, 20m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2019">2019</span>
+              <span>"Critically examine the alliance theory of Lévi-Strauss."</span>
+              <span class="pyq-marks">20 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> "Critically examine" means: (1) Explain theory fully; (2) Show its strengths; (3) Present substantial critiques; (4) Balanced conclusion. NOT just negative criticism.</div>
+              <ol class="pyq-steps">
+                <li><strong>Introduction (2 marks):</strong> Lévi-Strauss revolutionized kinship studies by shifting from function to EXCHANGE. Elementary Structures of Kinship (1949).</li>
+                <li><strong>Core Theory (5 marks):</strong> (a) Incest taboo is not just prohibition but POSITIVE LAW requiring exogamy; (b) Exogamy forces exchange of women between groups; (c) Exchange creates ALLIANCE (reciprocal obligation, debt-repayment cycles); (d) Elementary structures (prescriptive rules) create predictable exchanges; complex structures (no positive rules) create open systems; (e) Distinguished restricted (A ↔ B direct) from generalized exchange (A → B → C → A cycles).</li>
+                <li><strong>Strengths of Theory (3 marks):</strong> (a) Explains why exogamy creates social solidarity across groups; (b) Accounts for why marriage rules are structurally patterned (not random); (c) Elegant mathematical model (section systems, Crow-Omaha, etc.); (d) Illuminates function of kinship terminology (marks alliance categories).</li>
+                <li><strong>Critique 1 — Rubin (1975): Women as Objects (3 marks):</strong> Treats women as "signs" in male exchange system. Women have no agency — are exchanged like commodities. Patriarchy is built into exchange itself. Kinship systems perpetuate female oppression.</li>
+                <li><strong>Critique 2 — Structural Reductionism (2 marks):</strong> Model may be too elegant — real societies messier. Individual variation, negotiation, resistance not captured. Theory assumes rules are perfectly followed.</li>
+                <li><strong>Critique 3 — Ethnocentric Assumptions (2 marks):</strong> Theory privileges patrilineal/patrilocal systems (man's perspective). Matrilineal or matrifocal systems not easily fit into model. Assumes male control of marriage transactions.</li>
+                <li><strong>Assessment & Contemporary Relevance (3 marks):</strong> Theory remains foundational but critiqued. Its emphasis on EXCHANGE (not function) shifted perspective. However, reductionist. Modern adaptations recognize agency, variation, and non-patrilineal diversity. Still valuable for understanding how kinship creates social order.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Lévi-Strauss</span><span>alliance theory</span><span>incest taboo</span><span>exogamy</span><span>exchange</span><span>elementary structures</span><span>prescribed rules</span><span>Rubin women objects</span><span>patriarchy</span><span>feminist critique</span><span>Crow-Omaha</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Full explanation + Rubin's feminist critique + balanced assessment = 17–20/20. Missing Rubin or not showing structural limitations = 12–14/20. This is a "sophisticated" question for top scorers.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Levirate & Sororate (2018, 10m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2018">2018</span>
+              <span>"Write an essay on levirate and sororate."</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Short answer — needs definition + functions + reciprocal relationship. Show how both maintain alliance after death.</div>
+              <ol class="pyq-steps">
+                <li><strong>Levirate Definition (2 marks):</strong> Widow marries deceased husband's brother. Types: junior, senior. Biblical precedent (Deuteronomy). Functions: (a) keeps widow in lineage; (b) legitimizes children; (c) prevents bride price reversal; (d) maintains alliance.</li>
+                <li><strong>Sororate Definition (2 marks):</strong> Widower receives deceased wife's sister. Related to sororal polygyny. Functions: (a) compensates wife-giver; (b) maintains alliance; (c) familiar household integration; (d) foster-care for motherless children.</li>
+                <li><strong>Reciprocal Relationship (3 marks):</strong> Levirate + sororate work TOGETHER to maintain affinal alliance even after death. If man's wife dies, he gets her sister (sororate) — she compensates his loss. If woman's husband dies, she marries his brother (levirate) — she stays in alliance. Both prevent bride price reversal. Both show marriage is PERMANENT institutional relationship, not dissolved by death.</li>
+                <li><strong>Examples & Critiques (3 marks):</strong> Historical examples (biblical, African pastoral, some Indian tribal). Modern context — both obsolete in industrial societies (widow has inheritance rights, can remarry freely). But illustrate how marriage creates trans-generational alliances.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>levirate</span><span>widow inheritance</span><span>sororate</span><span>reciprocal</span><span>brother-in-law</span><span>sister-in-law</span><span>alliance maintenance</span><span>bride price</span><span>affinal kinship</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Definition + functions + reciprocal relationship + examples = 9–10/10. Just definitions without functions = 5–6/10.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Cross-Cousin Marriage in Tribal India (2016, 15m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2016">2016</span>
+              <span>"What is cross-cousin marriage? Discuss its significance in tribal societies of India."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Wants definition + kinship diagram explanation + South Indian examples + tribal examples + significance (ally maintenance, property cycles, social organization).</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition & Kinship Diagram (3 marks):</strong> Cross-cousins = children of opposite-sex siblings (MBC, FSC). Diagram showing: Ego's mother has brother (cross-cousin's father), his daughter = cross-cousin. Contrast with parallel-cousin (same-sex siblings' children).</li>
+                <li><strong>South Indian Dravidian Pattern (4 marks):</strong> Cross-cousin marriage is PRESCRIBED in South India (Tamil, Telugu, Kannada, Malayalam). Preferred match: MBD (mother's brother's daughter). Kinship terminology calls cross-cousins by spouse-terms (potential brides/grooms). Matrilateral exchange — creates cycles of alliance across generations. Village endogamy pattern (marry within region, specifically cross-cousin).</li>
+                <li><strong>Tribal Examples (4 marks):</strong> Munda (cross-cousin preference — matrilateral exchange creates alliance cycles); Santal; Gond; many Dravidian tribal groups. Show property cycles (bride-taker becomes bride-giver in next generation). Maintains corporate lineage identity through repeated alliances with specific kin groups.</li>
+                <li><strong>Significance (3 marks):</strong> (a) Creates PREDICTABLE alliance networks — you know your bride will come from mother's brother's house (or father's sister's son gives his daughter); (b) Prevents property fragmentation — alliance cycles keep estate values within extended network; (c) Ensures kinship depth — marriage rules tied to genealogical structure; (d) Organizes social cooperation (lineages linked through marriage create collaborative units).</li>
+                <li><strong>Distinction from North India (1 mark):</strong> North Indian societies PROHIBIT cousin marriage (all cousins treated as siblings by incest taboo extension). This creates dispersed village exogamy, not regional endogamy. Shows North-South kinship contrast.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>cross-cousin</span><span>MBC MBD</span><span>FSC</span><span>parallel-cousin</span><span>Dravidian</span><span>South Indian</span><span>tribe Munda</span><span>matrilateral exchange</span><span>village endogamy</span><span>kinship terminology</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Definition + diagram + Dravidian example + tribal case + significance + North-South contrast = 14–15/15. Diagram of cross-cousin marriage cycle (showing matrilateral exchange) impresses examiners — worth 2 extra marks.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Toda Polyandry (2014, 15m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2014">2014</span>
+              <span>"Describe the characteristics of polyandry with special reference to the Todas."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> DEFINITION of polyandry general → specific focus on Toda case (Rivers' fieldwork). Want structure, paternity rules, economic functions, female status, environmental/demographic explanations.</div>
+              <ol class="pyq-steps">
+                <li><strong>Polyandry Definition (2 marks):</strong> One woman married to multiple men. RARE — <1% of societies. Fraternal (brothers) most common. Non-fraternal rare.</li>
+                <li><strong>Toda Polyandry — Structure (3 marks):</strong> Brothers (usually 3–4, sometimes more) share one wife. Live together in same house. Wife has high status — often manages domestic sphere. Youngest brother's son is heir (property undivided).</li>
+                <li><strong>Toda Paternity Rules (3 marks):</strong> CRITICAL. First brother to establish union (through ritual) is legal father (pater). Other brothers have sexual access but NOT recognized as biological fathers. All brothers are SOCIALLY responsible for children (all contribute to upbringing). Lineage established through first brother only. This shows pater-genitor distinction clearly — paternity is LEGAL, not necessarily biological.</li>
+                <li><strong>Toda Economic Functions (3 marks):</strong> Buffalo are the wealth (pastoral society). Polyandry keeps herds UNDIVIDED — property does not fragment across multiple nuclear families. Without polyandry, each brother would have separate household, buffalo would split, herds would diminish. Polyandry preserves wealth concentration and economic viability.</li>
+                <li><strong>Toda Female Autonomy (2 marks):</strong> Wife is not oppressed — has high status, controls domestic decisions. Polyandry does NOT necessarily mean female subordination (contra stereotypes). She has multiple "husbands" but also security (multiple men support her and children).</li>
+                <li><strong>Explanations for Toda Polyandry (2 marks):</strong> (a) Female scarcity — female infanticide (harsh Nilgiri ecology) reduced female population; (b) Environmental stress — harsh mountains, need to prevent household proliferation; (c) Property preservation — keep buffalo herds intact. W.H.R. Rivers's explanation remains influential.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>polyandry</span><span>fraternal</span><span>Toda Nilgiris</span><span>brothers wife</span><span>pater paternity</span><span>buffalo property</span><span>female infanticide</span><span>Rivers ethnography</span><span>female status</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Full Toda case (paternity rules + economic function + female scarcity explanation) = 14–15/15. Rivers's ethnography citation valuable. Missing paternity rules or environmental explanation = 10–12/15. This is a "classic" exam question — scoring well here marks you as strong student.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Bridewealth & Dowry — Social Functions (2011, 10m)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge y2011">2011</span>
+              <span>"Discuss the social functions of bridewealth and dowry."</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Want clear distinction (bridewealth = groom's family pays bride's family; dowry = bride's family gives to groom's family). Functions of EACH. Possibly mention dowry problems in India for contemporary relevance.</div>
+              <ol class="pyq-steps">
+                <li><strong>Bridewealth — Definition & Direction (2 marks):</strong> Goods/money from groom's family TO bride's family. Common in patrilineal, pastoral, African societies. Can be cattle, money, bride service (labor). Establishes legal paternity — child belongs to groom's lineage because bride price was paid.</li>
+                <li><strong>Bridewealth Functions (3 marks):</strong> (a) Legitimizes children (establishes pater); (b) Compensates bride's family for loss of productive labor; (c) Establishes marital rights (sexual and reproductive); (d) Creates affinal alliance (debt-repayment creates ongoing obligation); (e) Transfers reproductive rights (groom gains control of wife's fertility).</li>
+                <li><strong>Dowry — Definition & Direction (1 mark):</strong> Property from BRIDE'S family to groom's family or couple. Common in South Asia, parts of Europe. Bride brings wealth INTO groom's household.</li>
+                <li><strong>Dowry Functions (2 marks):</strong> (a) Inheritance mechanism — bride's share of family property at marriage; (b) Compensates groom's family for accepting bride (bride purchased by wealth); (c) Marital status marker — large dowry = higher status match (hypergamy); (d) Establishes wife's property rights (though often controlled by in-laws).</li>
+                <li><strong>Comparative Assessment (1 mark):</strong> Bridewealth makes bride valuable to birth family (why mistreat source of wealth?). Dowry makes bride burden (why value person who cost money and cannot be returned?). This explains differential in-law treatment.</li>
+                <li><strong>Dowry Problems in India (1 mark):</strong> Dowry violence — demands for increasing dowry after marriage lead to bride harassment and murder. Dowry Prohibition Act (1961) but enforcement weak. Connect to patriarchal property control.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>bridewealth</span><span>bride price</span><span>dowry</span><span>payment direction</span><span>legitimacy</span><span>paternity</span><span>compensation</span><span>alliance</span><span>hypergamy</span><span>dowry death</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Clear definitions + direction of flow + functions + comparative difference + dowry problem = 9–10/10. Most common error: confusing which family pays (bridewealth = groom's side pays; dowry = bride's side pays). Get this right and the rest flows.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p5c">PRACTICE QUIZ</span><h2>Test Your Understanding — Marriage</h2></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- ENRICHMENT: PDF Ch3 additions for Marriage -->
+
+    <!-- Ways of Acquiring Mates in Tribal Society (10M 2018) -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>🤝 Ways of Acquiring Mates in Simpler/Tribal Societies (9 Methods)</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>D.N. Majumdar &amp; T.N. Madan (1985)</strong> systematically described the diverse ways mates are acquired in simpler societies. These methods reflect the social, economic, and ecological conditions of tribal communities — where formal legal registration is absent and marriage is regulated by custom.</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>#</div><div>Method</div><div>Description</div><div>Indian/World Example</div></div>
+          <div class="v-table-row"><div>1</div><div><strong>Marriage by Purchase</strong></div><div>Groom's family pays bride wealth or bride price to acquire the bride. Gain right over her sexual services and progeny.</div><div>Nuer and Maasai (cattle as bride wealth); widespread in Africa and parts of India</div></div>
+          <div class="v-table-row"><div>2</div><div><strong>Marriage by Service</strong> (Suitor Service)</div><div>Groom or his kin offer labour/services to bride's family — compensation when unable to pay bride wealth. Groom works for an extended period to earn marriage rights.</div><div>Birhor, Gond, Kharia of India; Kachin of Myanmar (dama — groom works for bride's family); also seen in Purum tribe</div></div>
+          <div class="v-table-row"><div>3</div><div><strong>Marriage by Capture</strong></div><div>Man captures/snatches a woman from another village and marries her. Represents valour and chivalry. Also done when bride price is too high.</div><div>Nagas of India; Yanomami of Venezuela; also appears as ritual/symbolic capture in many societies</div></div>
+          <div class="v-table-row"><div>4</div><div><strong>Marriage by Elopement</strong></div><div>Couple marries secretly, away from residential places — due to parental disapproval or inability to pay high bride price.</div><div>Karbi of Assam (India); also common among various North-East Indian tribes</div></div>
+          <div class="v-table-row"><div>5</div><div><strong>Marriage by Intrusion</strong></div><div>Woman thrusts herself on an unwilling man's family, endures hardship and humiliation, and eventually gains acceptance after prolonged persistence.</div><div>Hos' Anadar system (Bihar); Kamar of Madhya Pradesh</div></div>
+          <div class="v-table-row"><div>6</div><div><strong>Marriage by Mutual Consent</strong></div><div>Couple choose each other freely. Has risen primarily due to cultural contact with cities and modernisation. Closest to the modern idea of love marriage.</div><div>Increasingly common among young tribal members in urbanising areas</div></div>
+          <div class="v-table-row"><div>7</div><div><strong>Marriage by Probation</strong> (Trial Marriage)</div><div>A man and woman live together for a trial period in the woman's house. If both want to marry afterward, elders arrange it. If not, the man pays compensation to the girl's parents.</div><div>Raazi-Khushi custom of Chhota Nagpur tribes; Kukis of Manipur. Related to modern "live-in relationship" concept</div></div>
+          <div class="v-table-row"><div>8</div><div><strong>Marriage by Exchange</strong></div><div>Two households exchange women with each other. Often resorted to due to high bride prices — economic alternative.</div><div>Sister exchange among Koya and Soara of Andhra Pradesh (Majumdar, 1986)</div></div>
+          <div class="v-table-row"><div>9</div><div><strong>Marriage by Trial/Feat of Valour</strong></div><div>Man proves courage and bravery by performing a heroic task to win a girl's hand — warrior tradition.</div><div>Gol Gadedho of Bhil (India); Swayamvar tradition in Mahabharata (Arjuna winning Draupadi) and Ramayana (Rama winning Sita)</div></div>
+        </div>
+        <div class="v-highlight"><strong>Youth Dormitories as Mate-Selection Institutions:</strong> Many tribal communities (Gond, Muria, Bhumij) have youth dormitories (ghotul, dhangarbasa) where young people interact freely — providing scope for mate selection before formal marriage. These are enculturation spaces that simultaneously serve as courtship arenas, allowing youth to identify compatible partners before families formalise the arrangement.</div>
+      </div>
+    </div>
+
+    <!-- Polyandry subtypes - Familial Polyandry addition -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>👥 Polyandry Subtypes: Fraternal, Non-fraternal &amp; Familial — Indian Examples</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-table">
+          <div class="v-table-head"><div>Subtype</div><div>Definition</div><div>Key Indian/World Example</div><div>Paternity Rule</div></div>
+          <div class="v-table-row"><div><strong>Fraternal (Adelphic) Polyandry</strong></div><div>Woman married to two or more brothers</div><div>Toda of Nilgiris (both fraternal &amp; non-fraternal); Jaunsar-Bawar (Khasa), Uttarakhand; Pandava brothers &amp; Draupadi (Mahabharata); Tibet; Nepal</div><div>First/eldest brother declared pater (legal father) through ceremony</div></div>
+          <div class="v-table-row"><div><strong>Non-Fraternal Polyandry</strong></div><div>Woman married to men who are NOT brothers or related</div><div>Toda of Nilgiris (practiced both); Oneida Community of New York (1848) — group experiment</div><div>Any husband can become pater through ceremony; Nayar — paternity by payment to midwife</div></div>
+          <div class="v-table-row"><div><strong>Familial Polyandry</strong></div><div>Woman married to father and son — very rare form</div><div>Tibetans (limited evidence); extreme form of non-fraternal</div><div>Complex and contentious; rare enough that clear rules vary</div></div>
+          <div class="v-table-row"><div><strong>Polygynandry (Group Marriage)</strong></div><div>Several men married to several women simultaneously</div><div>Todas of Nilgiris; Khasas of Jaunsar-Bawar; Marquesans of Polynesia; Oneida Community (USA)</div><div>Often collective responsibility; paternity rules vary</div></div>
+        </div>
+        <div class="v-highlight"><strong>Reasons for polyandry:</strong> (1) Labour-intensive agriculture on hill slopes — fraternal polyandry keeps brothers' land undivided; (2) Sex ratio imbalance (female infanticide); (3) Economic cooperation among brothers; (4) Prevents fragmentation of property. <strong>Reasons for decline:</strong> Spread of Christianity and Islam; rise of individualism; nuclear family norm; legal protection of women's rights.</div>
+        <div class="v-highlight"><strong>Nayar Theravada (Kerala):</strong> Not polyandry in strict sense — visiting husbands (sambandham). No co-residence; the woman's brother performs social paternal functions. When pregnant, she names any eligible Nayar man as "genitor" (biological father) and he pays a fee to the midwife. The Nayar case challenged traditional definitions of marriage and family, leading Kathleen Gough to revise the definition of marriage entirely.</div>
+      </div>
+    </div>
+
+    <!-- Divorce in Tribal Societies -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>⚖️ Divorce in Tribal Societies &amp; Grounds</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Divorce</strong> is the separation of husband and wife, giving up the vows of marriage. Like marriage, divorce is universally practised — but attitudes vary widely. In patrilineal societies, divorce is generally viewed more critically, especially for women (who may lose children). Some tribal societies treat marriage and divorce as non-sacramental, allowing simple dissolution.</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Community</div><div>Grounds for Divorce</div><div>Notable Feature</div></div>
+          <div class="v-table-row"><div>Gond (central India)</div><div>Marital infidelity, carelessness in household work, barrenness</div><div>Divorce allowed freely; marriage not considered religious sacrament</div></div>
+          <div class="v-table-row"><div>Khasi (Meghalaya)</div><div>Incompatibility of temperament</div><div>Matrilineal — women retain children and property; divorce relatively easy</div></div>
+          <div class="v-table-row"><div>Kharia (Jharkhand/Odisha)</div><div>Laziness, wife's refusal to live with husband, theft</div><div>Divorce requires community consensus; compensation may be owed</div></div>
+          <div class="v-table-row"><div>Murdock's general grounds</div><div>Incompatibility, adultery, disease, impotency, sexual unwillingness, economic incapacity</div><div>Based on study of 250 societies; grounds vary by society type</div></div>
+        </div>
+        <div class="v-highlight"><strong>Key principle:</strong> Where marriage involves significant bride wealth, divorce is economically costly — the bride's family must return bride wealth (if wife at fault) or the husband loses it (if husband at fault). This creates a structural incentive to maintain marriage even in unhappy situations. Where marriage is non-sacramental (many tribes), divorce is simpler and more common.</div>
+      </div>
+    </div>
+
+    <!-- Marriage payments distinction -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>💰 Marriage Payments: Bride Wealth vs Bride Price vs Bride Purchase vs Suitor Service</h3><span class="acc-arrow">▾</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Marriage payments</strong> are all transactions involving exchange of goods and/or services between bride and groom's kin groups that take place before, after, or at the time of marriage. They reflect and reinforce social alliances, economic ties, and gender relations.</div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Type</div><div>Direction</div><div>Definition</div><div>Example</div></div>
+          <div class="v-table-row"><div><strong>Bride Wealth</strong></div><div>Groom's kin → Bride's kin</div><div>Payment by groom's family/kin group to bride's family, compensating for loss of her labour and future children. Guarantees sexual rights; cements kin alliance. If divorce due to bride's fault, payment returned.</div><div>Nuer and Maasai (cattle); Jie tribe of Kenya/Sudan (livestock)</div></div>
+          <div class="v-table-row"><div><strong>Bride Price</strong></div><div>Groom → Bride's family</div><div>Gift of money or goods given by groom and his family to the bride's family. More personal than corporate bride wealth.</div><div>Common in Sub-Saharan Africa; distinguished from bride wealth by individual vs kin group nature</div></div>
+          <div class="v-table-row"><div><strong>Bride Purchase</strong></div><div>Man/his family → Direct transaction</div><div>Direct acquisition of a woman in exchange for goods or money. Implies property relationship. Controversial concept.</div><div>Historical cases in various patrilineal societies</div></div>
+          <div class="v-table-row"><div><strong>Suitor Service</strong></div><div>Groom's labour → Bride's family</div><div>Replacement of bride wealth in poor communities. Groom (or kin) works for bride's family for a specific period to acquire marriage rights over bride and her future children.</div><div>Birhor &amp; Purum tribe of India; Gond (customary cooking/serving in fields); Kachin of Myanmar (dama)</div></div>
+          <div class="v-table-row"><div><strong>Dowry</strong></div><div>Bride's family → Bride (→ groom's family)</div><div>Given by bride's family to the bride (indirectly groom's family) to establish new home or help groom professionally. Found in patrilineal and patrilocal societies. (Goody, 1973)</div><div>Indian Hindu society; Dowry Prohibition Act 1961 (India)</div></div>
+          <div class="v-table-row"><div><strong>Gift Exchange</strong></div><div>Bilateral or ceremonial</div><div>Valuable gift-giving at marriage as social cement, status display, and relationship builder. Potlatch (British Columbia); Kula Ring (Trobriand Islands)</div><div>Potlatch; Kula Ring exchanges; Moka ceremony in PNG</div></div>
+        </div>
+        <div class="v-highlight"><strong>Frequency globally (Murdock's atlas):</strong> Bride price (~44%) is most common, followed by suitor service (~19%), indirect dowry (~12%), gift exchange (~11%), dowry (~8%). Pure bride purchase and exchange of females are rare. These statistics show that even globally, some form of compensation for the "loss" of a woman to another family is the dominant marriage payment pattern.</div>
+      </div>
+    </div>
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-2-2-nature-society.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Nature of Society</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-2-4-family.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Family</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"Kathleen Gough's critique of the universality of marriage centers on:",opts:["The Nayar case where a husband has no reproductive or economic role","The prevalence of monogamy in industrial societies","The absence of incest taboos in ancient societies","The role of dowry in determining marital status"],a:0,exp:"Gough's Nayar case (Kerala) challenged universality by showing: multiple visiting husbands, ceremonial husband (legal father) distinct from biological father, matrilineal succession, and no economic conjugal household. This forced the shift from seeking universal FORMS to identifying universal FUNCTIONS. The Nayar case is THE KEY challenge to universalist definitions."},
+  {q:"The pater-genitor distinction in marriage studies refers to:",opts:["The difference between patrilineal and patrilocal residence","The distinction between LEGAL father (pater) and BIOLOGICAL father (genitor)","The classification of marriage into elementary and complex structures","The ranking of marriage partners by ritual purity"],a:1,exp:"Pater is the LEGAL/SOCIAL father (recognized by law and society); genitor is the BIOLOGICAL father (genetic parent). In many societies, these differ — the Nayar ceremony establishes a pater even if he is not reproductive. This shows marriage establishes LEGAL parentage, not necessarily biological parentage."},
+  {q:"Which form of marriage is found in approximately 75% of ethnographic societies?",opts:["Monogamy","Sororal polygyny","Polygyny (including sororal and non-sororal)","Polyandry"],a:2,exp:"About 75% of societies permit polygyny (one man, multiple women). However, only 5–10% actually practice it (resource constraints). Monogamy, though most common in modern law, is actually less common cross-culturally. Polyandry is RARE (<1%)."},
+  {q:"The Toda of the Nilgiri Hills practice fraternal polyandry. Which of the following is TRUE of their system?",opts:["All brothers are equally recognized as biological fathers","The first brother to establish union is the legal father (pater); other brothers have sexual access but are not recognized as biological fathers","Each brother has a separate household and property","Women in Toda society have low status and no domestic authority"],a:1,exp:"In Toda polyandry: First brother = legal father (pater). Other brothers are socially responsible (help raise children) but NOT recognized as biological fathers. All brothers co-reside, share property (buffalo herds remain undivided). Women have HIGH status and often control domestic sphere. This exemplifies how legal parentage (pater) differs from biological paternity (genitor)."},
+  {q:"Cross-cousin marriage is preferred in South Indian (Dravidian) societies because:",opts:["It increases genetic diversity more than parallel-cousin marriage","It creates predictable alliance cycles within regional networks through matrilateral exchange","It prevents all cousin marriages equally","It is prescribed by the Vedas and Dharmashastra texts"],a:1,exp:"Cross-cousin marriage (especially MBD — mother's brother's daughter) creates MATRILATERAL EXCHANGE cycles: Men of lineage A marry women of lineage B; in next generation, men of B marry women of A. This creates alliance predictability and maintains regional endogamy (marry within region, specifically cross-cousin). Kinship terminology calls cross-cousins by spouse-terms (potential spouses). Contrast with North India where ALL cousins are prohibited."}
+];
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

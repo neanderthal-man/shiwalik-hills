@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.1 Pillar 3 — Biochemical & Immunological Methods · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;--omid:#d97706;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;
+  --pi:#be185d;--pibg:#fce7f3;--pibdr:#f9a8d4;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#b45309,#15803d,#1d4ed8,#be185d,#6d28d9,#b45309);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--o)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--obg);border-left-color:var(--o)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--o)}
+.tt{padding:8px 10px 8px 2px;font-size:10px;color:var(--tx3);cursor:pointer;transition:transform .2s;user-select:none}
+.tt.open{transform:rotate(90deg)}
+.tc{display:none;border-left:1px dashed var(--bdr2);margin-left:22px}
+.tc.open{display:block}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px;font-size:12px;color:var(--tx3);text-decoration:none;transition:all .12s}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--o);font-weight:500}
+.tcd{width:4px;height:4px;border-radius:50%;background:var(--bdr2);flex-shrink:0}
+.tch.active .tcd{background:var(--o)}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--o),var(--g),var(--b),var(--pi));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--o);text-decoration:none}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--o);background:var(--obg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--obdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(24px,4vw,36px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{color:var(--o);font-style:italic}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:640px;margin-bottom:24px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--obdr),var(--gbdr),transparent) 1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.co{background:var(--obg);color:var(--o);border:1px solid var(--obdr)}
+.cb{background:var(--bbg);color:var(--b);border:1px solid var(--bbdr)}
+.cg{background:var(--gbg);color:var(--g);border:1px solid var(--gbdr)}
+.cr{background:var(--rbg);color:var(--r);border:1px solid var(--rbdr)}
+.cp{background:var(--pbg);color:var(--p);border:1px solid var(--pbdr)}
+.ct{background:var(--tbg);color:var(--t);border:1px solid var(--tbdr)}
+.cpi{background:var(--pibg);color:var(--pi);border:1px solid var(--pibdr)}
+.div{height:2px;background:linear-gradient(90deg,var(--obg),var(--gbg),var(--bbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+p.pr strong{color:var(--tx)}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+.piv{background:var(--pibg);border-color:var(--pi);color:#831843}.piv .call-lbl{color:var(--pi)}
+blockquote.sq{border-left:3px solid var(--o);margin:20px 0;padding:12px 20px;background:var(--white);border-radius:0 var(--rr) var(--rr) 0}
+blockquote.sq .qt{font-family:var(--fh);font-style:italic;font-size:16px;line-height:1.6;margin-bottom:5px}
+blockquote.sq .qa{font-size:12px;color:var(--tx3)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.aci:hover{border-color:var(--bdr2)}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:14px}
+/* disorder pathway cards */
+.pathway{margin:16px 0}
+.pw-step{display:flex;align-items:flex-start;gap:12px;margin-bottom:0}
+.pw-arrow{display:flex;flex-direction:column;align-items:center;width:28px;flex-shrink:0}
+.pw-dot{width:14px;height:14px;border-radius:50%;flex-shrink:0}
+.pw-line{width:2px;flex:1;min-height:18px}
+.pw-content{flex:1;padding-bottom:12px}
+.pw-label{font-size:12px;font-weight:600;color:var(--tx3);text-transform:uppercase;letter-spacing:.6px;margin-bottom:2px}
+.pw-text{font-size:13px;color:var(--tx2);line-height:1.6}
+.pw-blocked{border:1.5px dashed var(--r);border-radius:8px;padding:8px 12px;margin-top:6px;background:var(--rbg);font-size:12px;color:#881337}
+/* blood group interactive */
+.bg-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+@media(max-width:580px){.bg-grid{grid-template-columns:1fr}}
+.bg-card{border:1px solid var(--bdr);border-radius:var(--rl);background:var(--white);overflow:hidden;cursor:pointer;transition:all .2s}
+.bg-card:hover{transform:translateY(-2px);box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.bg-head{padding:12px 16px 8px;border-bottom:1px solid var(--bdr)}
+.bg-type{font-size:22px;font-weight:700;font-family:var(--fh)}
+.bg-name{font-size:12px;color:var(--tx3);margin-top:2px}
+.bg-body{padding:12px 16px;font-size:13px;color:var(--tx2);line-height:1.7}
+.bg-row{display:flex;justify-content:space-between;margin-bottom:5px;gap:8px}
+.bg-key{color:var(--tx3);font-size:12px;flex-shrink:0}
+.bg-val{font-size:12px;font-weight:500;text-align:right}
+.bg-more{display:none;padding:10px 16px;background:var(--bg);border-top:1px solid var(--bdr);font-size:12px;color:var(--tx2);line-height:1.65}
+.bg-card.open .bg-more{display:block}
+/* HLA diagram */
+.hla-uses{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+@media(max-width:560px){.hla-uses{grid-template-columns:1fr 1fr}}
+.hla-use{border:1px solid var(--bdr);border-radius:var(--rr);padding:12px;background:var(--white);text-align:center}
+.hla-use-icon{font-size:22px;margin-bottom:6px}
+.hla-use-title{font-size:12px;font-weight:600;color:var(--tx);margin-bottom:3px}
+.hla-use-desc{font-size:11px;color:var(--tx3);line-height:1.5}
+/* electrophoresis animation */
+.gel-wrap{background:#f8f8f8;border:1px solid var(--bdr);border-radius:var(--rr);padding:16px;margin:16px 0;font-family:monospace}
+.gel-lane{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.gel-label{font-size:11px;color:var(--tx3);width:60px;flex-shrink:0;font-family:var(--fb)}
+.gel-track{flex:1;height:24px;background:#e8e8e8;border-radius:3px;position:relative;overflow:hidden}
+.gel-band{position:absolute;top:4px;height:16px;border-radius:2px;transition:left .8s ease;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;color:#fff;padding:0 4px;white-space:nowrap}
+.gel-plus{font-size:11px;color:var(--tx3);flex-shrink:0}
+/* pyq styles */
+.pyq{margin:28px 0 0;border:1.5px solid var(--obdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--obg);border-bottom:1px solid var(--obdr);cursor:pointer;user-select:none}
+.pyq-hdr-t{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-c{font-size:11px;color:var(--tx3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-a{font-size:10px;color:var(--tx3);transition:transform .2s}
+.pyq.open .pyq-hdr-a{transform:rotate(180deg)}
+.pyq-body{display:none}.pyq.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--bdr)}.pyq-card:last-child{border-bottom:none}
+.pyq-ch{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-ch:hover{background:var(--bg)}
+.yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.y20{background:#3b0764;color:#ede9fe}.y19{background:#134e4a;color:#ccfbf1}.y17{background:#78350f;color:#fef3c7}.y16{background:#1e3a8a;color:#dbeafe}.y15{background:#14532d;color:#dcfce7}.yold{background:#374151;color:#f3f4f6}
+.marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--rbg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;line-height:1.5;flex:1}
+.pyq-cv{font-size:10px;color:var(--tx3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-cv{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--bdr);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.en{margin:10px 0 12px;padding:10px 13px;background:var(--obg);border:1px solid var(--obdr);border-radius:8px;font-size:13px;color:#78350f;line-height:1.6}
+.en-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--o);margin-bottom:4px;display:block}
+.pstep{display:flex;gap:10px;margin-bottom:12px}
+.psn{width:22px;height:22px;border-radius:50%;background:var(--o);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.pst{font-size:13px;font-weight:600;margin-bottom:2px}
+.psd{font-size:13px;color:var(--tx2);line-height:1.65}
+.pse{margin-top:6px;padding:7px 11px;background:var(--gbg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;border:1px solid var(--gbdr)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--bbg);color:var(--b);border:1px solid var(--bbdr);font-weight:500}
+.stip{display:inline-flex;align-items:center;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+.sec-pt{display:inline-flex;align-items:center;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase;letter-spacing:.5px}
+/* quiz */
+.qwrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin:22px 0}
+.qq{font-size:15px;font-weight:600;line-height:1.5;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{padding:10px 15px;border-radius:var(--rr);border:1px solid var(--bdr);background:var(--bg);font-size:14px;cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb);color:var(--tx)}
+.qopt:hover{border-color:var(--omid);background:var(--obg);color:var(--o)}
+.qopt.correct{background:#dcfce7;border-color:var(--gbdr);color:var(--g);font-weight:500}
+.qopt.wrong{background:var(--rbg);border-color:var(--rbdr);color:var(--r)}
+.qfb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--rr);font-size:14px;line-height:1.65}
+.qfb.show{display:block}
+.qfb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--gbdr)}
+.qfb.no{background:var(--rbg);color:#881337;border:1px solid var(--rbdr)}
+.qnxt{display:none;margin-top:11px;padding:9px 20px;background:var(--o);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.qnxt:hover{background:var(--omid)}.qnxt.show{display:inline-block}
+.qsbig{font-family:var(--fh);font-size:52px;font-weight:600;color:var(--o)}
+.prog{height:3px;background:var(--bdr);border-radius:2px;margin:10px 0 16px;overflow:hidden}
+.prog-f{height:100%;background:var(--o);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--rr);font-size:13px;font-weight:600;text-decoration:none;background:var(--o);color:#fff;transition:background .15s;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn:hover{background:var(--omid)}
+a.btn.ghost{background:transparent;border:1px solid var(--bdr2);color:var(--tx2)}
+a.btn.ghost:hover{border-color:var(--o);color:var(--o);background:var(--obg)}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}
+  .sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.u1{animation:up .4s ease both}.u2{animation:up .4s .07s ease both}.u3{animation:up .4s .14s ease both}
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="toggleSb()">☰</button>
+<div class="ovl" id="ovl" onclick="toggleSb()"></div>
+<div class="shell">
+
+<!-- SIDEBAR -->
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Biochemical & Immunological Methods</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Paper 1 · 9.1 · Pillar 3</div>
+    <div class="tr active"><a href="#top">Biochemical &amp; Immunological</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Contents</div>
+    <div class="tr"><a href="#biochem">A — Biochemical methods</a><span class="tt" onclick="toggleTree('tc1')">▶</span></div>
+    <div class="tc" id="tc1">
+      <a class="tch" href="#garrod"><span class="tcd"></span>Garrod — inborn errors</a>
+      <a class="tch" href="#pathway"><span class="tcd"></span>Metabolic block concept</a>
+      <a class="tch" href="#disorders"><span class="tcd"></span>Classic disorders</a>
+      <a class="tch" href="#enzyme-assay"><span class="tcd"></span>Enzyme assays</a>
+      <a class="tch" href="#electrophoresis"><span class="tcd"></span>Electrophoresis</a>
+      <a class="tch" href="#newborn"><span class="tcd"></span>Newborn screening</a>
+    </div>
+    <div class="tr"><a href="#immunological">B — Immunological methods</a><span class="tt" onclick="toggleTree('tc2')">▶</span></div>
+    <div class="tc" id="tc2">
+      <a class="tch" href="#abo"><span class="tcd"></span>ABO blood group system</a>
+      <a class="tch" href="#rh"><span class="tcd"></span>Rh system &amp; HDN</a>
+      <a class="tch" href="#mn"><span class="tcd"></span>MN system</a>
+      <a class="tch" href="#hla"><span class="tcd"></span>HLA — immunogenetics</a>
+      <a class="tch" href="#forensic-imm"><span class="tcd"></span>Forensic serology</a>
+    </div>
+    <div class="tr"><a href="#compare">Methods compared</a></div>
+    <div class="tr"><a href="#pyqs">All PYQs</a></div>
+    <div class="tr"><a href="#quiz">Quiz</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-1-pillar2-cytogenetic.html">← Pillar 2</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">P1 · 9.1 · Pillar 3 of 5<br>PYQs: 2015 · 2016 · 2017 · 2019 · 2020</div>
+</nav>
+
+<!-- MAIN -->
+<main class="main" id="top">
+<div class="cbar u1"></div>
+<div class="bc u1"><a href="dashboard.html">Neanderthals</a><span>/</span><span>Paper 1</span><span>/</span><span>9.1</span><span>/</span><span>Pillar 3</span></div>
+
+<section id="overview" style="scroll-margin-top:20px">
+  <span class="ctag u1">Paper 1 · Topic 9.1 · Pillar 3 of 5</span>
+  <h1 class="cht u2">Biochemical &amp;<br><em>Immunological Methods</em></h1>
+  <p class="ch-intro u3">Before DNA sequencing existed, geneticists detected heritable traits through their chemical products — enzymes, proteins, blood group antigens. These methods remain clinically essential today and carry heavy PYQ weight in UPSC Anthropology.</p>
+  <div class="tags u3">
+    <span class="chip co">5 PYQs · 2015–2020</span>
+    <span class="chip cg">Garrod 1909</span>
+    <span class="chip cb">Blood groups + HLA</span>
+    <span class="chip cp">Immunogenetics 2015 15M</span>
+    <span class="chip cr">Electrophoresis 2016</span>
+  </div>
+  <div class="call ov" style="margin-top:20px">
+    <span class="call-lbl">Why these methods matter for human genetics</span>
+    Genes → proteins → traits. Biochemical methods detect the <strong>protein/enzyme level</strong> of genetic expression. Immunological methods detect <strong>antigen differences</strong> on cell surfaces — themselves genetically determined. Both methods reveal heritable variation without directly reading DNA. Archibald Garrod (1909) proved the concept: a missing enzyme = an inborn error = a genetic disorder.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══════════════════════════════
+     SECTION A: BIOCHEMICAL METHODS
+════════════════════════════════ -->
+<section id="biochem" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--obg),#fde68a);color:#633806">A</div>
+    <div style="flex:1">
+      <h2 class="stitle">Biochemical Methods <span class="sec-pt">📋 2017 · 2020 · 2016</span></h2>
+      <p class="ssub">Detecting genetic disorders through the chemical products (or their absence) that genes produce</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<section id="garrod" style="scroll-margin-top:20px">
+  <h3 class="sub">Archibald Garrod — the founding insight (1902–1909)</h3>
+  <p class="pr">Before biochemical methods had a name, Archibald Garrod understood their logic. Studying a rare disorder in which urine turned black on exposure to air, he made a revolutionary observation that birthed biochemical genetics.</p>
+
+  <blockquote class="sq">
+    <div class="qt">"The thought was early forced upon me that these abnormalities of metabolism are innate errors — that they are the effects of failure of some step or other in the series of chemical changes which constitute metabolism."</div>
+    <div class="qa">— Archibald Garrod, Inborn Errors of Metabolism (1909)</div>
+  </blockquote>
+
+  <div class="call ov">
+    <span class="call-lbl">Garrod's four inborn errors of metabolism (1909) — the original four</span>
+    <strong>1. Alkaptonuria</strong> — black urine; accumulation of homogentisic acid<br>
+    <strong>2. Albinism</strong> — absence of melanin; tyrosinase deficiency<br>
+    <strong>3. Cystinuria</strong> — excess cystine in urine; renal amino acid transport defect<br>
+    <strong>4. Pentosuria</strong> — excess pentose sugar in urine; L-xylulose reductase deficiency<br><br>
+    Garrod noted these ran in families and were more common in children of consanguineous marriages — pointing to Mendelian recessive inheritance 5 years before the chromosome theory was established.
+  </div>
+</section>
+
+<section id="pathway" style="scroll-margin-top:20px">
+  <h3 class="sub">The metabolic block concept — the core logic of biochemical genetics</h3>
+  <p class="pr">Every inborn error of metabolism follows the same logic: a gene encodes an enzyme → that enzyme catalyses a step in a metabolic pathway → if the gene is defective, the enzyme is absent or non-functional → the metabolic step is blocked → substrate accumulates upstream, product is absent downstream.</p>
+
+  <!-- METABOLIC PATHWAY DIAGRAM — PKU as example -->
+  <div class="viz-wrap">
+    <div class="viz-title">The metabolic block — PKU (phenylketonuria) as the model</div>
+    <div class="viz-sub">The most important inborn error of metabolism for UPSC. Understand this pathway and you understand all biochemical genetics.</div>
+    <svg width="100%" viewBox="0 0 680 310" style="display:block">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </marker>
+      </defs>
+
+      <!-- Normal pathway header -->
+      <text x="170" y="24" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#15803d">Normal pathway</text>
+      <text x="510" y="24" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#be123c">PKU — blocked pathway</text>
+      <line x1="340" y1="14" x2="340" y2="295" stroke="#e2ddd4" stroke-width="1" stroke-dasharray="5 3"/>
+
+      <!-- NORMAL side -->
+      <!-- Phenylalanine (from diet) -->
+      <rect x="20" y="38" width="160" height="40" rx="6" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="100" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#1d4ed8">Phenylalanine</text>
+      <text x="100" y="69" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1d4ed8">(from dietary protein)</text>
+
+      <!-- PAH enzyme arrow -->
+      <line x1="100" y1="78" x2="100" y2="108" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr)"/>
+      <rect x="108" y="84" width="130" height="20" rx="4" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="173" y="97" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#15803d">PAH enzyme (active)</text>
+
+      <!-- Tyrosine -->
+      <rect x="20" y="108" width="160" height="40" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="100" y="124" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#15803d">Tyrosine</text>
+      <text x="100" y="139" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#15803d">(produced normally)</text>
+
+      <!-- Tyrosine branches -->
+      <line x1="80" y1="148" x2="60" y2="175" stroke="#15803d" stroke-width="1" marker-end="url(#arr)"/>
+      <line x1="120" y1="148" x2="140" y2="175" stroke="#15803d" stroke-width="1" marker-end="url(#arr)"/>
+
+      <rect x="20" y="175" width="80" height="32" rx="5" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="60" y="193" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Melanin</text>
+      <text x="60" y="205" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#15803d">(skin/hair pigment)</text>
+
+      <rect x="110" y="175" width="80" height="32" rx="5" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="150" y="193" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Thyroxine</text>
+      <text x="150" y="205" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#15803d">(thyroid hormone)</text>
+
+      <text x="100" y="242" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Brain development normal</text>
+      <text x="100" y="256" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Urine — normal colour</text>
+      <text x="100" y="270" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478" font-style="italic">Phe level: normal (60–120 µmol/L)</text>
+
+      <!-- PKU (BLOCKED) side -->
+      <!-- Phenylalanine accumulates -->
+      <rect x="360" y="38" width="160" height="40" rx="6" fill="#ffe4e6" stroke="#fca5a5" stroke-width="1.5"/>
+      <text x="440" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#be123c">Phenylalanine</text>
+      <text x="440" y="69" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">ACCUMULATES (toxic)</text>
+
+      <!-- BLOCKED PAH -->
+      <line x1="440" y1="78" x2="440" y2="108" stroke="#be123c" stroke-width="1.5"/>
+      <rect x="448" y="84" width="130" height="20" rx="4" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="513" y="97" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#be123c">PAH enzyme — ABSENT</text>
+      <!-- Block symbol -->
+      <rect x="428" y="90" width="20" height="16" rx="2" fill="#be123c"/>
+      <text x="438" y="101" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="700" fill="#fff">✕</text>
+
+      <!-- No tyrosine -->
+      <rect x="360" y="108" width="160" height="40" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5"/>
+      <text x="440" y="124" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#8a8478">Tyrosine — reduced</text>
+      <text x="440" y="139" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">(must come from diet)</text>
+
+      <!-- Overflow to phenylpyruvate -->
+      <line x1="440" y1="78" x2="530" y2="148" stroke="#be123c" stroke-width="1.5" marker-end="url(#arr)"/>
+      <rect x="530" y="148" width="130" height="40" rx="6" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="595" y="164" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#be123c">Phenylpyruvate</text>
+      <text x="595" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">overflow in urine</text>
+
+      <text x="440" y="220" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Brain damage — IQ affected</text>
+      <text x="440" y="236" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Musty/mousy urine odour</text>
+      <text x="440" y="252" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Pale skin, hair, eyes</text>
+      <text x="440" y="268" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Ferric chloride urine test: GREEN</text>
+      <text x="440" y="283" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478" font-style="italic">Phe level: &gt;1200 µmol/L untreated</text>
+    </svg>
+  </div>
+
+  <div class="call gv">
+    <span class="call-lbl">The biochemical genetics principle — apply to every disorder</span>
+    <strong>Gene defect → Enzyme absent/non-functional → Metabolic step blocked →</strong><br>
+    (1) Substrate accumulates upstream (toxic in high concentrations)<br>
+    (2) Product absent downstream (required for normal function)<br>
+    (3) Alternative pathways activated (produce abnormal metabolites)<br><br>
+    This three-part consequence explains <em>every</em> symptom in <em>every</em> inborn error of metabolism. Learn this logic, not individual symptom lists.
+  </div>
+</section>
+
+<section id="disorders" style="scroll-margin-top:20px">
+  <h3 class="sub">Classic inborn errors of metabolism — all five for UPSC</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr>
+        <th>Disorder</th><th>Enzyme deficient</th><th>Substrate accumulates</th><th>Product absent</th><th>Key feature / test</th><th>Inheritance</th>
+      </tr>
+      <tr>
+        <td><strong>Phenylketonuria (PKU)</strong></td>
+        <td>Phenylalanine hydroxylase (PAH)</td>
+        <td>Phenylalanine → phenylpyruvate in urine</td>
+        <td>Tyrosine reduced</td>
+        <td>Intellectual disability if untreated; musty odour; pale features; Guthrie test (neonatal); ferric chloride urine test turns green</td>
+        <td>Autosomal recessive</td>
+      </tr>
+      <tr>
+        <td><strong>Alkaptonuria</strong></td>
+        <td>Homogentisate oxidase</td>
+        <td>Homogentisic acid</td>
+        <td>Fumarate/acetoacetate reduced</td>
+        <td>Urine blackens on air exposure; ochronosis (dark pigment in cartilage, ears, sclerae); arthritis in adults. Garrod's original case.</td>
+        <td>Autosomal recessive</td>
+      </tr>
+      <tr>
+        <td><strong>Albinism</strong></td>
+        <td>Tyrosinase (OCA1) or other melanin pathway enzymes</td>
+        <td>Tyrosine (accumulates in melanocytes)</td>
+        <td>Melanin absent</td>
+        <td>Absent pigment in skin, hair, eyes; photophobia; nystagmus; increased skin cancer risk; normal intelligence</td>
+        <td>Autosomal recessive (mostly)</td>
+      </tr>
+      <tr>
+        <td><strong>Galactosaemia</strong></td>
+        <td>Galactose-1-phosphate uridyl transferase (GALT)</td>
+        <td>Galactose-1-phosphate (toxic to liver, brain, kidney)</td>
+        <td>Glucose pathway disrupted</td>
+        <td>Jaundice, hepatomegaly, intellectual disability after milk ingestion; cataracts; E. coli sepsis in neonates. Treatment: galactose-free diet.</td>
+        <td>Autosomal recessive</td>
+      </tr>
+      <tr>
+        <td><strong>Tay-Sachs disease</strong></td>
+        <td>Hexosaminidase A (HEXA)</td>
+        <td>GM2 ganglioside (accumulates in neurons)</td>
+        <td>—</td>
+        <td>Progressive neurodegeneration; "cherry red spot" on macula; onset 3–6 months; death by age 4–5. High frequency in Ashkenazi Jews (carrier rate 1:30).</td>
+        <td>Autosomal recessive</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="call tv">
+    <span class="call-lbl">India-specific context — albinism and tribal populations</span>
+    Albinism has elevated prevalence in some tribal communities in India, Africa, and indigenous populations globally. In anthropological fieldwork, albinism illustrates the interaction between genetic disorder, cultural stigma, and social exclusion. In parts of Africa, persons with albinism face life-threatening violence based on superstition. This makes albinism both a biochemical genetics topic and an anthropological ethics issue — connect these in 15M answers.
+  </div>
+</section>
+
+<section id="enzyme-assay" style="scroll-margin-top:20px">
+  <h3 class="sub">Enzyme assay methods</h3>
+  <p class="pr">Enzyme assays measure the activity of specific enzymes in blood, urine, or tissue samples. If the activity is below the normal range, an inborn error of metabolism is confirmed. These are direct biochemical tests of genetic function.</p>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--o)"></span><span class="acn">Spectrophotometric enzyme assays — measuring enzyme activity</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Principle:</strong> Add a known substrate to the sample (containing the enzyme). Measure the rate at which the substrate is converted to product — using a spectrophotometer to detect colour change, fluorescence, or change in UV absorbance.<br><br>
+        <strong>Applications:</strong><br>
+        • Hexosaminidase A assay in blood (Tay-Sachs carrier detection) — the basis of the Ashkenazi Jewish screening programme<br>
+        • Galactose-1-phosphate uridyltransferase assay in red blood cells (galactosaemia screening)<br>
+        • Lysosomal enzyme assays for storage disorders (Gaucher, Niemann-Pick, Fabry, Pompe diseases)<br><br>
+        <strong>Sensitivity:</strong> Can distinguish homozygous affected (0% activity), heterozygous carriers (50% activity), and normal individuals (100% activity). This makes carrier detection possible.
+        <div style="margin-top:8px;padding:8px 11px;background:var(--obg);border-radius:6px;font-size:12px;color:#78350f">Carrier detection is the key advantage over clinical diagnosis — affected individuals show symptoms, but carriers (who are at risk of having affected children) show NO symptoms yet can be identified by reduced enzyme activity.</div>
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--o)"></span><span class="acn">Amino acid chromatography — detecting metabolic overflow products</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Principle:</strong> Paper chromatography or thin-layer chromatography (TLC) separates amino acids in urine or blood by their differential movement through a medium. Ninhydrin spray reveals amino acid spots.<br><br>
+        <strong>Applications:</strong><br>
+        • PKU: Phenylalanine spot abnormally prominent in urine<br>
+        • Alkaptonuria: Homogentisic acid spot detected<br>
+        • Cystinuria: Excess cystine, lysine, arginine, ornithine<br>
+        • Maple syrup urine disease (MSUD): Branched-chain amino acids (leucine, isoleucine, valine) — urine smells like maple syrup<br><br>
+        <strong>Historical significance:</strong> Paper chromatography was a primary diagnostic tool before automated mass spectrometry. Garrod's original alkaptonuria work used ferric chloride urine tests; chromatography refined this enormously.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="electrophoresis" style="scroll-margin-top:20px">
+  <h3 class="sub">Electrophoresis — separating proteins by size and charge</h3>
+  <p class="pr">Electrophoresis is the movement of charged molecules through a gel matrix under an electric field. Proteins migrate at different rates depending on their size, shape, and net charge — producing a characteristic banding pattern that reveals protein variants (polymorphisms) encoded by different alleles.</p>
+
+  <!-- ELECTROPHORESIS ANIMATION -->
+  <div class="viz-wrap">
+    <div class="viz-title">Haemoglobin electrophoresis — interactive gel simulation</div>
+    <div class="viz-sub">Click "Run" to watch haemoglobin variants migrate. Larger, less charged molecules move slower (stay near +).</div>
+    <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
+      <button class="vbtn-o" id="run-btn" onclick="runGel()" style="padding:7px 16px;border-radius:8px;border:1px solid var(--obdr);background:var(--o);color:#fff;font-size:12px;font-weight:600;cursor:pointer;font-family:var(--fb)">Run electrophoresis</button>
+      <button class="vbtn-o" onclick="resetGel()" style="padding:7px 16px;border-radius:8px;border:1px solid var(--bdr);background:var(--bg);color:var(--tx2);font-size:12px;font-weight:600;cursor:pointer;font-family:var(--fb)">Reset</button>
+      <span style="font-size:12px;color:var(--tx3);margin-left:4px">Electric field: – (cathode) ←————— gel ————→ + (anode)</span>
+    </div>
+
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;padding:0 70px 0 62px">
+      <span style="font-size:11px;color:var(--tx3)">– (negative)</span>
+      <span style="font-size:11px;color:var(--tx3)">+ (positive) — proteins migrate this way →</span>
+    </div>
+
+    <div id="gel-viz" style="background:#f0f0ec;border:1px solid var(--bdr);border-radius:8px;padding:14px;overflow:hidden">
+      <!-- Lane 1: Normal (HbAA) -->
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+        <span style="font-size:11px;color:var(--tx3);width:52px;flex-shrink:0;font-weight:600">HbAA</span>
+        <div style="flex:1;height:22px;background:#e0e0e0;border-radius:4px;position:relative;overflow:hidden">
+          <div id="b-aa" style="position:absolute;left:2%;top:3px;height:16px;width:40px;background:#1d4ed8;border-radius:3px;transition:left 1.2s ease;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:600;color:#fff">HbA</div>
+        </div>
+        <span style="font-size:11px;color:var(--tx3);width:90px;flex-shrink:0">Normal adult Hb</span>
+      </div>
+      <!-- Lane 2: Sickle-cell (HbSS) -->
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+        <span style="font-size:11px;color:var(--tx3);width:52px;flex-shrink:0;font-weight:600">HbSS</span>
+        <div style="flex:1;height:22px;background:#e0e0e0;border-radius:4px;position:relative;overflow:hidden">
+          <div id="b-ss" style="position:absolute;left:2%;top:3px;height:16px;width:40px;background:#be123c;border-radius:3px;transition:left 1.2s ease;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:600;color:#fff">HbS</div>
+        </div>
+        <span style="font-size:11px;color:var(--tx3);width:90px;flex-shrink:0">Sickle-cell disease</span>
+      </div>
+      <!-- Lane 3: Carrier (HbAS) -->
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+        <span style="font-size:11px;color:var(--tx3);width:52px;flex-shrink:0;font-weight:600">HbAS</span>
+        <div style="flex:1;height:22px;background:#e0e0e0;border-radius:4px;position:relative;overflow:hidden">
+          <div id="b-as-a" style="position:absolute;left:2%;top:3px;height:16px;width:36px;background:#1d4ed8;border-radius:3px;transition:left 1.2s ease;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:600;color:#fff">HbA</div>
+          <div id="b-as-s" style="position:absolute;left:2%;top:3px;height:16px;width:36px;background:#be123c;border-radius:3px;transition:left 1.4s ease;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:600;color:#fff">HbS</div>
+        </div>
+        <span style="font-size:11px;color:var(--tx3);width:90px;flex-shrink:0">Sickle-cell carrier</span>
+      </div>
+      <!-- Lane 4: HbC -->
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+        <span style="font-size:11px;color:var(--tx3);width:52px;flex-shrink:0;font-weight:600">HbAC</span>
+        <div style="flex:1;height:22px;background:#e0e0e0;border-radius:4px;position:relative;overflow:hidden">
+          <div id="b-ac-a" style="position:absolute;left:2%;top:3px;height:16px;width:36px;background:#1d4ed8;border-radius:3px;transition:left 1.2s ease;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:600;color:#fff">HbA</div>
+          <div id="b-ac-c" style="position:absolute;left:2%;top:3px;height:16px;width:36px;background:#15803d;border-radius:3px;transition:left 1.6s ease;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:600;color:#fff">HbC</div>
+        </div>
+        <span style="font-size:11px;color:var(--tx3);width:90px;flex-shrink:0">HbC carrier</span>
+      </div>
+      <!-- Lane 5: Foetal Hb -->
+      <div style="display:flex;align-items:center;gap:10px">
+        <span style="font-size:11px;color:var(--tx3);width:52px;flex-shrink:0;font-weight:600">HbF</span>
+        <div style="flex:1;height:22px;background:#e0e0e0;border-radius:4px;position:relative;overflow:hidden">
+          <div id="b-f" style="position:absolute;left:2%;top:3px;height:16px;width:40px;background:#6d28d9;border-radius:3px;transition:left 1.0s ease;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:600;color:#fff">HbF</div>
+        </div>
+        <span style="font-size:11px;color:var(--tx3);width:90px;flex-shrink:0">Foetal haemoglobin</span>
+      </div>
+    </div>
+    <div style="font-size:12px;color:var(--tx3);margin-top:8px">HbA migrates farthest (fastest, most negative charge). HbS is slower (Glu→Val substitution reduces charge). HbC slowest. HbF fastest. Band position = diagnostic fingerprint.</div>
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--o)"></span><span class="acn">What electrophoresis detects in genetics</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Haemoglobin variants:</strong> HbA (normal), HbS (sickle), HbC, HbE, HbF (foetal), HbH (alpha thalassaemia) — each has a characteristic position on the gel. Used for sickle-cell disease diagnosis, thalassaemia diagnosis, carrier detection.<br><br>
+        <strong>Serum proteins:</strong> Albumin, alpha-1, alpha-2, beta, gamma globulins — abnormal patterns in liver disease, immune disorders, genetic conditions like alpha-1 antitrypsin deficiency.<br><br>
+        <strong>Isoenzymes:</strong> Different molecular forms of the same enzyme (e.g., LDH isoenzymes, CK isoenzymes) — reveal tissue-specific genetic expression.<br><br>
+        <strong>DNA electrophoresis:</strong> Separates DNA fragments by size — basis of RFLP analysis, PCR product analysis, and Southern blotting. Critical bridge to molecular methods (Pillar 4).<br><br>
+        <strong>Types of gels:</strong> Starch gel (classical, for proteins), polyacrylamide gel (PAGE — for proteins and DNA), agarose gel (for DNA fragments).
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--o)"></span><span class="acn">Electrophoresis in anthropology — population genetic studies</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Before DNA sequencing, electrophoresis of serum proteins and enzymes was the primary tool for studying <strong>genetic variation between human populations</strong>. Each protein variant (allele) shows a different band position. By surveying multiple populations, geneticists constructed early maps of human genetic diversity.<br><br>
+        <strong>Classic anthropological use:</strong> Mourant's blood group atlases + protein electrophoresis surveys → established that African populations have the most genetic diversity (consistent with African origin of modern humans). Lewontin's 1972 analysis of allozyme data → showed 85% of human genetic variation is within populations, only 15% between races (undermining biological race concept).<br><br>
+        <strong>India specifically:</strong> Electrophoretic surveys of tribal populations revealed HbS, HbE, and various G6PD variants at different frequencies — mapping the genetic landscape of the Indian subcontinent before genomics existed.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="newborn" style="scroll-margin-top:20px">
+  <h3 class="sub">Newborn screening — the Guthrie test and its legacy</h3>
+
+  <div class="call ov">
+    <span class="call-lbl">Robert Guthrie (1916–1995) — the man who saved millions</span>
+    Guthrie developed the heel-prick blood test for PKU in 1963. A few drops of blood from a newborn's heel are spotted on filter paper ("Guthrie card"). The dried blood spot (DBS) is then tested for elevated phenylalanine using a bacterial inhibition assay (Bacillus subtilis requires phenylalanine to grow — a PKU sample supports more bacterial growth).<br><br>
+    <strong>Why it matters:</strong> PKU causes severe intellectual disability if untreated, but treatment is simple — a low-phenylalanine diet. Screening at birth, before brain damage occurs, prevents disability entirely. Guthrie's test transformed PKU from a leading cause of preventable intellectual disability into a manageable condition.
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--g)"></span><span class="acn">Modern expanded newborn screening — beyond PKU</span><span class="acv">▼</span></div>
+      <div class="acb">
+        Today, the same dried blood spot (Guthrie card) is analysed by <strong>tandem mass spectrometry (MS/MS)</strong>, which detects over 50 inborn errors of metabolism simultaneously from a single blood spot in minutes.<br><br>
+        <strong>Disorders screened in India's national programme:</strong> Congenital hypothyroidism (most common), PKU, congenital adrenal hyperplasia (CAH), G6PD deficiency, sickle-cell disease, biotinidase deficiency.<br><br>
+        <strong>The Rashtriya Bal Swasthya Karyakram (RBSK):</strong> India's national programme for screening children for birth defects, diseases, deficiencies, and developmental delays. Includes metabolic disorder screening — an important contemporary policy connection for UPSC.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══════════════════════════════
+     SECTION B: IMMUNOLOGICAL METHODS
+════════════════════════════════ -->
+<section id="immunological" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--pibg),#f5b8d4);color:#831843">B</div>
+    <div style="flex:1">
+      <h2 class="stitle">Immunological Methods <span class="sec-pt">📋 2015 · 2019</span></h2>
+      <p class="ssub">Blood group antigens, HLA system, and serology — genetic markers on cell surfaces</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+  <p class="pr">Immunological methods detect genetically determined antigens — molecular markers on cell surfaces that the immune system recognises as self or foreign. Each blood group antigen is the product of a specific gene allele. These markers are inherited in simple Mendelian fashion, making them ideal genetic markers for population studies, forensics, and paternity testing.</p>
+</section>
+
+<!-- ABO SYSTEM -->
+<section id="abo" style="scroll-margin-top:20px">
+  <h3 class="sub">ABO blood group system — the most studied genetic polymorphism in humans</h3>
+  <p class="pr">Discovered by Karl Landsteiner (1901) — Nobel Prize 1930. The ABO system is controlled by a single gene with three major alleles: I<sup>A</sup>, I<sup>B</sup>, and i. It demonstrates codominance (I<sup>A</sup> and I<sup>B</sup> are equally expressed), recessivity (i is recessive to both), and multiple allelism.</p>
+
+  <!-- ABO INTERACTIVE CARDS -->
+  <div class="bg-grid">
+    <div class="bg-card" onclick="this.classList.toggle('open')">
+      <div class="bg-head" style="border-left:4px solid #be123c">
+        <div class="bg-type" style="color:#be123c">Blood Group A</div>
+        <div class="bg-name">Genotype: I<sup>A</sup>I<sup>A</sup> or I<sup>A</sup>i</div>
+      </div>
+      <div class="bg-body">
+        <div class="bg-row"><span class="bg-key">Antigen on RBC</span><span class="bg-val" style="color:#be123c">A antigen</span></div>
+        <div class="bg-row"><span class="bg-key">Antibody in serum</span><span class="bg-val">Anti-B</span></div>
+        <div class="bg-row"><span class="bg-key">Can donate to</span><span class="bg-val">A, AB</span></div>
+        <div class="bg-row"><span class="bg-key">Can receive from</span><span class="bg-val">A, O</span></div>
+      </div>
+      <div class="bg-more">
+        <strong>Genetics:</strong> I<sup>A</sup>I<sup>A</sup> (homozygous) or I<sup>A</sup>i (heterozygous) — both give group A phenotype. The A allele encodes N-acetylgalactosaminyltransferase which adds GalNAc to the H antigen.<br><br>
+        <strong>India:</strong> Group A frequency varies — ~25% in South India, ~28% in North India. Higher in Indo-European than Dravidian populations.
+      </div>
+    </div>
+
+    <div class="bg-card" onclick="this.classList.toggle('open')">
+      <div class="bg-head" style="border-left:4px solid #1d4ed8">
+        <div class="bg-type" style="color:#1d4ed8">Blood Group B</div>
+        <div class="bg-name">Genotype: I<sup>B</sup>I<sup>B</sup> or I<sup>B</sup>i</div>
+      </div>
+      <div class="bg-body">
+        <div class="bg-row"><span class="bg-key">Antigen on RBC</span><span class="bg-val" style="color:#1d4ed8">B antigen</span></div>
+        <div class="bg-row"><span class="bg-key">Antibody in serum</span><span class="bg-val">Anti-A</span></div>
+        <div class="bg-row"><span class="bg-key">Can donate to</span><span class="bg-val">B, AB</span></div>
+        <div class="bg-row"><span class="bg-key">Can receive from</span><span class="bg-val">B, O</span></div>
+      </div>
+      <div class="bg-more">
+        <strong>Genetics:</strong> I<sup>B</sup>I<sup>B</sup> or I<sup>B</sup>i. The B allele encodes galactosyltransferase which adds galactose to the H antigen.<br><br>
+        <strong>Anthropological significance:</strong> Group B frequency highest in Central Asia (Mongols ~25%), high in India (~38% in some northern states), low in Western Europe (~10%), almost absent in Indigenous Americans (nearly 100% O). This geographic cline was used by early anthropologists (Hirszfeld brothers, 1919) to trace human migrations — first application of blood groups to population genetics.
+      </div>
+    </div>
+
+    <div class="bg-card" onclick="this.classList.toggle('open')">
+      <div class="bg-head" style="border-left:4px solid #6d28d9">
+        <div class="bg-type" style="color:#6d28d9">Blood Group AB</div>
+        <div class="bg-name">Genotype: I<sup>A</sup>I<sup>B</sup> (codominant)</div>
+      </div>
+      <div class="bg-body">
+        <div class="bg-row"><span class="bg-key">Antigen on RBC</span><span class="bg-val" style="color:#6d28d9">Both A and B</span></div>
+        <div class="bg-row"><span class="bg-key">Antibody in serum</span><span class="bg-val">None</span></div>
+        <div class="bg-row"><span class="bg-key">Can donate to</span><span class="bg-val">AB only</span></div>
+        <div class="bg-row"><span class="bg-key">Can receive from</span><span class="bg-val">All groups</span></div>
+      </div>
+      <div class="bg-more">
+        <strong>Codominance:</strong> Both I<sup>A</sup> and I<sup>B</sup> alleles are fully expressed — both A and B antigens present on RBC surface. Classic example of codominance in genetics (unlike dominance/recessivity). AB = "universal recipient" (in same ABO system). Rarest group in most populations (~3–5%).<br><br>
+        <strong>Genetics teaching value:</strong> ABO system demonstrates multiple allelism (3+ alleles at one locus), codominance, and simple Mendelian inheritance — all in one example.
+      </div>
+    </div>
+
+    <div class="bg-card" onclick="this.classList.toggle('open')">
+      <div class="bg-head" style="border-left:4px solid #15803d">
+        <div class="bg-type" style="color:#15803d">Blood Group O</div>
+        <div class="bg-name">Genotype: ii (homozygous recessive)</div>
+      </div>
+      <div class="bg-body">
+        <div class="bg-row"><span class="bg-key">Antigen on RBC</span><span class="bg-val">Neither A nor B (H antigen only)</span></div>
+        <div class="bg-row"><span class="bg-key">Antibody in serum</span><span class="bg-val">Anti-A AND Anti-B</span></div>
+        <div class="bg-row"><span class="bg-key">Can donate to</span><span class="bg-val">All groups (universal donor)</span></div>
+        <div class="bg-row"><span class="bg-key">Can receive from</span><span class="bg-val">O only</span></div>
+      </div>
+      <div class="bg-more">
+        <strong>The i allele is recessive:</strong> Only when homozygous (ii) is group O expressed. The i allele produces a non-functional glycosyltransferase — neither A nor B antigen is added to the H antigen backbone. The H antigen itself remains exposed.<br><br>
+        <strong>Geographic distribution:</strong> Group O is almost universal (~99%) in South American indigenous populations. High in Native Americans. Moderate globally (~45%). The near-fixation of O in Indigenous Americans suggests a founder effect (small number of ancestors carried only O alleles across the Bering Land Bridge).
+      </div>
+    </div>
+  </div>
+
+  <!-- ABO GENETICS DIAGRAM -->
+  <div class="viz-wrap">
+    <div class="viz-title">ABO blood group genetics — genotype to phenotype</div>
+    <svg width="100%" viewBox="0 0 680 200" style="display:block">
+      <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Headers -->
+      <text x="130" y="20" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#8a8478">Genotype</text>
+      <text x="340" y="20" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#8a8478">Allele relationship</text>
+      <text x="560" y="20" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#8a8478">Phenotype (blood group)</text>
+
+      <!-- Row 1 -->
+      <text x="130" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#4a4640">I^A I^A  or  I^A i</text>
+      <line x1="200" y1="48" x2="240" y2="48" stroke="#bdr2" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <text x="340" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">I^A dominant over i</text>
+      <line x1="430" y1="48" x2="470" y2="48" stroke="#bdr2" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <rect x="490" y="34" width="60" height="28" rx="6" fill="#fee2e2" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="520" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="14" font-weight="600" fill="#be123c">A</text>
+
+      <!-- Row 2 -->
+      <text x="130" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#4a4640">I^B I^B  or  I^B i</text>
+      <line x1="200" y1="88" x2="240" y2="88" stroke="#bdr2" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <text x="340" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">I^B dominant over i</text>
+      <line x1="430" y1="88" x2="470" y2="88" stroke="#bdr2" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <rect x="490" y="74" width="60" height="28" rx="6" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="520" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">B</text>
+
+      <!-- Row 3 -->
+      <text x="130" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#4a4640">I^A I^B</text>
+      <line x1="200" y1="128" x2="240" y2="128" stroke="#bdr2" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <text x="340" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#6d28d9">Codominant — both expressed</text>
+      <line x1="430" y1="128" x2="470" y2="128" stroke="#bdr2" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <rect x="490" y="114" width="60" height="28" rx="6" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="520" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="14" font-weight="600" fill="#6d28d9">AB</text>
+
+      <!-- Row 4 -->
+      <text x="130" y="172" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#4a4640">ii</text>
+      <line x1="200" y1="168" x2="240" y2="168" stroke="#bdr2" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <text x="340" y="172" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">i recessive — neither A nor B</text>
+      <line x1="430" y1="168" x2="470" y2="168" stroke="#bdr2" stroke-width="0.5" stroke-dasharray="3 2"/>
+      <rect x="490" y="154" width="60" height="28" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="520" y="172" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="14" font-weight="600" fill="#15803d">O</text>
+
+      <!-- Alleles note -->
+      <text x="130" y="192" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478" font-style="italic">3 alleles: I^A, I^B, i — located at chromosome 9q34 · 6 possible genotypes → 4 phenotypes</text>
+    </svg>
+  </div>
+
+  <div class="call bv">
+    <span class="call-lbl">ABO system in anthropology and forensics</span>
+    <strong>Anthropological use:</strong> ABO frequency mapping was the first molecular tool for studying human population history. Hirszfeld brothers (1919) surveyed Allied troops in WWI — found striking ABO frequency differences between Europeans and Asians, launching blood group anthropology.<br><br>
+    <strong>Forensic use:</strong> Blood, semen, saliva, and other body fluids are "secretors" (80% of people) who express ABO antigens in body fluids. Pre-DNA forensics relied heavily on blood grouping at crime scenes. Not conclusive but useful for exclusion.<br><br>
+    <strong>Paternity testing:</strong> ABO blood groups follow Mendelian rules precisely — if a child has blood group AB and the mother is group O (genotype ii), the father MUST have contributed an I<sup>A</sup> or I<sup>B</sup> allele. This can exclude men as fathers with certainty.
+  </div>
+</section>
+
+<!-- Rh SYSTEM -->
+<section id="rh" style="scroll-margin-top:20px">
+  <h3 class="sub">Rh blood group system &amp; haemolytic disease of the newborn (HDN)</h3>
+  <p class="pr">Discovered by Landsteiner and Wiener (1940) using rhesus monkey red blood cells (hence "Rh"). The most clinically significant component is the D antigen — the presence (Rh+) or absence (Rh−) of D antigen determines Rh status.</p>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Haemolytic disease of the newborn (HDN) — how Rh incompatibility causes it</div>
+    <svg width="100%" viewBox="0 0 680 250" style="display:block">
+      <defs><marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- FIRST PREGNANCY -->
+      <text x="165" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#15803d">First pregnancy</text>
+      <rect x="20" y="34" width="290" height="80" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+
+      <!-- Mother Rh- -->
+      <circle cx="70" cy="74" r="28" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+      <text x="70" y="70" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" font-weight="500" fill="#1d4ed8">Mother</text>
+      <text x="70" y="83" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1d4ed8">Rh−</text>
+
+      <!-- Foetus Rh+ -->
+      <circle cx="165" cy="74" r="20" fill="#ffe4e6" stroke="#fca5a5" stroke-width="1.5"/>
+      <text x="165" y="70" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" font-weight="500" fill="#be123c">Baby 1</text>
+      <text x="165" y="83" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">Rh+</text>
+
+      <text x="255" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">At birth: some foetal</text>
+      <text x="255" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Rh+ RBCs enter mother</text>
+      <text x="255" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">→ mother makes anti-D</text>
+
+      <text x="165" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Baby 1 — UNAFFECTED (antibodies form after delivery)</text>
+
+      <!-- Arrow to second pregnancy -->
+      <line x1="320" y1="74" x2="350" y2="74" stroke="#be123c" stroke-width="2" marker-end="url(#arr3)"/>
+
+      <!-- SECOND PREGNANCY -->
+      <text x="520" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#be123c">Second pregnancy (Rh+ baby)</text>
+      <rect x="360" y="34" width="300" height="80" rx="8" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+
+      <!-- Mother now sensitised -->
+      <circle cx="410" cy="74" r="28" fill="none" stroke="#be123c" stroke-width="2"/>
+      <text x="410" y="67" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" font-weight="500" fill="#be123c">Mother</text>
+      <text x="410" y="79" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">Rh−</text>
+      <text x="410" y="91" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#be123c">anti-D IgG!</text>
+
+      <!-- Anti-D crossing placenta -->
+      <line x1="438" y1="74" x2="488" y2="74" stroke="#be123c" stroke-width="1.5" marker-end="url(#arr3)"/>
+      <text x="463" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">IgG crosses</text>
+      <text x="463" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">placenta</text>
+
+      <!-- Foetus 2 affected -->
+      <circle cx="510" cy="74" r="26" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+      <text x="510" y="68" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" font-weight="500" fill="#be123c">Baby 2</text>
+      <text x="510" y="80" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">Rh+</text>
+      <text x="510" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#be123c">haemolysis!</text>
+
+      <text x="610" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">Anti-D destroys</text>
+      <text x="610" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">foetal Rh+ RBCs</text>
+      <text x="610" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">→ anaemia, jaundice</text>
+      <text x="610" y="97" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">→ kernicterus (brain)</text>
+
+      <!-- Second pregnancy consequences -->
+      <rect x="360" y="138" width="300" height="50" rx="6" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="510" y="156" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#be123c">Baby 2 consequences (if untreated)</text>
+      <text x="510" y="172" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Hydrops fetalis | Severe anaemia | Kernicterus (brain damage) | Death</text>
+
+      <!-- Prevention -->
+      <rect x="20" y="210" width="640" height="36" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="340" y="226" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#15803d">Prevention: Anti-D immunoglobulin (Rhogam/WinRho) to Rh− mother within 72 hrs of first delivery — blocks sensitisation</text>
+      <text x="340" y="240" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Also given at 28 wks gestation and after any event that might cause foetal-maternal haemorrhage (amniocentesis, trauma)</text>
+    </svg>
+  </div>
+
+  <div class="call gv">
+    <span class="call-lbl">Rh genetics — codominance and multiple alleles</span>
+    The Rh system is encoded by two closely linked genes: RHD (D antigen) and RHCE (C/c and E/e antigens). Rh+ = at least one copy of RHD gene present (either homozygous DD or heterozygous Dd). Rh− = both copies of RHD deleted (genotype dd — both chromosomes lack the RHD gene).<br><br>
+    <strong>Clinical rule:</strong> Rh− mother × Rh+ father (Dd) → 50% chance each pregnancy has Rh+ baby → risk of HDN in second and subsequent pregnancies.
+  </div>
+</section>
+
+<!-- MN SYSTEM -->
+<section id="mn" style="scroll-margin-top:20px">
+  <h3 class="sub">MN blood group system — codominance and population genetics</h3>
+  <div class="call tv">
+    <span class="call-lbl">MN system — the textbook codominance example</span>
+    Discovered by Landsteiner and Levine (1927). Controlled by a single gene (GYPA) with two codominant alleles: L<sup>M</sup> and L<sup>N</sup>.<br><br>
+    <strong>Genotypes and phenotypes:</strong><br>
+    L<sup>M</sup>L<sup>M</sup> → Blood group M (M antigen only)<br>
+    L<sup>N</sup>L<sup>N</sup> → Blood group N (N antigen only)<br>
+    L<sup>M</sup>L<sup>N</sup> → Blood group MN (BOTH antigens expressed — perfect codominance)<br><br>
+    <strong>Anthropological value:</strong> MN frequencies vary dramatically between populations. Group N is rare in Native Americans (~1%) but common in Australian Aboriginal populations (~60%). Used extensively in early human migration studies. Also useful in paternity exclusion — if child is M and mother is N, the father MUST have contributed L<sup>M</sup>.
+  </div>
+</section>
+
+<!-- HLA SYSTEM -->
+<section id="hla" style="scroll-margin-top:20px">
+  <h3 class="sub">HLA system — the most polymorphic genetic system in humans</h3>
+  <p class="pr">The Human Leukocyte Antigen (HLA) system is encoded by a cluster of genes on chromosome 6p21.3 — the Major Histocompatibility Complex (MHC). HLA antigens are cell-surface proteins that present peptide fragments to T-lymphocytes, forming the basis of immune self/non-self recognition.</p>
+
+  <div class="call pv">
+    <span class="call-lbl">Why HLA is the most polymorphic system in the human genome</span>
+    There are over 13,000 known HLA alleles across the HLA genes. No other genetic system in humans comes close. This extreme polymorphism evolved to maximise immune response diversity against diverse pathogens across human populations. Every individual (except identical twins) has a unique HLA type.
+  </div>
+
+  <div class="hla-uses">
+    <div class="hla-use">
+      <div style="font-size:20px;margin-bottom:6px">🏥</div>
+      <div class="hla-use-title">Organ transplantation</div>
+      <div class="hla-use-desc">HLA matching between donor and recipient determines graft acceptance vs rejection. The better the match, the longer the graft survives. Kidney transplants require HLA-A, B, DR matching. Bone marrow transplants require even tighter matching (graft-vs-host disease risk).</div>
+    </div>
+    <div class="hla-use">
+      <div style="font-size:20px;margin-bottom:6px">🧬</div>
+      <div class="hla-use-title">Disease association</div>
+      <div class="hla-use-desc">HLA-B27 is present in 90% of ankylosing spondylitis patients (vs 8% in population). HLA-DR3/DR4 associated with type 1 diabetes. HLA-DQ2/DQ8 associated with coeliac disease. These associations help understand autoimmune disease genetics.</div>
+    </div>
+    <div class="hla-use">
+      <div style="font-size:20px;margin-bottom:6px">🌍</div>
+      <div class="hla-use-title">Population genetics</div>
+      <div class="hla-use-desc">HLA haplotype frequencies differ markedly between populations — Caucasians, Africans, Asians, and Aboriginal groups each have characteristic HLA profiles. Used to trace prehistoric migrations, admixture, and founding events. Indian tribes show HLA patterns consistent with their geographic and linguistic isolation.</div>
+    </div>
+    <div class="hla-use">
+      <div style="font-size:20px;margin-bottom:6px">⚖️</div>
+      <div class="hla-use-title">Forensics &amp; paternity</div>
+      <div class="hla-use-desc">Pre-DNA forensics used HLA typing for identity and paternity. The probability of two unrelated individuals sharing the same HLA type is very low (~1:100,000). Now supplemented by STR-based DNA profiling but HLA typing still used in complex cases.</div>
+    </div>
+    <div class="hla-use">
+      <div style="font-size:20px;margin-bottom:6px">💉</div>
+      <div class="hla-use-title">Vaccine design</div>
+      <div class="hla-use-desc">Vaccines must present antigens via HLA molecules to activate T cells. Knowing HLA frequencies in target populations allows design of vaccines that work across diverse ethnic groups. HLA supertype analysis guides epitope selection in universal vaccines.</div>
+    </div>
+    <div class="hla-use">
+      <div style="font-size:20px;margin-bottom:6px">👶</div>
+      <div class="hla-use-title">Bone marrow / stem cell donation</div>
+      <div class="hla-use-desc">Stem cell transplantation requires very close HLA matching (especially HLA-A, B, C, DRB1, DQB1). Donor registries (like DKMS, DATRI in India) collect HLA types. Siblings have 25% chance of being HLA-identical. South Asian donors are critically under-represented globally.</div>
+    </div>
+  </div>
+
+  <div class="call piv">
+    <span class="call-lbl">Immunogenetics — the 2015 UPSC 15M topic</span>
+    <strong>Immunogenetics</strong> = the study of genetic control of the immune response. It encompasses:<br>
+    (1) Genetics of blood group systems (ABO, Rh, MN, HLA) — all are genetically determined antigens<br>
+    (2) Genetic basis of immune response genes (Ir genes = HLA-DR/DQ/DP)<br>
+    (3) Genetic basis of immunodeficiency disorders (SCID, DiGeorge syndrome)<br>
+    (4) Population genetics of immune gene variation — why some populations resist certain infections<br>
+    (5) Genetic basis of autoimmune diseases (HLA associations)<br><br>
+    The HLA system is the heart of immunogenetics — any question on "immunogenetics" should centre on HLA: what it is, its polymorphism, its role in transplantation, disease associations, and population studies.
+  </div>
+</section>
+
+<!-- FORENSIC SEROLOGY -->
+<section id="forensic-imm" style="scroll-margin-top:20px">
+  <h3 class="sub">Forensic serology — immunological methods in crime investigation</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--pi)"></span><span class="acn">Precipitin test — identifying human vs animal blood</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Principle:</strong> When human antibodies (anti-human serum raised in rabbits) are added to a bloodstain, they form a precipitate (antigen-antibody complex) only with human blood. Non-human blood gives no precipitate.<br><br>
+        <strong>Developed by:</strong> Paul Uhlenhuth (1901) — first used in a murder case (the Lucie Berlin murder) to confirm bloodstains as human origin.<br><br>
+        <strong>Forensic significance:</strong> Establishes whether blood at a crime scene is human — before any blood group typing or DNA analysis is attempted. Still used as a screening test today, though species identification is now more accurately done by DNA analysis.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--pi)"></span><span class="acn">ABO secretor status — body fluid analysis</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Secretor status:</strong> ~80% of people are "secretors" — they express ABO blood group antigens not just on RBCs but in all body fluids (saliva, semen, vaginal secretions, tears, sweat). 20% are "non-secretors" — ABO antigens confined to RBCs only.<br><br>
+        <strong>Genetics:</strong> Secretor status determined by the <em>FUT2</em> gene (chromosome 19). Secretor (Se) is dominant over non-secretor (se). Genotypes SeSe or Sese = secretor; sese = non-secretor.<br><br>
+        <strong>Forensic use:</strong> Saliva, semen, or vaginal swabs at crime scenes → ABO type the fluid → if secretor, blood group can be determined from the fluid, helping identify or exclude suspects. Pre-DNA era tool; still useful as a preliminary test.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--pi)"></span><span class="acn">Paternity exclusion using blood groups</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>The principle:</strong> A child receives one allele from each parent. If a child has a blood group antigen that neither their mother nor the alleged father could have contributed, the alleged father is excluded.<br><br>
+        <strong>Example:</strong> Child is blood group AB (I<sup>A</sup>I<sup>B</sup>). Mother is group O (ii). The child received I<sup>B</sup> from the father. If the alleged father is group O (ii), he cannot have contributed I<sup>B</sup> → EXCLUDED as father.<br><br>
+        <strong>Limitation:</strong> Blood group analysis can EXCLUDE (with 100% certainty) but cannot INCLUDE (cannot prove paternity, only reduce the probability of exclusion). DNA testing gives far higher power of inclusion. In India, the Supreme Court has ruled DNA testing is permissible in paternity disputes under section 112 of the Evidence Act.<br><br>
+        <strong>Probability of exclusion:</strong> ABO alone excludes ~18% of falsely accused men. ABO + MN + Rh + HLA together can exclude ~95%. STR-based DNA profiling achieves 99.999%+.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- COMPARISON TABLE -->
+<section id="compare" style="scroll-margin-top:20px">
+  <h3 class="sub">Biochemical vs Immunological methods — exam-ready comparison</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Dimension</th><th>Biochemical methods</th><th>Immunological methods</th></tr>
+      <tr><td><strong>What they detect</strong></td><td>Enzyme activity or absence; metabolite accumulation; protein variants</td><td>Cell-surface antigen presence/absence; antibody reactions</td></tr>
+      <tr><td><strong>Level of genetic expression</strong></td><td>Enzymatic/metabolic level — downstream of gene</td><td>Antigenic/protein level — direct gene product on cell surface</td></tr>
+      <tr><td><strong>Key founder</strong></td><td>Archibald Garrod (1902–1909) — inborn errors concept</td><td>Karl Landsteiner (1901) — ABO blood groups</td></tr>
+      <tr><td><strong>Primary tool</strong></td><td>Enzyme assay, electrophoresis, chromatography, mass spectrometry</td><td>Agglutination, precipitin test, ELISA, flow cytometry</td></tr>
+      <tr><td><strong>Main genetic applications</strong></td><td>Diagnosis of inborn errors; newborn screening; carrier detection; haemoglobin variants</td><td>Blood group typing; paternity testing; organ matching; population genetics; forensics</td></tr>
+      <tr><td><strong>Best for</strong></td><td>Diseases where enzyme is deficient (autosomal recessive disorders)</td><td>Studies requiring population-level genetic markers; transplantation; forensics</td></tr>
+      <tr><td><strong>Limitation</strong></td><td>Cannot detect DNA mutations that don't affect enzyme activity; cannot identify carriers for dominant disorders</td><td>Cannot detect intracellular genetic events; blood group typing can exclude but not confirm paternity</td></tr>
+      <tr><td><strong>India PYQ relevance</strong></td><td>PKU, albinism in tribal communities, newborn screening policy (RBSK)</td><td>HLA population studies in Indian tribes; sickle-cell (Hb electrophoresis); thalassaemia screening</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ALL PYQs -->
+<section id="pyqs" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">Q</div>
+    <div style="flex:1"><h2 class="stitle">All PYQs — Pillar 3</h2><p class="ssub">2015 · 2016 · 2017 · 2019 · 2020 — five questions fully mapped</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="pyq open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span style="font-size:14px">📋</span>
+      <span class="pyq-hdr-t">PYQs — Biochemical &amp; Immunological Methods</span>
+      <span class="pyq-hdr-c">5 questions · 2015–2020</span>
+      <span class="pyq-hdr-a">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <!-- 2015 -->
+      <div class="pyq-card open">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y15">2015</span><span class="marks">15M</span>
+          <div class="pyq-q">Write a short note on Immunogenetics.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>15M short note = substantial coverage. Define immunogenetics → scope (blood groups, HLA, immune response genes) → HLA system in detail (polymorphism, transplantation, disease associations, population genetics) → applications in India (tribal HLA studies, bone marrow registry). The HLA system should occupy ~60% of this answer.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Define immunogenetics</div><div class="psd">Immunogenetics is the study of genetic factors controlling the immune response and immune-related molecules. It encompasses: (a) genetics of blood group antigens (ABO, Rh, MN, Kell, Duffy systems), (b) genetics of the HLA system (MHC), (c) genetic basis of immune response variation between individuals and populations, (d) genetic disorders of immunity.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Blood group systems — brief coverage</div><div class="psd">ABO (Karl Landsteiner, 1901) — first proven human polymorphism. Controlled by 3 alleles (I^A, I^B, i) at chromosome 9. Demonstrates multiple allelism and codominance. Rh system (D antigen) — clinical significance in HDN. MN system — perfect codominance, used in early population genetics.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">HLA system — the centrepiece of immunogenetics</div><div class="psd">Located on chromosome 6p21.3 (MHC region). Three classes: Class I (HLA-A, B, C — on all nucleated cells, present to CD8+ T cells), Class II (HLA-DR, DQ, DP — on antigen-presenting cells, present to CD4+ T cells), Class III (complement proteins). Extreme polymorphism: 13,000+ alleles. Each person has a unique HLA haplotype (except identical twins).</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Applications — 4 dimensions</div><div class="psd">(a) <strong>Transplantation:</strong> HLA matching determines graft survival — kidney, bone marrow, liver transplants. (b) <strong>Disease association:</strong> HLA-B27 in 90% of ankylosing spondylitis; HLA-DR4 in rheumatoid arthritis; HLA-DQ2/DQ8 in coeliac disease. (c) <strong>Population genetics:</strong> HLA haplotype frequencies are population-specific — used to trace human migrations; Indian tribes show distinct HLA profiles consistent with isolation. (d) <strong>Forensics/paternity:</strong> HLA typing used pre-DNA era; still supplements STR analysis in complex cases.</div><div class="pse">"The HLA system is the most genetically polymorphic system known in any species — a testament to the evolutionary pressure of pathogen diversity on the human immune genome." — strong concluding line.</div></div></div>
+          <div class="kws"><span class="kw">HLA polymorphism</span><span class="kw">MHC</span><span class="kw">Chromosome 6p21</span><span class="kw">Class I / II / III</span><span class="kw">Transplantation</span><span class="kw">HLA-B27</span><span class="kw">Ankylosing spondylitis</span><span class="kw">Population genetics</span></div>
+          <span class="stip">✓ HLA system must dominate: 3 classes + chromosome 6 + transplantation + disease association + population genetics = full marks</span>
+        </div>
+      </div>
+
+      <!-- 2020 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y20">2020</span><span class="marks">10M</span>
+          <div class="pyq-q">Write a short note on inborn errors of metabolism.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Garrod (1909) → concept of metabolic block → the four original inborn errors → explain mechanism using one example in detail (PKU is best) → Mendelian inheritance → diagnosis (enzyme assay, metabolite detection) → treatment → contemporary relevance (newborn screening). Draw the PKU pathway if space allows.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Garrod and the concept</div><div class="psd">Archibald Garrod (1909) proposed that certain human metabolic diseases represent genetic blocks at specific enzymatic steps — "inborn errors of metabolism." He identified four — alkaptonuria, albinism, cystinuria, pentosuria — and noted their Mendelian recessive inheritance, especially with consanguineous parents.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">The metabolic block principle</div><div class="psd">Gene defect → enzyme absent/non-functional → metabolic pathway blocked → (1) substrate accumulates (often toxic), (2) product absent (causing deficiency symptoms), (3) alternative pathway activated (producing abnormal metabolites). One principle explains ALL inborn errors.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">PKU as the model example</div><div class="psd">Phenylalanine hydroxylase (PAH) deficiency → phenylalanine accumulates → overflow to phenylpyruvate in urine → brain damage (intellectual disability), pale features, musty odour. Autosomal recessive. Ferric chloride urine test turns green. Guthrie test (1963) for neonatal screening. Treatment: low-phenylalanine diet from birth → prevents brain damage completely.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Other key examples + conclusion</div><div class="psd">Alkaptonuria (black urine, Garrod's original), Galactosaemia (milk intolerance, liver damage), Tay-Sachs (ganglioside accumulation, neurodegeneration, high in Ashkenazi Jews), Albinism (melanin absent, elevated in some Indian tribal communities). Conclusion: Inborn errors validate the "one gene — one enzyme" hypothesis (Beadle & Tatum, 1941 — Nobel Prize 1958) and demonstrate that genes act through biochemical pathways.</div><div class="pse">India angle: RBSK (Rashtriya Bal Swasthya Karyakram) includes metabolic screening — connect biochemical genetics to national health policy.</div></div></div>
+          <div class="kws"><span class="kw">Garrod 1909</span><span class="kw">Metabolic block</span><span class="kw">PKU</span><span class="kw">Phenylalanine hydroxylase</span><span class="kw">Guthrie test</span><span class="kw">Beadle & Tatum</span><span class="kw">RBSK</span></div>
+        </div>
+      </div>
+
+      <!-- 2019 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y19">2019</span><span class="marks">10M</span>
+          <div class="pyq-q">ABO blood group system — forensic and anthropological significance.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>ABO genetics (alleles + genotypes briefly) → forensic uses (precipitin test, secretor status, paternity exclusion) → anthropological uses (population genetics, migration studies, Hirszfeld brothers). Equal weight to forensic and anthropological — don't neglect either.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">ABO genetics — brief</div><div class="psd">Three alleles (I^A, I^B, i), chromosome 9, 6 genotypes → 4 phenotypes. I^A and I^B codominant; i recessive. Karl Landsteiner (1901) discovered the system — Nobel Prize 1930.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Forensic significance</div><div class="psd">(a) Species identification: Precipitin test (Uhlenhuth, 1901) — anti-human serum forms precipitate with human blood only. First forensic immunological method. (b) Secretors (80% of people) express ABO antigens in saliva, semen, sweat → body fluids at crime scene can be blood-typed. (c) Paternity exclusion: ABO follows Mendelian rules exactly — a child cannot have an allele neither parent possesses. Exclusion is 100% certain; inclusion requires DNA confirmation.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Anthropological significance</div><div class="psd">(a) Hirszfeld brothers (1919): first population blood group survey of Allied troops in WWI — showed A higher in Europeans, B higher in Asians → birth of blood group anthropology. (b) ABO frequencies vary between populations: Group O near universal in Native Americans (founder effect); Group B highest in Central Asia → follows Silk Route. (c) ABO data contributed to disproving racial typology — Mourant and colleagues showed ABO gradients cut across racial boundaries (clinal, not racial distribution). (d) India: High B frequency in North India, higher O and A in South India — reflects Indo-European vs Dravidian genetic history.</div><div class="pse">"ABO blood groups were the first molecular window into human population history — opening a scientific era that DNA analysis would eventually complete."</div></div></div>
+          <div class="kws"><span class="kw">Precipitin test</span><span class="kw">Uhlenhuth</span><span class="kw">Secretor status</span><span class="kw">Hirszfeld brothers</span><span class="kw">Blood group anthropology</span><span class="kw">Clines</span><span class="kw">Paternity exclusion</span></div>
+          <span class="stip">✓ Hirszfeld brothers (1919) + clinal distribution + India context = differentiating marks</span>
+        </div>
+      </div>
+
+      <!-- 2016 -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y16">2016</span><span class="marks">10M</span>
+          <div class="pyq-q">Role of electrophoresis in the study of genetic disorders.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Define electrophoresis → principle → types (gel, PAGE, agarose) → role in detecting haemoglobin disorders (sickle-cell, thalassaemia) → protein polymorphisms in population genetics → DNA electrophoresis (bridge to molecular methods). Give a concrete haemoglobin pattern example.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Principle</div><div class="psd">Charged molecules migrate through a gel matrix under an electric field. Rate of migration depends on size, shape, and net charge. Each protein variant (allele product) has a characteristic migration distance — creating a unique "banding pattern" or electrophoretic fingerprint.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Haemoglobin electrophoresis — the classic application</div><div class="psd">HbA (normal) migrates fastest (most negative charge). HbS (sickle cell — Glu→Val substitution at position 6 of beta chain) migrates slower. HbC even slower. Pattern: Normal = single HbA band. Sickle disease (HbSS) = single HbS band. Carrier (HbAS) = two bands (HbA + HbS). This is the definitive diagnostic test for sickle-cell disease and carrier detection. Used for thalassaemia screening: elevated HbA2 (>3.5%) confirms beta thalassaemia trait.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Protein polymorphism in population genetics</div><div class="psd">Before DNA sequencing, electrophoresis of serum proteins and isoenzymes (allozymes) was the primary tool for studying genetic variation between populations. Lewontin (1972): electrophoretic allozyme data from 17 loci — showed 85% of human genetic variation is within races, only 15% between. This was the first molecular evidence against biological validity of race.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">DNA electrophoresis — bridge to molecular methods</div><div class="psd">Agarose gel electrophoresis separates DNA fragments by size — basis of RFLP, PCR product analysis, Southern blotting. DNA runs from negative to positive electrode (negatively charged phosphate backbone). Smaller fragments migrate further. Stained with ethidium bromide (now safer SYBR dyes) and visualised under UV.</div></div></div>
+          <div class="kws"><span class="kw">HbA HbS HbC migration</span><span class="kw">Allozymes</span><span class="kw">Lewontin 1972</span><span class="kw">HbA2 thalassaemia</span><span class="kw">Agarose gel</span><span class="kw">85% within races</span></div>
+        </div>
+      </div>
+
+      <!-- 2017 biochemical section -->
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y17">2017</span><span class="marks">20M</span>
+          <div class="pyq-q">Briefly describe the various methods used in the genetic study of man. [biochemical &amp; immunological section]</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">Pillar 3 contribution to the 2017 master answer</span>In the full 20M answer, biochemical + immunological together deserve about 80–100 words. Two crisp paragraphs — one on biochemical (Garrod, enzyme assay, electrophoresis) and one on immunological (blood groups, HLA). Don't over-expand here — save word count for all 6 method families.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Biochemical methods paragraph</div><div class="psd">Biochemical methods detect genetic disorders at the protein/enzyme level. Enzyme assays measure enzyme activity — Tay-Sachs carrier detection by hexosaminidase A assay; PKU by phenylalanine hydroxylase activity. Electrophoresis reveals haemoglobin variants (HbA, HbS, HbC) — diagnostic for sickle-cell disease and thalassaemia. Newborn screening (Guthrie test) identifies PKU before brain damage occurs. Garrod (1909) established the conceptual foundation: inborn errors of metabolism result from specific enzyme deficiencies.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Immunological methods paragraph</div><div class="psd">Immunological methods use antigen-antibody reactions to detect genetically determined cell-surface markers. ABO and Rh blood group typing (Landsteiner, 1901) — used in forensics, paternity testing, and population genetics. HLA typing (chromosome 6 MHC region) — critical for organ transplantation matching and reveals population-specific genetic patterns. Precipitin test identifies human blood at crime scenes. Pre-DNA era immunological methods provided the first molecular tools for human population genetic studies.</div></div></div>
+          <div class="kws"><span class="kw">Garrod</span><span class="kw">Enzyme assay</span><span class="kw">Guthrie test</span><span class="kw">Haemoglobin electrophoresis</span><span class="kw">HLA transplantation</span><span class="kw">Landsteiner</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- QUIZ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--gbg);color:var(--g)">✓</div>
+    <div style="flex:1"><h2 class="stitle">Quiz — 10 questions · Pillar 3</h2></div>
+    <div class="sline"></div>
+  </div>
+  <div class="qwrap">
+    <div id="qa">
+      <div class="prog"><div class="prog-f" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--tx3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="qq" id="qt"></div>
+      <div class="qopts" id="qo"></div>
+      <div class="qfb" id="qf"></div>
+      <button class="qnxt" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div style="text-align:center;padding:24px">
+        <div class="qsbig" id="qfin"></div>
+        <div style="font-size:15px;color:var(--tx2);margin-top:6px" id="qpct"></div>
+        <div style="font-size:13px;color:var(--tx3);margin-top:4px" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="qnxt show" onclick="rst()">Retake</button>
+        <a href="p1-9-1-pillar2-cytogenetic.html" class="btn ghost">← Pillar 2</a>
+        <a href="dashboard.html" class="btn ghost">Dashboard</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+function toggleSb(){document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')}
+function toggleTree(id){const c=document.getElementById(id);c.classList.toggle('open');c.previousElementSibling.classList.toggle('open')}
+function acc(h){h.parentElement.classList.toggle('open')}
+function togglePyq(h){h.parentElement.classList.toggle('open')}
+function togglePyqCard(h){h.parentElement.classList.toggle('open')}
+
+let gelRun=false;
+function runGel(){
+  if(gelRun)return;gelRun=true;
+  document.getElementById('b-aa').style.left='72%';
+  document.getElementById('b-ss').style.left='54%';
+  document.getElementById('b-as-a').style.left='72%';
+  document.getElementById('b-as-s').style.left='52%';
+  document.getElementById('b-ac-a').style.left='72%';
+  document.getElementById('b-ac-c').style.left='34%';
+  document.getElementById('b-f').style.left='80%';
+}
+function resetGel(){
+  gelRun=false;
+  ['b-aa','b-ss','b-as-a','b-as-s','b-ac-a','b-ac-c','b-f'].forEach(id=>{
+    const el=document.getElementById(id);
+    el.style.transition='none';el.style.left='2%';
+    setTimeout(()=>el.style.transition='left 1.2s ease',50);
+  });
+  document.getElementById('b-as-s').style.transition='none';
+  document.getElementById('b-as-s').style.left='2%';
+  setTimeout(()=>document.getElementById('b-as-s').style.transition='left 1.4s ease',50);
+  document.getElementById('b-ac-c').style.transition='none';
+  document.getElementById('b-ac-c').style.left='2%';
+  setTimeout(()=>document.getElementById('b-ac-c').style.transition='left 1.6s ease',50);
+}
+
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch,.tr a').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+
+const QS=[
+  {q:"Archibald Garrod coined the term 'inborn errors of metabolism' in 1909. What was his fundamental insight about the relationship between genes and disease?",o:["All diseases are caused by chromosomal abnormalities","Specific enzyme deficiencies block specific metabolic steps, causing diseases with predictable biochemical consequences — the first 'one gene → one enzyme' logic","Infectious diseases have genetic bases","Blood group differences cause metabolic diseases"],a:1,e:"Garrod (1909) proposed that certain hereditary conditions result from the failure of a specific enzymatic step in metabolism — a 'metabolic block.' He identified alkaptonuria, albinism, cystinuria, and pentosuria as the first examples. This directly anticipated Beadle & Tatum's 'one gene, one enzyme' hypothesis (1941, Nobel Prize 1958)."},
+  {q:"In PKU (phenylketonuria), phenylalanine accumulates because PAH enzyme is absent. The intellectual disability in untreated PKU results from:",o:["Absence of tyrosine (downstream product)","Toxic accumulation of phenylalanine and its overflow metabolites (phenylpyruvate) disrupting brain development","Deficiency of melanin in the brain","Elevated blood glucose"],a:1,e:"High phenylalanine is directly neurotoxic — it competes with other large neutral amino acids for transport across the blood-brain barrier, disrupting neurotransmitter synthesis (especially serotonin and dopamine). Phenylpyruvate (overflow metabolite) also contributes. This is substrate toxicity — the upstream accumulation is the problem, not the downstream product deficiency."},
+  {q:"The Guthrie test (1963) detects PKU in newborns. What is its underlying principle?",o:["It measures blood glucose levels in the heel-prick sample","It uses a bacterial inhibition assay — B. subtilis growth is inhibited in normal samples but stimulated in PKU samples where phenylalanine is elevated","It stains urine with ferric chloride","It counts chromosomes in dried blood spots"],a:1,e:"Guthrie used Bacillus subtilis spores suspended in agar containing a phenylalanine antagonist (beta-2-thienyl-alanine). Normal blood spots produce small bacterial growth halos. PKU samples (high phenylalanine) overwhelm the antagonist, producing larger halos. A simple, cheap, population-scale test that prevents intellectual disability through early dietary intervention."},
+  {q:"A person with blood group AB has genotype I^A I^B. This is the classic example of which genetic phenomenon?",o:["Complete dominance","Epistasis","Codominance — both I^A and I^B alleles are fully expressed simultaneously","Incomplete dominance"],a:2,e:"Codominance: both alleles are fully and simultaneously expressed in the heterozygote — both A and B antigens appear on the red blood cell surface. This differs from incomplete dominance (blended phenotype) and complete dominance (one allele masks the other). The ABO system also demonstrates multiple allelism (3+ alleles at one locus) — a comprehensive Mendelian genetics example."},
+  {q:"Haemolytic disease of the newborn (HDN) occurs when an Rh− mother has an Rh+ second child. Why is the FIRST pregnancy usually unaffected?",o:["The first baby is always Rh−","Anti-D antibodies form slowly after birth of the first Rh+ baby — they are not present during the first pregnancy to cross the placenta and harm the foetus","The placenta blocks all antibodies in the first pregnancy","The first baby has immune protection from the mother"],a:1,e:"During the first Rh+ pregnancy, foetal-maternal haemorrhage at delivery introduces Rh+ red blood cells into the Rh− mother's circulation. The mother's immune system mounts a primary response and makes anti-D IgM (which cannot cross the placenta) slowly. By the time IgG anti-D is produced, the baby is born. The second pregnancy triggers a rapid secondary (anamnestic) IgG response — IgG crosses the placenta and destroys foetal Rh+ red blood cells."},
+  {q:"The 2015 UPSC question asked about 'immunogenetics.' Which genetic system sits at the centre of immunogenetics?",o:["ABO blood group system","The HLA (Human Leukocyte Antigen) system on chromosome 6 — the most polymorphic genetic system in humans","The Rh blood group system","The MN blood group system"],a:1,e:"Immunogenetics = genetic control of the immune system. The HLA system (MHC region, chromosome 6p21.3) is its centrepiece — it encodes the molecules that present antigens to T lymphocytes. With 13,000+ alleles, it is the most polymorphic system in the human genome. Applications: organ transplantation matching, autoimmune disease associations (HLA-B27 in ankylosing spondylitis), and population genetics (HLA haplotype frequencies trace human migrations)."},
+  {q:"In haemoglobin electrophoresis, HbS (sickle haemoglobin) migrates more slowly than HbA. What is the molecular basis of this difference?",o:["HbS is larger in molecular weight","A single amino acid substitution (Glu→Val at position 6 of beta chain) — glutamate is negatively charged, valine is neutral — reduces the net negative charge of HbS, making it migrate more slowly","HbS is denatured and cannot migrate","HbS is bound to the red blood cell membrane"],a:1,e:"The HbS mutation: glutamic acid (negatively charged, hydrophilic) at position 6 of the beta-globin chain is replaced by valine (neutral, hydrophobic). This reduces the net negative charge of HbS compared to HbA. Under an electric field, HbA migrates faster toward the positive electrode; HbS lags behind. This creates distinct, diagnostically clear band positions on electrophoresis gel."},
+  {q:"Lewontin's 1972 electrophoretic allozyme study is cited in anthropological genetics. What was its key finding?",o:["Most human genetic variation is between racial groups","85% of human genetic variation is WITHIN populations/races; only 15% is between races — undermining biological validity of racial classification","Human races have been evolving separately for millions of years","Blood groups determine intelligence"],a:1,e:"Lewontin (1972) analysed allozyme (allelic enzyme variant) frequencies from 17 loci across 7 major 'races.' Found 85.4% of variation within groups, only 6.3% between groups within 'races,' and 8.3% between major 'races.' Conclusion: the amount of genetic variation between human races is so small relative to within-group variation that 'race' has no biological utility as a genetic classification. Pre-DNA; DNA studies (e.g., Rosenberg et al.) broadly confirm this finding."},
+  {q:"The Hirszfeld brothers (1919) conducted the first blood group population survey. Why is their work considered foundational for anthropological genetics?",o:["They discovered the ABO blood group system","They surveyed ABO frequencies in Allied troops from different nations during WWI — showing different populations have characteristic ABO frequencies, and linking blood group distributions to human migrations and population history","They proved blood groups are inherited","They used blood groups in forensics for the first time"],a:1,e:"Hanka and Ludwik Hirszfeld (1919) studied 8,000 Allied soldiers in Macedonia. They found striking differences: Group A high in West Europeans, Group B high in Indians and Asians. They proposed a 'biochemical race index' (A/B ratio). This launched blood group anthropology — the systematic use of genetic markers to study human population history. Though their racial interpretation was later rejected, the methodology of mapping gene frequencies across populations became foundational for population genetics."},
+  {q:"In paternity testing using blood groups, ABO analysis can EXCLUDE a falsely accused man with 100% certainty but cannot INCLUDE (prove) paternity. Why?",o:["Blood groups are not inherited","Exclusion is certain because a child cannot carry an allele that neither biological parent contributed. Inclusion is probabilistic because many men in the population share the same blood group","Blood groups change with age","The child's blood group is determined entirely by the mother"],a:1,e:"Exclusion is logically definitive: if a child has blood group AB but the alleged father is group O (ii), he cannot have contributed I^A or I^B — exclusion is certain. Inclusion (supporting paternity) is probabilistic, not certain: a man with group B could be the father, but so could millions of other group B men in the population. ABO alone excludes ~18% of falsely accused men. DNA STR analysis achieves 99.999%+ probability of inclusion."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw()}
+function draw(){
+  if(qi>=QS.length){done();return}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='qopt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b)});
+  document.getElementById('qf').className='qfb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='qnxt';
+}
+function ans(i,btn){
+  document.querySelectorAll('.qopt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='qfb show ok';fb.textContent='✓ '+q.e;sc++}
+  else{btn.classList.add('wrong');document.querySelectorAll('.qopt')[q.a].classList.add('correct');fb.className='qfb show no';fb.textContent='✗ '+q.e}
+  document.getElementById('qn').className='qnxt show';
+}
+function nxt(){qi++;draw()}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% — '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review Garrod, blood groups and HLA fundamentals.','Revisit electrophoresis and immunogenetics.','Good — core concepts understood.','Strong — exam-ready.','Excellent — ace any biochemical genetics question.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init()}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

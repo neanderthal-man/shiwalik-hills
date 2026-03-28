@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prehistoric Archaeology · UPSC Anthropology</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Principles of Prehistoric Archaeology</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Principles & Concepts of Prehistoric Archaeology</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Relative Dating Methods</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Absolute Dating Methods</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Stone Tool Industries: Paleolithic to Neolithic</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Indian Prehistory & Archaeological Sites</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Dating Methods</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Paleolithic Industries</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Indian Sites</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 1.8</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Prehistoric Archaeology</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 1.8</span>
+      <h1 class="chapter-title">Principles of Prehistoric Archaeology<br><em>Dating Methods · Stone Tool Industries · Prehistoric Cultures · Indian Prehistory</em></h1>
+      <p class="chapter-intro">Prehistoric archaeology reconstructs human cultures from material remains spanning millions of years before written records. This unit examines the foundational principles (stratigraphy, typology, context), relative and absolute dating methods (C-14, K-Ar, TL, dendrochronology), the evolution of stone tool industries from the Oldowan through the Neolithic, and India's rich prehistoric heritage from 1.5 million-year-old Acheulean sites to the Harappan Civilization. Understanding dating methodology is critical for UPSC — examiners expect precision in method selection, limitations, and applications to specific Indian contexts.</p>
+      <div class="tag-row">
+        <span class="chip">Stratigraphy & Typology</span>
+        <span class="chip">Radiocarbon Dating</span>
+        <span class="chip">K-Ar & Absolute Methods</span>
+        <span class="chip">Paleolithic Industries</span>
+        <span class="chip c-gold">⭐ Dating Methods — High PYQ</span>
+        <span class="chip c-coral">20 marks asked (2023)</span>
+        <span class="chip">Indian Sites</span>
+        <span class="chip">Bhimbetka & Rock Art</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Master Pillars 1–3 (principles & dating) first — these form the methodological foundation. Pillar 4 (tool industries) requires chronological understanding of typological evolution. Pillar 5 (Indian sites) applies all prior knowledge to specific excavations. The dating methods comparison table is essential exam prep. All PYQ frameworks include model answer structures for 10–20 mark questions.</div>
+    </section>
+
+    <!-- PILLAR 1: Principles & Concepts -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><h2>Principles & Concepts of Prehistoric Archaeology</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>What is Prehistoric Archaeology?</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Prehistoric archaeology</strong> is the study of human cultures through material remains (artifacts, ecofacts, features) before the advent of written records. The boundary is typically set at ~3000 BCE (emergence of writing in Mesopotamia and Egypt), though in India it extends to ~2600 BCE (Indus script remains undeciphered). </p>
+          <p><strong>Key Distinctions:</strong></p>
+          <ul>
+            <li><strong>Prehistory:</strong> No written records; chronology entirely dependent on archaeological dating methods and comparative stratigraphic sequences.</li>
+            <li><strong>Protohistory:</strong> Written records exist but are not yet deciphered (e.g., Indus Valley Civilization 2600–1900 BCE). Script present but undeciphered limits historical interpretation.</li>
+            <li><strong>History:</strong> Deciphered written records allow direct documentary evidence alongside material culture.</li>
+          </ul>
+          <p><strong>Prehistoric Archaeology vs Historical Archaeology:</strong> Prehistoric relies on material culture, faunal remains, floral remains, and dated deposits. Historical archaeology can cross-reference documents, inscriptions, and written narratives with material remains. Prehistoric archaeology cannot call upon textual sources — chronologies and cultural reconstructions rest entirely on artifact typology, stratigraphy, and dating methods.</p>
+          <p><strong>Role in Anthropology:</strong> Prehistoric archaeology is the deep-time dimension of cultural anthropology and ethnography. It reveals universal patterns of human adaptation (hunting-gathering, food production, settlement), cultural evolution, and the material basis of social organization across millennia.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Questions like "Define prehistoric archaeology and distinguish it from history" expect: (1) definition via material remains; (2) clear boundary at writing; (3) distinction from protohistory (undeciphered script); (4) methodological reliance on dating and typology. 2 sentences each is sufficient."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Law of Superposition & Stratigraphy</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Law of Superposition</strong> (Steno's Law, 1669): In an undisturbed depositional sequence, layers increase in age with depth. The underlying strata are older than the overlying strata. This principle is foundational to <strong>stratigraphic archaeology.</strong></p>
+          <p><strong>Stratigraphic Excavation:</strong> Excavators remove deposits layer by layer, recording the 3D location (provenience) of each artifact, feature, and ecofact. Strata form the "pages of history" — each layer is a moment frozen in time. Within a layer, artifacts are contemporary; between layers, temporal separation is implied by stratigraphic position.</p>
+          <p><strong>Mortimer Wheeler's Box-Grid Method:</strong> Wheeler revolutionized excavation by dividing a site into a regular grid (10m × 10m squares), with 1-meter baulks left standing between grid units. This allowed precise vertical and horizontal recording of artifact positions. Each grid square is excavated independently, with baulks creating a visible profile of the site's stratigraphy. The method became the standard in Indian archaeology and remains influential.</p>
+          <p><strong>Harris Matrix:</strong> A visual diagram recording stratigraphic relationships — which layers overlie, underlie, or are contemporary with one another. Creates a relative chronology without relying on absolute dates, essential when documents are absent.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Stratigraphy is the backbone of relative dating. Know: (1) Steno's law (deeper = older); (2) Wheeler's grid method (enables spatial precision); (3) Harris Matrix (records relationships). Cite Wheeler's work on Harappa and Mohenjo-daro as Indian examples."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Typology & Artifact Classification</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Typology</strong> is the systematic classification of artifacts by form, function, material, and manufacturing technique. Artifacts of the same type share diagnostic features and presumably the same cultural function. Typological sequences form the basis of relative dating in prehistoric archaeology.</p>
+          <p><strong>Seriation:</strong> Arranging artifact types in chronological order based on stylistic change over time. Assuming unidirectional stylistic evolution (handaxes become refined over millennia), types can be ordered from earliest to latest. De Mortillet's famous Paleolithic stone tool sequence in Europe (Chellean → Acheulean → Mousterian → Solutrean → Magdalenian) is the classic example.</p>
+          <p><strong>Key Limitation — Form-Function Assumption:</strong> Typologists assume that similar form = similar function = same cultural meaning. But identical-looking tools may serve different purposes in different contexts. Convergent evolution can produce similar forms in independent traditions separated in space and time.</p>
+          <p><strong>Gabriel de Mortillet (1821–1898):</strong> French archaeologist who first proposed the unilineal sequence of European Paleolithic industries. His framework was hugely influential but now recognized as oversimplified — regional variation and contemporaneity of types were underestimated.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Typology is essential but flawed. State: (1) definition via form/function; (2) seriation for relative dating; (3) De Mortillet's Paleolithic sequence; (4) limitations: assumes unidirectional evolution, ignores regional variation, convergent evolution. 3 sentences covers it."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Context & Association in Excavation</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Provenience:</strong> The exact three-dimensional location of a find (grid square, layer, depth, distance from reference points). An artifact's provenience is invaluable; without it, even the most beautiful artifact is scientifically useless (a "pot without a context").</p>
+          <p><strong>Context:</strong> The relationship of an artifact to other materials (faunal remains, plant material, features, structures) and its stratigraphic layer. Context reveals how the artifact was used, abandoned, and incorporated into the archaeological record.</p>
+          <p><strong>Primary vs Secondary Context:</strong></p>
+          <ul>
+            <li><strong>Primary Context:</strong> The artifact remains in its original location of use or discard. A stone tool in the occupation layer of a hearth is in primary context.</li>
+            <li><strong>Secondary Context:</strong> The artifact has been moved from its original location (by water, animals, later human activity). A tool found in a riverbank erosion deposit may derive from a higher, older layer upstream.</li>
+          </ul>
+          <p><strong>Association:</strong> The principle that artifacts found together in the same layer are chronologically contemporary (contemporaneity principle). Burial goods, house contents, and refuse heaps all exploit this principle — objects in the same feature or layer are presumed to date to the same event or occupation phase.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Context separates archaeology from treasure hunting. Answer: (1) provenience = exact location; (2) context = relationships to other materials; (3) primary vs secondary; (4) association = same layer = same time. This is exam gold — shows methodological rigor."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2: Relative Dating Methods -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><h2>Relative Dating Methods</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Stratigraphy as Primary Dating Method</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p>Stratigraphy is the most fundamental relative dating method. Deeper layers = older artifacts; higher layers = younger artifacts. <strong>Harris Matrix</strong> formally records these relationships, creating a relative chronology even without absolute dates.</p>
+          <p><strong>Terminus Post Quem (TPQ):</strong> "The date after which..." An artifact cannot be older than the layer in which it is found. If a coin dated 500 CE is in a layer, that layer is no older than 500 CE.</p>
+          <p><strong>Terminus Ante Quem (TAQ):</strong> "The date before which..." An artifact cannot be younger than the layer below it (which it post-dates). If a pottery type appears first in layer 5, all layers above 5 are younger than the first appearance of that pottery.</p>
+          <p>Stratigraphic dating has limitations: it provides relative sequence only, not absolute ages. Multiple sites must be linked typologically to create cross-site chronologies. Disturbance, intrusion, and redeposition can violate stratigraphic assumptions.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Know TPQ/TAQ terminology — examiners love this. Example: A Roman coin (200 CE) found in layer 4 gives TPQ for layer 4 (not older than 200 CE). A pottery type first appearing in layer 5 gives TAQ for layers 1–4 (all younger than that pottery's first use)."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Typological Dating & Seriation</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p>Typological dating assumes that artifact styles evolve over time in recognizable patterns. If a site has mixed pottery types and you know the seriation (sequence) from another site, you can date the mixed assemblage by its type composition.</p>
+          <p><strong>Pottery Seriation:</strong> Most effective in pottery. Rim forms, surface treatments, and decorative styles change through time. By comparing pottery from stratified sequences at multiple sites, a master seriation can be built — ceramic types are then datable by their position in the sequence.</p>
+          <p><strong>Coin Dating:</strong> Coins bear explicit dates and rulers' names. A coin in an archaeological layer provides a firm TPQ. Trade coins found at sites outside their origin are particularly valuable for dating.</p>
+          <p><strong>Limitations:</strong> Typological dating assumes unidirectional evolution. Regional variation, long-distance trade (bringing "old" types to new sites), and persistence of traditional forms can deceive. Convergent evolution — independent similar development in separate traditions — further complicates typological reasoning.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Typology works well for pottery and coins but fail when: (1) regional styles differ; (2) trade brings foreign types; (3) conservative communities persist old styles. Always note limitations — good answers critique their own dating methods."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Palynology: Pollen Analysis for Dating</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Palynology</strong> is the study of pollen grains preserved in sediments. Different plant species produce distinctive pollen grains that persist in anaerobic environments (peat bogs, lake beds, swamps). A column of sediment preserves a vertical sequence of pollen assemblages reflecting past vegetation.</p>
+          <p><strong>Pollen Zones:</strong> As climate and vegetation changed through the Holocene, pollen spectra shifted. The transition from glacial pine forests to temperate oak forests to grasslands creates recognizable pollen zones. These zones can be chronologically correlated between sites, providing relative dating.</p>
+          <p><strong>Application to Prehistory:</strong> Pollen sequences establish paleoclimatic contexts for archaeological sites. A layer dated paleobotanically to the "temperate oak-hornbeam zone" can be aligned with other sites in the same zone. Indirect but powerful — allows cross-dating between regions.</p>
+          <p><strong>Limitations:</strong> Pollen is easily transported by wind and water — may not represent local vegetation. Pollen preservation requires waterlogged conditions. Chronological resolution is broader than artifact typology.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Palynology: pollen zones create relative chronology for climate/vegetation. Use for paleoenvironmental reconstruction. Limitation: represents regional vegetation, not necessarily local site environment. 2 sentences shows you know the principle."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Faunal Analysis & Biostratigraphy</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Faunal Analysis</strong> uses animal remains (bones, teeth, shells) to date deposits. <strong>Index fossils</strong> are extinct animal species with restricted time ranges. If a layer contains the bones of an index fossil, the layer is dated to that species' temporal range.</p>
+          <p><strong>Zone Fossils:</strong> Diagnostic fossil species or assemblages that characterize specific time periods. The presence of Dodo bones in Mauritius indicates post-1500 deposits; the absence in earlier layers sets chronological boundaries.</p>
+          <p><strong>Biostratigraphy:</strong> A formal system of dating based on fossil sequences. Paleontological museum collections establish reference sequences; archaeological deposits are then dated by matching faunal assemblages.</p>
+          <p><strong>Micro-fauna vs Mega-fauna:</strong> Small animal remains (rodents, small mammals, mollusks) are more useful than large animals for fine-scale dating — rodents are more sensitive to local ecological changes and more abundant in sediments. Mega-fauna (elephants, rhinos) have longer temporal ranges but fewer individuals.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Faunal dating via index fossils / zone fossils. Advantage: extinct species with known time range. Limitation: large mammals persist across long periods; microfauna more sensitive. Know example: a layer with Homo erectus-era megafauna dates to Lower Pleistocene."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Fluorine/Uranium/Nitrogen Dating (FUN Test)</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p>The <strong>FUN test</strong> is a chemical relative dating method for bones. After burial, bone absorbs fluorine and uranium from groundwater while nitrogen (protein collagen) decays.</p>
+          <p><strong>Principle:</strong> Fluorine accumulates over time; nitrogen decreases. Bones in the same deposit should have similar F/N ratios if they are contemporary. Different ratios suggest different burial ages or post-depositional movement.</p>
+          <p><strong>Famous Application — Piltdown Hoax (1953):</strong> The Piltdown Man skull (found 1912 in England, claimed as human ancestor) was chemically analyzed decades later. The cranium and jaw had very different F/N ratios — the jaw was much younger. Further testing revealed the jaw was from an ape, the skull from a recent human; they had been artificially "aged" chemically. The hoax was exposed by FUN testing.</p>
+          <p><strong>Critical Limitation:</strong> FUN dating does NOT give absolute ages — only relative ordering of bones in the same deposit. Fluorine absorption rate varies with soil chemistry. The method is no longer widely used but historically crucial for detecting fraud.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "FUN test: fluorine accumulates, nitrogen decreases in bone over time. Relative dating only. MUST mention: exposed Piltdown hoax — shows archaeological fraud can persist for decades. Historical/methodological importance."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3: Absolute Dating Methods -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><h2>Absolute Dating Methods</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Radiocarbon Dating (C-14)</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Radiocarbon Dating</strong> was developed by <strong>Willard Libby in 1949</strong> (Nobel Prize 1960). It revolutionized archaeology by providing absolute dates for organic materials.</p>
+          <p><strong>Principle:</strong> Living organisms maintain a constant ratio of radioactive carbon-14 (C-14) to stable carbon-12 (C-12) in equilibrium with atmospheric C-14. Upon death, C-14 intake ceases. C-14 decays at a known rate (half-life 5,730 years). By measuring the C-14/C-12 ratio in an artifact, the time since death is calculated: N = N₀e^(-λt), where λ is the decay constant and t is time elapsed.</p>
+          <p><strong>Effective Range:</strong> Up to ~50,000 years before present (BP). Beyond this, too little C-14 remains to measure accurately with conventional counting.</p>
+          <p><strong>Limitations:</strong></p>
+          <ul>
+            <li><strong>Contamination:</strong> Rootlet penetration, soil carbon, or museum handling can introduce modern or old carbon, skewing results.</li>
+            <li><strong>Atmospheric Variation:</strong> C-14 production in the upper atmosphere fluctuates with solar activity and Earth's magnetic field. Raw C-14 dates (radiocarbon years) must be calibrated to calendar years using dendrochronology. Calibration curves (INTCAL, SHCAL) correct for these variations.</li>
+            <li><strong>Old Wood Problem:</strong> A tree cut 500 years after falling gives a C-14 age 500 years older than actual use. Structural wood in buildings can introduce large errors.</li>
+            <li><strong>Reservoir Effect:</strong> Marine organisms incorporate C-14 from deep ocean water, which is older than surface water, causing marine samples to appear older than they are.</li>
+          </ul>
+          <p><strong>AMS (Accelerator Mass Spectrometry):</strong> A newer technique (1980s onward) allowing dating of tiny samples (milligrams vs. grams previously required). Enables dating of seeds, pollen, bone fragments, and individual artifacts. Much more sensitive and reduces contamination risk.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "C-14 dating: living organisms = constant C-14 ratio; death = decay begins; measure ratio = calculate age. MUST state: Willard Libby, 1949, Nobel 1960. Half-life 5,730 years. Effective to ~50,000 YBP. Limitations: contamination, atmospheric variation (calibration via dendro), old wood problem, reservoir effect. AMS = tiny samples. This is high-frequency exam content."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Potassium-Argon (K-Ar) & Argon-Argon Dating</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Potassium-Argon Dating:</strong> Used for volcanic rocks and minerals. Radioactive potassium-40 (K-40) decays to argon-40 (Ar-40) with a half-life of 1.25 billion years. By measuring the K-40/Ar-40 ratio, age is calculated. Effective for deposits older than 100,000 years — far exceeding C-14's range.</p>
+          <p><strong>Application to Archaeology:</strong> Volcanic ash layers interstratified with archaeological deposits can be K-Ar dated. The ash date provides an absolute anchor for associated artifacts. Particularly valuable for early hominin sites where volcanic activity is present.</p>
+          <p><strong>Examples in India & East Africa:</strong></p>
+          <ul>
+            <li><strong>Laetoli Footprints (Tanzania):</strong> Human footprints in volcanic ash dated by K-Ar to 3.6 million years ago.</li>
+            <li><strong>Olduvai Hominid Sites (Tanzania):</strong> K-Ar dating placed early Homo erectus fossils at 1.5–1.8 million years ago.</li>
+            <li><strong>Narmada Formation (India):</strong> K-Ar dating of associated volcanic deposits helps date the Narmada human cranium and associated Middle Paleolithic tools.</li>
+          </ul>
+          <p><strong>Argon-Argon (Ar-Ar) Dating:</strong> A refinement of K-Ar. Irradiate the sample with neutrons to convert K-39 to Ar-39, then measure Ar-40/Ar-39 ratio. More precise and less affected by chemical weathering. Allows dating of smaller samples and provides better accuracy.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "K-Ar dating: volcanic minerals with K-40 → Ar-40 decay. Half-life 1.25 billion years. Effective >100 ka. Used for early hominin sites and volcanic ash layers. Cite: Laetoli footprints (3.6 MYA), Olduvai (1.5–1.8 MYA), Narmada (India). Ar-Ar is newer, more precise refinement."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Thermoluminescence (TL) & Optically Stimulated Luminescence (OSL)</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Thermoluminescence (TL)</strong> measures accumulated radiation damage in crystalline materials (pottery, flint, burnt sediment). Ionizing radiation (from uranium, thorium, and potassium in the soil) causes electrons to become trapped in crystal defects. Heating the sample to ~500°C releases these electrons as light. The amount of light emitted is proportional to radiation dose accumulated and thus to burial age.</p>
+          <p><strong>Principle:</strong> Upon final heating (firing of pottery, burning of flint in ancient fires), the TL clock resets to zero. Reburial begins new TL accumulation. Measuring TL intensity and calculating the annual radiation dose from the surrounding sediment yields age since last heating.</p>
+          <p><strong>Advantages:</strong> Works on pottery (abundant in archaeological sites). No organic material needed. Effective range: 100 years to 100+ ka (millennia). Useful when C-14 is not available.</p>
+          <p><strong>Optically Stimulated Luminescence (OSL):</strong> Newer variant (1990s onward). Light exposure (at excavation or in sunlight) releases trapped electrons instead of heat. OSL dates the last exposure to light — very useful for dating sediment layers not heated in antiquity (useful for dating wind-blown sands, river deposits). More sensitive than TL; better for young samples (100–10,000 years).</p>
+          <p><strong>Limitations:</strong> Assumes constant radiation dose (not always true if water infiltration changes). TL can be reset by accidental reheating. Requires careful sample handling (exposure to light/heat during excavation invalidates results). Laboratory calibration of radiation dose is critical.</p>
+          <p><strong>Widespread Use in Indian Archaeology:</strong> TL has been extensively applied to dating Indian prehistoric pottery (Neolithic sites, Harappan sites, medieval pottery) and to dating burnt flint from Paleolithic rock shelters.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "TL: crystalline defects accumulate radiation over time; heating releases trapped electrons as light. OSL: light exposure resets clock. Range: 100–100+ ka. Perfect for pottery. Used extensively in India. Advantages: organic-free, pottery works. Limitations: assumes constant radiation, reheating resets, careful handling needed. This is high-exam-frequency for Indian sites."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Dendrochronology: Tree-Ring Dating</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Dendrochronology</strong> is tree-ring dating. Each annual growth ring in a tree represents one year of growth. Ring width varies with climate — wide rings in favorable years, narrow in harsh years. This creates a distinctive pattern recognizable across trees of the same region and era.</p>
+          <p><strong>Cross-Dating:</strong> Overlapping sequences can be built by comparing ring patterns. A tree cut 500 years ago has a ring pattern overlapping with a tree cut today. By progressively extending the master sequence backward through historical and archaeological wood samples, chronologies now extend back 12,000+ years (Bristlecone Pine in California: ~9,000 years directly; extended via radiocarbon to ~12,000 years).</p>
+          <p><strong>Calibration of Radiocarbon Dating:</strong> C-14 ages from tree rings are compared with calendar ages (ring-count ages). This revealed that atmospheric C-14 production fluctuated in the past, so raw C-14 dates needed correction. INTCAL (IntCal20, IntCal23) calibration curves now allow accurate conversion of C-14 dates to calendar years.</p>
+          <p><strong>Archaeological Application:</strong> Wooden beams, posts, ships, and furniture can be dendro-dated if ring patterns match the master sequence. Particularly valuable for Bronze Age Mediterranean shipwrecks and medieval European structures.</p>
+          <p><strong>Limitations in Tropical Archaeology:</strong> Dendrochronology is most developed in temperate zones. Tropical trees often lack distinct seasonal rings, limiting applications in South and Southeast Asia. India's wood samples rarely match established sequences.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Dendrochronology: one ring = one year. Cross-dating creates 12,000+ year chronology. Calibrates C-14 dates (INTCAL curves). Limited in tropics (India). Essential for Bronze Age Mediterranean. Know: Bristlecone Pine record, calibration importance. This shows methodological rigor."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Uranium Series, ESR & Paleomagnetic Dating</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Uranium Series (U-Series) Dating:</strong> Uranium-238 decays through a series of short-lived isotopes to stable lead-206. Intermediate isotopes (thorium-230, thorium-232) have different half-lives. In speleothems (stalactites, stalagmites), corals, and shells, uranium is incorporated at formation but thorium is not. Over time, thorium accumulates from uranium decay. Measuring U-230/U-238 ratios yields age. Effective range: 1,000–500,000 years. Excellent for dating cave deposits associated with human occupation.</p>
+          <p><strong>Electron Spin Resonance (ESR) Dating:</strong> Similar to TL — measures radiation-induced electron trapping in tooth enamel, shells, and burnt flint. ESR does not require heating, allowing dating of sensitive materials like hominin teeth. Range: 10,000–2 million years. Particularly valuable for early hominin fossil dating (teeth of Homo erectus, Homo neanderthalensis).</p>
+          <p><strong>Paleomagnetic Dating:</strong> Earth's magnetic field strength and polarity fluctuate over geological time. Sediments and fired clay record the ambient magnetic field orientation at time of deposition/firing. By matching paleomagnetic signatures to the geomagnetic Polarity Time Scale (established via radiometric dating), deposits can be dated. Resolution is coarse (100,000s of years) but useful for early Paleolithic contexts. The Brunhes-Matuyama reversal (780 ka) is a key reference point.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "U-Series (speleothems, 500 ka); ESR (teeth, shells, 2 MYA); paleomagnetic (coarse scale, polarity reversals). Each has specific applications. Know one example per method to show familiarity. ESR particularly useful for hominin fossils. This demonstrates knowledge of specialized methods — exam advantage."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Comparison Table: Dating Methods</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <table class="comparison-table">
+            <tr>
+              <th>Dating Method</th>
+              <th>Material</th>
+              <th>Effective Range</th>
+              <th>Type</th>
+              <th>Precision</th>
+              <th>Key Limitation</th>
+            </tr>
+            <tr>
+              <td><strong>Radiocarbon (C-14)</strong></td>
+              <td>Organic (bone, charcoal, wood)</td>
+              <td>~50,000 YBP</td>
+              <td>Absolute</td>
+              <td>±50–100 yrs (with calibration)</td>
+              <td>Contamination, old wood problem, reservoir effect</td>
+            </tr>
+            <tr>
+              <td><strong>Potassium-Argon (K-Ar)</strong></td>
+              <td>Volcanic rock/minerals</td>
+              <td>>100,000 years</td>
+              <td>Absolute</td>
+              <td>±50,000–500,000 yrs</td>
+              <td>Requires volcanic material; less precise than Ar-Ar</td>
+            </tr>
+            <tr>
+              <td><strong>Argon-Argon (Ar-Ar)</strong></td>
+              <td>Volcanic minerals</td>
+              <td>>100,000 years</td>
+              <td>Absolute</td>
+              <td>±1,000–10,000 yrs</td>
+              <td>Better precision than K-Ar; still requires volcanic context</td>
+            </tr>
+            <tr>
+              <td><strong>Thermoluminescence (TL)</strong></td>
+              <td>Pottery, burnt flint, sediment</td>
+              <td>100 years – 100+ ka</td>
+              <td>Absolute</td>
+              <td>±5–10%</td>
+              <td>Assumes constant radiation dose; reheating resets clock</td>
+            </tr>
+            <tr>
+              <td><strong>OSL (Optically Stimulated Luminescence)</strong></td>
+              <td>Sediment (sand, silt)</td>
+              <td>100–100,000 years</td>
+              <td>Absolute</td>
+              <td>±5–10%</td>
+              <td>Requires light exposure reset; sensitive samples</td>
+            </tr>
+            <tr>
+              <td><strong>Dendrochronology</strong></td>
+              <td>Wood (structural, charcoal)</td>
+              <td>~12,000 years (extended via C-14 to ~12,000 YBP)</td>
+              <td>Absolute</td>
+              <td>±1 year (one ring)</td>
+              <td>Limited in tropics; requires ring-pattern overlap</td>
+            </tr>
+            <tr>
+              <td><strong>U-Series</strong></td>
+              <td>Speleothems, corals, shells</td>
+              <td>1,000–500,000 years</td>
+              <td>Absolute</td>
+              <td>±1–5%</td>
+              <td>Requires U-incorporated material; thorium contamination</td>
+            </tr>
+            <tr>
+              <td><strong>ESR (Electron Spin Resonance)</strong></td>
+              <td>Tooth enamel, shells, burnt flint</td>
+              <td>10,000–2,000,000 years</td>
+              <td>Absolute</td>
+              <td>±10–15%</td>
+              <td>Complex calculations; hominin teeth rare</td>
+            </tr>
+            <tr>
+              <td><strong>Stratigraphy (relative)</strong></td>
+              <td>Any artifact in layer</td>
+              <td>Any depth</td>
+              <td>Relative</td>
+              <td>Layer-level only</td>
+              <td>Disturbance invalidates assumptions; no absolute age</td>
+            </tr>
+            <tr>
+              <td><strong>Typology (relative)</strong></td>
+              <td>Artifact form (pottery, tools)</td>
+              <td>Any period</td>
+              <td>Relative</td>
+              <td>Type-level only</td>
+              <td>Assumes unidirectional evolution; ignores regional variation</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4: Stone Tool Industries -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><h2>Stone Tool Industries: Paleolithic to Neolithic</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Lower Paleolithic: Oldowan & Acheulean</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Lower Paleolithic Period:</strong> Before 200,000 years ago. Characterized by simple stone tools and increasing sophistication of hand coordination and planning.</p>
+          <p><strong>Oldowan Industry (2.6 Million Years Ago – 1.7 MYA):</strong> Earliest stone tool tradition, discovered at Olduvai Gorge (Tanzania). Associated with <strong>Homo habilis</strong> and earliest <strong>Homo erectus</strong>. Tool types: pebble tools (unmodified or lightly struck), choppers (one sharp edge), scrapers, and simple flakes. Production technique was simple — strike a pebble to detach flakes. Flakes were used as cutting tools.</p>
+          <p><strong>Acheulean Industry (1.7 MYA – 200 KYA):</strong> Named after Saint-Acheul (France), where it was first identified in Europe. Major innovation: <strong>bifacial handaxes</strong> — two-sided tools with a pointed tip and sharp edges, shaped by careful flaking on both faces. Also cleavers, picks, and discoidal scrapers. Associated with <strong>Homo erectus</strong>. The handaxe's refined form over time (early crude axes → later symmetrical, sharp examples) demonstrates growing technical control and possibly aesthetic sense.</p>
+          <p><strong>Acheulean in India:</strong> Extensive Acheulean sites throughout the Indian subcontinent. <strong>Attirampakkam</strong> (Tamil Nadu) shows continuous Acheulean occupation from ~1.5 MYA to the Middle Paleolithic, with stratified levels revealing tool evolution. Other major sites: <strong>Hunsgi-Baichbal</strong> (Karnataka), <strong>Narmada Valley</strong> sites. The Acheulean handaxe is the diagnostic artifact across three continents (Africa, Europe, Asia) — showing possible long-distance cultural connections or independent invention.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Lower Paleolithic: Oldowan (2.6–1.7 MYA, pebble tools, Homo habilis) vs Acheulean (1.7 MYA–200 KYA, bifacial handaxes, H. erectus). India: Attirampakkam (1.5 MYA Acheulean). Be specific about tool types and makers. Handaxe evolution shows increasing control — examiner loves this detail."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Middle Paleolithic: Mousterian & Levallois Technique</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Middle Paleolithic Period:</strong> 200,000–40,000 years ago. Major innovation: <strong>prepared core technology</strong> — the Levallois technique.</p>
+          <p><strong>Levallois Technique:</strong> A sophisticated method of flake production. The knapper prepares a core by shaping it so that a single strategic strike detaches a large, sharp flake of predetermined size and shape. This gives far greater control over flake morphology than simple striking. Flakes produced are often point-shaped or triangular, ideal for hunting weapons (hafted on spears or arrows).</p>
+          <p><strong>Mousterian Industry:</strong> Named after Le Moustier (France). Associated with <strong>Neanderthals (Homo neanderthalensis)</strong> and archaic <em>Homo sapiens</em>. Tool kit: scrapers (for hide processing), points (for hunting), denticulates (notched edges). Handaxes largely disappear; flake tools dominate. The Mousterian shows regional variation — Levallois-dominated facies in some regions, non-Levallois in others.</p>
+          <p><strong>Middle Paleolithic in India:</strong> Rock shelter sites (Bhimbetka in Madhya Pradesh) show clear Middle Paleolithic levels with scrapers and points. <strong>Bhimbetka</strong> (UNESCO World Heritage Site) has 752 shelters with continuous occupation from Lower Paleolithic onward. Middle Paleolithic layers date to ~100,000–40,000 YBP. Faunal evidence (deer, wild boar, rhinoceros) indicates hunting economy in monsoon forest environment.</p>
+          <p><strong>Behavioral Implications:</strong> The Levallois technique implies planning — the knapper visualizes the final form and shapes the core accordingly. This may indicate greater abstract thought compared to simple flaking. Evidence of hunting weaponry (hafted points) suggests organized group hunting of large prey.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Middle Paleolithic: 200–40 KYA. Levallois = prepared core technology (greater control). Mousterian = scrapers/points, Neanderthals. India: Bhimbetka (752 shelters, continuous occupation, 100–40 KYA). Planned flaking implies cognitive advance. Cite Bhimbetka for Indian Middle Paleolithic — essential."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Upper Paleolithic: Blade Tools & Behavioral Modernity</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Upper Paleolithic Period:</strong> 40,000–10,000 BCE. Marked by rapid cultural innovation, emergence of modern humans (<em>Homo sapiens</em>), and earliest evidence of art, symbolism, and complex social behavior.</p>
+          <p><strong>Blade Technology:</strong> Long, razor-sharp flakes struck from specially prepared cores (blade cores). Blades are >2× longer than wide, with sharp lateral edges ideal for cutting and scraping. Multiple blades can be struck from a single core, making this technique highly efficient material-use compared to earlier hand-axe production.</p>
+          <p><strong>Upper Paleolithic Industries in Europe:</strong></p>
+          <ul>
+            <li><strong>Aurignacian (40,000–28,000 YBP):</strong> Blade points, bone tools, earliest figurine art (Venus figurines).</li>
+            <li><strong>Solutrean (22,000–17,000 YBP):</strong> Leaf-shaped blade points, bone needles, spear-throwers (atlatls).</li>
+            <li><strong>Magdalenian (17,000–10,000 YBP):</strong> Microliths emerging, bone/antler tools, sophisticated cave art (Lascaux, Altamira).</li>
+          </ul>
+          <p><strong>Symbolic Behavior & Art:</strong> Upper Paleolithic sites yield bone flutes, carved figurines, decorated clothing, and magnificent cave paintings (hands stenciled on walls, hunting scenes, animal figures). These are the earliest evidence of symbolic expression, spiritual belief, and aesthetic concern — hallmarks of modern human cognition.</p>
+          <p><strong>Upper Paleolithic in India:</strong> Less developed than in Europe, but blade technology appears at sites like <strong>Bhimbetka</strong> (later levels, 40,000–12,000 YBP) and other rock shelters. Upper Paleolithic rock art at Bhimbetka shows hunting scenes, human figures, and animal motifs similar in theme to European caves.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Upper Paleolithic: 40–10 KYA. Blade technology (efficient, long sharp edges). Aurignacian/Solutrean/Magdalenian in Europe. Evidence: bone tools, figurines, cave art (Lascaux, Altamira). India: Bhimbetka rock art, hunting scenes. This shows behavioral modernity — exam gold. Cite art and symbolism."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Mesolithic: Microliths & Hunter-Gatherer Adaptation</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Mesolithic Period:</strong> 10,000–5,000 BCE (transitions to Neolithic regionally). Post-glacial period with climate amelioration. Characterized by <strong>microliths</strong> — tiny, geometrically shaped stone tools.</p>
+          <p><strong>Microlithic Technology:</strong> Geometric microliths (lunates, crescents, triangles, trapezoids) are hafted in composite tools — multiple microliths set in bone or wood handles create cutting or hunting implements. This composite technology is highly efficient, allowing tool repair by replacing broken microlithic inserts without discarding the entire implement.</p>
+          <p><strong>Subsistence:</strong> Hunting, gathering, fishing. Seasonal movement between resource zones. Faunal remains show exploitation of diverse prey — deer, wild boar, fish, mollusks — indicating broad-spectrum foraging. Rock art continues, with hunting and animal motifs.</p>
+          <p><strong>Mesolithic in India:</strong> Extensive Mesolithic occupation across the subcontinent: <strong>Vindhya Hills</strong> (MP, UP), <strong>Langhnaj</strong> (Gujarat), <strong>Sarai Nahar Rai</strong> (UP), <strong>Bagor</strong> (Rajasthan). Lunate and triangular microliths are diagnostic. Faunal evidence from Sarai Nahar Rai shows exploitation of fish and waterfowl, suggesting adaptation to riverine environments. Rock art at Bhimbetka and other sites shows similar hunting scenes.</p>
+          <p><strong>Transition to Neolithic:</strong> Mesolithic economies persist in many regions even after Neolithic farming appears elsewhere. The transition from hunting-gathering to agriculture was not instantaneous but overlapped for centuries or millennia in different regions.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Mesolithic: 10–5 KYA. Microliths (geometric, hafted in composite tools). Hunting-gathering-fishing subsistence. India: Vindhya (abundant sites), Langhnaj (Gujarat), Sarai Nahar Rai (UP). Fish/waterfowl exploitation. Rock art continues. Transition to Neolithic overlapped — NOT abrupt."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Neolithic: Food Production Revolution & Settled Life</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Neolithic Period:</strong> 10,000–3,000 BCE (varies by region; earliest in Levant, later in Europe and Asia). Hallmark: <strong>domestication of plants and animals</strong>, leading to sedentary settlement and population increase.</p>
+          <p><strong>Neolithic Revolution Concept:</strong> <strong>V. Gordon Childe (1936)</strong> termed the shift to farming the "Neolithic Revolution" — a fundamental transformation in human society as significant as the Industrial Revolution. Domestication enabled population surplus, craft specialization, storage systems, social ranking, and eventually complex civilizations.</p>
+          <p><strong>Diagnostic Artifacts & Features:</strong></p>
+          <ul>
+            <li><strong>Polished Stone Tools:</strong> Axes, adzes, hoes ground smooth (polished) rather than flaked. Used for forest clearance and cultivation.</li>
+            <li><strong>Pottery:</strong> Ceramic vessels for storage, cooking, and ritual. Pottery styles become chronological markers.</li>
+            <li><strong>Permanent Settlements:</strong> Houses, storage pits, evidence of occupation spanning multiple seasons or years.</li>
+            <li><strong>Subsistence Evidence:</strong> Seeds and plant remains of domesticates (wheat, barley, rice), bones of domestic animals (cattle, sheep, goats).</li>
+          </ul>
+          <p><strong>Neolithic in India:</strong></p>
+          <ul>
+            <li><strong>Mehrgarh</strong> (Baluchistan/Pakistan, c. 7000–2500 BCE): One of South Asia's earliest Neolithic sites. Evidence of early domestication (barley, sheep/goat), pottery, mud-brick structures. Transitional between Mesolithic and full Neolithic.</li>
+            <li><strong>Burzahom</strong> (Kashmir, c. 3000–2500 BCE): Pit dwellings, polished stone tools, pottery. Associated with hunting and early pastoralism in the Kashmir Valley.</li>
+            <li><strong>Utnur</strong> (Deccan, c. 3500–2500 BCE): Microblades and polished axes. Pastoralist Neolithic.</li>
+            <li><strong>Piklihal</strong> (Karnataka, c. 4000–2500 BCE): Farming settlement with domesticated millet and animals.</li>
+            <li><strong>Megaliths:</strong> Associated with Neolithic and Bronze Age. Stone circles, menhirs, dolmens erected as burial markers or ritual structures. Widespread in South India (Karnataka, Tamil Nadu).</li>
+          </ul>
+          <p><strong>Neolithic-Chalcolithic Transition:</strong> Overlaps with Chalcolithic (copper + stone) and Bronze Age. In India, the Neolithic is often succeeded by Chalcolithic cultures (Jorwe, Ahar-Banas) that combine stone and metal tools.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Neolithic: 10–3 KYA. Food production revolution (Childe, 1936). Domestication (plants/animals), polished tools, pottery, permanent settlements. India: Mehrgarh (earliest, Baluchistan, 7000 BCE), Burzahom (Kashmir, pit dwellings), Utnur (Deccan), Piklihal (millet farming). Know at least one site for each region. Megaliths = associated burial practice."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5: Indian Prehistory & Sites -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><h2>Indian Prehistory & Archaeological Sites</h2></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Paleolithic Sites: Attirampakkam, Narmada, Hunsgi-Baichbal</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Attirampakkam (Tamil Nadu):</strong> One of India's most important Paleolithic sites. Stratified deposits show continuous occupation from ~1.5 million years ago (Acheulean) through the Middle Paleolithic (~40,000 YBP). Lower layers: handaxes and cleavers of the Acheulean. Middle layers: Levallois points and scrapers (Middle Paleolithic). Upper layers: microlithic tools. This stratigraphic continuity makes Attirampakkam invaluable for understanding tool industry evolution in a single location. Associated fauna: elephants, rhinoceros, wild cattle, indicating tropical forest environment.</p>
+          <p><strong>Narmada Valley Sites:</strong> The Narmada river and its tributaries yield extensive Acheulean and Middle Paleolithic artifacts. Most famous: the <strong>Narmada cranium</strong> (also called Homo erectus calvarium, discovered 1982 by R.N. Prasad). This fossil human specimen with associated Middle Paleolithic tools and fauna dates to ~250,000–400,000 YBP. The cranium shows features intermediate between <em>H. erectus</em> and <em>H. sapiens</em> — significant for understanding human evolution in India.</p>
+          <p><strong>Hunsgi-Baichbal (Karnataka):</strong> Intensive Acheulean occupation site with thousands of handaxes and other tools. Multiple phases of occupation. Important for understanding large-scale tool production and settlement patterns in the Deccan Plateau.</p>
+          <p><strong>Son Valley Sites (Bihar/UP):</strong> Along the Son River. Upper Paleolithic and Mesolithic deposits with microliths. Important for understanding post-glacial adaptation in North India.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Paleolithic India: Attirampakkam (1.5 MYA Acheulean continuity). Narmada cranium (R.N. Prasad, 1982, 250–400 KYA, H. erectus/H. sapiens intermediate). Hunsgi-Baichbal (intensive Acheulean). These are HIGH-frequency exam sites — know location, dating, and significance."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Rock Art of India: Bhimbetka, Edakkal, Kupgal</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Bhimbetka (Madhya Pradesh):</strong> <strong>UNESCO World Heritage Site</strong> (2003). The largest collection of prehistoric rock shelters and paintings in India — 752 shelters with paintings spanning from the Paleolithic (~10,000 BCE) to medieval periods. Paintings depict hunting scenes (hunters with bows pursuing deer, wild boar, rhinoceros), animals (leopards, elephants, bison), and human figures. Pigments: ochre (red/yellow), charcoal (black), animal fat binders. The site's long stratigraphy is crucial for understanding rock art chronology — lowest levels (MSA deposits) lack art, Upper Paleolithic and Mesolithic levels show art emergence and elaboration. Known as the "Indian Lascaux," though dating prehistoric rock art is challenging (no organic material for C-14 directly; dating relies on stratigraphic association and stylistic comparison).</p>
+          <p><strong>Edakkal Caves (Kerala):</strong> Rock shelter with petroglyphs (incised/pecked designs) and some paintings. Hunting scenes and geometric patterns. Likely Neolithic-Chalcolithic period, though exact dating is uncertain.</p>
+          <p><strong>Kupgal (Karnataka):</strong> Boulder carvings (petroglyphs) showing animals, hunting, and human figures. Stylistically similar to Bhimbetka rock art. Likely Paleolithic-Mesolithic, though precise dating uncertain.</p>
+          <p><strong>Hampi Petroglyphs (Karnataka):</strong> Rock carvings in the region of the medieval Vijayanagara Empire. Prehistoric petroglyphs are interspersed with later carvings, making chronological separation difficult.</p>
+          <p><strong>Significance for Understanding Prehistory:</strong> Rock art reveals aesthetic sense, symbolic thought, ritual practices, and animals hunted. Hand stencils (negative handprints made by blowing pigment around the hand) may have spiritual significance. The persistence of similar hunting themes across 10,000+ years suggests continuity of cultural traditions and subsistence strategies.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Bhimbetka: UNESCO site, 752 shelters, 10 KYA–medieval. Hunting scenes (deer, boar, rhino), animals, human figures. Ochre/charcoal pigments. Indian Lascaux. Edakkal (Kerala), Kupgal (Karnataka) also important. Rock art = aesthetic sense, symbolism, hunting economy. Dating challenges (no C-14 on pigment) — rely on stratigraphy, stylistics. This is exam-critical."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Chalcolithic Cultures: Jorwe, Ahar-Banas, Malwa</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Chalcolithic Period:</strong> Copper + stone tools. ~3000–1500 BCE (varies by region). Interim between Neolithic and Bronze Age, with agriculture-based settlements but not yet full urban civilization.</p>
+          <p><strong>Jorwe Culture (Maharashtra, ~2000–800 BCE):</strong> Named after the Jorwe site. Settlements with circular or rectangular huts. Pottery: characteristic red-ware with black painted designs (geometric patterns, animals). Subsistence: agriculture (millet, sorghum), cattle herding. Copper objects (pins, ornaments) appear but rare. Social organization: small agricultural villages without clear craft specialization or writing.</p>
+          <p><strong>Ahar-Banas Culture (Rajasthan, ~2300–1000 BCE):</strong> Contemporary with Jorwe, different region. Named after Ahar (Udaipur) and Banas river valley. Black and red pottery. Copper tools and weapons more abundant than Jorwe. Pastoral component significant (cattle, sheep, goat). Evidence of semi-nomadic pastoralism alongside settled agriculture.</p>
+          <p><strong>Malwa Culture (Central India, ~2000–1000 BCE):</strong> Coarse black pottery with designs. Semi-nomadic pastoral economy. Copper pins and ornaments. Named after the Malwa Plateau.</p>
+          <p><strong>Kayatha Culture (Rajasthan, ~2450–2050 BCE):</strong> Transitional between Neolithic and Chalcolithic. Early copper appearance. Painted black-on-red pottery.</p>
+          <p><strong>Relationship to Harappan Civilization:</strong> Chalcolithic cultures are contemporaneous with the Mature Harappan Phase (2600–1900 BCE) but remain in the periphery — no urban centers, no script, smaller settlements. Some scholars see them as pre-Harappan or non-Harappan developments. The distinction highlights regional diversity in South Asian prehistory.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Chalcolithic: copper + stone, 3000–1500 BCE. Jorwe (Maharashtra, red-ware, millet farming). Ahar-Banas (Rajasthan, pastoral). Malwa (pastoral, black pottery). These are often missed by students — knowing them shows depth. Contemporary with Harappan but separate (non-urban). Key: no writing, no urban planning, village-level."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Harappan/Indus Valley Civilization: 2600–1900 BCE</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>Indus Valley Civilization (Mature Phase: 2600–1900 BCE):</strong> South Asia's first urban civilization, contemporary with Egypt's Old Kingdom and Mesopotamia's city-states. Covers ~1.3 million square kilometers across Pakistan, northwest India, and Gujarat.</p>
+          <p><strong>Urban Features:</strong></p>
+          <ul>
+            <li><strong>Grid Streets:</strong> Cities (Mohenjo-daro, Harappa) feature planned streets at right angles, creating blocks of residential and commercial structures.</li>
+            <li><strong>Drainage Systems:</strong> Sophisticated underground drainage and sewerage, including public baths. Suggests concern for sanitation and water management.</li>
+            <li><strong>Standardized Weights & Measures:</strong> Uniform cubical weights in ratios (1:2:4:8, etc.). Stone and copper measures for length and capacity. Implies standardized trade.</li>
+            <li><strong>Seals:</strong> Square or rectangular stone seals with Indus script and animal motifs (unicorn, elephant, buffalo, rhinoceros). Used for trade transactions and identification.</li>
+          </ul>
+          <p><strong>Major Sites:</strong></p>
+          <ul>
+            <li><strong>Mohenjo-daro</strong> (Sind, Pakistan): Largest known site, population ~40,000. Citadel and lower city areas. Great Bath (public bathing tank).</li>
+            <li><strong>Harappa</strong> (Punjab, Pakistan): Large fortified city with granaries (storage structures).</li>
+            <li><strong>Dholavira</strong> (Gujarat): Fortified settlement with large water reservoirs, unique trapezoidal fortification.</li>
+            <li><strong>Lothal</strong> (Gujarat): Port city with dockyard, bead-making workshops. Evidence of maritime trade.</li>
+          </ul>
+          <p><strong>The Undeciphered Script:</strong> The Indus script (~400 distinct signs) remains undeciphered despite decades of scholarly effort. Written left-to-right on seals and pottery. Absence of long textual records (compared to Egypt or Mesopotamia) limits historical interpretation. Some scholars argue it is logo-syllabic (like Egyptian hieroglyphics); others suggest proto-Dravidian affinities. Decipherment remains the greatest challenge to understanding Harappan civilization.</p>
+          <p><strong>Absence of Temples & Palaces (debated):</strong> Unlike Mesopotamian and Egyptian cities, Harappan cities show no monumental temples or palaces. Religious practices may have been decentralized or focused on domestic shrines. This raises questions about religious hierarchy and elite authority structures.</p>
+          <p><strong>Pasupati Seal:</strong> A famous seal showing a seated yogic figure surrounded by animals — interpreted as proto-Shiva or a deity. May indicate early Vedic religious concepts, though causality remains unproven.</p>
+          <p><strong>Decline & Transformation:</strong> By 1900 BCE, Harappan urban civilization declined (not "collapse"). Cities were abandoned or significantly reduced in size. Possible causes: climatic change (monsoon failure, river pattern shift), resource exhaustion, or invasion by Indo-Aryans. The post-Harappan period (1900–1500 BCE) shows less standardization but continued habitation.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Harappan: 2600–1900 BCE, urban, planned cities (Mohenjo-daro, Harappa, Dholavira, Lothal). Grid streets, drainage, standardized weights, seals with script. Script UNDECIPHERED. No temples/palaces (debated significance). Pasupati seal. Decline by 1900 BCE. This is MANDATORY knowledge — can appear as 10–20 mark question."</div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span class="acc-toggle">▶</span><h3>Key Archaeological Contributions & Scholars</h3><span class="acc-arrow">▾</span></div>
+        <div class="acc-body">
+          <p><strong>H.D. Sankalia (1908–1989):</strong> Legendary Indian archaeologist who pioneered Deccan prehistory. Excavated Nevasa, Chandoli, and other sites. Established Chalcolithic culture chronologies. His work demonstrated that Indian prehistory was as sophisticated as European prehistoric sequences.</p>
+          <p><strong>B.B. Lal (1921–2023):</strong> Senior archaeologist who led post-independence Indian archaeology. Excavated Hastinapura and other sites. His work bridged prehistory and protohistory (attempting to link archaeological sequences with Vedic literature — controversial but influential). Directed major projects under ASI.</p>
+          <p><strong>V.N. Misra:</strong> Specializes in Rajasthan and Quaternary studies. Conducted extensive Paleolithic and Mesolithic surveys in the desert regions, pushing back the chronology of human occupation in marginal environments.</p>
+          <p><strong>R.V. Joshi:</strong> Quaternary geologist and archaeologist. Combined geological and archaeological evidence to understand paleoenvironments of Indian prehistoric sites. Contributed to dating methodologies for Indian contexts.</p>
+          <p><strong>R.N. Prasad:</strong> Discovered the Narmada cranium (1982), a crucial hominin fossil for understanding human evolution in South Asia.</p>
+          <p><strong>Archaeological Survey of India (ASI):</strong> Founded 1861, restructured post-1947. Conducts excavations, conservation, and documentation of Indian archaeological sites. Has been instrumental in establishing Indian prehistory as an independent field.</p>
+          <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Key figures: Sankalia (Deccan prehistory, Chalcolithic), B.B. Lal (post-independence archaeology, Hastinapura), V.N. Misra (Rajasthan/Quaternary), R.N. Prasad (Narmada cranium, 1982). ASI = institutional anchor. Knowing these scholars shows familiarity with the history of Indian archaeological practice — exam advantage."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHOLAR ROWS -->
+    <section id="scholars">
+      <div class="pillar-divider"><span class="pillar-badge p5c">SCHOLARS</span><h2>Key Figures in Prehistoric Archaeology</h2></div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#1f2937">VGC</div>
+        <div>
+          <div class="scholar-name">V. Gordon Childe (1892–1957)</div>
+          <div class="scholar-tag">Australian Prehistorian — Theoretical Framework</div>
+          <div class="scholar-text">Pioneering prehistorian who synthesized European Paleolithic through Neolithic data. Proposed the concept of the "Neolithic Revolution" (1936) — the transformation to food production as fundamental as the Industrial Revolution. Argued that domestication enabled population surplus, craft specialization, and the rise of civilization. His frameworks (Neolithic Revolution, Urban Revolution) dominated 20th-century archaeological theory.</div>
+          <div class="scholar-use">UPSC: Essential for understanding Neolithic transition. Any question on Neolithic must cite Childe's "Neolithic Revolution" concept. Demonstrates theoretical sophistication.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#7c2d12">WL</div>
+        <div>
+          <div class="scholar-name">Willard Libby (1908–1980)</div>
+          <div class="scholar-tag">Chemist — Radiocarbon Dating (Nobel Prize 1960)</div>
+          <div class="scholar-text">American chemist who developed radiocarbon dating in 1949. Recognized that living organisms maintain constant C-14/C-12 ratios; upon death, C-14 decays predictably. This breakthrough enabled absolute dating of organic materials spanning ~50,000 years. Won Nobel Prize in Chemistry (1960) for this work. Transformed archaeology from relative to absolute chronologies.</div>
+          <div class="scholar-use">UPSC: Mandatory for any question on dating methods. Know: 1949 invention, Nobel 1960, principle of C-14 decay, half-life 5,730 years, effective to ~50 KYA, limitations (contamination, atmospheric variation). Libby's work is foundational.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#3b2f2f">MW</div>
+        <div>
+          <div class="scholar-name">Mortimer Wheeler (1890–1976)</div>
+          <div class="scholar-tag">British Archaeologist — Excavation Method & India</div>
+          <div class="scholar-text">Legendary British archaeologist who revolutionized excavation methodology through the "Wheeler box-grid method." Divided sites into regular grid squares (10m × 10m) with standing baulks between units, allowing precise 3D recording of artifacts and stratigraphic profiles. Directed major excavations at Harappa and Mohenjo-daro (1944–1947), establishing chronology and urban planning of the Indus Valley Civilization. His students dominated Indian archaeology post-independence.</div>
+          <div class="scholar-use">UPSC: Cite Wheeler for: (1) box-grid excavation method (standard in Indian archaeology); (2) Harappa/Mohenjo-daro excavations; (3) urban planning documentation. Shows methodological rigor and knowledge of Indian archaeological practice.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#b91c1c">HDS</div>
+        <div>
+          <div class="scholar-name">H.D. Sankalia (1908–1989)</div>
+          <div class="scholar-tag">Indian Archaeologist — Deccan Prehistory</div>
+          <div class="scholar-text">Pioneering Indian archaeologist who devoted his career to Deccan prehistory. Excavated and documented Chalcolithic sites (Nevasa, Chandoli), establishing chronologies and cultural sequences for western India. His work demonstrated that Indian prehistory paralleled European sophistication. Championed the need for archaeological research on indigenous past, away from colonial frameworks. Mentored a generation of Indian archaeologists.</div>
+          <div class="scholar-use">UPSC: Essential for any discussion of Indian Chalcolithic and Deccan prehistory. Cite for: Nevasa/Chandoli excavations, Chalcolithic chronology, post-colonial Indian archaeology. Shows knowledge of regional prehistory and Indian scholarly contributions.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background-color:#1e40af">BBL</div>
+        <div>
+          <div class="scholar-name">B.B. Lal (1921–2023)</div>
+          <div class="scholar-tag">Indian Archaeologist — Post-Independence Leadership</div>
+          <div class="scholar-text">Leading figure in post-independence Indian archaeology. Excavated Hastinapura and attempted to bridge Vedic literature with archaeological evidence (controversial but influential — attempted to date the Mahabharata war based on archaeology). Directed major ASI projects and mentored numerous Indian archaeologists. Advocated for autonomous Indian archaeological practice independent of colonial frameworks.</div>
+          <div class="scholar-use">UPSC: Cite for post-independence Indian archaeology development, Hastinapura excavations, and attempts to correlate Vedic texts with archaeology. Shows understanding of Indian archaeological history and text-archaeology integration issues.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p4c">PYQ</span><h2>Past Year Questions with Model Answer Frameworks</h2></div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)">
+          <span class="pyq-year">2023 (20 marks)</span>
+          <span class="pyq-topic">Describe the principles and methods of dating in prehistoric archaeology.</span>
+          <span class="pyq-arrow">▼</span>
+        </div>
+        <div class="pyq-content">
+          <div class="pyq-card" id="pyq1">
+            <div class="pyq-card-header" onclick="togglePyqCard(this)">
+              <span>📋 Model Answer Framework</span>
+              <span class="acc-arrow">▼</span>
+            </div>
+            <div class="pyq-card-body">
+              <p><strong>Introduction (2 marks):</strong> Dating is the determination of chronological position — when an artifact/site was created. Two broad categories: (1) Relative dating — ordering finds chronologically without absolute ages; (2) Absolute dating — assigning calendar years. Both are essential for prehistoric archaeology (no written records).</p>
+              <p><strong>Relative Dating Methods (5 marks):</strong></p>
+              <ul>
+                <li><strong>Stratigraphy:</strong> Superposition principle — deeper = older. Wheeler's box-grid method for recording. Harris Matrix.</li>
+                <li><strong>Typology & Seriation:</strong> Artifact evolution over time. Pottery seriation. De Mortillet's Paleolithic sequence.</li>
+                <li><strong>Palynology:</strong> Pollen zones for paleoenvironmental dating.</li>
+                <li><strong>Biostratigraphy:</strong> Index fossils. Zone fossils. Micro-fauna more useful than mega-fauna.</li>
+                <li><strong>FUN Test:</strong> Fluorine/Uranium/Nitrogen — relative bone dating. Exposed Piltdown hoax.</li>
+              </ul>
+              <p><strong>Absolute Dating Methods (10 marks):</strong></p>
+              <ul>
+                <li><strong>Radiocarbon (C-14):</strong> Willard Libby 1949. Principle: C-14 decay in dead organisms. Half-life 5,730 years. Effective ~50 KYA. AMS enables tiny samples. Limitations: contamination, atmospheric variation (calibrated with dendrochronology), old wood problem, reservoir effect.</li>
+                <li><strong>K-Ar & Ar-Ar Dating:</strong> Volcanic minerals. Half-life 1.25 billion years. Effective >100 KYA. Applications: Laetoli footprints (3.6 MYA), Olduvai sites (1.5–1.8 MYA), Narmada deposits (India).</li>
+                <li><strong>Thermoluminescence (TL) & OSL:</strong> Crystalline defects accumulate radiation. TL: heat release; OSL: light exposure. Range 100–100+ ka. Widely used for Indian pottery and Paleolithic flint.</li>
+                <li><strong>Dendrochronology:</strong> Tree rings. One ring = one year. Cross-dating extends 12,000+ years. Calibrates C-14 (INTCAL curves). Limited in tropics.</li>
+                <li><strong>Uranium Series, ESR, Paleomagnetic:</strong> U-series for speleothems (500 ka); ESR for teeth (2 MYA); paleomagnetic for sediments (coarse scale).</li>
+              </ul>
+              <p><strong>Comparison Table:</strong> Create a brief table: Method | Material | Range | Precision | Key Limitation. (see Pillar 3 table)</p>
+              <p><strong>Indian Examples:</strong> Attirampakkam (C-14 + TL for stratified Acheulean-UP sequence). Bhimbetka (TL/OSL for rock art layers, stratigraphic association). Harappan sites (C-14 for chronology). Narmada (K-Ar for hominid fossil dating).</p>
+              <p><strong>Conclusion (3 marks):</strong> Relative and absolute dating are complementary. Relative dating (stratigraphy, typology) provides sequence; absolute dating (C-14, K-Ar, TL) assigns calendar years. Combination of methods is ideal (e.g., C-14 + stratigraphy + dendrochronology). Careful sample selection, calibration, and cross-checking reduce errors. Understanding dating methodology is essential for reconstructing human prehistory.</p>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Full 20 marks requires: (1) clear definitions of relative vs absolute; (2) at least 2 relative methods described with examples; (3) detailed description of C-14 (Libby, principle, half-life, limitations); (4) 2–3 other absolute methods with applications; (5) Indian site examples (Attirampakkam, Narmada, Bhimbetka); (6) comparison table or summary; (7) discussion of complementarity. Examiners reward methodological rigor and Indian applications.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)">
+          <span class="pyq-year">2021 (20 marks)</span>
+          <span class="pyq-topic">Give a detailed account of the Paleolithic cultures of India.</span>
+          <span class="pyq-arrow">▼</span>
+        </div>
+        <div class="pyq-content">
+          <div class="pyq-card" id="pyq2">
+            <div class="pyq-card-header" onclick="togglePyqCard(this)">
+              <span>📋 Model Answer Framework</span>
+              <span class="acc-arrow">▼</span>
+            </div>
+            <div class="pyq-card-body">
+              <p><strong>Introduction:</strong> India's Paleolithic spans ~1.5 million years (Lower Paleolithic ~1.5 MYA to Upper Paleolithic ~10 KYA). Divided into Lower, Middle, Upper Paleolithic. Evidence derives from stratified deposits, artifact typology, and occasional fossil remains.</p>
+              <p><strong>Lower Paleolithic India (1.5 MYA–200 KYA):</strong></p>
+              <ul>
+                <li><strong>Acheulean Dominance:</strong> Handaxes, cleavers, picks across the Indian subcontinent. Not preceded by clear Oldowan phase (unlike Africa).</li>
+                <li><strong>Attirampakkam (Tamil Nadu):</strong> Stratified Acheulean sequence from 1.5 MYA. Lower levels: crude handaxes. Upper Acheulean levels: refined, symmetrical handaxes showing technical improvement. Associated fauna: elephants, rhinoceros, wild cattle — tropical forest/savanna.</li>
+                <li><strong>Narmada Valley:</strong> Acheulean sites. The Narmada cranium (R.N. Prasad, 1982) dated to ~250–400 KYA shows H. erectus/H. sapiens transitional features. Associated Middle Paleolithic tools and fauna.</li>
+                <li><strong>Hunsgi-Baichbal (Karnataka):</strong> Intensive Acheulean with thousands of handaxes. Occupation phases show continuity.</li>
+                <li><strong>Geographic Distribution:</strong> Acheulean found across peninsula — North India (Son Valley), Central India (Narmada), South India (Attirampakkam, Karnataka).</li>
+              </ul>
+              <p><strong>Middle Paleolithic India (200 KYA–40 KYA):</strong></p>
+              <ul>
+                <li><strong>Levallois Technique:</strong> Prepared core technology for superior flake control. Points, scrapers, denticulates.</li>
+                <li><strong>Bhimbetka (Madhya Pradesh):</strong> 752 shelters. Rock shelter deposits show clear Middle Paleolithic levels (100–40 KYA) with Levallois points and scrapers. Fauna: deer, wild boar, rhinoceros — hunting economy in monsoon forest.</li>
+                <li><strong>Other Sites:</strong> Rock shelters across Vindhya Hills, Central India. Sites show seasonal hunting camps.</li>
+              </ul>
+              <p><strong>Upper Paleolithic India (40 KYA–10 KYA):</strong></p>
+              <ul>
+                <li><strong>Blade Technology:</strong> Long, sharp blades from prepared cores. Microliths emerging in later phases.</li>
+                <li><strong>Bhimbetka Upper Layers:</strong> Upper Paleolithic levels (40–12 KYA) with blade tools, bone implements. Rock art: hunting scenes, animals, human figures, hand stencils. Pigments: ochre, charcoal.</li>
+                <li><strong>Geographic Range:</strong> Evidence from rock shelters in Vindhya, Deccan, and other regions. Less elaborate than European Upper Paleolithic (fewer figurines, bone tools) but art tradition significant.</li>
+              </ul>
+              <p><strong>Cultural & Subsistence Patterns:</strong> Throughout Indian Paleolithic, stone tool kits reflect hunting-gathering economy in diverse environments (tropical forest, savanna, river valleys). Faunal remains show exploitation of diverse prey (elephants, deer, wild boar). Rock art indicates symbolic thought and hunting ideology. Evidence suggests seasonal mobility and small band organization.</p>
+              <p><strong>Comparison with European Paleolithic:</strong> Indian sequence is longer (1.5 MYA vs 40 KYA in Europe). Acheulean persistence in India extends to Middle Paleolithic boundaries. Upper Paleolithic less elaborate (fewer portable art, figurines). Nonetheless, all major stages (Lower, Middle, Upper) are represented with technological evolution.</p>
+              <p><strong>Conclusion:</strong> Indian Paleolithic demonstrates long human occupation and adaptive sophistication. Sites like Attirampakkam and Bhimbetka provide stratified sequences crucial for understanding tool evolution and human behavior over millennia. The Narmada cranium documents human evolution in South Asia.</p>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Full 20 marks requires: (1) chronological framework (Lower/Middle/Upper dates); (2) discussion of all three phases with site examples; (3) Attirampakkam & Bhimbetka as detailed case studies; (4) tool types (Acheulean handaxes, Levallois, blades, microliths) with descriptions; (5) subsistence & fauna; (6) rock art; (7) geographic distribution; (8) comparison to Europe. Detailed site knowledge is essential.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)">
+          <span class="pyq-year">2019 (10 marks)</span>
+          <span class="pyq-topic">Discuss the significance of Bhimbetka in understanding Indian prehistory.</span>
+          <span class="pyq-arrow">▼</span>
+        </div>
+        <div class="pyq-content">
+          <div class="pyq-card" id="pyq3">
+            <div class="pyq-card-header" onclick="togglePyqCard(this)">
+              <span>📋 Model Answer Framework</span>
+              <span class="acc-arrow">▼</span>
+            </div>
+            <div class="pyq-card-body">
+              <p><strong>Introduction:</strong> Bhimbetka (UNESCO World Heritage Site, 2003) in Madhya Pradesh is India's most significant rock shelter complex — 752 shelters with paintings, deposits, and artifacts spanning Paleolithic to medieval periods.</p>
+              <p><strong>Significance for Dating & Chronology:</strong> The site's deep, stratified deposits allow correlation between rock art and artifact levels. Lower levels (Middle Paleolithic, 100–40 KYA) lack paintings; Upper Paleolithic and Mesolithic levels show paintings, establishing art emergence chronology. TL/OSL dating of pigments and associated sediments provides absolute dates for art traditions.</p>
+              <p><strong>Significance for Tool Industries:</strong> Stratified sequence demonstrates Lower Paleolithic absence (unlike Africa), Acheulean transition to Middle Paleolithic (Levallois), Upper Paleolithic blade technology, and Mesolithic microliths — the full Indian Paleolithic sequence in a single site.</p>
+              <p><strong>Significance for Understanding Hunter-Gatherer Ideology:</strong> Rock art (hunting scenes with archers pursuing deer, boar, rhino; animal depictions; human figures) reveals economic focus on hunting, social organization (coordinated group hunting), and symbolic worldview. Hand stencils may indicate individual identity or spiritual belief.</p>
+              <p><strong>Significance for Rock Art Tradition:</strong> Bhimbetka paintings (ochre, charcoal, animal fat binders) demonstrate aesthetic concern, color symbolism, and continuity of artistic traditions over 10,000+ years. Similar themes (hunting) persist, suggesting cultural continuity.</p>
+              <p><strong>Significance for Environmental Reconstruction:</strong> Fauna from deposits (deer, boar, rhinoceros, leopard) and pollen analysis reconstruct monsoon forest environment. Rock art subject matter (savanna-like animals) suggests vegetation was less forested in some periods — paleoclimatic information.</p>
+              <p><strong>Conclusion:</strong> Bhimbetka is invaluable for understanding Indian Paleolithic tool industries, art emergence, hunter-gatherer subsistence and ideology, rock art traditions, and paleoenvironments. It is the Indian equivalent of Lascaux (Europe) in cultural significance. UNESCO recognition reflects its global importance for human prehistory.</p>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Full 10 marks requires: (1) site location & size; (2) chronological range & stratification; (3) significance for tool sequences; (4) rock art themes & dating; (5) cultural implications (hunting, symbolism); (6) environmental data; (7) UNESCO significance. Three-to-four detailed points with examples earn full marks.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)">
+          <span class="pyq-year">2017 (15 marks)</span>
+          <span class="pyq-topic">What is radiocarbon dating? Discuss its limitations and applications.</span>
+          <span class="pyq-arrow">▼</span>
+        </div>
+        <div class="pyq-content">
+          <div class="pyq-card" id="pyq4">
+            <div class="pyq-card-header" onclick="togglePyqCard(this)">
+              <span>📋 Model Answer Framework</span>
+              <span class="acc-arrow">▼</span>
+            </div>
+            <div class="pyq-card-body">
+              <p><strong>What is Radiocarbon Dating (3 marks):</strong> Developed by Willard Libby in 1949 (Nobel Prize 1960). Radioactive carbon-14 (C-14) is produced in the upper atmosphere by cosmic ray bombardment. Living organisms (plants, animals, humans) maintain equilibrium with atmospheric C-14 — C-14/C-12 ratio is constant. Upon death, C-14 intake ceases and existing C-14 decays at a known rate (half-life 5,730 years). By measuring the C-14/C-12 ratio in a dead sample, time since death (age) is calculated using the decay equation: N = N₀e^(-λt).</p>
+              <p><strong>Effective Range:</strong> ~50,000 years before present (YBP). Beyond this, too little C-14 remains to measure accurately with conventional counting. AMS (Accelerator Mass Spectrometry) can extend range to ~60 KYA and allows dating of tiny samples (milligrams).</p>
+              <p><strong>Limitations (6 marks):</strong></p>
+              <ul>
+                <li><strong>Contamination:</strong> Rootlets, soil carbon, or museum handling introduce modern or old carbon, skewing results. Careful sample cleaning mitigates this.</li>
+                <li><strong>Atmospheric Variation:</strong> C-14 production in the upper atmosphere fluctuates with solar activity and Earth's magnetic field. Raw "radiocarbon years" require calibration to "calendar years" using dendrochronology (tree-ring dating) and other standards. INTCAL20/IntCal23 calibration curves provide calibrations to ~50 KYA.</li>
+                <li><strong>Old Wood Problem:</strong> A tree cut 500 years after falling yields a C-14 age 500 years older than actual use. Architectural wood in buildings can introduce centuries-long errors. Requires careful sample selection (short-lived materials like seeds preferable to structural wood).</li>
+                <li><strong>Reservoir Effect:</strong> Marine organisms incorporate C-14 from deep ocean water, which is older than surface water. Marine samples appear older than they are. Requires marine calibration curves (different from terrestrial).</li>
+                <li><strong>Hard-Water Effect:</strong> Freshwater organisms in lakes fed by groundwater may incorporate old carbon from dissolved limestone, artificially aging samples.</li>
+                <li><strong>Precision Limitations:</strong> Typical precision is ±50–100 years even with calibration. Older samples have larger error margins (percentage-wise). Multiple independent samples improve precision.</li>
+              </ul>
+              <p><strong>Applications (6 marks):</strong></p>
+              <ul>
+                <li><strong>Archaeology:</strong> Dating organic materials (bone, charcoal, seeds, wood) from archaeological sites. Essential for establishing chronologies in the absence of written records or inscriptions. Most Paleolithic, Mesolithic, Neolithic, and early historical sites rely on C-14.</li>
+                <li><strong>Indian Applications:</strong> Bhimbetka rock art (charcoal from pigment and underlying sediments), Neolithic sites (Mehrgarh, Burzahom), Harappan sites (wood, bone), post-Harappan settlements. C-14 dating of Harappan sites (2600–1900 BCE) is crucial for correlating Indian chronology with Mesopotamian and Egyptian timelines.</li>
+                <li><strong>Paleoenvironmental Reconstruction:</strong> Dating peat cores, lake sediments, and soil sequences reveals paleoclimatic history. Pollen and plant macrofossils dated by C-14 reconstruct past vegetation and climate.</li>
+                <li><strong>Forensic & Geological Applications:</strong> Dating forensic remains, volcanic deposits, and geological sequences.</li>
+              </ul>
+              <p><strong>Mitigation of Limitations:</strong> (1) Careful sample selection (short-lived materials); (2) multiple independent samples; (3) calibration using dendrochronology; (4) comparison with other dating methods (K-Ar, TL, U-series); (5) stratigraphic cross-checking.</p>
+              <p><strong>Conclusion:</strong> Radiocarbon dating revolutionized archaeology by providing absolute chronologies for organic materials up to ~50 KYA. Despite limitations (contamination, atmospheric variation, reservoir effects), it remains the most widely used dating method in archaeology. Careful application with awareness of limitations ensures reliable dating of prehistoric sites.</p>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Full 15 marks requires: (1) clear explanation of principle (Libby, 1949, C-14 decay, half-life); (2) effective range (~50 KYA); (3) description of at least 4 limitations (contamination, atmospheric variation, old wood, reservoir effect) with explanations; (4) description of at least 3 applications (archaeology, paleoenvironment, Indian sites); (5) mitigation strategies (sample selection, calibration, cross-checking). Examiners reward detailed understanding of both strengths and weaknesses.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)">
+          <span class="pyq-year">2015 (15 marks)</span>
+          <span class="pyq-topic">Write a critical note on the Neolithic revolution and its impact on human society.</span>
+          <span class="pyq-arrow">▼</span>
+        </div>
+        <div class="pyq-content">
+          <div class="pyq-card" id="pyq5">
+            <div class="pyq-card-header" onclick="togglePyqCard(this)">
+              <span>📋 Model Answer Framework</span>
+              <span class="acc-arrow">▼</span>
+            </div>
+            <div class="pyq-card-body">
+              <p><strong>What is the Neolithic Revolution (2 marks):</strong> Concept formulated by V. Gordon Childe (1936). The shift from hunting-gathering to food production (domestication of plants and animals) beginning ~10,000 BCE. Called a "revolution" because it was as fundamental to human development as the Industrial Revolution — not because it was sudden, but because of its profound consequences.</p>
+              <p><strong>Positive Impacts on Human Society (5 marks):</strong></p>
+              <ul>
+                <li><strong>Population Growth:</strong> Domestication enabled larger, stable populations. Agricultural surplus supported permanent settlements. Population density increased 10–100 fold in farming communities compared to hunter-gatherers.</li>
+                <li><strong>Sedentism (Permanent Settlement):</strong> Farming requires permanent residence. Led to architecture, storage facilities, and settlement hierarchies. Sedentism enabled accumulation of material possessions and property concepts.</li>
+                <li><strong>Craft Specialization:</strong> Agricultural surplus freed individuals from food production. Some individuals became potters, weavers, toolmakers — full-time specialists. Increased technological innovation.</li>
+                <li><strong>Social Hierarchy & Inequality:</strong> Storage of grain enabled wealth accumulation. Some families/groups controlled surplus, creating ranked societies. Chiefs, priests, and elites emerged — society became stratified (not egalitarian like hunter-gatherers).</li>
+                <li><strong>Development of Complex Civilization:</strong> Neolithic villages eventually grew into towns and cities (Bronze Age). Urban civilization, writing, monumental architecture, and states emerged from Neolithic foundations. Urban Revolution (Childe's sequel) required Neolithic prerequisite.</li>
+              </ul>
+              <p><strong>Negative Impacts & Critical Perspective (5 marks):</strong></p>
+              <ul>
+                <li><strong>Health Decline:</strong> Farmers show higher disease burden (crowding enables epidemic disease; monotonic diet = nutritional deficiency; skeletal evidence shows shorter stature, earlier mortality compared to hunter-gatherers). Zoonotic diseases jumped from domesticated animals to humans.</li>
+                <li><strong>Increased Labor Burden:</strong> Farming requires more labor-intensive work than hunting-gathering. Women's labor burden increased particularly (agriculture, childbearing, childcare). Archaeological evidence suggests reduced female status in early farming societies.</li>
+                <li><strong>Environmental Degradation:</strong> Agriculture required forest clearance, irrigation, and soil management. Deforestation and soil depletion in some regions. Animal domestication led to overgrazing. Humans became agents of ecological transformation.</li>
+                <li><strong>Inequality & Conflict:</strong> While Neolithic revolution enabled civilization, it also enabled warfare (property to fight over), slavery, and exploitation. Ranking societies developed warfare traditions. Freedom (of hunter-gatherers) was sacrificed for security and stability of farming communities.</li>
+                <li><strong>Dependency on Single Crop:</strong> Farmers were vulnerable to crop failure, famine, and climatic fluctuation in ways hunter-gatherers (broad-spectrum diet) were not. Single crop failure = starvation.</li>
+              </ul>
+              <p><strong>The Concept's Critiques (3 marks):</strong></p>
+              <ul>
+                <li><strong>Not Instantaneous "Revolution":</strong> Archaeological evidence shows transition was gradual (millennia) not sudden. Pre-Neolithic societies practiced plant tending; Neolithic societies continued hunting. The boundary is blurry.</li>
+                <li><strong>Regional Variation:</strong> Domestication occurred independently in different regions (Levant, China, Mesoamerica) at different times (~10 KYA, ~9 KYA, ~5 KYA respectively). No single "Neolithic Revolution" — multiple regional transitions with different timings and trajectories.</li>
+                <li><strong>Not Inevitable "Progress":</strong> Childe's terminology implies a linear progression toward civilization. Modern anthropology rejects unilineal evolution — different societies made different choices. Some societies adopted farming; others remained hunter-gatherers by choice or environmental constraint.</li>
+              </ul>
+              <p><strong>Conclusion:</strong> The Neolithic Revolution fundamentally transformed human society — enabling population growth, settlement, specialization, and civilization but also introducing disease, inequality, environmental strain, and labor burden. It was not a simple "progress" but a trade-off. Understanding its dual nature requires critical evaluation of Childe's concept while recognizing its explanatory power for major human social transformations.</p>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Full 15 marks requires: (1) definition of Neolithic Revolution with Childe attribution; (2) detailed positive impacts (3–4 with explanations); (3) critical negative impacts (3–4 with evidence); (4) critiques of the concept itself (gradual not instant, regional variation, not inevitable progress); (5) balanced conclusion acknowledging both impacts. "Critical note" demands you evaluate the concept, not just describe it — that's what separates 10 marks from 15.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)">
+          <span class="pyq-year">2012 (10 marks)</span>
+          <span class="pyq-topic">Describe the salient features of the Acheulean tool industry.</span>
+          <span class="pyq-arrow">▼</span>
+        </div>
+        <div class="pyq-content">
+          <div class="pyq-card" id="pyq6">
+            <div class="pyq-card-header" onclick="togglePyqCard(this)">
+              <span>📋 Model Answer Framework</span>
+              <span class="acc-arrow">▼</span>
+            </div>
+            <div class="pyq-card-body">
+              <p><strong>Definition & Origin (2 marks):</strong> The Acheulean (or Acheuléan) is a stone tool industry named after Saint-Acheul in northern France, where it was first identified. Dates from ~1.7 million years ago to ~200,000 years ago. Associated with Homo erectus and represents a major advance in stone tool technology over the earlier Oldowan pebble tools.</p>
+              <p><strong>Salient Features (6 marks):</strong></p>
+              <ul>
+                <li><strong>Bifacial Handaxes:</strong> The diagnostic artifact. Large stones (fist-sized to larger) shaped by carefully removing flakes from both faces (bifacial flaking) to create a pointed tip and sharp edges. Handaxes show increasing symmetry and refinement over time — early Acheulean handaxes are crude; later ones are beautifully symmetrical, suggesting growing technical control and possibly aesthetic concern.</li>
+                <li><strong>Tool Diversity:</strong> Beyond handaxes, the kit includes cleavers (with a straight cutting edge rather than a point), picks (pointed tools for digging), discoidal scrapers (round with sharp edge), and waste flakes. This greater diversity suggests specialized functions — different tools for different tasks (butchering, wood working, digging).</li>
+                <li><strong>Flake Production:</strong> The manufacture process involves striking flakes from a core stone using a hammer stone. Early Acheulean flakes are irregular; later flakes are more controlled and predictable. Flakes themselves are used as cutting tools, not just waste.</li>
+                <li><strong>Raw Materials:</strong> Acheulean tools are made from locally available stone — flint, quartzite, basalt, and other stone types. Sites show raw material sourcing and on-site production (debitage = stone waste from tool-making).</li>
+                <li><strong>Technological Improvement:</strong> Seriation of Acheulean handaxes from early sites to late sites reveals stylistic evolution. Early handaxes are thicker, less symmetrical; late handaxes are thinner, more refined. This progression suggests a 1.7-million-year trajectory of improving technique.</li>
+                <li><strong>Geographic Distribution:</strong> Acheulean is found across Africa, Europe, and Asia (Africa-Levant-Europe-India). This wide distribution suggests either long-distance migration of Homo erectus populations or independent invention of bifacial technology. The "handaxe corridor" from Africa through Europe to India is one of archaeology's puzzles.</li>
+              </ul>
+              <p><strong>Cultural Implications (2 marks):</strong> The refinement of handaxes suggests increasing cognitive capacity — planning (shaping a core toward a preconceived form), fine motor control, and possibly aesthetic sense. The time investment in handaxe production (not necessary for basic cutting; simpler flakes would work) may indicate status objects or symbolic significance. Acheulean sites show evidence of organized group hunting of large animals (elephant, rhinoceros, wild cattle), suggesting social cooperation and hunting strategy — advances over Oldowan subsistence patterns.</p>
+              <p><strong>Conclusion:</strong> The Acheulean tool industry represents a significant technological and cognitive advance. The bifacial handaxe, refined over a million years, is the hallmark. Associated with Homo erectus and likely related to successful hunting of large prey in diverse environments across three continents. The Acheulean persists for over 1.5 million years — remarkable stability punctuated by gradual improvement in craftsmanship.</p>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> Full 10 marks requires: (1) definition and dating; (2) detailed description of bifacial handaxes (shape, manufacture, evolution); (3) other tool types (cleavers, picks, scrapers); (4) flake production and raw materials; (5) geographic distribution; (6) cultural implications (hunting, cognitive advance). Two-three vivid examples (early vs. late handaxes, specific sites like Attirampakkam) show depth of knowledge.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p5c">QUIZ</span><h2>Practice Questions — Prehistoric Archaeology</h2></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-1-7-biological-basis-life.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Biological Basis of Life</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-2-1-nature-culture-civilization.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Nature of Culture & Civilization</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function toggleTree(id){const el=document.getElementById(id);const tog=el.previousElementSibling.querySelector('.tree-toggle');el.classList.toggle('open');if(tog)tog.classList.toggle('open');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+
+const QUIZ=[
+  {q:"Radiocarbon dating is effective for dating samples up to approximately:",opts:["5,000 years ago","15,000 years ago","50,000 years ago","500,000 years ago"],a:2,exp:"Radiocarbon (C-14) has a half-life of 5,730 years. After ~50,000 years, too little C-14 remains to measure accurately with conventional counting. AMS (Accelerator Mass Spectrometry) can extend to ~60 KYA. This is the key limitation of C-14 dating — for older materials, K-Ar, TL, or other methods must be used."},
+  {q:"The Levallois technique is significant because:",opts:["It was the first use of stone tools","It allowed greater control over flake size and shape through prepared core technology","It was used exclusively by Neanderthals","It made bifacial handaxes more efficient"],a:1,exp:"The Levallois technique involves carefully preparing a stone core so that a strategic strike detaches a large, sharp flake of predetermined size and shape. This PREPARED CORE TECHNOLOGY gave the knapper far greater control over flake morphology than simple striking, enabling efficient production of hunting points and other specialized implements."},
+  {q:"Which of the following is NOT a characteristic of Acheulean tool industry?",opts:["Bifacial handaxes with pointed tips and sharp edges","Geometric microliths (lunates, triangles, crescents)","Associated with Homo erectus","Found across Africa, Europe, and Asia"],a:1,exp:"Geometric microliths are characteristic of MESOLITHIC industries (10,000–5,000 BCE), not Acheulean (1.7 MYA–200 KYA). Acheulean is defined by bifacial handaxes, cleavers, and picks — not microliths. Microliths emerged later in the Upper Paleolithic and became diagnostic in the Mesolithic."},
+  {q:"Bhimbetka is significant for understanding Indian prehistory because:",opts:["It contains the earliest evidence of farming in India","It has 752 shelters with stratified deposits and rock art spanning Paleolithic to medieval","It is the largest urban center of the Indus Valley Civilization","It is the only Neolithic site with pottery in South India"],a:1,exp:"Bhimbetka (UNESCO World Heritage Site) in Madhya Pradesh contains 752 rock shelters with deep stratified deposits and paintings. Lower levels show Middle Paleolithic (100–40 KYA) artifacts; Upper Paleolithic and Mesolithic levels show tool industries and rock art (hunting scenes, animals, hand stencils). The stratigraphic continuity and rock art make it invaluable for understanding Indian prehistoric tool evolution and hunter-gatherer ideology."},
+  {q:"The 'Neolithic Revolution' concept (V. Gordon Childe, 1936) refers to:",opts:["A violent uprising during the Neolithic period","The transition from hunting-gathering to food production (domestication of plants and animals)","The invention of the pottery wheel","The emergence of the first cities in Mesopotamia"],a:1,exp:"Childe's 'Neolithic Revolution' (1936) refers to the fundamental transformation from hunting-gathering to food production beginning ~10,000 BCE. Called a 'revolution' because its consequences were as profound as the Industrial Revolution — it enabled permanent settlement, population growth, craft specialization, social ranking, and eventually civilization. The term emphasizes the revolutionary impact on human society, not a violent event."}
+];
+
+let qi=0,score=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

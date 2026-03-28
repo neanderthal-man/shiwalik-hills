@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Political Organisation & Social Control — UPSC Anthropology Paper 1</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Political Organisation & Social Control</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Political System Typologies</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Tribal Political Organisation</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>State Formation & Chiefdoms</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Social Control: Law & Sanctions</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Conflict, Warfare & Resolution</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Segmentary Lineage</span><div class="freq-bar"><div class="freq-fill" style="width:95%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Political Typologies</span><div class="freq-bar"><div class="freq-fill" style="width:90%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Social Control & Law</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">State Formation</span><div class="freq-bar"><div class="freq-fill" style="width:80%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 4</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Political Organisation & Social Control</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 4</span>
+      <h1 class="chapter-title">Political Organisation & Social Control<br><em>Bands · Tribes · Chiefdoms · States · Law · Conflict Resolution</em></h1>
+      <p class="chapter-intro">Political organization and social control mechanisms are fundamental to how societies maintain order, distribute power, and resolve conflicts. From acephalous tribal societies operating through kinship and age-grades to centralized states with written law codes, this unit examines the diversity of political systems and how societies enforce rules without police or prisons. The segmentary lineage system and theories of state formation appear with extraordinary frequency in UPSC examinations, making these topics essential for comprehensive preparation.</p>
+      <div class="tag-row">
+        <span class="chip">Political Systems</span>
+        <span class="chip">Tribal Organisation</span>
+        <span class="chip">Law & Justice</span>
+        <span class="chip c-gold">⭐ High PYQ Frequency</span>
+        <span class="chip">State Formation</span>
+        <span class="chip">Conflict Resolution</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Master the typologies first (Service, Fried) as they provide the framework for everything else. The segmentary lineage system (Evans-Pritchard's Nuer) deserves special attention — it appears in nearly every exam cycle. When studying state formation theories, understand both their strengths and criticisms. For social control and law, focus on distinguishing formal/informal sanctions and understanding dispute resolution mechanisms in non-state contexts. The quiz emphasizes distinguishing between political systems and understanding key concepts.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Typologies of Political Systems: Service and Fried</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Elman Service's Band-Tribe-Chiefdom-State Typology</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-highlight">⭐ <strong>Elman Service</strong> — <em>Primitive Social Organisation</em> (1962): Four-level typology based on increasing political complexity, population size, and degree of permanent leadership.</div>
+
+        <div class="v-table">
+          <table>
+            <thead>
+              <tr><th>Feature</th><th>🏕️ Band</th><th>🌿 Tribe</th><th>👑 Chiefdom</th><th>🏛️ State</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Population</strong></td><td>20–100</td><td>Hundreds–thousands</td><td>Thousands–tens of thousands</td><td>Tens of thousands+</td></tr>
+              <tr><td><strong>Subsistence</strong></td><td>Foraging/hunting</td><td>Horticulture/herding</td><td>Mixed; tribute economy</td><td>Agriculture; complex division of labor</td></tr>
+              <tr><td><strong>Leadership</strong></td><td>None permanent; situational competence</td><td>Big Man or headman; achieved status</td><td>Hereditary chief; ascribed status</td><td>Full-time rulers + bureaucracy</td></tr>
+              <tr><td><strong>Social Stratification</strong></td><td>None; egalitarian</td><td>Minimal; status-based</td><td>Ranked (chief/noble/commoner)</td><td>Full class stratification</td></tr>
+              <tr><td><strong>Authority Type</strong></td><td>Consensual; no coercive power</td><td>Persuasion; no permanent force</td><td>Redistribution-based authority; some coercive capacity</td><td>Monopoly of legitimate force; law, courts, army</td></tr>
+              <tr><td><strong>Property</strong></td><td>Communal</td><td>Communal + family plots</td><td>Chief controls tribute; lineage land</td><td>Private property; state taxation</td></tr>
+              <tr><td><strong>Order Maintenance</strong></td><td>Kinship obligation; reputation; ostracism</td><td>Kinship + age-grade + threat of violence</td><td>Chiefly authority + religious legitimacy</td><td>Police, courts, written law, prisons</td></tr>
+              <tr><td><strong>Examples</strong></td><td>!Kung San, Pygmies, Aboriginal Australians</td><td>Nuer, Yanomami, Maasai</td><td>Hawaiian ali'i, Polynesian chiefdoms</td><td>Rome, Aztec, modern nation-states</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-mnemonic">🧠 <strong>Memory:</strong> <strong>B–T–C–S</strong> = Band–Tribe–Chiefdom–State. Each level: ↑ population, ↑ stratification, ↑ centralization, ↑ coercive authority. Not a rigid sequence — societies may share features, transition back, or combine elements.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> This table is the answer to any "Describe Service's typology" question. Memorize key distinguishing features for each level: Band = egalitarian/mobile; Tribe = Big Man/achieved status; Chiefdom = hereditary/redistribution; State = bureaucracy/monopoly of force. Always note that these are ideal types — real societies are messier.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Morton Fried's Egalitarian-Ranked-Stratified-State Typology</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-highlight">⭐ <strong>Morton Fried</strong> — <em>The Evolution of Political Society</em> (1967): Typology based on <strong>inequality</strong> rather than complexity. The fundamental change in human society was emergence of inequality; political complexity follows from it.</div>
+
+        <div class="v-cards">
+          <div class="v-card c1">
+            <div class="v-card-head">1. Egalitarian Societies</div>
+            <div class="v-card-body">
+              No permanent ranking; no inherited status differences; <strong>equal access to basic resources</strong> for all.<br><br>
+              Status: Achieved, temporary — good hunter has prestige while hunting, no permanent authority.<br><br>
+              <em>Examples: Band-level foraging societies, !Kung San</em>
+            </div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">2. Ranked Societies</div>
+            <div class="v-card-body">
+              <strong>Hereditary status differences</strong> BUT equality in access to basic resources.<br><br>
+              High-ranking people get prestige and preferential treatment, but commoners can still access subsistence resources independently.<br><br>
+              <em>Examples: Polynesian societies, some Native American chiefdoms, some African herding societies</em>
+            </div>
+          </div>
+          <div class="v-card c3">
+            <div class="v-card-head">3. Stratified Societies</div>
+            <div class="v-card-body">
+              <strong>Classes with unequal access to crucial resources</strong> — not just status differences but real material inequality.<br><br>
+              Some people own land/tools; others depend on those owners for survival. Creates exploitative economic relations.<br><br>
+              <em>Examples: Feudal societies, early states with peasant agriculture</em>
+            </div>
+          </div>
+          <div class="v-card c4">
+            <div class="v-card-head">4. State Societies</div>
+            <div class="v-card-body">
+              Stratification PLUS <strong>centralized authority with monopoly of legitimate force</strong>.<br><br>
+              State enforces class structure through law and coercion. Combines economic inequality with political domination.<br><br>
+              <em>Examples: All modern nation-states; ancient Egypt, Rome, China</em>
+            </div>
+          </div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Service's Framework</div>
+            <div class="v-compare-body">Focuses on <em>political complexity</em> — the organizational structures, leadership types, and scale of society. Band → Tribe → Chiefdom → State as increasing complexity.</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Fried's Framework</div>
+            <div class="v-compare-body">Focuses on <em>social inequality</em> — the distribution of access to resources. Egalitarian → Ranked → Stratified → State as increasing inequality and class formation.</div>
+          </div>
+        </div>
+
+        <div class="v-highlight">🔑 <strong>Key Difference:</strong> Service emphasizes organization; Fried emphasizes inequality. Fried's insight: you can have ranking (prestige hierarchy) WITHOUT stratification (class inequality). This distinction matters — Polynesian chiefs had high rank but didn't monopolize resources the way feudal lords did.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> For "Compare Service and Fried" — cite their core frameworks, show how the levels partly overlap but emphasize different dimensions, then note the key difference: Service focuses on organizational complexity, Fried on material inequality. Both are complementary lenses.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Comparing and Contrasting the Typologies: Theoretical Issues</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-section">Major Criticisms</div>
+        <div class="v-points">
+          <div class="v-point"><strong>Unilineal Evolution Assumption:</strong> Both imply all societies progress through the same sequence (Band → State). Evidence shows multiple paths, reversals, and societies that don't fit. Some chiefdoms devolved back to tribes; some states collapsed to smaller units.</div>
+          <div class="v-point"><strong>Ahistorical Comparison:</strong> Typologies treat societies as if evolving in isolation, ignoring contact, colonization, and trade. Many "tribal" societies were created by colonialism; foraging societies have agricultural neighbors who shape them.</div>
+          <div class="v-point"><strong>Teleological Reasoning:</strong> Risk of implying state formation is natural or inevitable. In fact, it's contingent on specific environmental, demographic, and historical conditions — not all societies "progressed" toward statehood.</div>
+          <div class="v-point"><strong>Cultural Specificity:</strong> Categories developed from particular regions (mainly Africa, Pacific, Americas) may not apply globally. Some societies have political organization that doesn't fit cleanly.</div>
+        </div>
+
+        <div class="v-section">Why Typologies Remain Useful</div>
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">Comparative Analysis</div><div class="v-card-body">Consistent categories for comparing hundreds of societies; identify patterns across cultural difference</div></div>
+          <div class="v-card c2"><div class="v-card-head">Conceptual Clarity</div><div class="v-card-body">A band and a state are qualitatively different; naming these differences is essential for analysis</div></div>
+          <div class="v-card c3"><div class="v-card-head">Recognizing Variation</div><div class="v-card-body">Pointing out societies that don't fit the typology is itself informative about social diversity</div></div>
+          <div class="v-card c4"><div class="v-card-head">Pedagogical Value</div><div class="v-card-body">Framework helps students organize otherwise overwhelming cross-cultural material; entry point for deeper analysis</div></div>
+        </div>
+
+        <div class="v-highlight">💡 <strong>Best Approach:</strong> Use typologies as analytical tools, not rigid categories. Say: "Band and state represent different organizational forms, but societies are more fluid." Always acknowledge that colonialism and contact blur evolutionary sequences — "tribes" may be colonial constructs, not pristine ancient forms.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Critical discussion of typologies shows theoretical sophistication. Always present the framework, then the limitations, then why it's still useful. Never just present the typology as fact without any critical note — that's insufficient for a 15-mark answer.</div>
+
+        </div>
+      </div>
+
+      <!-- Scholar card for Pillar 1 -->
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">EES</div>
+        <div>
+          <div class="scholar-name">Elman Service</div>
+          <div class="scholar-tag">American Anthropologist · 1915-1996 — <em>Primitive Social Organisation</em> (1962)</div>
+          <div class="scholar-text">Service created the band-tribe-chiefdom-state typology that became foundational for comparative political anthropology. His framework organized societies by increasing political complexity, permanent leadership, and scale of integration. Though criticized for implying unilineal evolution, the typology remains essential analytical tool. Service also wrote important works on state formation and cultural evolution, emphasizing that increased complexity emerges from adaptation to environmental and social challenges.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Service for political typologies: "Service identified four levels of political organization: bands (egalitarian, no leaders), tribes (sodality-based, ascribed leaders), chiefdoms (permanent chief, ranking), and states (bureaucracy, classes, written law)." Nearly every exam has a question addressable through Service's framework. Use it to structure answers about political organization and to discuss increasing complexity and specialization.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">MOF</div>
+        <div>
+          <div class="scholar-name">Morton Fried</div>
+          <div class="scholar-tag">American Anthropologist · 1923-1986 — <em>The Evolution of Political Society</em> (1967)</div>
+          <div class="scholar-text">Fried argued that the fundamental transformation in human society was the emergence of inequality, not political complexity per se. His typology (egalitarian, ranked, stratified, state) emphasizes social structure and access to resources rather than just leadership organization. Fried demonstrated that ranking without stratification is possible (Polynesian societies) and that stratification, once established, requires mechanisms to enforce it. His work shifted focus from how power is organized to who benefits from resource access.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Use Fried to add depth to Service's typology. Say: "While Service emphasizes political complexity, Fried emphasizes that inequality is the fundamental change — ranking without stratification allows prestige differences while maintaining resource equality, whereas stratification creates classes with unequal resource access." Use Fried when discussing origins of inequality or comparing societies by access to resources rather than just political structure.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Tribal Political Organisation: Segmentary Lineage & Acephalous Systems</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Evans-Pritchard's Segmentary Lineage System Among the Nuer</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">SEGMENTARY<br>LINEAGE SYSTEM</div>
+          <div class="v-def-body">E.E. Evans-Pritchard's model of Nuer political organization: nested patrilineal kinship segments that fuse to fight common enemies and fission into rival segments when threats disappear — creating large-scale coordination WITHOUT permanent chiefs or government. — <em>The Nuer</em> (1940)</div>
+        </div>
+
+        <div class="v-section">How Complementary Opposition Works</div>
+        <div class="v-flow">
+          <div class="v-step"><div class="v-step-num">1</div><div class="v-step-body"><strong>Nested Levels:</strong> Nuer tribe → Primary Sections → Secondary Sections → Tertiary Sections → Villages → Homesteads. Each level is a distinct group with identity and internal solidarity.</div></div>
+          <div class="v-step"><div class="v-step-num">2</div><div class="v-step-body"><strong>Fusion Rule:</strong> When conflict occurs at any level, groups at that level unite. Tertiary sections unite against other tertiary sections. Secondary sections unite against other secondary sections. All Nuer unite against non-Nuer.</div></div>
+          <div class="v-step"><div class="v-step-num">3</div><div class="v-step-body"><strong>Fission Rule:</strong> When the threat disappears, the united group splits back into its component segments. There is no permanent central authority to maintain unity.</div></div>
+          <div class="v-step"><div class="v-step-num">4</div><div class="v-step-body"><strong>Leopard-Skin Chief:</strong> A ritual specialist (not a political chief) who offers sanctuary and mediates compensation negotiations after killings. Has NO coercive power — cannot force acceptance of compensation.</div></div>
+          <div class="v-step"><div class="v-step-num">5</div><div class="v-step-body"><strong>Cattle and Wergeld:</strong> Conflicts resolved through cattle payment — the killer's lineage offers cattle to victim's lineage. This compensation (wergeld) restores balance and may end feud cycle.</div></div>
+        </div>
+
+        <div class="v-highlight">🔑 <strong>Classic Quote:</strong> "I am me against my brother; my brother and I are against our cousin; my cousin, my brother and I are against the next village..." — Logic of complementary opposition. No permanent leaders; the system regulates itself through kinship structure.</div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Political Function</div>
+            <div class="v-compare-body">Maintains order across a large stateless population (100,000+ Nuer) without permanent authority — through threat of collective kin retaliation and compensation mechanisms</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Limitation</div>
+            <div class="v-compare-body">Works only when kinship identity is clear and group membership is unambiguous. Colonial disruption of kinship organization (by borders, migration, urbanization) undermines the system</div>
+          </div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> The Nuer is a top exam example. Always cite Evans-Pritchard's <em>The Nuer</em> (1940). Structure: (1) no permanent chiefs; (2) segmentary lineage system; (3) complementary opposition principle; (4) leopard-skin chief mediates; (5) cattle as compensation. Show you understand this is a POLITICAL system, not just a kinship system.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Acephalous Societies: Definition, Mechanisms of Order, and Examples</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">ACEPHALOUS<br>SOCIETY</div>
+          <div class="v-def-body">"Headless" community with <strong>no permanent central authority</strong> — no chief, no government, no formal leaders with coercive power. Order maintained through non-coercive mechanisms: kinship obligation, reputation, mutual threat of retaliation, community consensus, and ritual authority.</div>
+        </div>
+
+        <div class="v-section">Mechanisms Maintaining Order Without Authority</div>
+        <div class="v-points">
+          <div class="v-point"><strong>Kinship Obligation:</strong> Must support kin and help them; harming someone means damaging the kin network you depend on for survival</div>
+          <div class="v-point"><strong>Reputation & Honor:</strong> Behavior constrained by concern for community standing; social shaming is powerful sanction in small face-to-face communities</div>
+          <div class="v-point"><strong>Mutual Threat of Retaliation:</strong> If you harm someone, expect their kin to retaliate — this deters wrongdoing without requiring police</div>
+          <div class="v-point"><strong>Community Consensus:</strong> Major decisions (where to camp, how to resolve disputes) made through extended discussion; all voices heard</div>
+          <div class="v-point"><strong>Demand Sharing:</strong> Anyone can demand goods from anyone — prevents hoarding, maintains equality, reduces material grievances</div>
+          <div class="v-point"><strong>Ritual Authority:</strong> Ritual specialists (shamans, elders) may mediate without coercive power — moral/spiritual authority without political power</div>
+        </div>
+
+        <div class="v-sites">
+          <div class="v-site"><div class="v-site-name">!Kung San (Kalahari)</div><div class="v-site-detail">No leaders; band decisions by discussion. Disputes resolved by families negotiating compensation. Demand sharing prevents accumulation. Leveling mechanisms: ridicule "insulting the meat" prevents hunter from boasting.</div></div>
+          <div class="v-site"><div class="v-site-name">Nuer (Sudan)</div><div class="v-site-detail">Leopard-skin chief mediates but cannot command. Segmentary lineage creates collective security without permanent authority. Cattle compensation resolves killings.</div></div>
+          <div class="v-site"><div class="v-site-name">Mbuti Pygmies (Congo)</div><div class="v-site-detail">Egalitarian forest foragers. No chiefs. Band decision-making through song, dance, and ritual (the molimo ceremony) that releases collective tension and restores harmony.</div></div>
+        </div>
+
+        <div class="v-highlight">💡 <strong>Key Insight:</strong> Order does NOT require hierarchy or coercive authority. Acephalous societies prove that alternative social mechanisms — kinship, reputation, demand sharing, mutual deterrence — can maintain social peace. The Western assumption that "without government there is war" (Hobbes) is empirically incorrect.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> This is excellent counter-evidence against Hobbes's "state of nature" argument. Structure: (1) define acephalous; (2) list mechanisms; (3) ethnographic examples; (4) challenge Western assumption. The key point: ORDER WITHOUT HIERARCHY IS POSSIBLE and is actually the historical norm for most of human existence.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Age-Grade Systems and Warrior Associations</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">👴 AGE-GRADES</div>
+            <div class="v-compare-body">
+              <strong>Definition:</strong> Organizations based on age cohorts that cut across kinship and village boundaries<br><br>
+              <strong>Structure:</strong> Individuals progress through life stages (boyhood → junior warrior → senior warrior → elder) as a cohort<br><br>
+              <strong>Function:</strong> Creates identity beyond kinship; mobilizes age cohort for collective action; structures succession to authority<br><br>
+              <strong>Best Example: Maasai</strong> — Boys undergo initiation together (circumcision), forming age-sets that stay cohesive for life. Junior warriors → senior warriors → elders, each with specific roles.<br><br>
+              <strong>Found In:</strong> East Africa (Maasai, Samburu, Turkana), parts of West Africa, some Native American societies
+            </div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">⚔️ WARRIOR ASSOCIATIONS</div>
+            <div class="v-compare-body">
+              <strong>Definition:</strong> Specialized groups of young men dedicated to warfare, defense, and raiding<br><br>
+              <strong>Structure:</strong> Membership through initiation rites (tests of courage); distinctive regalia/tattoos; special privileges (first meat, status)<br><br>
+              <strong>Function:</strong> Defense of territory; cattle/prestige raiding; socialization of young men into warrior role; status acquisition<br><br>
+              <strong>Examples:</strong> Nuer warrior age-sets; Plains Native American warrior societies (Crow Dog Soldiers, Cheyenne warrior societies)<br><br>
+              <strong>Leadership:</strong> Most successful warriors (battle honors, supernatural power) — not hereditary but achieved
+            </div>
+          </div>
+        </div>
+
+        <div class="v-sites">
+          <div class="v-site"><div class="v-site-name">Maasai Age-Grade System</div><div class="v-site-detail">Boys circumcised together form age-set (olporror). Become junior warriors (ilchamus) — live in warrior camps, defend cattle, conduct raids. 10–15 years later become senior warriors, then elders. Elders govern through age-grade council. System creates trans-clan solidarity.</div></div>
+          <div class="v-site"><div class="v-site-name">Nuer Age-Sets</div><div class="v-site-detail">Age-sets cut across segmentary lineage structure, creating alternative solidarity. Young men of same age-set have obligations to each other regardless of lineage — creating pan-Nuer coordination for warfare beyond the segmentary system.</div></div>
+        </div>
+
+        <div class="v-highlight">🔑 <strong>Political Function:</strong> Age-grade systems create <em>cross-cutting ties</em> that bind together people from different kin groups and villages. This is politically critical — it prevents kinship loyalties from fragmenting society and creates the solidarity needed for collective defense or governance beyond the band/lineage level.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Age-grade systems are a key mechanism for political integration in acephalous/tribal societies. Always cite Maasai as the best example. Key point: age-grade creates cross-cutting ties that supplement kinship-based solidarity and allow larger-scale coordination without permanent government.</div>
+
+        </div>
+      </div>
+
+      <!-- Scholar card for Pillar 2 -->
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">EEP</div>
+        <div>
+          <div class="scholar-name">E.E. Evans-Pritchard</div>
+          <div class="scholar-tag">British Anthropologist · 1902-1973 — <em>The Nuer</em> (1940), segmentary lineage system</div>
+          <div class="scholar-text">Evans-Pritchard's ethnographic work among the Nuer established segmentary lineage as a paradigm for understanding acephalous societies. He demonstrated that order without permanent government is possible through kinship organization, complementary opposition, and distributed enforcement. His analysis of the leopard-skin chief showed how ritual authority operates without political coercive power. Evans-Pritchard's work revolutionized understanding of tribal political systems and remains central to political anthropology.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Always cite Evans-Pritchard for segmentary lineage system: "Evans-Pritchard documented the Nuer, an acephalous pastoral society organized through patrilineal descent with complementary opposition — groups unite against external enemies and segment into opposed sections when threats disappear." Reference his analysis of the leopard-skin chief as mediator without coercive authority. Use Nuer example for nearly any question about tribal organization or acephalous systems.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>State Formation & Chiefdoms: Theories and Examples</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Chiefdoms: Characteristics and Examples from Polynesia</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">CHIEFDOM</div>
+          <div class="v-def-body">Middle level of political complexity: larger than tribes (thousands to tens of thousands), with <strong>permanent hereditary leadership</strong> (chief), ranking of people into social strata, and redistribution as primary economic mechanism — but lacking states' coercive bureaucracy. — Sahlins on Polynesian chiefdoms.</div>
+        </div>
+
+        <div class="v-section">Core Features of Chiefdoms</div>
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">👑 Hereditary Chief</div><div class="v-card-body">Paramount leader; position inherited within chiefly lineage (primogeniture or closest kin). Authority over territory and subjects.</div></div>
+          <div class="v-card c2"><div class="v-card-head">📊 Social Ranking</div><div class="v-card-body">Chiefly lineage → Nobles/warriors → Commoners → (sometimes) slaves. Status differences real and hereditary.</div></div>
+          <div class="v-card c3"><div class="v-card-head">⬆️ Redistribution</div><div class="v-card-body">Chief collects tribute (fish, crops, labor) and reallocates for ceremonies, public works, warfare, supporting retainers.</div></div>
+          <div class="v-card c4"><div class="v-card-head">✨ Religious Legitimacy</div><div class="v-card-body">Chief often has religious authority (intermediary with gods); possesses mana (spiritual power bringing fertility/success). Sacred authority, not just political.</div></div>
+          <div class="v-card c5"><div class="v-card-head">🏘️ Permanent Settlements</div><div class="v-card-body">Larger villages; sometimes capitals with chiefly residences and temples. Specialized craft workers, priests, warriors.</div></div>
+        </div>
+
+        <div class="v-sites">
+          <div class="v-site"><div class="v-site-name">Hawaiian Chiefdoms (Pre-Contact)</div><div class="v-site-detail">Paramount chief (ali'i nui) descended from prior chiefs. Chiefly lineage (ali'i) considered sacred and separate from commoners (makaainana). Collected tribute; supported warriors and priests; built fishponds. Mana legitimized authority. Multiple competing chiefdoms eventually unified under Kamehameha I.</div></div>
+          <div class="v-site"><div class="v-site-name">Polynesian Pacific (General)</div><div class="v-site-detail">Chiefs had mana — spiritual power making them sacred and dangerous (tapu = taboo). Their bodies, possessions, even words were powerful. Commoners couldn't eat with chiefs or touch their possessions. Ritual hierarchy reinforced by spiritual beliefs.</div></div>
+          <div class="v-site"><div class="v-site-name">Trobriand Islands</div><div class="v-site-detail">Chiefly authority rested on redistribution through yam economy: chiefs received enormous yam tributes from wives' brothers (dala), stored publicly, then redistributed in feasts. Yam wealth = political authority = prestige.</div></div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Chiefdom vs State</div>
+            <div class="v-compare-body">Chiefdom lacks: full-time bureaucracy, written law codes, permanent military, territorial sovereignty, and monopoly of legitimate force. Authority is personal (chief's prestige and mana) rather than institutional. No standing army or police.</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Chiefdom vs Tribe</div>
+            <div class="v-compare-body">Tribe lacks hereditary leadership (Big Man status is achieved, not inherited). Chiefdom has permanent hierarchical social ranking across whole society. Chiefdom has larger territory and population requiring coordination beyond kinship.</div>
+          </div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Chiefdom is defined by REDISTRIBUTION + HEREDITARY LEADERSHIP. Distinguish it clearly from tribe (no hereditary status) and state (no coercive bureaucracy). Cite Sahlins on Polynesian chiefdoms; use Hawaiian ali'i as primary example. For UPSC: mana, tapu, redistribution are key concepts.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Wittfogel's Hydraulic Theory of State Formation</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">HYDRAULIC<br>THEORY</div>
+          <div class="v-def-body">Karl Wittfogel — <em>Oriental Despotism</em> (1957): States emerged from the need to <strong>organize large-scale irrigation systems</strong>. Control of water = control of survival = basis for centralized despotic authority.</div>
+        </div>
+
+        <div class="v-section">The Argument</div>
+        <div class="v-flow">
+          <div class="v-step"><div class="v-step-num">1</div><div class="v-step-body"><strong>River Valley Agriculture:</strong> In Egypt (Nile), Mesopotamia (Tigris-Euphrates), China (Yellow River) — agricultural success required large-scale irrigation.</div></div>
+          <div class="v-step"><div class="v-step-num">2</div><div class="v-step-body"><strong>Irrigation Requires Coordination:</strong> Building/maintaining canals, dikes, and reservoirs needs large-scale labor organization, centralized planning, and engineering specialists.</div></div>
+          <div class="v-step"><div class="v-step-num">3</div><div class="v-step-body"><strong>Central Authority Emerges:</strong> Authority to coordinate irrigation = authority over survival. Those who control water gain unprecedented power over dependent farmers.</div></div>
+          <div class="v-step"><div class="v-step-num">4</div><div class="v-step-body"><strong>Hydraulic State Features:</strong> Large bureaucracy; centralization; <em>despotic</em> authority not limited by law or council; orientation toward canal and monument construction.</div></div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">✅ Hydraulic Theory: Strengths</div>
+            <div class="v-compare-body">Explains correlation between irrigation and early states; accounts for bureaucratic complexity; explains "Oriental Despotism" in Chinese, Egyptian, Mesopotamian states; links ecological conditions to political organization</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">❌ Hydraulic Theory: Criticisms</div>
+            <div class="v-compare-body">Not all early states were irrigation-based (Hawaii, Aztec); irrigation sometimes preceded statehood and was managed by communities without central authority; many irrigated areas had no states; doesn't explain state complexity beyond water management</div>
+          </div>
+        </div>
+
+        <div class="v-highlight">⚠️ <strong>Key Critique:</strong> Anthropological evidence from Bali (subak irrigation system) shows complex irrigation CAN be managed by decentralized community organizations without a state — challenging Wittfogel's central claim that irrigation necessarily requires despotic central authority.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Wittfogel often appears alongside Carneiro in state formation questions. Present both theories, compare strengths and weaknesses. Hydraulic theory: irrigation → centralization. Carneiro: warfare + circumscription → centralization. Use the Bali subak counter-example to critique Wittfogel.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Carneiro's Circumscription Theory of State Formation</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">CIRCUMSCRIPTION<br>THEORY</div>
+          <div class="v-def-body">Robert Carneiro: States emerge through <strong>circumscription + warfare</strong>. When geographic boundaries limit available land and population grows, warfare intensifies. Defeated groups cannot escape → must submit → successful war leaders consolidate authority → state emerges through coercive centralization.</div>
+        </div>
+
+        <div class="v-section">Carneiro's Logic</div>
+        <div class="v-flow">
+          <div class="v-step"><div class="v-step-num">1</div><div class="v-step-body"><strong>Population Growth:</strong> In environmentally circumscribed areas (islands, river valleys surrounded by desert/mountains, densely populated regions) — population growth creates land scarcity.</div></div>
+          <div class="v-step"><div class="v-step-num">2</div><div class="v-step-body"><strong>Increased Warfare:</strong> Groups compete for scarce land. Unlike open environments where losers can migrate, circumscribed losers cannot move away — must fight harder or submit.</div></div>
+          <div class="v-step"><div class="v-step-num">3</div><div class="v-step-body"><strong>Military Consolidation:</strong> Successful war leaders defeat neighbors repeatedly; conquered territories become subordinate. War leader's authority grows with each conquest.</div></div>
+          <div class="v-step"><div class="v-step-num">4</div><div class="v-step-body"><strong>State Formation:</strong> Managing conquered territories requires centralized authority, tribute collection, officials to administer — the state apparatus emerges from necessity of managing conquest and extraction.</div></div>
+        </div>
+
+        <div class="v-sites">
+          <div class="v-site"><div class="v-site-name">Hawaii (Island Circumscription)</div><div class="v-site-detail">Islands are naturally circumscribed. Warfare between chiefdoms intensified → Kamehameha I unified all islands by 1810 through conquest. Circumscription → state formation exemplified.</div></div>
+          <div class="v-site"><div class="v-site-name">Peru / Inca Empire</div><div class="v-site-detail">Circumscribed Andean valleys (mountains and desert on all sides). Warfare between valley polities → Inca conquest and incorporation → largest pre-Columbian empire.</div></div>
+          <div class="v-site"><div class="v-site-name">Mesopotamia</div><div class="v-site-detail">Surrounded by barriers (Persian Gulf, desert, mountains). City-states competed and merged through warfare → empires (Akkadian, Babylonian). Classic Carneiro case.</div></div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Carneiro vs Wittfogel</div>
+            <div class="v-compare-body">Carneiro: warfare + circumscription → state (works in non-irrigating environments like Hawaii). Wittfogel: irrigation management → state (only works in hydraulic environments). Carneiro's theory has broader applicability.</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Criticisms</div>
+            <div class="v-compare-body">Not all circumscribed areas developed states (some maintained acephalous societies); warfare can occur without circumscription; oversimplifies the political process; not all state formation involved conquest</div>
+          </div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Circumscription theory is the most empirically supported theory of state formation. Always use Hawaii and Peru as examples. Key concept: circumscription means losers CAN'T migrate away — this is what makes conquest authority stick. For UPSC: compare Carneiro and Wittfogel in any state formation question.</div>
+
+        </div>
+      </div>
+
+      <!-- Scholar card for Pillar 3 -->
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">RLC</div>
+        <div>
+          <div class="scholar-name">Robert Carneiro</div>
+          <div class="scholar-tag">American Anthropologist · 1927-2020 — Circumscription theory, state formation</div>
+          <div class="scholar-text">Carneiro developed circumscription theory to explain state formation through population pressure, territorial competition, and warfare in circumscribed environments. His theory emphasized that states emerge when defeated populations cannot escape into open territory and thus must submit to victors. Carneiro's comparative analysis demonstrated that states are more likely in geographically bounded regions (islands, river valleys) than in open environments. His theory has been influential in understanding how warfare and environmental constraints drove political consolidation.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Carneiro for state formation questions: "Carneiro's circumscription theory argues that states emerge through warfare in geographically bounded environments where defeated groups cannot escape." Use examples: Hawaii (island circumscription), Mesopotamian city-states (surrounded by desert), Inca (Andean valleys). Contrast with other theories and show you understand multiple factors drive state formation.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">MES</div>
+        <div>
+          <div class="scholar-name">Marshall Sahlins</div>
+          <div class="scholar-tag">American Anthropologist · 1930-2021 — Chiefdom organization, redistribution</div>
+          <div class="scholar-text">Sahlins's ethnographic work on Polynesian chiefdoms illuminated how chiefs maintain power through redistribution rather than coercive force. He showed that chiefdoms are characterized by ranking (not classes), redistribution as central economic mechanism, religious legitimacy, and capacity for monumental construction. His analysis explained how chiefly authority rests on management of tribute and its reallocation to followers — not through law or force but through prestige and religious sanction. His work remains foundational for understanding chiefdoms as distinctive political form.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Sahlins for chiefdom organization: "Sahlins showed that Polynesian chiefs maintain authority through redistribution — collecting tribute and reallocating resources to followers — and through religious legitimacy rather than coercive force." Use Hawaiian or Samoan examples. Reference his work on the "original affluent society" if discussing economic organization in chiefdoms.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Social Control: Law, Sanctions & Dispute Resolution</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Malinowski's Definition of Law: Crime and Custom</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">LAW<br>(Malinowski)</div>
+          <div class="v-def-body">Bronislaw Malinowski — <em>Crime and Custom in Savage Society</em> (1926): Law defined as <strong>social norms backed by sanctions</strong> — not written codes enforced by state. A rule becomes law when: (1) regularly followed, (2) violation brings social disapproval or retaliation, (3) community recognizes and enforces it.</div>
+        </div>
+
+        <div class="v-section">Malinowski's Key Arguments</div>
+        <div class="v-points">
+          <div class="v-point"><strong>Reciprocal Obligation as Law:</strong> Crime is violation of expected reciprocal obligation. The Trobriand fisherman who keeps all fish instead of sharing with his fishing partner violates law. His partner stops sharing in return — this is the sanction.</div>
+          <div class="v-point"><strong>Restoration of Balance:</strong> Punishment is not retribution but restoration of reciprocal balance between parties. Compensation → restores relationship. Focus is on the parties, not on guilt or state punishment.</div>
+          <div class="v-point"><strong>Kinship as Legal Framework:</strong> Kinship obligation creates strong incentive for law-abiding behavior. Harm a relative = damage the network you depend on for survival. Social pressure and ostracism are effective sanctions.</div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Western Legal Logic</div>
+            <div class="v-compare-body">Focus on <em>individual guilt</em>; state as prosecutor; punishment (prison, fine, execution); adversarial process (prosecution vs defense); crime is offense against state and society; law is written codes enforced by specialists</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Trobriand Legal Logic</div>
+            <div class="v-compare-body">Focus on <em>relationship restoration</em>; community as witness; compensation restoring balance; mediated process (both parties + mediator); crime is offense against specific person/lineage; law is social norm recognized by community</div>
+          </div>
+        </div>
+
+        <div class="v-highlight">💡 <strong>Revolutionary Insight:</strong> Order is maintained not by fear of police or prison, but by the web of reciprocal obligations that make social life possible. "Legal" behavior is maintained because violating it damages the relationships you depend on — not because an external authority punishes you.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Malinowski fundamentally challenged the assumption that non-Western societies were "lawless." Always cite <em>Crime and Custom in Savage Society</em> (1926). Key contrast: Western law = individual punishment; Trobriand law = relationship restoration. This is the substantivist insight applied to law — law is embedded in social relations.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Hoebel's Postulates of Law: Defining Legal Norms</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">HOEBEL'S<br>LEGAL POSTULATES</div>
+          <div class="v-def-body">E. Adamson Hoebel — <em>The Law of Primitive Man</em> (1954): Three conditions that make a rule a <strong>legal norm</strong> (rather than mere custom): (1) Regularity, (2) Official Administration, (3) Enforceability — regardless of whether written or institutionalized.</div>
+        </div>
+
+        <div class="v-section">Three Postulates Defining Law</div>
+        <div class="v-cards">
+          <div class="v-card c1">
+            <div class="v-card-head">1. Regularity</div>
+            <div class="v-card-body">The norm is regularly followed and expected. People know it exists and generally comply. A rule no one follows is not a legal norm, just a dead letter.</div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">2. Official Administration</div>
+            <div class="v-card-body">Community recognizes violations and applies sanctions. There is a recognized process (even informal) for handling violations — not just individual retaliation.</div>
+          </div>
+          <div class="v-card c3">
+            <div class="v-card-head">3. Enforceability</div>
+            <div class="v-card-body">Sanctions are applied with expectation of compliance. When community sanctions a violation, there is a reasonable expectation the violator will comply or face further consequences.</div>
+          </div>
+        </div>
+
+        <div class="v-section">Hoebel's Typology of Sanctions</div>
+        <div class="v-table">
+          <table>
+            <thead>
+              <tr><th>Sanction Type</th><th>Definition</th><th>Examples</th><th>Common In</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Positive Sanctions</strong></td><td>Rewards for compliance</td><td>Status, prestige, goods, marriage partners</td><td>All societies — encourages conformity</td></tr>
+              <tr><td><strong>Negative Sanctions</strong></td><td>Punishments for violation</td><td>Shaming, compensation, exile, death</td><td>All societies — deters violation</td></tr>
+              <tr><td><strong>Diffuse Sanctions</strong></td><td>Informal community application</td><td>Gossip, ostracism, ridicule, social exclusion</td><td>Non-state societies (very effective in small communities)</td></tr>
+              <tr><td><strong>Organized Sanctions</strong></td><td>Formal authority application</td><td>Courts, police, prisons, fines</td><td>State societies primarily</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-highlight">🔑 <strong>Key Insight:</strong> Non-state societies rely primarily on <em>positive + diffuse sanctions</em> (prestige for compliance; gossip/ostracism for violation) rather than organized negative sanctions (police/prisons). This makes community reputation the central mechanism of social control — highly effective in small, face-to-face communities.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Hoebel's three postulates give you a precise definition to cite. His typology of sanctions allows you to compare how different societies enforce law. Key for UPSC: "organized sanctions" = state law; "diffuse sanctions" = community social pressure. Both are equally "legal" by Hoebel's definition.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Dispute Resolution Mechanisms: From Negotiation to Adjudication</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-table">
+          <table>
+            <thead>
+              <tr><th>Mechanism</th><th>How It Works</th><th>Strengths</th><th>Weaknesses</th><th>Nuer Example</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Self-Help</strong></td><td>Wronged party retaliates directly; kin group may join</td><td>Deters wrongdoing through certain retaliation; requires no outside party</td><td>Escalates — retaliation leads to counter-retaliation; cycles of violence</td><td>Lineage B attacks Lineage A when their member is killed</td></tr>
+              <tr><td><strong>Negotiation</strong></td><td>Both parties discuss and agree on settlement without third party</td><td>Preserves relationship; parties agree voluntarily; flexible to specific context</td><td>Requires both willing to compromise; fails if power imbalanced; needs communication</td><td>Killer's lineage approaches victim's to negotiate cattle compensation</td></tr>
+              <tr><td><strong>Mediation</strong></td><td>Neutral third party facilitates discussion; no binding decision</td><td>Less coercive; helps parties communicate; respected third party lends moral weight</td><td>Cannot force settlement; mediator has no coercive power; parties can reject</td><td>Leopard-skin chief offers sanctuary, facilitates cattle negotiation</td></tr>
+              <tr><td><strong>Arbitration</strong></td><td>Neutral third party makes binding decision both parties agreed to accept</td><td>Resolves impasse; parties retain agency (chose arbitrator); avoids court system</td><td>Requires prior agreement to accept decision; arbitrator must be trusted by both</td><td>Elder council makes binding judgment on dispute — both clans agreed to accept it</td></tr>
+              <tr><td><strong>Adjudication</strong></td><td>Formal authority (court, judge) makes legally binding decision</td><td>Clear finality; backed by state coercive power; impartial procedure</td><td>Adversarial; focuses on guilt not relationship; expensive; removes control from parties</td><td>Absent in Nuer — this is a STATE mechanism</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-highlight">🔑 <strong>Continuum from Informal to Formal:</strong> Self-help → Negotiation → Mediation → Arbitration → Adjudication. Non-state societies primarily use the first three; states develop adjudication. Increasing formality = increasing removal of control from the parties themselves.</div>
+
+        <div class="v-mnemonic">🧠 <strong>Memory:</strong> <strong>S–N–M–A–A</strong> = "Some Non-Mean Animals Always Adjudicate" = Self-help, Negotiation, Mediation, Arbitration, Adjudication (from most informal to most formal).</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> This table is the answer for any "methods of dispute resolution" question. Distinguish mediation (non-binding, third party facilitates) from arbitration (binding, third party decides) from adjudication (state court). Always give Nuer leopard-skin chief as the mediation example.</div>
+
+        </div>
+      </div>
+
+      <!-- Scholar card for Pillar 4 -->
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">BMA</div>
+        <div>
+          <div class="scholar-name">Bronislaw Malinowski</div>
+          <div class="scholar-tag">Polish-British Ethnographer · 1884-1942 — <em>Crime and Custom in Savage Society</em> (1926)</div>
+          <div class="scholar-text">Malinowski revolutionized legal anthropology by demonstrating that law exists in societies without formal legal systems. He showed that among Trobriand Islanders, order is maintained through reciprocal obligation and social sanctions, not police and courts. His insight that crime is violation of reciprocal obligation and that punishment aims to restore balance rather than punish individuals opened anthropological understanding of diverse legal systems. He established that law is universal wherever norms are enforced through sanctions.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Malinowski for legal anthropology: "Malinowski demonstrated that law exists in all societies as norms backed by sanctions, not limited to states with courts. Among Trobrianders, crime is violation of reciprocal obligation and punishment aims to restore relationship and balance." Use Trobriand examples of compensation and restoration. When asked about non-state legal systems, reference Malinowski to show that sophisticated legal reasoning and enforcement exist without formal institutions.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">EAH</div>
+        <div>
+          <div class="scholar-name">E. Adamson Hoebel</div>
+          <div class="scholar-tag">American Anthropologist · 1906-1993 — <em>The Law of Primitive Man</em> (1954)</div>
+          <div class="scholar-text">Hoebel developed systematic framework for identifying legal norms through three postulates (regularity, administration, enforceability) and for classifying sanctions (positive/negative, diffuse/organized). His work built on Malinowski to provide more rigorous analytical approach. Hoebel also contributed detailed analysis of dispute settlement mechanisms and their relationship to political organization. His frameworks remain standard tools for comparative legal anthropology.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Hoebel when discussing legal definitions or dispute resolution: "Hoebel identified three postulates defining legal norms: regularity, administration, and enforceability." Reference his classification of sanctions and dispute settlement mechanisms. Use his framework to analyze different societies' legal systems on their own terms rather than judging them against Western law.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Conflict, Warfare & Conflict Resolution</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Feuding and Blood Feud: Mechanisms of Revenge and Balance</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">BLOOD FEUD</div>
+          <div class="v-def-body">Pattern of reciprocal violence between kin groups: when one group kills/injures someone from another, the injured group must retaliate proportionally. Creates a cycle of revenge killings governed by <strong>honor, balance, and kinship obligation</strong> — not random violence but a structured social institution.</div>
+        </div>
+
+        <div class="v-section">Logic of the Feud System</div>
+        <div class="v-points">
+          <div class="v-point"><strong>Collective Responsibility:</strong> The whole kin group is responsible for any member's debts and injuries. If Lineage A kills from Lineage B, Lineage B must respond against ANY member of Lineage A.</div>
+          <div class="v-point"><strong>Balance Accounting:</strong> Deaths are counted. Lineage B must kill the same number they lost to restore balance. Disproportionate retaliation creates new imbalance and prolongs the feud.</div>
+          <div class="v-point"><strong>Honor Imperative:</strong> Families MUST respond to injury or lose status and honor — failure to retaliate signals weakness and invites further attacks. Retaliation is obligatory, not optional.</div>
+          <div class="v-point"><strong>Deterrent Function:</strong> Knowledge that killing will bring certain retaliation deters many killings — the threat of feud maintains a form of peace through mutual deterrence.</div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">💀 Blood Feud (Violence)</div>
+            <div class="v-compare-body">
+              Retaliation with killing or injury. Restores honor but creates new obligation for the OTHER side to retaliate. Can persist across generations. Typical when compensation offer refused or deemed insufficient.
+            </div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">💰 Wergeld (Compensation)</div>
+            <div class="v-compare-body">
+              Payment of cattle/goods to victim's family in lieu of retaliation. "Blood money" converts the death into a debt that can be paid. Restores balance without further violence. Mediated by leopard-skin chief or elder — accepted by both sides ends the feud.
+            </div>
+          </div>
+        </div>
+
+        <div class="v-sites">
+          <div class="v-site"><div class="v-site-name">Nuer (East Africa)</div><div class="v-site-detail">Killing creates feud between lineages. Leopard-skin chief mediates cattle compensation. If families accept payment (40+ cattle), feud ends. If rejected, violence continues until new negotiation.</div></div>
+          <div class="v-site"><div class="v-site-name">Medieval Iceland (Sagas)</div><div class="v-site-detail">Detailed legal records of feud cycles. Compensation could be accepted; if not, formal declaration of feud was made. Eventually led to formation of Althing (assembly) to regulate disputes — early state-like institution born from feud management.</div></div>
+          <div class="v-site"><div class="v-site-name">Balkan/Mediterranean</div><div class="v-site-detail">Vendetta systems persisted into 20th century in Corsica, Albania (Kanun law), Montenegro. Detailed rules about who could be targeted, what constituted balance, and how compensation could end cycles.</div></div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Feuding is not chaos — it is a structured system of conflict regulation. Key point: it is the ABSENCE of state authority that makes feud systems necessary (and also makes them unsustainable at large scale). Wergeld shows that even violent feud systems contain mechanisms for peaceful resolution through compensation.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Warfare in Tribal Societies: Yanomami and Patterns of Conflict</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-section">Functions and Forms of Tribal Warfare</div>
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">Territory Acquisition</div><div class="v-card-body">Capturing garden land, hunting territories, water sources. Especially common in circumscribed environments (Carneiro's argument)</div></div>
+          <div class="v-card c2"><div class="v-card-head">Bride Capture</div><div class="v-card-body">Acquiring women from other groups to increase reproduction rate. Documented in Yanomami; creates demographic incentive for raiding</div></div>
+          <div class="v-card c3"><div class="v-card-head">Revenge / Honor</div><div class="v-card-body">Responding to prior raids, killings, or insults. Maintains honor; signals group strength; deters future attacks</div></div>
+          <div class="v-card c4"><div class="v-card-head">Prestige & Status</div><div class="v-card-body">Warrior status gained by battle deeds. Among Yanomami, men who killed (unokai) had more wives — direct reproductive advantage</div></div>
+          <div class="v-card c5"><div class="v-card-head">Wealth Acquisition</div><div class="v-card-body">Cattle raiding (Maasai, Nuer, East African pastoralists); stealing prestige objects; acquiring enemy weapons and goods</div></div>
+          <div class="v-card c6"><div class="v-card-head">Ritual/Supernatural</div><div class="v-card-body">Head-hunting for ritual power; trophy-taking for spiritual purposes; warfare as religious duty in some societies</div></div>
+        </div>
+
+        <div class="v-sites">
+          <div class="v-site"><div class="v-site-name">Yanomami (Amazon)</div><div class="v-site-detail">Chagnon's <em>Yanomamö: The Fierce People</em> (1968): sporadic village raids, ambush tactics, capturing women, achieving warrior (unokai) status. Warriors who killed had higher reproductive success. Controversial — critics say Chagnon overstated fierceness and applied evolutionary psychology uncritically.</div></div>
+          <div class="v-site"><div class="v-site-name">Nuer (Sudan)</div><div class="v-site-detail">Cattle raiding between tribal sections; controlled by segmentary lineage (fission-fusion). Raids motivate alliance formation; age-grade warriors mobilize for raids. Compensation mechanisms reduce but don't eliminate violence.</div></div>
+          <div class="v-site"><div class="v-site-name">Maasai (East Africa)</div><div class="v-site-detail">Cattle raiding between Maasai and neighbors; age-grade warrior system (ilchamus) organized for raids. Raiding = wealth accumulation + warrior status + marriage eligibility.</div></div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Evolutionary Psychology View (Chagnon)</div>
+            <div class="v-compare-body">Warfare partly driven by competition for reproductive success — warriors who demonstrate prowess gain reproductive advantage. Cross-cultural data shows positive correlation between warfare success and reproductive success.</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Political Economy View (Ferguson)</div>
+            <div class="v-compare-body">Much tribal warfare is historically contingent — often intensified by contact with colonial powers (trade goods, disease pressure, disruption of subsistence). Yanomami war intensified by steel tool trade, not eternal "nature."</div>
+          </div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Don't reduce all tribal warfare to one explanation. Show you understand multiple functions (territory, status, revenge, women). Cite Chagnon for empirical data but note the theoretical controversy. For UPSC: distinguish war in state societies (organized, professional armies, territorial conquest) from tribal raiding (episodic, kinship-organized, multiple functions).</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Conflict Resolution and Peacemaking: Barotse Moots and Legal Process</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">BAROTSE MOOT<br>(Gluckman)</div>
+          <div class="v-def-body">Max Gluckman — <em>The Judicial Process Among the Barotse</em> (1955): Assembly where legal disputes are heard through <strong>community discussion, multiple perspectives, and relational judgment</strong>. Goal: restore relationship between parties, not punish wrongdoer. Shows sophisticated legal reasoning in non-Western society.</div>
+        </div>
+
+        <div class="v-section">Features of the Barotse Moot</div>
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">🌍 Barotse Moot</div>
+            <div class="v-compare-body">
+              <strong>Participation:</strong> Open community assembly; anyone can speak; multiple witnesses heard<br><br>
+              <strong>Goal:</strong> Restore <em>relationship</em> between disputants who must continue living together<br><br>
+              <strong>Process:</strong> Open-ended discussion; parties air all grievances, not just immediate dispute<br><br>
+              <strong>Judgment:</strong> Mwami applies Barotse law principles; explains reasoning publicly; aims for restoration not punishment<br><br>
+              <strong>Outcome:</strong> Compensation restores balance; both parties' dignity preserved; community harmony restored
+            </div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">⚖️ Western Court</div>
+            <div class="v-compare-body">
+              <strong>Participation:</strong> Restricted — judge, lawyers, specific witnesses; public excluded<br><br>
+              <strong>Goal:</strong> Determine <em>guilt</em> and apply punishment according to law<br><br>
+              <strong>Process:</strong> Restricted to immediate charges; other grievances inadmissible<br><br>
+              <strong>Judgment:</strong> Judge applies written law code; adversarial process; verdict is binary (guilty/not guilty)<br><br>
+              <strong>Outcome:</strong> Punishment (prison, fine); parties may not restore relationship; state interest primary
+            </div>
+          </div>
+        </div>
+
+        <div class="v-points">
+          <div class="v-point"><strong>Reasonable Man Standard:</strong> Gluckman showed Barotse judges apply a "reasonable Barotse man" standard — assessing whether behavior was within accepted norms — paralleling Western common law's "reasonable man" test. Shows legal sophistication.</div>
+          <div class="v-point"><strong>Multiple Roles in One Person:</strong> Gluckman analyzed how disputes arise from the multiplicity of roles — a man may be simultaneously husband, brother, son, neighbor, and debtor. Disputes often involve conflict between these roles, not just between individuals.</div>
+          <div class="v-point"><strong>Cross-Cutting Ties as Peace:</strong> Because disputants belong to overlapping groups (kin, age-grade, village, trade partnerships), they have relationships beyond the dispute. These cross-cutting ties pressure toward settlement — you can't hate your opponent forever when you also need him as a trading partner.</div>
+        </div>
+
+        <div class="v-highlight">⭐ <strong>Gluckman's Key Concept — "Conflicts of Norms":</strong> Disputes arise not because people are evil but because they face conflicting legitimate claims. A man's obligation to his lineage conflicts with his obligation to his wife's family. The moot resolves which obligation takes precedence — this is sophisticated jurisprudence.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Gluckman completes the set: Malinowski showed non-Western LAW; Hoebel defined it systematically; Gluckman showed non-Western COURTS with sophisticated legal reasoning. Always note the key difference: Barotse moot = relational restoration; Western court = individual guilt/punishment. For UPSC: cite all three scholars when answering on law and dispute resolution.</div>
+
+        </div>
+      </div>
+
+      <!-- Scholar cards for Pillar 5 -->
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">NAC</div>
+        <div>
+          <div class="scholar-name">Napoleon Chagnon</div>
+          <div class="scholar-tag">American Anthropologist · 1938-2019 — <em>Yanomamö: The Fierce People</em> (1968), tribal warfare</div>
+          <div class="scholar-text">Chagnon's detailed ethnography of the Yanomami of Amazonia documented tribal warfare patterns, motivations, and social organization. His work showed the connection between warfare, status, and reproductive success. Though controversial (later accused of misrepresenting Yanomami and imposing evolutionary psychology interpretations), his data on warfare frequency, organization, and purposes remain important for understanding tribal conflict. His work demonstrates that warfare in tribal societies is organized, purposeful, and integrated with social systems.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Chagnon for tribal warfare analysis: "Chagnon documented that Yanomami warfare serves multiple purposes including revenge, status acquisition, and capturing women." Use Yanomami as example of tribal warfare patterns. Note that Chagnon's interpretations are debated, but his data on warfare frequency and organization are valuable. When discussing warfare and status, reference Chagnon's findings that warrior prestige correlates with success in raids.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">MAG</div>
+        <div>
+          <div class="scholar-name">Max Gluckman</div>
+          <div class="scholar-tag">British Anthropologist · 1911-1975 — <em>The Judicial Process Among the Barotse</em> (1955)</div>
+          <div class="scholar-text">Gluckman's analysis of Barotse legal processes revealed sophisticated dispute resolution mechanisms in African societies. He showed that the moot (legal assembly) uses open discussion, community participation, and focus on relationship restoration — fundamentally different from Western courts. His work demonstrated that the judicial process serves social cohesion and healing, not just punishment. Gluckman's framework for analyzing non-state legal systems has been influential in legal anthropology and shows how justice systems serve society-specific functions.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Gluckman for dispute resolution and legal process: "Gluckman showed that the Barotse moot uses open discussion and community participation to resolve disputes by restoring relationships, not by determining guilt and punishment." Contrast moots with Western courts to show different justice philosophies. Use Barotse example for questions on how societies maintain order without police or formal courts.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p1c">PYQ</span><span>Past Year Questions — Political Organisation & Social Control</span></div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Segmentary Lineage System Among the Nuer (2019, 2016, 2012, 2008)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge yYYYY">Multiple Years</span>
+              <span>"Explain the segmentary lineage system among the Nuer. How does it function without permanent leadership?"</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiners expect comprehensive understanding of the segmentary structure (nested lineage segments), the principle of complementary opposition, and how order is maintained without chief or government. They want you to explain the Nuer as an acephalous society and discuss dispute resolution mechanisms (leopard-skin chief, wergeld, compensation). This question appears repeatedly because it's fundamental to understanding tribal political organization and acephalous systems.</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition and Structure of Segmentary Lineage (3 marks):</strong> Define as system where kinship groups are organized into nested segments at multiple levels (primary sections containing secondary sections containing tertiary segments containing villages containing families). Each segment is both a distinct group and part of larger group. Nuer population (~100,000) is divided into primary sections; each into secondary sections; each into tertiary; down to homesteads. Segments are patrilineal — membership is inherited through male descent. Each level has its own identity, leadership, and corporate functions.</li>
+                <li><strong>Principle of Complementary Opposition (3 marks):</strong> Explain that segments of the same level oppose each other when competing for resources or in disputes, but unite at the next higher level against common enemies. For example: tertiary segment A opposes tertiary segment B in disputes within the secondary section; but both tertiary segments unite as the secondary section against another secondary section; and all secondary sections in a primary section unite against other primary sections; and all primary sections unite as Nuer against non-Nuer. This principle allows large-scale coordination without permanent central authority — alliances form and dissolve according to circumstances.</li>
+                <li><strong>Absence of Permanent Leadership (2 marks):</strong> Emphasize that Nuer have no paramount chief, no government officials, no rulers with coercive authority. Leadership is situational and limited: respected elders ("bulls of the camp") may be consulted, and successful warriors gain influence, but they have no authority to command or enforce decisions. Decisions about movement, warfare, and disputes are made through community discussion and consensus. This distinguishes them from chiefdom-level societies with permanent chiefs.</li>
+                <li><strong>Dispute Resolution: Leopard-Skin Chief and Compensation (4 marks):</strong> Explain that the leopard-skin chief (ngagot) is a ritual specialist, not political leader. When serious disputes occur (killing, theft, injury), the leopard-skin chief's role is to mediate, not adjudicate. He offers sanctuary to the accused and helps negotiate compensation between families. He lacks authority to force compliance; if families reject his mediation, feud or revenge results. Compensation (wergeld) is typically paid in cattle — a killing is worth a fixed number of cattle. This system aims to interrupt revenge cycles and restore balance between families. If compensation is accepted, the matter is settled; if not, ongoing feud may result.</li>
+                <li><strong>Maintenance of Order Without State Apparatus (3 marks):</strong> Discuss how order is maintained through: kinship obligation (you support kin because they're your relatives and you depend on them), reputation and honor (people's behavior is constrained by concern for reputation in community), threat of retaliation (if you wrong someone, their relatives will retaliate), and community consensus (major actions require support, can't be done unilaterally). The balancing of power between kin groups creates incentive for restraint — escalating conflicts damages everyone. This system works for pastoral people with moderate population density; it becomes strained at higher densities where face-to-face relations break down.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Nuer</span><span>segmentary lineage</span><span>complementary opposition</span><span>acephalous</span><span>patrilineal</span><span>leopard-skin chief</span><span>wergeld</span><span>compensation</span><span>Evans-Pritchard</span><span>dispute resolution</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> To score 13-15/15 marks, provide detailed explanation of segmentary structure with examples of how segments operate at different levels. Cite Evans-Pritchard and <em>The Nuer</em> (1940). Explain complementary opposition with specific examples (when do segments unite? when do they oppose?). Thoroughly discuss leopard-skin chief's role as mediator (not chief), and explain wergeld as compensation system. Show you understand that this system enables large-scale organization without permanent government — the structure itself creates order through balancing segments. Conclude by discussing why this system works for pastoral societies but becomes difficult with larger, denser populations.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Typologies of Political Systems: Service and Fried (2018, 2014, 2010)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge yYYYY">2018, 2014, 2010</span>
+              <span>"Compare Service's and Fried's typologies of political systems. What are their strengths and limitations?"</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiners expect you to present both typologies clearly, explain their theoretical bases (Service=political complexity; Fried=inequality/stratification), and discuss criticisms and complementary insights. They want to see sophistication — not just describing categories but understanding their analytical value and limitations. A strong answer uses both typologies together and acknowledges theoretical debates in anthropology.</div>
+              <ol class="pyq-steps">
+                <li><strong>Service's Typology: Band-Tribe-Chiefdom-State (3 marks):</strong> Explain Service's four-level typology based on increasing political complexity and scale. Bands: small (~50), egalitarian, no leaders, kinship-based. Tribes: larger (hundreds-thousands), ascribed leaders, sodalities, villages, relatively egalitarian. Chiefdoms: thousands-tens of thousands, permanent hereditary chief, ranking, redistribution, religious authority. States: bureaucracy, written law, standing army, classes, monopoly of violence. Service emphasizes how political organization becomes more complex and centralized at higher levels.</li>
+                <li><strong>Fried's Typology: Egalitarian-Ranked-Stratified-State (3 marks):</strong> Explain Fried's typology based on inequality and access to resources. Egalitarian: no permanent ranking, equal access to basic resources. Ranked: hereditary status differences but equal resource access (everyone can access land, game). Stratified: unequal access to basic resources, creating classes. States: stratification plus bureaucratic government. Fried argues inequality, not political complexity, is the fundamental change — stratification creates dependence and requires enforcement mechanisms.</li>
+                <li><strong>Theoretical Differences and Complementarity (3 marks):</strong> Explain that Service asks "how is leadership organized?" while Fried asks "who accesses what resources?" Both are relevant. A band is egalitarian (Fried) with no leaders (Service). A chiefdom can be ranked (Fried) with permanent chief (Service). Feudal society is stratified (Fried) and has states (Service). The typologies can be used together for comprehensive analysis — ask both "how is leadership organized?" and "what is the stratification pattern?"</li>
+                <li><strong>Strengths of Both Typologies (3 marks):</strong> Strengths: provide consistent categories for comparison, help distinguish fundamentally different forms, recognize variation within categories, useful for thinking about transitions, reflect actual anthropological patterns. Both typologies have identified important features across hundreds of societies. They remain standard tools in introductory anthropology.</li>
+                <li><strong>Limitations and Criticisms (3 marks):</strong> Criticisms: (1) assume unilineal evolution (not all societies progress through all stages); (2) ahistorical (ignore contact, colonization, trade shaping organization); (3) teleological (imply evolution toward states is inevitable); (4) some societies don't fit categories neatly; (5) hide diversity within categories. Acknowledge these criticisms are valid — typologies are heuristic tools, not rigid descriptions of reality. Contemporary anthropology uses them more flexibly, asking which features societies have rather than forcing them into categories.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Service</span><span>Fried</span><span>band</span><span>tribe</span><span>chiefdom</span><span>state</span><span>egalitarian</span><span>ranked</span><span>stratified</span><span>political complexity</span><span>inequality</span><span>leadership</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> To score 13-15/15 marks, present both typologies clearly with specific examples for each level. Cite Service (<em>Primitive Social Organisation</em>, 1962) and Fried (<em>The Evolution of Political Society</em>, 1967). Explain their different theoretical bases and how they complement each other. Acknowledge criticisms seriously — this shows sophisticated understanding. Use examples to illustrate: Polynesian chiefdoms are ranked (Fried) with permanent chiefs (Service); early states combine stratification (Fried) with bureaucracy (Service). Conclude that both typologies are useful analytical tools despite limitations, and that contemporary anthropologists use them flexibly rather than rigidly.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Theories of State Formation (2015, 2012)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge yYYYY">2015, 2012</span>
+              <span>"Discuss Wittfogel's hydraulic theory and Carneiro's circumscription theory of state formation. Which better explains early states?"</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiners expect you to present both theories clearly, cite relevant works, discuss their evidence and logic, and evaluate strengths and weaknesses. They want to see that you understand state formation is probably multicausal, not explained by any single theory. Strong answers discuss examples showing where each theory applies well and where it falls short.</div>
+              <ol class="pyq-steps">
+                <li><strong>Wittfogel's Hydraulic Theory (3 marks):</strong> Explain Wittfogel's argument in <em>Oriental Despotism</em> (1957) that states emerged from need to manage large-scale irrigation systems. Irrigation requires labor coordination, planning, and centralized authority to allocate water — this authority became entrenched as bureaucracy and despotism. Examples: Egypt (Nile irrigation), Mesopotamia (Tigris-Euphrates), China (Yellow River). Wittfogel argued hydraulic societies develop distinctive features: large bureaucracy, centralized despotic power, oriented toward monument and canal construction.</li>
+                <li><strong>Carneiro's Circumscription Theory (3 marks):</strong> Explain Carneiro's theory that states emerged through warfare in circumscribed environments. Circumscription limits available land (islands, river valleys, deserts surrounding inhabited area). Population growth leads to warfare over scarce land; defeated groups can't escape, so they submit. Successful war leaders consolidate control over territories and populations; managing them requires bureaucracy and law — hence state. Examples: Hawaii (island circumscription), Mesopotamian city-states (desert-surrounded), Peru (Andean valleys). Circumscription theory explains state formation in non-hydraulic environments and emphasizes warfare and environmental constraint.</li>
+                <li><strong>Strengths of Hydraulic Theory (2 marks):</strong> Explains state formation in river valley civilizations, shows how irrigation infrastructure requires and enables centralization, accounts for bureaucratic development, some early states were irrigation-based. However, limited to specific environments (river valleys with major irrigation potential).</li>
+                <li><strong>Strengths of Circumscription Theory (2 marks):</strong> Wider applicability (explains states in island, valley, and other circumscribed environments), emphasizes warfare and competition as drivers, doesn't require irrigation, supported by cross-cultural correlation between circumscription and state formation. However, some circumscribed areas lack states, and some open areas have developed states, showing theory isn't deterministic.</li>
+                <li><strong>Limitations and Evaluation (3 marks):</strong> Limitations of hydraulic: not all early states were irrigation-based (Maya, Inca, African states); irrigation doesn't inevitably require centralization (small-scale systems managed by communities); despotism isn't unique to hydraulic societies. Limitations of circumscription: not deterministic (circumscription doesn't always produce states); states form for various reasons (trade, religious authority, elite competition) not just warfare. Contemporary view: state formation is multicausal. Different states emerged for different reasons — no single theory explains all. Hydraulic and circumscription theories identify factors that may contribute but neither is sufficient alone. Population pressure, resource competition, technological development, trade, and political leadership all play roles. Best approach combines insights from multiple theories.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Wittfogel</span><span>hydraulic theory</span><span>Carneiro</span><span>circumscription</span><span>irrigation</span><span>warfare</span><span>state formation</span><span>Egypt</span><span>Mesopotamia</span><span>Hawaii</span><span>bureaucracy</span><span>despotism</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> To score 13-15/15 marks, present both theories thoroughly with specific examples (Egypt/Nile for hydraulic, Hawaii for circumscription). Cite sources: Wittfogel (<em>Oriental Despotism</em>, 1957), Carneiro (circumscription articles). Discuss strengths of each theory and its explanatory value. Critically engage with limitations — this is important. Conclude that while both theories identify important factors, neither is sufficient alone and state formation is multicausal. Mention that both theories assume environment influences political organization but don't determine it absolutely. A sophisticated answer shows you understand debates in historical-archaeological anthropology about state formation causes.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Malinowski's Definition of Law (2016, 2011)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge yYYYY">2016, 2011</span>
+              <span>"Explain Malinowski's definition of law. How do Trobriand Islanders maintain order without formal legal systems?"</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiners want you to understand Malinowski's revolutionary insight that law exists universally as enforced norms, not limited to state societies. They expect discussion of how Trobrianders maintain order through reciprocal obligation and social pressure. This is a foundational question in legal anthropology.</div>
+              <ol class="pyq-steps">
+                <li><strong>Malinowski's Definition of Law (3 marks):</strong> Explain Malinowski's definition in <em>Crime and Custom in Savage Society</em> (1926): law is norms backed by sanctions. A rule becomes law when: (1) it is regularly followed, (2) violation brings social disapproval or retaliation, (3) community recognizes and enforces it. Malinowski emphasized that law is not limited to written codes and formal courts — law exists wherever norms are enforced through sanctions. This definition universalizes law to all human societies.</li>
+                <li><strong>Crime as Violation of Reciprocal Obligation (2 marks):</strong> Explain Malinowski's insight that among Trobrianders, crime is violation of expected reciprocal obligation between people. Reciprocal obligation is the foundation of social relationships — you give to others, they give back; you help relatives, they help you; you treat neighbors respectfully, they treat you respectfully. When someone damages property, steals, or injures another, they violate this reciprocal balance.</li>
+                <li><strong>Punishment as Restoration of Balance (2 marks):</strong> Explain that punishment aims to restore reciprocal balance, not to punish the individual offender. If someone damages another's property, they must compensate through gift-giving or labor. If someone injures another, they (or their kin) must provide bride-price or goods to restore balance. If someone insults another, they must publicly apologize. The focus is on restoring the relationship and balance, not on the individual's guilt or desert.</li>
+                <li><strong>Maintenance of Order Through Kinship Obligation (3 marks):</strong> Explain that among Trobrianders, order is maintained primarily through kinship obligation and concern for relationships. In a small-scale society, everyone knows each other and depends on others for survival and support. Violating norms damages relationships you depend on — if you wrong a relative, you damage the relationship you need for survival; if you wrong a trading partner, you damage a valuable economic relationship. The cost of violating norms is loss of relationships and standing, which is severe in small communities. Additionally, reputation matters — people remember who violated norms and treat them accordingly. This system maintains order without police or courts.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Malinowski</span><span>law</span><span>Crime and Custom</span><span>Trobriand Islanders</span><span>norms</span><span>sanctions</span><span>reciprocal obligation</span><span>compensation</span><span>social pressure</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> To score full marks, clearly explain Malinowski's definition and use Trobriand examples to show how it works. Emphasize that this definition of law is universal, not limited to states. Cite <em>Crime and Custom in Savage Society</em> (1926). Explain the relationship between reciprocity and law — in Trobriand society, the same mechanism (reciprocal obligation) maintains both economic relationships and legal order. Conclude that sophisticated systems of order and justice exist without police, courts, or written law — they operate through kinship, reputation, and social pressure. This directly challenged Western assumptions that law requires formal institutions.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p1c">QUIZ</span><span>Practice Questions — Political Organisation & Social Control</span></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- Power, Authority & Legitimacy — Weber's Three Types -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span>⚖️ Power, Authority &amp; Legitimacy — Weber's Three Types of Authority</span><span class="acc-arrow">▼</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Power</strong> is the ability to exercise one's will over others despite resistance (M.G. Smith; Max Weber). <strong>Authority</strong> is <em>legitimate power</em> — power accepted and obeyed by those subject to it, not merely enforced by coercion. Weber's foundational distinction: "Power is the probability that one actor within a social relationship will be in a position to carry out his own will despite resistance. Authority is legitimate domination." In his essay <em>Politics as a Vocation</em> (1919), Weber identified three <strong>pure types of legitimate authority</strong>, each resting on a different basis for claiming and accepting obedience.</div>
+
+        <div class="v-table">
+          <div class="v-table-head"><div>Type</div><div>Basis of Legitimacy</div><div>Characteristics</div><div>Examples</div></div>
+          <div class="v-table-row"><div><strong>1. Traditional Authority</strong></div><div>Sanctity of long-established traditions and inherited positions. "It has always been this way." Legitimacy flows from historical continuity and belief in the sanctity of the past.</div><div>Personalised; the ruler is obeyed as a person, not as an office-holder. Staff are personal retainers/followers, not professionals. No clear separation of personal and official domains. Change is difficult — tradition resists innovation.</div><div>Tribal chiefs; kings with divine right; elders in lineage-based societies; Incas (king = "son of the sun"); British monarchy; caste panchayats in India; Nuer leopard-skin chief (ritual authority)</div></div>
+          <div class="v-table-row"><div><strong>2. Charismatic Authority</strong></div><div>Exceptional personal qualities, heroism, or divine inspiration of a specific individual. Followers obey because they believe in the leader's extraordinary gifts (charisma = divine gift).</div><div>Anti-traditional and anti-routine — disrupts existing structures. Unstable — dependent entirely on leader's ongoing demonstration of extraordinary qualities. "Routinisation of charisma": after leader's death, authority must be converted to traditional or legal-rational form to survive.</div><div>Religious prophets (Jesus, Mohammed, Gandhi); revolutionary leaders (Lenin, Mao); cargo cult leaders in Melanesia; revitalization movement leaders (Ghost Dance); Bhimrao Ambedkar among Dalits; emerging political figures in crisis situations</div></div>
+          <div class="v-table-row"><div><strong>3. Rational-Legal Authority</strong></div><div>Formally enacted rules and laws established through correct procedures. Authority inheres in the OFFICE, not the person. The official is obeyed because the rules say to obey officials.</div><div>Impersonal — the individual obeys the rule/law, not the person. Bureaucratic organisation: appointed officials, fixed jurisdictions, written records, specialisation, hierarchy of offices. Modern states and corporations are its paradigm. Predictable, accountable, efficient — but can be rigid and dehumanising (Weber's "iron cage").</div><div>Elected governments; civil service bureaucracies; corporate management; UN agencies; India's IAS; police with legal warrant authority; courts; any rule-based institutional authority</div></div>
+        </div>
+
+        <div class="v-highlight"><strong>M.G. Smith's Three Types of Power</strong> (complementing Weber):
+        <br>• <strong>Identitive Power</strong>: Power derived from shared identity, values, and cultural affiliation. Mobilised through group solidarity and shared symbols. E.g. Fijian chief's authority over clan members through shared kinship identity.
+        <br>• <strong>Coercive Power</strong>: Based on ability to force compliance through threats, punishment, or physical force. E.g. Mongolian nomads' military dominance; state police power.
+        <br>• <strong>Utilitarian Power</strong>: Based on exchange of resources and benefits — others comply in exchange for rewards. E.g. Potlatch — Northwest Coast chiefs maintain power by distributing goods, creating utilitarian obligation to follow and support.</div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">⚡ Power vs Authority — Key Difference</div>
+            <div class="v-point"><strong>Power:</strong> Capacity to compel regardless of consent; can be exercised through coercion, manipulation, or force</div>
+            <div class="v-point"><strong>Authority:</strong> Power accepted as legitimate by those subject to it — obedience is given, not forced</div>
+            <div class="v-point">Weber: "Not every exercise of power is authority; but all authority involves power"</div>
+            <div class="v-point">Power without legitimacy is unstable — requires constant coercive enforcement</div>
+            <div class="v-point">Authority is self-sustaining — obedience flows from belief in its rightness, not fear</div>
+            <div class="v-point">Nuer leopard-skin chief: high authority, zero coercive power — illustrates that these are separable</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">🔑 Legitimacy — Bases &amp; Contestation</div>
+            <div class="v-point"><strong>Legitimacy</strong> = population's acceptance that those in power have the right to rule</div>
+            <div class="v-point">Not automatic — must be actively maintained through performance, ritual, and ideology</div>
+            <div class="v-point">Gramsci's <strong>hegemony</strong>: dominant classes maintain power through ideological consent (education, media, religion) — not just force</div>
+            <div class="v-point">James Scott: <strong>hidden transcripts</strong> — subordinate groups express resistance in private while performing deference in public ("Weapons of the Weak")</div>
+            <div class="v-point">Cargo cults (Melanesia): rejected colonial legitimacy; proposed alternative framework where ancestors, not colonisers, should control material wealth</div>
+            <div class="v-point">Legitimacy is dynamic — it can erode (revolution, coup) or be reconstructed (new founding myths)</div>
+          </div>
+        </div>
+
+        <div class="v-cards">
+          <div class="v-card"><strong>Routinisation of Charisma (Weber)</strong><br>Charismatic authority is inherently unstable — it cannot be inherited. After the leader dies/fails, followers must convert charisma into institutional form: traditional (dynasty) or rational-legal (party constitution). Gandhi's charisma → Indian National Congress institution; Maoist charisma → Chinese Communist Party bureaucracy.</div>
+          <div class="v-card"><strong>Gramsci's Hegemony</strong><br>Antonio Gramsci: ruling class maintains power through cultural/ideological hegemony (school, church, media) more than coercion. Counter-hegemony = challenging dominant ideas. Relevant for understanding how tribal communities internalise state ideology and how resistance movements reclaim identity.</div>
+          <div class="v-card"><strong>James Scott — Weapons of the Weak</strong><br>Malaysian peasants' everyday forms of resistance: foot-dragging, feigned ignorance, petty theft, gossip, arson — all without open confrontation. "Hidden transcripts" = what subordinates say in private vs public "performance" of deference. Shows power is contested even when open revolt impossible.</div>
+          <div class="v-card"><strong>UPSC Relevance</strong><br>Weber's three types appear in UPSC questions on authority, state formation, and tribal leadership. Key: traditional = inherited custom; charismatic = personal qualities; rational-legal = rules/offices. Indian examples: village pradhan (traditional + rational-legal hybrid); Independence movement leaders (charismatic); IAS system (rational-legal).</div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Weber's three authority types appear in questions on state formation, tribal political systems, and political legitimacy. Always explain that authority = legitimate power (not just force). Three types: traditional (sanctity of custom — tribal chiefs, kings), charismatic (personal qualities — prophets, revolutionary leaders, cargo cult leaders), rational-legal (formal rules — bureaucracy, elected government, courts). Key insight: routinisation of charisma — charismatic authority must institutionalise to survive. Use Gramsci's hegemony and Scott's hidden transcripts to show how power is maintained AND contested through ideology and everyday resistance."</div>
+      </div>
+    </div>
+    <!-- Social Control — Formal and Informal Mechanisms -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span>🏛️ Social Control — Formal &amp; Informal Mechanisms, Law vs Custom</span><span class="acc-arrow">▼</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Social control</strong> refers to formal and informal mechanisms, practices, and processes through which societies regulate individual behaviour and channel it toward approved norms. <strong>Edward A. Ross</strong> (<em>Social Control</em>, 1901) first systematically analyzed social control, distinguishing formal from informal mechanisms. <strong>Radcliffe-Brown</strong> equated social control with social customs — law is merely a specialised, state-backed form of social custom. <strong>Malinowski</strong> equated social control with law broadly defined — any norm backed by social sanction. Both views reflect the substantivist insight that "law" in Western societies is merely one mechanism among many.</div>
+
+        <div class="v-table">
+          <div class="v-table-head"><div>Category</div><div>Mechanism</div><div>How It Works</div><div>Examples</div></div>
+          <div class="v-table-row"><div rowspan="6"><strong>INFORMAL</strong><br><em>(Ross; Radcliffe-Brown)</em></div><div><strong>Social Norms & Disapproval</strong></div><div>Community sanctions violators with gossip, ridicule, social exclusion, loss of reputation</div><div>!Kung San "levelling mechanisms" — ridicule of anyone who boasts about hunting success to prevent dominance. Village ostracism in India for caste/norm violations.</div></div>
+          <div class="v-table-row"><div><strong>Religion & Morality</strong></div><div>Promise of afterlife rewards/punishments; sacred prohibitions (taboos); moral shame</div><div>Polynesian tapu (taboo): violation → supernatural retribution. Caste Hindu "dharma": moral obligation framework regulates behaviour. Ghost invocation threatens violators.</div></div>
+          <div class="v-table-row"><div><strong>Witchcraft & Sorcery Fear</strong></div><div>Fear of witchcraft accusations or sorcery attacks constrains norm violations; accusation = social sanction</div><div>Azande (Evans-Pritchard): fear of being accused as witch → conform to community expectations. Witchcraft accusations in India: Jharkhand, Odisha — used to discipline norm-violators.</div></div>
+          <div class="v-table-row"><div><strong>Joking Relationships</strong></div><div>Ritualised teasing and mock-insults between certain kin categories serve as indirect criticism and tension release</div><div>Victor Turner (Ndembu): joking relationships allow indirect expression of grievances and social tensions without open conflict. Cross-cousin joking (India): licensed criticism through humor.</div></div>
+          <div class="v-table-row"><div><strong>Peer Pressure & Public Opinion</strong></div><div>Community expectations and the desire to avoid shame regulate behaviour more powerfully than any law in face-to-face societies</div><div>Pacific societies: shame (hiya) culture — public dishonour is worse than legal punishment. Indian village panchayat moral authority — violating its decisions = social death.</div></div>
+          <div class="v-table-row"><div><strong>Ancestor Worship</strong></div><div>Dead ancestors monitor the living and punish violations; obligation to ancestors constrains behaviour</div><div>Nuer: ghost invocation — violators threatened by ancestor spirit vengeance. Lugbara (Uganda): ancestor wrath = illness punishment for family conflicts.</div></div>
+          <div class="v-table-row"><div rowspan="4"><strong>FORMAL</strong><br><em>(State-based)</em></div><div><strong>Laws & Statutes</strong></div><div>Written codes enforced by specialised institutions (courts, police); violation brings legal penalty</div><div>IPC (India); customary law codified in colonial period; Scheduled Tribes' community governance under PESA 1996</div></div>
+          <div class="v-table-row"><div><strong>Council of Elders / Panchayat</strong></div><div>Community council adjudicates disputes and imposes collective decisions; semi-formal authority</div><div>Gond panchayat; Naga village council (morung); Santhali village panchayat; Khap panchayat (controversial)</div></div>
+          <div class="v-table-row"><div><strong>Public Oaths & Ordeals</strong></div><div>Supernatural sanction invoked to enforce truth-telling; community belief makes violation self-policing</div><div>Trial by ordeal (putting hand in fire; swallowing poison) — accused acquitted if unharmed (belief protects innocent). Azande poison oracle: resolves disputes by invoking benge.</div></div>
+          <div class="v-table-row"><div><strong>Educational Institutions</strong></div><div>Formal socialisation into norms and values; school teaches conformity as much as knowledge</div><div>Moran age-grade initiation (Maasai): formal instruction in warrior code, norms of courage, restraint. Residential schools: colonial tool to reshape indigenous norms.</div></div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">📜 Law vs Custom — Stanley Diamond's Comparison</div>
+            <div class="v-point"><strong>Law:</strong> Formal rules created by legislative bodies or authoritative institutions; written, codified, published; enforced by state through courts, police; represents deliberate social engineering</div>
+            <div class="v-point"><strong>Custom:</strong> Emerges organically from community traditions and shared values; unwritten, oral transmission; enforced by social pressure, reputation, and exclusion; ambiguous but flexible</div>
+            <div class="v-point">Diamond (1981): "Law is symptomatic of the emergence of the state. Custom is the modality of primitive society."</div>
+            <div class="v-point">Malinowski: "Law is the body of binding obligations recognised as a duty by one side and a claim by the other." — applies equally to custom</div>
+            <div class="v-point">Custom is living law — adaptable, community-owned, contextual. Written law is rigid but universal within jurisdiction.</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">🏗️ Social Control &amp; State Formation</div>
+            <div class="v-point">As societies become more complex, informal controls are insufficient → formal legal institutions emerge</div>
+            <div class="v-point">Weber: state is defined by monopoly of legitimate force — the emergence of law = the emergence of state</div>
+            <div class="v-point">In tribal/band societies: informal controls (shame, reputation, kinship obligation) are sufficient and highly effective</div>
+            <div class="v-point">Boehm (!Kung San): reverse dominance hierarchy — community actively prevents emergence of dominant individuals through gossip, ridicule, ostracism</div>
+            <div class="v-point">Foucault: modern states extend social control through surveillance, normalisation, and discipline — not just formal law (Discipline and Punish, 1975)</div>
+          </div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Social control questions often ask to distinguish formal from informal mechanisms and discuss their effectiveness. Key framework: Ross's formal/informal distinction. Informal mechanisms are often MORE effective than formal law in small-scale societies — face-to-face communities cannot escape community judgment. Specific examples to use: !Kung San levelling mechanisms (ridicule, gossip); Azande witchcraft accusations as social sanction; Ndembu joking relationships; Pacific tapu system; Indian village panchayat. For law vs custom: use Diamond's quote — 'Law is symptomatic of state emergence; custom is the modality of primitive society.' Show that custom is not inferior to law — it is law in a different social form."</div>
+      </div>
+    </div>
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-3-economic-organisation.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Economic Organisation</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-5-religion.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Religion</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"What is the principle of complementary opposition in the Nuer segmentary lineage system?",opts:["Segments always unite against each other","Segments unite at higher levels against outside enemies but oppose at lower levels within their group","Segments are permanently opposed to each other","There are no opposition principles in Nuer organization"],a:1,exp:"Complementary opposition means that Nuer segments act both as united groups and opposed groups depending on context. Tertiary segments oppose each other in internal disputes, but unite as a secondary segment against other secondary segments. At higher levels, all segments unite as Nuer against non-Nuer enemies. This principle allows flexibility and large-scale coordination without permanent central authority."},
+  {q:"According to Elman Service, which political system has permanent hereditary leadership and ranking but lacks a coercive apparatus like police or army?",opts:["Band","Tribe","Chiefdom","State"],a:2,exp:"Chiefdoms have permanent, hereditary chiefs and social ranking, but unlike states they lack bureaucracy, written law, or standing military forces. They maintain order through redistribution, religious legitimacy, and personal authority of the chief, not through coercive power. States differ by having formal coercive apparatus (police, army) to enforce law and control populations."},
+  {q:"What is the key insight of Malinowski's legal anthropology?",opts:["Only state societies have law and legal systems","Law is norms backed by sanctions and exists in all societies","Non-Western societies lack law and maintain order through magic","Law is written codes enforced by courts"],a:1,exp:"Malinowski's revolutionary definition: law is norms backed by sanctions. This definition applies to all societies — wherever norms are enforced through social pressure, sanctions, or retaliation, law exists. Trobriand Islanders maintain order and justice without police or courts, through reciprocal obligation and social sanctions. This universalizes law beyond Western state-based systems."},
+  {q:"In Carneiro's circumscription theory, how does state formation occur?",opts:["Through irrigation management and hydraulic control","Through religious authority and ritual specialists","Through population growth and warfare over limited land, forcing defeated groups to submit","Through trade and economic specialization"],a:2,exp:"Carneiro argued that in circumscribed environments (islands, river valleys, areas surrounded by barriers where land is limited), population growth leads to warfare over territory. Defeated groups cannot escape but must submit to victors. Over time, successful war leaders consolidate control over larger territories and populations, requiring bureaucratic administration — hence the state emerges from military consolidation."},
+  {q:"What is wergeld in systems of conflict resolution?",opts:["A formal court system with written laws","A compensation payment made to settle feuds and end revenge cycles","A warrior rank in tribal societies","A ritual ceremony to declare war"],a:1,exp:"Wergeld (or blood-money) is compensation payment that allows families to settle disputes without perpetual revenge. When one lineage kills someone from another, instead of the injured group retaliating with a counter-killing, they can accept wergeld (fixed payment in cattle, goods, or bride-price). This system aims to interrupt feuding cycles and restore balance through material compensation rather than violence. It appears in pastoral societies where wealth in livestock makes compensation feasible."}
+];
+let qi=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>

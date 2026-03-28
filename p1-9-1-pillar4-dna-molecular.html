@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.1 Pillar 4 — DNA Technology & Molecular Methods · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --c:#be185d;--cbg:#fce7f3;--cbdr:#f9a8d4;--cmid:#db2777;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#be185d,#6d28d9,#1d4ed8,#0f766e,#15803d,#be185d);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--c)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--cbg);border-left-color:var(--c)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--c)}
+.tt{padding:8px 10px 8px 2px;font-size:10px;color:var(--tx3);cursor:pointer;transition:transform .2s;user-select:none}
+.tt.open{transform:rotate(90deg)}
+.tc{display:none;border-left:1px dashed var(--bdr2);margin-left:22px}
+.tc.open{display:block}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px;font-size:12px;color:var(--tx3);text-decoration:none;transition:all .12s}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--c);font-weight:500}
+.tcd{width:4px;height:4px;border-radius:50%;background:var(--bdr2);flex-shrink:0}
+.tch.active .tcd{background:var(--c)}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--c),var(--p),var(--b),var(--t));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--c);text-decoration:none}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--c);background:var(--cbg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--cbdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(24px,4vw,36px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{color:var(--c);font-style:italic}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:640px;margin-bottom:24px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--cbdr),var(--pbdr),transparent) 1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.cc{background:var(--cbg);color:var(--c);border:1px solid var(--cbdr)}
+.cb{background:var(--bbg);color:var(--b);border:1px solid var(--bbdr)}
+.cg{background:var(--gbg);color:var(--g);border:1px solid var(--gbdr)}
+.co{background:var(--obg);color:var(--o);border:1px solid var(--obdr)}
+.cr{background:var(--rbg);color:var(--r);border:1px solid var(--rbdr)}
+.cp{background:var(--pbg);color:var(--p);border:1px solid var(--pbdr)}
+.ct{background:var(--tbg);color:var(--t);border:1px solid var(--tbdr)}
+.div{height:2px;background:linear-gradient(90deg,var(--cbg),var(--pbg),var(--bbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+p.pr strong{color:var(--tx)}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.cv{background:var(--cbg);border-color:var(--c);color:#831843}.cv .call-lbl{color:var(--c)}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+blockquote.sq{border-left:3px solid var(--c);margin:20px 0;padding:12px 20px;background:var(--white);border-radius:0 var(--rr) var(--rr) 0}
+blockquote.sq .qt{font-family:var(--fh);font-style:italic;font-size:16px;line-height:1.6;margin-bottom:5px}
+blockquote.sq .qa{font-size:12px;color:var(--tx3)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.aci:hover{border-color:var(--bdr2)}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:14px}
+/* PCR stepper */
+.stepper{margin:16px 0}
+.step-nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.step-dot{width:28px;height:28px;border-radius:50%;border:2px solid var(--bdr);background:var(--bg);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .15s;color:var(--tx3)}
+.step-dot.active{background:var(--c);border-color:var(--c);color:#fff}
+.step-dot.done{background:var(--g);border-color:var(--g);color:#fff}
+.step-panel{display:none;animation:up .3s ease}
+.step-panel.show{display:block}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+/* timeline */
+.tl{padding-left:20px;border-left:2px solid var(--bdr);margin:18px 0}
+.tl-item{position:relative;margin-bottom:22px;padding-left:18px}
+.tl-item::before{content:'';position:absolute;left:-23px;top:7px;width:9px;height:9px;border-radius:50%;border:2px solid var(--bg);background:var(--bdr2)}
+.tl-item.hi::before{background:var(--c)}
+.tl-item.hi2::before{background:var(--p)}
+.tl-item.hi3::before{background:var(--b)}
+.tl-item.hi4::before{background:var(--g)}
+.tl-yr{font-size:11px;font-weight:600;color:var(--tx3);text-transform:uppercase;letter-spacing:.7px;margin-bottom:2px}
+.tl-title{font-size:15px;font-weight:600;margin-bottom:3px}
+.tl-desc{font-size:13px;color:var(--tx2);line-height:1.65}
+/* pyq */
+.pyq{margin:28px 0 0;border:1.5px solid var(--obdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--obg);border-bottom:1px solid var(--obdr);cursor:pointer;user-select:none}
+.pyq-hdr-t{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-c{font-size:11px;color:var(--tx3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-a{font-size:10px;color:var(--tx3);transition:transform .2s}
+.pyq.open .pyq-hdr-a{transform:rotate(180deg)}
+.pyq-body{display:none}.pyq.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--bdr)}.pyq-card:last-child{border-bottom:none}
+.pyq-ch{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-ch:hover{background:var(--bg)}
+.yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.y23{background:#1e3a5f;color:#bfdbfe}.y22{background:#14532d;color:#dcfce7}.y20{background:#3b0764;color:#ede9fe}.y18{background:#7f1d1d;color:#fee2e2}.y17{background:#78350f;color:#fef3c7}.y16{background:#1e3a8a;color:#dbeafe}.yold{background:#374151;color:#f3f4f6}
+.marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--rbg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;line-height:1.5;flex:1}
+.pyq-cv{font-size:10px;color:var(--tx3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-cv{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--bdr);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.en{margin:10px 0 12px;padding:10px 13px;background:var(--cbg);border:1px solid var(--cbdr);border-radius:8px;font-size:13px;color:#831843;line-height:1.6}
+.en-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--c);margin-bottom:4px;display:block}
+.pstep{display:flex;gap:10px;margin-bottom:12px}
+.psn{width:22px;height:22px;border-radius:50%;background:var(--c);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.pst{font-size:13px;font-weight:600;margin-bottom:2px}
+.psd{font-size:13px;color:var(--tx2);line-height:1.65}
+.pse{margin-top:6px;padding:7px 11px;background:var(--gbg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;border:1px solid var(--gbdr)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--bbg);color:var(--b);border:1px solid var(--bbdr);font-weight:500}
+.stip{display:inline-flex;align-items:center;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+.sec-pt{display:inline-flex;align-items:center;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase;letter-spacing:.5px}
+.qwrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin:22px 0}
+.qq{font-size:15px;font-weight:600;line-height:1.5;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{padding:10px 15px;border-radius:var(--rr);border:1px solid var(--bdr);background:var(--bg);font-size:14px;cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb);color:var(--tx)}
+.qopt:hover{border-color:var(--cmid);background:var(--cbg);color:var(--c)}
+.qopt.correct{background:#dcfce7;border-color:var(--gbdr);color:var(--g);font-weight:500}
+.qopt.wrong{background:var(--rbg);border-color:var(--rbdr);color:var(--r)}
+.qfb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--rr);font-size:14px;line-height:1.65}
+.qfb.show{display:block}
+.qfb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--gbdr)}
+.qfb.no{background:var(--rbg);color:#881337;border:1px solid var(--rbdr)}
+.qnxt{display:none;margin-top:11px;padding:9px 20px;background:var(--c);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.qnxt:hover{background:var(--cmid)}.qnxt.show{display:inline-block}
+.qsbig{font-family:var(--fh);font-size:52px;font-weight:600;color:var(--c)}
+.prog{height:3px;background:var(--bdr);border-radius:2px;margin:10px 0 16px;overflow:hidden}
+.prog-f{height:100%;background:var(--c);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--rr);font-size:13px;font-weight:600;text-decoration:none;background:var(--c);color:#fff;transition:background .15s;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn:hover{background:var(--cmid)}
+a.btn.ghost{background:transparent;border:1px solid var(--bdr2);color:var(--tx2)}
+a.btn.ghost:hover{border-color:var(--c);color:var(--c);background:var(--cbg)}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}.sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+}
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="toggleSb()">☰</button>
+<div class="ovl" id="ovl" onclick="toggleSb()"></div>
+<div class="shell">
+
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">DNA & Molecular Methods</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Paper 1 · 9.1 · Pillar 4</div>
+    <div class="tr active"><a href="#top">DNA &amp; Molecular Methods</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Contents</div>
+    <div class="tr"><a href="#dna-overview">DNA structure &amp; the revolution</a></div>
+    <div class="tr"><a href="#pcr">PCR — polymerase chain reaction</a><span class="tt" onclick="toggleTree('tc1')">▶</span></div>
+    <div class="tc" id="tc1">
+      <a class="tch" href="#pcr-steps"><span class="tcd"></span>3-step cycle animated</a>
+      <a class="tch" href="#pcr-types"><span class="tcd"></span>Types: RT-PCR, qPCR, multiplex</a>
+      <a class="tch" href="#pcr-apps"><span class="tcd"></span>Applications</a>
+    </div>
+    <div class="tr"><a href="#sequencing">DNA sequencing</a><span class="tt" onclick="toggleTree('tc2')">▶</span></div>
+    <div class="tc" id="tc2">
+      <a class="tch" href="#sanger"><span class="tcd"></span>Sanger method</a>
+      <a class="tch" href="#ngs"><span class="tcd"></span>Next-generation sequencing</a>
+      <a class="tch" href="#wgs"><span class="tcd"></span>Whole genome sequencing</a>
+    </div>
+    <div class="tr"><a href="#recombinant">Recombinant DNA technology</a><span class="tt" onclick="toggleTree('tc3')">▶</span></div>
+    <div class="tc" id="tc3">
+      <a class="tch" href="#restriction"><span class="tcd"></span>Restriction enzymes</a>
+      <a class="tch" href="#cloning"><span class="tcd"></span>Gene cloning</a>
+      <a class="tch" href="#rflp"><span class="tcd"></span>RFLP analysis</a>
+    </div>
+    <div class="tr"><a href="#fingerprint">DNA fingerprinting / profiling</a><span class="tt" onclick="toggleTree('tc4')">▶</span></div>
+    <div class="tc" id="tc4">
+      <a class="tch" href="#alec"><span class="tcd"></span>Alec Jeffreys &amp; discovery</a>
+      <a class="tch" href="#str"><span class="tcd"></span>STR analysis (current standard)</a>
+      <a class="tch" href="#forensic-dna"><span class="tcd"></span>Forensic &amp; legal use in India</a>
+      <a class="tch" href="#paternity"><span class="tcd"></span>Paternity &amp; kinship</a>
+    </div>
+    <div class="tr"><a href="#ancient-dna">Ancient DNA &amp; palaeogenomics</a></div>
+    <div class="tr"><a href="#compare">All methods compared</a></div>
+    <div class="tr"><a href="#pyqs">All PYQs</a></div>
+    <div class="tr"><a href="#quiz">Quiz</a></div>
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-1-pillar3-biochem-immuno.html">← Pillar 3</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">P1 · 9.1 · Pillar 4 of 5<br>PYQs: 2018 · 2020 · 2022 · 2023</div>
+</nav>
+
+<main class="main" id="top">
+<div class="cbar"></div>
+<div class="bc"><a href="dashboard.html">Neanderthals</a><span>/</span><span>Paper 1</span><span>/</span><span>9.1</span><span>/</span><span>Pillar 4</span></div>
+
+<section id="overview" style="scroll-margin-top:20px">
+  <span class="ctag">Paper 1 · Topic 9.1 · Pillar 4 of 5</span>
+  <h1 class="cht">DNA Technology &amp;<br><em>Molecular Methods</em></h1>
+  <p class="ch-intro">The revolution that transformed human genetics from inference to direct reading. PCR, DNA sequencing, recombinant DNA technology, and DNA fingerprinting together make it possible to read, copy, cut, and identify any sequence in the human genome with precision.</p>
+  <div class="tags">
+    <span class="chip cc">PCR · Sequencing · RFLP</span>
+    <span class="chip co">PYQs: 2018 · 2020 · 2022 · 2023</span>
+    <span class="chip cb">DNA fingerprinting = exam favourite</span>
+    <span class="chip cg">Ancient DNA + palaeogenomics</span>
+    <span class="chip cp">Recombinant DNA technology</span>
+  </div>
+  <div class="call cv" style="margin-top:20px">
+    <span class="call-lbl">Why Pillar 4 is the most contemporary and score-differentiating</span>
+    Previous pillars studied genes indirectly — through families, chromosomes, proteins. Pillar 4 studies the <strong>DNA molecule itself</strong>. These methods answer questions the earlier methods could not: exactly which nucleotide is mutated? Who exactly left blood at a crime scene? Are these two skeletal remains related? What was Homo heidelbergensis's genome like? The examiner knows students who have kept up with genomics will stand out here.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- DNA OVERVIEW -->
+<section id="dna-overview" style="scroll-margin-top:20px">
+  <h3 class="sub">The molecular revolution in human genetics — a timeline</h3>
+
+  <div class="tl">
+    <div class="tl-item hi"><div class="tl-yr">1953</div><div class="tl-title">Watson &amp; Crick — double helix structure</div><div class="tl-desc">The structure of DNA (using Franklin's X-ray diffraction data) explains how genetic information is stored and copied. The sequence of bases = the genetic code. Nobel Prize 1962.</div></div>
+    <div class="tl-item hi2"><div class="tl-yr">1970</div><div class="tl-title">Restriction enzymes discovered</div><div class="tl-desc">Smith &amp; Wilcox discover HindII — the first restriction endonuclease. These molecular scissors cut DNA at specific sequences. Nobel Prize 1978 (Arber, Smith, Nathans). Foundation of recombinant DNA technology.</div></div>
+    <div class="tl-item hi3"><div class="tl-yr">1975–1977</div><div class="tl-title">DNA sequencing — Maxam-Gilbert &amp; Sanger</div><div class="tl-desc">Two methods for reading the base sequence of DNA. Sanger's dideoxy chain-termination method (1977) becomes the gold standard. Nobel Prize 1980.</div></div>
+    <div class="tl-item hi"><div class="tl-yr">1983</div><div class="tl-title">PCR — Kary Mullis</div><div class="tl-desc">Polymerase chain reaction — amplifies a specific DNA sequence billions of times from a single molecule. "The xerox machine of molecular biology." Nobel Prize 1993. Transforms forensics, diagnostics, and research.</div></div>
+    <div class="tl-item hi2"><div class="tl-yr">1984</div><div class="tl-title">DNA fingerprinting — Alec Jeffreys</div><div class="tl-desc">First individual identification using hypervariable minisatellite regions. Used in the Enderby murder case (1986) — first criminal conviction using DNA evidence. Transforms forensics and paternity testing worldwide.</div></div>
+    <div class="tl-item hi3"><div class="tl-yr">2001–2003</div><div class="tl-title">Human Genome Project completed</div><div class="tl-desc">First complete human genome sequence. 3.2 billion base pairs. ~20,000–25,000 protein-coding genes (far fewer than expected). Led by Francis Collins (NIH) and Craig Venter (Celera). Cost: $2.7 billion.</div></div>
+    <div class="tl-item hi4"><div class="tl-yr">2006–present</div><div class="tl-title">Next-generation sequencing (NGS)</div><div class="tl-desc">Massively parallel sequencing reduces whole genome cost from billions to under $100 (2023). Enables ancient DNA analysis, cancer genomics, population studies. Svante Pääbo: Neanderthal and Denisovan genome sequencing — Nobel Prize 2022.</div></div>
+    <div class="tl-item hi"><div class="tl-yr">2012–present</div><div class="tl-title">CRISPR-Cas9 gene editing</div><div class="tl-desc">Jennifer Doudna &amp; Emmanuelle Charpentier develop CRISPR as a genome editing tool. Nobel Prize 2020. Ability to cut and edit any sequence in any genome — raises profound ethical questions for anthropology.</div></div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- PCR -->
+<section id="pcr" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--cbg),#f5b8d4);color:#831843">A</div>
+    <div style="flex:1">
+      <h2 class="stitle">PCR — Polymerase Chain Reaction <span class="sec-pt">📋 2018 · 2020</span></h2>
+      <p class="ssub">The molecular photocopier — amplifies any DNA sequence billions of times from vanishingly small samples</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">PCR solves the fundamental problem of molecular genetics: you need large amounts of a specific DNA sequence to study it, but you have only tiny amounts of starting material. PCR uses a heat-stable DNA polymerase (Taq polymerase from <em>Thermus aquaticus</em>) to exponentially amplify a target sequence in a series of temperature cycles.</p>
+
+  <blockquote class="sq">
+    <div class="qt">"What if I could use a pair of short DNA sequences to define both ends of a target, and copy just that region — over and over?"</div>
+    <div class="qa">— Kary Mullis, describing the conceptual breakthrough of PCR (1983). Nobel Prize in Chemistry, 1993.</div>
+  </blockquote>
+</section>
+
+<section id="pcr-steps" style="scroll-margin-top:20px">
+  <h3 class="sub">The PCR cycle — 3 steps, repeated 30–40 times</h3>
+
+  <!-- PCR INTERACTIVE STEPPER -->
+  <div class="viz-wrap">
+    <div class="viz-title">PCR cycle — click each step to understand what happens and why</div>
+    <div class="step-nav" id="pcr-nav">
+      <div class="step-dot active" onclick="showStep(0)">1</div>
+      <div class="step-dot" onclick="showStep(1)">2</div>
+      <div class="step-dot" onclick="showStep(2)">3</div>
+      <div class="step-dot" onclick="showStep(3)">→</div>
+    </div>
+
+    <div class="step-panel show" id="sp0">
+      <svg width="100%" viewBox="0 0 680 200" style="display:block">
+        <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+        <!-- Temperature indicator -->
+        <rect x="10" y="10" width="100" height="50" rx="8" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+        <text x="60" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="600" fill="#be123c">Step 1</text>
+        <text x="60" y="48" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#be123c">Denaturation</text>
+        <text x="60" y="74" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="20" font-weight="700" fill="#be123c">94–96°C</text>
+        <text x="60" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478">30–60 seconds</text>
+
+        <!-- Double-stranded DNA before -->
+        <text x="200" y="25" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#4a4640">Before heating:</text>
+        <rect x="200" y="34" width="200" height="14" rx="3" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+        <text x="300" y="44" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1d4ed8">5'—ATGCTAGCTAG—3' (sense strand)</text>
+        <rect x="200" y="52" width="200" height="14" rx="3" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+        <text x="300" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1d4ed8">3'—TACGATCGATC—5' (antisense)</text>
+        <!-- H-bond indicators -->
+        <line x1="220" y1="48" x2="220" y2="52" stroke="#93c3f0" stroke-width="1.5" stroke-dasharray="2 1"/>
+        <line x1="260" y1="48" x2="260" y2="52" stroke="#93c3f0" stroke-width="1.5" stroke-dasharray="2 1"/>
+        <line x1="300" y1="48" x2="300" y2="52" stroke="#93c3f0" stroke-width="1.5" stroke-dasharray="2 1"/>
+        <line x1="340" y1="48" x2="340" y2="52" stroke="#93c3f0" stroke-width="1.5" stroke-dasharray="2 1"/>
+        <line x1="380" y1="48" x2="380" y2="52" stroke="#93c3f0" stroke-width="1.5" stroke-dasharray="2 1"/>
+        <text x="300" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#be123c" font-weight="500">High heat breaks hydrogen bonds between base pairs</text>
+
+        <!-- After heating — two single strands -->
+        <text x="200" y="115" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#4a4640">After heating:</text>
+        <rect x="200" y="124" width="200" height="14" rx="3" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+        <text x="300" y="134" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">5'—ATGCTAGCTAG—3' (single strand)</text>
+        <rect x="200" y="148" width="200" height="14" rx="3" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+        <text x="300" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">3'—TACGATCGATC—5' (single strand)</text>
+        <text x="300" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Two single-stranded DNA templates ready for primers</text>
+
+        <rect x="440" y="10" width="230" height="170" rx="8" fill="#fce7f3" stroke="#f9a8d4" stroke-width="0.5"/>
+        <text x="555" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#831843">Why so hot?</text>
+        <text x="555" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">DNA double helix is held</text>
+        <text x="555" y="70" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">together by hydrogen bonds</text>
+        <text x="555" y="86" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">between complementary bases.</text>
+        <text x="555" y="102" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">94–96°C provides enough</text>
+        <text x="555" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">thermal energy to break</text>
+        <text x="555" y="134" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">these bonds — the two</text>
+        <text x="555" y="150" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">strands "melt" apart.</text>
+        <text x="555" y="170" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">GC-rich sequences need higher T</text>
+      </svg>
+    </div>
+
+    <div class="step-panel" id="sp1">
+      <svg width="100%" viewBox="0 0 680 210" style="display:block">
+        <rect x="10" y="10" width="100" height="50" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+        <text x="60" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="600" fill="#15803d">Step 2</text>
+        <text x="60" y="48" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#15803d">Annealing</text>
+        <text x="60" y="74" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="20" font-weight="700" fill="#15803d">50–65°C</text>
+        <text x="60" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478">20–45 seconds</text>
+
+        <text x="200" y="22" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#4a4640">Primers bind to complementary sequences:</text>
+        <!-- Sense strand with forward primer -->
+        <rect x="200" y="34" width="300" height="14" rx="2" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+        <text x="350" y="44" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">5'————————target region————————3'</text>
+        <!-- Forward primer -->
+        <rect x="200" y="52" width="90" height="14" rx="2" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+        <text x="245" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" font-weight="600" fill="#15803d">Forward primer →</text>
+        <text x="350" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Forward primer binds 5'→3' to sense strand</text>
+
+        <!-- Antisense strand with reverse primer -->
+        <rect x="200" y="104" width="300" height="14" rx="2" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+        <text x="350" y="114" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">3'————————target region————————5'</text>
+        <!-- Reverse primer -->
+        <rect x="410" y="122" width="90" height="14" rx="2" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+        <text x="455" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" font-weight="600" fill="#15803d">← Reverse primer</text>
+        <text x="350" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Reverse primer binds to antisense strand</text>
+
+        <rect x="520" y="34" width="150" height="130" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+        <text x="595" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#14532d">What is a primer?</text>
+        <text x="595" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Short (18–25 bp)</text>
+        <text x="595" y="94" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">single-stranded DNA</text>
+        <text x="595" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Complementary to</text>
+        <text x="595" y="126" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">target sequence ends</text>
+        <text x="595" y="142" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Defines what</text>
+        <text x="595" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">gets amplified</text>
+
+        <text x="350" y="190" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478" font-style="italic">Temperature is lowered so primers can bind. Too low: non-specific binding. Too high: primers won't bind. Optimum Tm = primer melting temperature.</text>
+      </svg>
+    </div>
+
+    <div class="step-panel" id="sp2">
+      <svg width="100%" viewBox="0 0 680 210" style="display:block">
+        <rect x="10" y="10" width="100" height="50" rx="8" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+        <text x="60" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="600" fill="#1d4ed8">Step 3</text>
+        <text x="60" y="48" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#1d4ed8">Extension</text>
+        <text x="60" y="74" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="20" font-weight="700" fill="#1d4ed8">72°C</text>
+        <text x="60" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478">1 min per kb</text>
+
+        <text x="200" y="22" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#4a4640">Taq polymerase extends from each primer:</text>
+        <!-- Strand 1 extension -->
+        <rect x="200" y="34" width="90" height="14" rx="2" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+        <text x="245" y="44" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" font-weight="600" fill="#15803d">Fwd primer</text>
+        <rect x="290" y="34" width="190" height="14" rx="2" fill="#dbeafe" stroke="#93c3f0" stroke-width="1"/>
+        <text x="385" y="44" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1d4ed8">new strand synthesised 5'→3' ————→</text>
+        <text x="350" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">Taq adds dNTPs complementary to template</text>
+
+        <!-- Strand 2 extension -->
+        <rect x="200" y="94" width="300" height="14" rx="2" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+        <text x="350" y="104" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">antisense template strand</text>
+        <rect x="410" y="112" width="90" height="14" rx="2" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+        <text x="455" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" font-weight="600" fill="#15803d">Rev primer</text>
+        <rect x="200" y="112" width="210" height="14" rx="2" fill="#dbeafe" stroke="#93c3f0" stroke-width="1"/>
+        <text x="305" y="122" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#1d4ed8">←———— new strand 5'→3'</text>
+
+        <text x="350" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8" font-weight="500">Result: 2 copies from 1 template. After 30 cycles: 2³⁰ = 1,073,741,824 copies.</text>
+
+        <rect x="440" y="160" width="230" height="44" rx="6" fill="#cbfbf1" stroke="#5eead4" stroke-width="0.5"/>
+        <text x="555" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#0f766e">Why Taq polymerase?</text>
+        <text x="555" y="196" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#134e4a">Heat-stable: survives 94°C denaturation step repeatedly. Optimum activity at 72°C — the optimal extension temperature.</text>
+
+        <text x="200" y="194" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478" font-style="italic">dNTPs = deoxynucleoside triphosphates (dATP, dTTP, dGTP, dCTP) — the building blocks added</text>
+      </svg>
+    </div>
+
+    <div class="step-panel" id="sp3">
+      <svg width="100%" viewBox="0 0 680 180" style="display:block">
+        <text x="340" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="600" fill="#4a4640">Exponential amplification over 30–40 cycles</text>
+        <!-- Cycle count bars -->
+        <text x="60" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Cycle 1:</text>
+        <rect x="100" y="44" width="20" height="16" rx="2" fill="#be185d"/>
+        <text x="128" y="54" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">2 copies</text>
+
+        <text x="60" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Cycle 5:</text>
+        <rect x="100" y="72" width="32" height="16" rx="2" fill="#be185d"/>
+        <text x="138" y="82" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">32 copies</text>
+
+        <text x="60" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Cycle 10:</text>
+        <rect x="100" y="100" width="52" height="16" rx="2" fill="#be185d"/>
+        <text x="158" y="110" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">1,024 copies</text>
+
+        <text x="60" y="138" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Cycle 20:</text>
+        <rect x="100" y="128" width="130" height="16" rx="2" fill="#be185d"/>
+        <text x="236" y="138" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">~1 million copies</text>
+
+        <text x="60" y="166" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Cycle 30:</text>
+        <rect x="100" y="154" width="320" height="16" rx="2" fill="#be185d"/>
+        <text x="426" y="165" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">~1 billion copies</text>
+
+        <text x="560" y="80" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" font-weight="500" fill="#831843">Formula:</text>
+        <text x="560" y="100" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="13" fill="#be185d">N = n × 2^c</text>
+        <text x="560" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478">N = final copies</text>
+        <text x="560" y="134" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478">n = initial copies</text>
+        <text x="560" y="150" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478">c = number of cycles</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="pcr-types" style="scroll-margin-top:20px">
+  <h3 class="sub">PCR variants — each solves a different problem</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>PCR Type</th><th>What it adds</th><th>Key application</th><th>Examiner relevance</th></tr>
+      <tr><td><strong>Standard PCR</strong></td><td>Basic amplification of a defined target</td><td>Genotyping, cloning inserts, forensic amplification from degraded samples</td><td>Core method — always define first</td></tr>
+      <tr><td><strong>RT-PCR</strong> (Reverse-transcriptase PCR)</td><td>First converts RNA → cDNA using reverse transcriptase, then amplifies</td><td>Gene expression studies; detecting RNA viruses (HIV, COVID-19 diagnosis); studying which genes are active in specific tissues</td><td>COVID-19 RT-PCR testing is a current affairs connection</td></tr>
+      <tr><td><strong>Real-time PCR (qPCR)</strong></td><td>Measures amplification in real time — quantifies the number of starting DNA copies</td><td>Quantifying viral load (HIV, HCV); gene expression levels; GMO detection in food</td><td>Quantitative, not just qualitative</td></tr>
+      <tr><td><strong>Multiplex PCR</strong></td><td>Multiple primer pairs in one reaction — amplifies several targets simultaneously</td><td>STR typing in forensics (16+ loci amplified at once); pathogen panels; deletion detection in DMD</td><td>Used in DNA fingerprinting — central to Pillar 4</td></tr>
+      <tr><td><strong>Allele-specific PCR (ARMS)</strong></td><td>Primers designed to amplify only one allele, not the other</td><td>Single nucleotide polymorphism (SNP) genotyping; direct mutation detection (e.g., sickle-cell Glu→Val)</td><td>Carrier detection without sequencing</td></tr>
+      <tr><td><strong>Ancient DNA PCR</strong></td><td>Highly sensitive, low-template PCR with strict contamination controls (clean rooms)</td><td>Amplifying DNA from fossils, museum specimens, archaeological remains; Neanderthal/Denisovan genome work</td><td>Svante Pääbo Nobel 2022 connection</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="pcr-apps" style="scroll-margin-top:20px">
+  <h3 class="sub">Why PCR transformed every area of human genetics</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--c)"></span><span class="acn">Forensics — amplifying DNA from trace evidence</span><span class="acv">▼</span></div>
+      <div class="acb">Before PCR, forensic DNA required large blood or semen samples. PCR amplifies from a single cell — a hair root, a saliva trace on a stamp, a touch on a door handle. This transformed crime scene investigation.<br><br>
+      <strong>The O.J. Simpson trial (1995):</strong> First high-profile case where PCR-based DNA evidence was both presented and challenged (contamination claims). Established legal standards for DNA evidence collection and chain of custody.<br><br>
+      <strong>India:</strong> The DNA Technology (Use and Application) Regulation Act, 2019 (passed by Lok Sabha but pending in Rajya Sabha) proposes a National DNA Database. PCR-STR profiling is used by CBI, state forensic labs, and CFSL (Central Forensic Science Laboratory).</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--c)"></span><span class="acn">Medical diagnostics — disease detection and identification</span><span class="acv">▼</span></div>
+      <div class="acb"><strong>Infectious disease:</strong> PCR detects the DNA/RNA of pathogens directly — HIV viral load, tuberculosis drug-resistance testing, COVID-19 RT-PCR. Far more sensitive than culture-based methods.<br><br>
+      <strong>Genetic disease:</strong> Prenatal diagnosis of single-gene disorders from CVS or amniotic fluid cells. Carrier testing for cystic fibrosis, Huntington's, thalassaemia, SMA.<br><br>
+      <strong>Cancer genetics:</strong> Detecting oncogene mutations, BCR-ABL fusion in CML, BRCA1/2 mutations in breast cancer, minimal residual disease monitoring after treatment.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--c)"></span><span class="acn">Population genetics &amp; anthropology — amplifying ancient DNA</span><span class="acv">▼</span></div>
+      <div class="acb"><strong>Human evolutionary genetics:</strong> PCR amplifies mitochondrial DNA (mtDNA) from archaeological bones and teeth — intact for thousands of years because mtDNA has thousands of copies per cell. Svante Pääbo (Max Planck Institute) used PCR to characterise Neanderthal and Denisovan mtDNA and eventually nuclear DNA.<br><br>
+      <strong>Migration studies:</strong> mtDNA haplogroups (maternal lineages) and Y-chromosome haplotypes (paternal lineages) traced using PCR from living and archaeological populations — mapping human dispersal out of Africa, into Asia, and across the Pacific.<br><br>
+      <strong>Indian population genomics:</strong> CSIR-CCMB (Hyderabad) studies using PCR-amplified SNPs and STRs show that Indian populations descended primarily from two ancestral populations — ANI (Ancestral North Indians, related to Central Asians/Europeans) and ASI (Ancestral South Indians, distinct group) — with mixing starting ~4,000 years ago (Reich et al., 2009).</div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- DNA SEQUENCING -->
+<section id="sequencing" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--pbg),#ddd6fe);color:#3C3489">B</div>
+    <div style="flex:1">
+      <h2 class="stitle">DNA Sequencing — Reading the Code <span class="sec-pt">📋 2022 · 2023</span></h2>
+      <p class="ssub">From Sanger's manual method to whole genomes in a day</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<section id="sanger" style="scroll-margin-top:20px">
+  <h3 class="sub">Sanger sequencing — the gold standard (1977–2005)</h3>
+  <p class="pr">Frederick Sanger's dideoxy chain-termination method (1977) was the dominant sequencing approach for 30 years. It read DNA one fragment at a time, producing sequences of 500–1,000 bases per reaction. The entire Human Genome Project (1990–2003) used automated Sanger sequencing.</p>
+
+  <div class="viz-wrap">
+    <div class="viz-title">How Sanger sequencing works — the dideoxy chain termination method</div>
+    <svg width="100%" viewBox="0 0 680 240" style="display:block">
+      <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Step 1: Template + ddNTPs -->
+      <rect x="10" y="10" width="180" height="100" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="100" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#3C3489">Reaction mix</text>
+      <text x="100" y="48" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Template DNA (single-stranded)</text>
+      <text x="100" y="63" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">+ Primer</text>
+      <text x="100" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">+ DNA polymerase</text>
+      <text x="100" y="93" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">+ normal dNTPs</text>
+      <text x="100" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">+ fluorescent ddNTPs (4 colours)</text>
+
+      <line x1="190" y1="55" x2="216" y2="55" stroke="#c4b5fd" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+      <!-- Step 2: Chain termination -->
+      <rect x="216" y="10" width="200" height="100" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="316" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#3C3489">Chain termination</text>
+      <text x="316" y="48" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">When a ddNTP is incorporated,</text>
+      <text x="316" y="63" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">chain synthesis STOPS</text>
+      <text x="316" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">(ddNTPs have no 3'-OH</text>
+      <text x="316" y="93" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">for next nucleotide to bind)</text>
+      <text x="316" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">Colour = which base terminated</text>
+
+      <line x1="416" y1="55" x2="442" y2="55" stroke="#c4b5fd" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+      <!-- Step 3: Electrophoresis + reading -->
+      <rect x="442" y="10" width="228" height="100" rx="8" fill="#CECBF6" stroke="#7F77DD" stroke-width="0.5"/>
+      <text x="556" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#26215C">Capillary electrophoresis</text>
+      <text x="556" y="48" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3C3489">Fragments sorted by size.</text>
+      <text x="556" y="63" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3C3489">Laser detects each fluorescence</text>
+      <text x="556" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3C3489">colour as fragment passes.</text>
+      <text x="556" y="93" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#3C3489">Computer reads peaks:</text>
+      <text x="556" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">output = the DNA sequence</text>
+
+      <!-- Chromatogram simulation -->
+      <text x="30" y="140" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#4a4640">Chromatogram output (each peak = one base):</text>
+      <!-- Fake chromatogram peaks -->
+      <polyline points="50,200 60,200 65,175 70,200 80,200 85,165 90,200 100,200 105,182 110,200 115,200 120,170 125,200 135,200 140,178 145,200 155,200 160,168 165,200 175,200 180,172 185,200 195,200 200,180 205,200" stroke="#1d4ed8" stroke-width="1.5" fill="none"/>
+      <polyline points="215,200 220,200 225,172 230,200 240,200 245,163 250,200 260,200 265,185 270,200" stroke="#be123c" stroke-width="1.5" fill="none"/>
+      <polyline points="280,200 285,200 290,168 295,200 305,200 310,172 315,200 325,200 330,165 335,200" stroke="#15803d" stroke-width="1.5" fill="none"/>
+      <polyline points="350,200 355,200 360,170 365,200 375,200 380,182 385,200 395,200 400,165 405,200" stroke="#b45309" stroke-width="1.5" fill="none"/>
+      <!-- Base labels -->
+      <text x="65" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#1d4ed8">A</text>
+      <text x="85" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#1d4ed8">A</text>
+      <text x="105" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#1d4ed8">A</text>
+      <text x="120" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#be123c">T</text>
+      <text x="140" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#15803d">C</text>
+      <text x="160" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#b45309">G</text>
+      <text x="180" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#be123c">T</text>
+      <text x="200" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#1d4ed8">A</text>
+      <text x="225" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#be123c">T</text>
+      <text x="245" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#15803d">C</text>
+      <text x="265" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#1d4ed8">A</text>
+      <text x="290" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#b45309">G</text>
+      <text x="310" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#be123c">T</text>
+      <text x="330" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#15803d">C</text>
+      <text x="360" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#1d4ed8">A</text>
+      <text x="380" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#1d4ed8">A</text>
+      <text x="400" y="215" text-anchor="middle" font-family="monospace" font-size="10" fill="#b45309">G</text>
+      <text x="340" y="235" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478" font-style="italic">Each coloured peak = one nucleotide base. Computer calls: A-A-A-T-C-G-T-A-T-C-A-G-T-C-A-A-G...</text>
+    </svg>
+  </div>
+</section>
+
+<section id="ngs" style="scroll-margin-top:20px">
+  <h3 class="sub">Next-generation sequencing (NGS) — the revolution after Sanger</h3>
+  <div class="call pv">
+    <span class="call-lbl">What changed with NGS (from 2005)</span>
+    Sanger: one fragment at a time → one capillary → read 1 kb/hour.<br>
+    NGS: <strong>massively parallel</strong> — millions of fragments sequenced simultaneously → entire genome in hours.<br><br>
+    <strong>Illumina sequencing (most common NGS platform):</strong><br>
+    DNA is fragmented → adapters ligated to ends → fragments attach to a flow cell → each fragment amplified into a cluster → sequenced by synthesis (detect fluorescence as each nucleotide is added) → billions of "reads" produced simultaneously → computer assembles reads into genome.<br><br>
+    <strong>Cost trajectory:</strong> 2003: $2.7 billion (Human Genome Project) → 2007: $10 million → 2014: $1,000 → 2023: under $100. This cost reduction is the single most transformative event in genomics.
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--p)"></span><span class="acn">Whole Genome Sequencing (WGS) — anthropological applications</span><span class="acv">▼</span></div>
+      <div class="acb"><strong>1000 Genomes Project (2008–2015):</strong> Sequenced genomes of 2,504 individuals from 26 populations worldwide. Catalogue of common human genetic variation. Indian populations included: Telugu from Hyderabad (ITU), Gujarati Indians in Houston (GIH), Sri Lankan Tamils (STU), Punjabis (PJL), Bengali (BEB).<br><br>
+      <strong>India-specific genomics:</strong> IndiGen Programme (CSIR, 2019) — whole genome sequencing of 1,029 Indians from 55 populations. GenomeIndia (DBT, 2020) — sequencing 10,000 Indians covering all geographic and linguistic groups. Reveals population structure, disease-associated variants, and migration history of the subcontinent.<br><br>
+      <strong>Svante Pääbo and ancient human WGS:</strong> Nobel Prize 2022. Sequenced Neanderthal genome (2010) and Denisovan genome (2012) using NGS with strict contamination controls. Found 1–4% Neanderthal DNA in non-African modern humans and 4–6% Denisovan DNA in Melanesians — proof of interbreeding.</div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--p)"></span><span class="acn">SNPs — single nucleotide polymorphisms — the atoms of genomic variation</span><span class="acv">▼</span></div>
+      <div class="acb"><strong>Definition:</strong> A SNP (pronounced "snip") is a single base-pair position in the genome where two or more nucleotides occur at a frequency >1% in the population. The human genome has ~10 million common SNPs — one every ~300 bases.<br><br>
+      <strong>Why SNPs matter for anthropology:</strong><br>
+      • Population structure: SNP frequency differences between populations allow assignment of individuals to populations (~100 carefully chosen SNPs can do this)<br>
+      • GWAS (Genome-Wide Association Studies): comparing SNP frequencies between cases and controls to find disease-associated genomic regions<br>
+      • Ancestry testing (23andMe, AncestryDNA): SNP chips genotype ~700,000 SNPs from a saliva sample → estimate ancestry proportions and identify relatives<br>
+      • Archaic admixture: specific SNP patterns in modern humans trace to Neanderthal or Denisovan origin</div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- RECOMBINANT DNA -->
+<section id="recombinant" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--gbg),#bbf7d0);color:#27500A">C</div>
+    <div style="flex:1">
+      <h2 class="stitle">Recombinant DNA Technology <span class="sec-pt">📋 2017 · 2020</span></h2>
+      <p class="ssub">Cutting, joining, and copying DNA from different sources — the toolkit that created biotechnology</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+  <p class="pr">Recombinant DNA technology uses molecular tools — restriction enzymes, DNA ligase, vectors, and host cells — to cut DNA from one organism and insert it into another. The result: organisms that express genes they would not naturally have, proteins that can be produced in industrial quantities, and the ability to study any gene in isolation.</p>
+</section>
+
+<section id="restriction" style="scroll-margin-top:20px">
+  <h3 class="sub">Restriction enzymes — the molecular scissors</h3>
+  <div class="viz-wrap">
+    <div class="viz-title">How restriction enzymes work — EcoRI as the model</div>
+    <svg width="100%" viewBox="0 0 680 200" style="display:block">
+      <defs><marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Recognition site -->
+      <text x="30" y="22" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#4a4640">EcoRI recognition site (6-base palindrome):</text>
+      <!-- Double stranded DNA -->
+      <rect x="30" y="34" width="300" height="20" rx="3" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="180" y="48" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#1d4ed8">5'— G A A T T C —3'</text>
+      <rect x="30" y="58" width="300" height="20" rx="3" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="180" y="72" text-anchor="middle" font-family="monospace" font-size="13" font-weight="600" fill="#1d4ed8">3'— C T T A A G —5'</text>
+      <!-- Cut arrows -->
+      <line x1="180" y1="34" x2="180" y2="26" stroke="#be123c" stroke-width="2" marker-end="url(#arr3)"/>
+      <line x1="200" y1="78" x2="200" y2="86" stroke="#be123c" stroke-width="2" marker-end="url(#arr3)"/>
+      <text x="160" y="18" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">cut here</text>
+      <text x="220" y="100" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be123c">cut here</text>
+
+      <!-- Arrow -->
+      <line x1="345" y1="62" x2="375" y2="62" stroke="#8a8478" stroke-width="1.5" marker-end="url(#arr3)"/>
+      <text x="360" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">EcoRI</text>
+
+      <!-- After cutting: sticky ends -->
+      <text x="400" y="22" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#15803d">Result: sticky ends (overhangs)</text>
+      <rect x="400" y="34" width="130" height="18" rx="2" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="465" y="46" text-anchor="middle" font-family="monospace" font-size="12" fill="#15803d">5'— G</text>
+      <rect x="400" y="56" width="130" height="18" rx="2" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="465" y="68" text-anchor="middle" font-family="monospace" font-size="12" fill="#15803d">3'— C T T A A</text>
+
+      <rect x="545" y="34" width="125" height="18" rx="2" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="607" y="46" text-anchor="middle" font-family="monospace" font-size="12" fill="#15803d">A A T T C —3'</text>
+      <rect x="545" y="56" width="125" height="18" rx="2" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="607" y="68" text-anchor="middle" font-family="monospace" font-size="12" fill="#15803d">G —5'</text>
+
+      <text x="340" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#15803d" font-weight="500">Why "sticky ends" are important:</text>
+      <text x="340" y="138" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">The single-stranded overhangs (AATT) are complementary and can base-pair with any other</text>
+      <text x="340" y="155" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">DNA fragment cut by the same enzyme — from any species. DNA ligase seals the sugar-phosphate</text>
+      <text x="340" y="172" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" fill="#4a4640">backbone. This is how human insulin gene is inserted into a bacterial plasmid.</text>
+    </svg>
+  </div>
+
+  <div class="call gv">
+    <span class="call-lbl">Key restriction enzymes to know for UPSC</span>
+    <strong>EcoRI</strong> (E. coli, cuts GAATTC) — most widely used, first restriction enzyme in common lab use<br>
+    <strong>HindIII</strong> (Haemophilus influenzae, cuts AAGCTT) — 6-base cutter, first discovered<br>
+    <strong>BamHI</strong> (Bacillus amyloliquefaciens, cuts GGATCC) — frequently paired with EcoRI<br>
+    <strong>Blunt-end cutters</strong> (e.g. HaeIII): cut both strands at same position → no overhang → harder to ligate directionally<br><br>
+    Naming convention: <em>Eco</em>RI = <em>E</em>scherichia <em>co</em>li, strain R, first enzyme identified. Letters from bacterial source organism.
+  </div>
+</section>
+
+<section id="cloning" style="scroll-margin-top:20px">
+  <h3 class="sub">Gene cloning — inserting a human gene into bacteria</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--g)"></span><span class="acn">Steps in recombinant DNA technology — producing human insulin in bacteria</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Step 1 — Cut:</strong> Cut human insulin gene from chromosomal DNA + cut plasmid vector using the same restriction enzyme (e.g. EcoRI). Both get compatible sticky ends.<br><br>
+        <strong>Step 2 — Ligate:</strong> Mix human insulin gene + cut plasmid + DNA ligase. Complementary sticky ends anneal, ligase seals the backbone. Result: recombinant plasmid containing human insulin gene.<br><br>
+        <strong>Step 3 — Transform:</strong> Introduce recombinant plasmid into E. coli by heat shock or electroporation. Most bacteria don't take up the plasmid — selection is needed.<br><br>
+        <strong>Step 4 — Select:</strong> Plate bacteria on antibiotic medium. The plasmid carries an antibiotic resistance gene — only bacteria that took up the plasmid survive. Colonies screened for the insulin insert.<br><br>
+        <strong>Step 5 — Express:</strong> Bacteria with the insulin gene produce human insulin protein. Scale up fermentation → purify insulin → pharmaceutical product.<br><br>
+        <strong>Historical milestone:</strong> Humulin (recombinant human insulin) produced by Eli Lilly using Genentech technology (1982) — the first recombinant DNA pharmaceutical product. Replaced animal insulin (extracted from pig/cow pancreas) for treating diabetes.
+        <div style="margin-top:8px;padding:8px 12px;background:var(--gbg);border-radius:6px;font-size:12px;color:#14532d">Other recombinant DNA pharmaceuticals: Erythropoietin (EPO), growth hormone (HGH), hepatitis B vaccine, Factor VIII for haemophilia, interferon-alpha for cancer.</div>
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--g)"></span><span class="acn">Vectors — the vehicles for gene delivery</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Plasmids:</strong> Small circular DNA molecules in bacteria. Replicate independently of the bacterial chromosome. Can carry small inserts (up to ~10 kb). Most commonly used in recombinant DNA work.<br><br>
+        <strong>Bacteriophage lambda (λ):</strong> Viral vector — inserts of 15–25 kb. Used for genomic libraries.<br><br>
+        <strong>BAC (Bacterial Artificial Chromosomes):</strong> Carry up to 300 kb. Used in Human Genome Project for cloning large chromosomal fragments.<br><br>
+        <strong>Viral vectors (gene therapy):</strong> Adenovirus, retrovirus, AAV (Adeno-Associated Virus) — used to deliver therapeutic genes into human cells. AAV vectors used in approved gene therapies: Luxturna (RPE65, inherited blindness), Zolgensma (SMA, spinal muscular atrophy — most expensive drug ever at $2.1 million/dose).<br><br>
+        <strong>CRISPR-Cas9 delivery:</strong> Not classical cloning, but a recombinant tool — guide RNA (crRNA + tracrRNA) directs Cas9 nuclease to cut specific sequences. Can insert, delete, or correct genes in vivo. Nobel Prize 2020.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rflp" style="scroll-margin-top:20px">
+  <h3 class="sub">RFLP — restriction fragment length polymorphism</h3>
+  <p class="pr">Before STR analysis, RFLP was the primary DNA-based genetic marker system. It exploits the fact that DNA sequence variation (SNPs, insertions, deletions) creates or destroys restriction enzyme recognition sites — so different individuals produce different-sized fragments when their DNA is cut with the same enzyme.</p>
+  <div class="call bv">
+    <span class="call-lbl">RFLP principle and forensic use</span>
+    <strong>How it works:</strong> Digest DNA with a restriction enzyme → run on agarose gel → Southern blot (transfer to membrane) → hybridise with a probe for a specific locus → visualise bands. Different alleles at a locus = different band sizes.<br><br>
+    <strong>Original DNA fingerprinting (Alec Jeffreys, 1984):</strong> Used minisatellite RFLP probes producing multi-band "fingerprint" patterns — unique to each individual. Replaced in the 1990s by STR analysis (faster, needs less DNA, more discriminating).<br><br>
+    <strong>Still used for:</strong> Linkage analysis in family studies, paternity testing in some contexts, plant and animal breeding.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- DNA FINGERPRINTING -->
+<section id="fingerprint" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--obg),#fde68a);color:#633806">D</div>
+    <div style="flex:1">
+      <h2 class="stitle">DNA Fingerprinting &amp; Profiling <span class="sec-pt">📋 2018 · 2020 · 2022 · 2023</span></h2>
+      <p class="ssub">The most tested topic in Pillar 4 — individual identification using hypervariable DNA regions</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<section id="alec" style="scroll-margin-top:20px">
+  <h3 class="sub">Alec Jeffreys &amp; the discovery (1984)</h3>
+  <div class="call ov">
+    <span class="call-lbl">The discovery that changed forensics, paternity, and immigration</span>
+    Sir Alec Jeffreys (University of Leicester, 1984) was studying myoglobin gene variation when he noticed that certain regions of DNA (minisatellites — short tandem repeats of a core sequence) were extraordinarily variable between individuals. Using RFLP probes for these regions, he produced banding patterns unique to each individual — a DNA "fingerprint."<br><br>
+    <strong>First use:</strong> An immigration dispute (1985) — proving a Ghanaian boy was his British mother's biological son. <br>
+    <strong>First criminal case:</strong> Enderby murders (1986) — Robert Melias convicted; Colin Pitchfork convicted in 1988 after mass screening of 4,000 men. The first time DNA evidence both identified a murderer AND exonerated an innocent suspect.<br>
+    <strong>India's first use:</strong> CCMB Hyderabad (1988) — Dr. Lalji Singh established DNA fingerprinting in India. Used in inheritance and paternity disputes. The CCMB holds India's first DNA fingerprinting database.
+  </div>
+</section>
+
+<section id="str" style="scroll-margin-top:20px">
+  <h3 class="sub">STR analysis — the current gold standard</h3>
+  <p class="pr">Short Tandem Repeats (STRs) — also called microsatellites — are regions of 2–6 base pair motifs repeated in tandem throughout the genome. The number of repeats varies enormously between individuals. STR analysis has replaced RFLP-based fingerprinting as the forensic standard worldwide.</p>
+
+  <div class="viz-wrap">
+    <div class="viz-title">How STR profiling works — from evidence to profile</div>
+    <svg width="100%" viewBox="0 0 680 190" style="display:block">
+      <defs><marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Step 1 -->
+      <rect x="10" y="20" width="110" height="70" rx="8" fill="#fce7f3" stroke="#f9a8d4" stroke-width="0.5"/>
+      <text x="65" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#831843">1. Extract DNA</text>
+      <text x="65" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">Blood, buccal swab</text>
+      <text x="65" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">hair root, semen</text>
+      <text x="65" y="85" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">saliva, bone</text>
+
+      <line x1="120" y1="55" x2="138" y2="55" stroke="#f9a8d4" stroke-width="1.5" marker-end="url(#arr4)"/>
+
+      <!-- Step 2 -->
+      <rect x="138" y="20" width="110" height="70" rx="8" fill="#fce7f3" stroke="#f9a8d4" stroke-width="0.5"/>
+      <text x="193" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#831843">2. Multiplex PCR</text>
+      <text x="193" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">16+ STR loci</text>
+      <text x="193" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">amplified in</text>
+      <text x="193" y="85" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">one reaction</text>
+
+      <line x1="248" y1="55" x2="266" y2="55" stroke="#f9a8d4" stroke-width="1.5" marker-end="url(#arr4)"/>
+
+      <!-- Step 3 -->
+      <rect x="266" y="20" width="110" height="70" rx="8" fill="#fce7f3" stroke="#f9a8d4" stroke-width="0.5"/>
+      <text x="321" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#831843">3. Capillary elect.</text>
+      <text x="321" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">Separate fragments</text>
+      <text x="321" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">by size; laser</text>
+      <text x="321" y="85" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">detects fluorescence</text>
+
+      <line x1="376" y1="55" x2="394" y2="55" stroke="#f9a8d4" stroke-width="1.5" marker-end="url(#arr4)"/>
+
+      <!-- Step 4 -->
+      <rect x="394" y="20" width="110" height="70" rx="8" fill="#fce7f3" stroke="#f9a8d4" stroke-width="0.5"/>
+      <text x="449" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#831843">4. STR profile</text>
+      <text x="449" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">Allele sizes at</text>
+      <text x="449" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">each locus read</text>
+      <text x="449" y="85" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#be185d">as a number string</text>
+
+      <line x1="504" y1="55" x2="522" y2="55" stroke="#f9a8d4" stroke-width="1.5" marker-end="url(#arr4)"/>
+
+      <!-- Step 5 -->
+      <rect x="522" y="20" width="148" height="70" rx="8" fill="#CECBF6" stroke="#7F77DD" stroke-width="0.5"/>
+      <text x="596" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#26215C">5. Database search</text>
+      <text x="596" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#3C3489">Compare vs CODIS</text>
+      <text x="596" y="71" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#3C3489">(FBI, USA) or</text>
+      <text x="596" y="85" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#3C3489">national DNA DB</text>
+
+      <!-- STR allele concept -->
+      <text x="30" y="118" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#4a4640">STR allele concept — repeat number varies between individuals:</text>
+      <rect x="30" y="130" width="240" height="22" rx="3" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="150" y="144" text-anchor="middle" font-family="monospace" font-size="11" fill="#1d4ed8">Person A: [AGAT]₁₂ — [AGAT]₁₅</text>
+      <rect x="30" y="156" width="240" height="22" rx="3" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="150" y="170" text-anchor="middle" font-family="monospace" font-size="11" fill="#be123c">Person B: [AGAT]₈  — [AGAT]₁₁</text>
+
+      <text x="320" y="134" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Person A at this locus: alleles 12 and 15</text>
+      <text x="320" y="150" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">Person B at this locus: alleles 8 and 11</text>
+      <text x="320" y="168" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#be185d">At 16 STR loci, each profile is unique (p &lt; 1 in 10¹⁸)</text>
+    </svg>
+  </div>
+
+  <div class="call cv">
+    <span class="call-lbl">The CODIS system &amp; India's DNA database (exam-relevant)</span>
+    <strong>CODIS (Combined DNA Index System, USA):</strong> FBI's national STR database. Uses 20 core CODIS loci. Contains 14 million offender profiles. Solves ~100,000 investigations per year.<br><br>
+    <strong>UK National DNA Database (NDNAD):</strong> World's first and proportionally largest national DNA database — 6.6 million profiles (10% of UK population). Solves ~60% of rape and murder cases where crime scene DNA is found.<br><br>
+    <strong>India:</strong> The DNA Technology (Use and Application) Regulation Bill, 2019 proposes a National DNA Database under CDFD (Centre for DNA Fingerprinting and Diagnostics, Hyderabad). CDFD established 1995 — India's premier forensic DNA institution. The bill has been controversial — Privacy concerns raised by civil liberties groups and the Supreme Court's Puttaswamy judgment (2017) on the fundamental right to privacy.
+  </div>
+</section>
+
+<section id="forensic-dna" style="scroll-margin-top:20px">
+  <h3 class="sub">Forensic DNA — legal status and applications in India</h3>
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--o)"></span><span class="acn">Legal framework for DNA evidence in India</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Current legal status:</strong> DNA evidence is admissible under Section 45 of the Indian Evidence Act (expert opinion). Courts have admitted DNA evidence since 1989 (Patna High Court, Kamti Devi v Poshi Ram).<br><br>
+        <strong>Supreme Court position:</strong> DNA profiling is admissible when collected with proper consent and chain-of-custody procedures. In 2010, the Supreme Court ordered DNA testing in a paternity dispute (Bhabani Prasad Jena v Convenor Secretary).<br><br>
+        <strong>DNA Technology Regulation Bill (2019):</strong> Aims to standardise DNA collection, storage, and use. Establishes National, Regional, and State DNA Data Banks. Controversial provisions: mandatory DNA collection from arrested persons (privacy concerns), data retention even for acquitted persons, inadequate safeguards for misuse.<br><br>
+        <strong>Key institutions:</strong> CDFD (Hyderabad), CFSL (Central Forensic Science Laboratory, New Delhi), FSL Delhi, CCMB (Hyderabad) — all use STR-based DNA profiling on the GlobalFiler or PowerPlex platform.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--o)"></span><span class="acn">Disaster victim identification (DVI) — humanitarian application</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>DVI uses DNA profiling to identify victims of:</strong> Mass disasters (plane crashes, floods, earthquakes), terrorism (26/11 Mumbai attacks — DNA used to identify victims), communal violence, and war crimes.<br><br>
+        <strong>2004 Indian Ocean Tsunami:</strong> One of the largest DVI operations ever — 227,000 deaths across 14 countries. DNA profiling from bone and teeth (most durable tissues) used to identify Indian and foreign victims when visual identification was impossible.<br><br>
+        <strong>26/11 Mumbai attacks (2008):</strong> DNA profiling used to identify attackers' remains and victims. The single surviving attacker Ajmal Kasab was convicted partly based on forensic DNA evidence.<br><br>
+        <strong>Military identification:</strong> Indian Army now collects DNA profiles of all personnel — for identification if killed in action in difficult terrain (Siachen, high-altitude sectors).
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="paternity" style="scroll-margin-top:20px">
+  <h3 class="sub">Paternity and kinship testing</h3>
+  <div class="call bv">
+    <span class="call-lbl">DNA vs blood group paternity testing — the contrast</span>
+    <strong>Blood groups (ABO, Rh):</strong> Can EXCLUDE (~18% of falsely accused men using ABO alone). Cannot prove paternity. Very limited power.<br><br>
+    <strong>STR-based DNA profiling:</strong> Child inherits one allele at each STR locus from each parent. At 16 STR loci, probability that a random man matches all alleles is less than 1 in 10 billion. Combined Parentage Index (CPI) typically gives &gt;99.999% probability of paternity.<br><br>
+    <strong>In India:</strong> Courts now routinely order DNA paternity tests in family disputes. The DNA Technology Bill proposes standardised protocols. Prenatal paternity testing (from foetal DNA in maternal blood — NIPT-based) is technically possible but raises ethical concerns (foetal sex determination → female infanticide fears).<br><br>
+    <strong>Kinship testing beyond paternity:</strong> Identify siblings, grandparents, cousins. Used in: immigration kinship verification, inheritance disputes, identification of the missing persons, connecting families separated by partition or disasters.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ANCIENT DNA -->
+<section id="ancient-dna" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--tbg),#99f6e4);color:#085041">E</div>
+    <div style="flex:1">
+      <h2 class="stitle">Ancient DNA &amp; Palaeogenomics <span class="sec-pt">📋 2022 · 2023</span></h2>
+      <p class="ssub">Svante Pääbo's Nobel Prize 2022 — reading the genomes of our extinct relatives</p>
+    </div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">Ancient DNA (aDNA) is DNA recovered from archaeological or palaeontological specimens — bones, teeth, hair, permafrost remains — often thousands to hundreds of thousands of years old. DNA degrades over time but can survive in cold, dry, or permafrost conditions. The development of PCR and NGS made ancient genomics possible.</p>
+
+  <div class="call tv">
+    <span class="call-lbl">Svante Pääbo &amp; the Nobel Prize for Physiology or Medicine 2022</span>
+    Pääbo (Max Planck Institute for Evolutionary Anthropology, Leipzig) spent 40 years developing ancient DNA methodology.<br><br>
+    <strong>Key achievements:</strong><br>
+    • 1984: First recovered ancient DNA from an extinct quagga (a zebra relative)<br>
+    • 1997: Neanderthal mitochondrial DNA sequence — proved Neanderthals are distinct from modern humans<br>
+    • 2010: Full Neanderthal nuclear genome — discovered 1–4% Neanderthal DNA in non-African modern humans (proof of interbreeding)<br>
+    • 2010: Denisovan genome from a finger bone — discovered an entirely new hominin species from genomic data alone (no skull, no complete skeleton)<br>
+    • 2022: Nobel Prize "for his discoveries concerning the genomes of extinct hominins and human evolution"
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">What ancient DNA revealed about human evolution — the UPSC-critical findings</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>1. Neanderthal interbreeding (gene flow):</strong> 1–4% of the genome of non-African modern humans is of Neanderthal origin. Interbreeding occurred ~60,000 years ago, likely in the Middle East/West Asia, as modern humans migrated out of Africa and encountered Neanderthals. South Asians (including Indians) carry ~1.5–2% Neanderthal DNA.<br><br>
+        <strong>2. Denisovan interbreeding:</strong> 4–6% of Melanesian (Papua New Guinean, Aboriginal Australian) genomes are Denisovan. Tibetans carry a specific Denisovan version of the EPAS1 gene — which helps them adapt to high altitude by regulating haemoglobin.<br><br>
+        <strong>3. The "Ghost population":</strong> Some African populations carry ancient DNA from an unidentified archaic hominin (~100,000+ years ago) — suggesting interbreeding within Africa too.<br><br>
+        <strong>4. South Asian population history:</strong> Ancient DNA from South Asian archaeological sites (Rakhigarhi 2019, Narasimhan et al.) shows:<br>
+        • Harappan people were primarily descended from Iranian farmers + South Asian hunter-gatherers (ANI = Ancestral North Indians, ASI = Ancestral South Indians framework)<br>
+        • The major Bronze Age migration from the Pontic steppe (related to Yamnaya culture) introduced ancestry now found throughout North India and correlating with Indo-European languages<br>
+        • This migration also brought the R1a Y-chromosome haplogroup — now found at high frequencies in Brahmins and North Indians
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">Technical challenges of ancient DNA</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>DNA degradation:</strong> Over time, DNA breaks into short fragments (~50–150 bp), accumulates deamination damage (C→T changes at sequence ends), and gets contaminated with bacterial and fungal DNA.<br><br>
+        <strong>Contamination:</strong> The biggest challenge — modern human DNA from excavators, museum workers, and lab personnel can overwhelm the tiny amounts of ancient DNA. Ancient DNA labs operate under "clean room" conditions with positive-pressure filtered air, full-body suits, and UV sterilisation.<br><br>
+        <strong>Authentication criteria:</strong> (1) Short fragment size expected for ancient DNA. (2) Characteristic deamination pattern (C→T transitions at 5' ends). (3) No match with modern humans who handled the specimen. (4) Results reproducible in a separate laboratory from independent extractions.<br><br>
+        <strong>Cold storage is key:</strong> Permafrost specimens preserve DNA for hundreds of thousands of years (mammoth genomes 400,000+ years old). Tropical specimens (like Indian subcontinent archaeology) degrade much faster — high temperature and humidity accelerate hydrolysis and oxidation. The hot, humid climate of most of South Asia makes ancient DNA recovery very difficult.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- COMPARE ALL METHODS -->
+<section id="compare" style="scroll-margin-top:20px">
+  <h3 class="sub">Pillar 4 methods — all compared for quick revision</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Method</th><th>What it does</th><th>Key application</th><th>Landmark</th><th>UPSC angle</th></tr>
+      <tr><td><strong>PCR</strong></td><td>Amplifies specific DNA sequence billions of times</td><td>Forensics, diagnostics, ancient DNA, genotyping</td><td>Kary Mullis (1983); Nobel 1993</td><td>COVID RT-PCR; DNA fingerprinting base technology; amplifying trace evidence</td></tr>
+      <tr><td><strong>Sanger sequencing</strong></td><td>Reads the base sequence of a DNA fragment</td><td>Mutation detection, disease gene identification, HGP</td><td>Frederick Sanger (1977); Nobel 1980</td><td>Human Genome Project (2003); disease gene discovery</td></tr>
+      <tr><td><strong>NGS / WGS</strong></td><td>Sequences entire genomes in parallel</td><td>Population genomics, ancient DNA, cancer genomics</td><td>Illumina (2006); cost drop to &lt;$100</td><td>Pääbo Nobel 2022; IndiGen/GenomeIndia; Rakhigarhi ancient DNA</td></tr>
+      <tr><td><strong>Restriction enzymes + ligation</strong></td><td>Cuts DNA at specific sequences; joins DNA from different sources</td><td>Recombinant DNA pharmaceuticals (insulin, vaccines)</td><td>Smith &amp; Wilcox (1970); Nobel 1978</td><td>Humulin (recombinant insulin, 1982); gene therapy vectors</td></tr>
+      <tr><td><strong>RFLP</strong></td><td>Detects variation in restriction fragment sizes between individuals</td><td>Original DNA fingerprinting; linkage analysis</td><td>Alec Jeffreys (1984) — original fingerprinting</td><td>Enderby murders (1986); historical significance in forensics</td></tr>
+      <tr><td><strong>STR profiling</strong></td><td>Measures repeat number at multiple microsatellite loci</td><td>Forensic identification, paternity, kinship, DVI</td><td>Current forensic gold standard worldwide; CODIS/NDNAD</td><td>DNA Bill 2019 India; CDFD Hyderabad; 26/11; Indian Army DNA database</td></tr>
+      <tr><td><strong>Ancient DNA / aDNA</strong></td><td>PCR + NGS from degraded archaeological specimens</td><td>Human evolutionary history, migration, archaic interbreeding</td><td>Pääbo — Neanderthal (2010); Denisovan (2010); Nobel 2022</td><td>Rakhigarhi 2019; ANI/ASI framework; Yamnaya migration; Neanderthal DNA in South Asians</td></tr>
+      <tr><td><strong>SNP analysis</strong></td><td>Genotypes millions of single-base variants simultaneously</td><td>Ancestry testing, GWAS, population structure, archaic admixture</td><td>HapMap (2002); 1000 Genomes; GWAS for complex diseases</td><td>23andMe-style ancestry; 1000 Genomes Indian populations; GWAS for thalassaemia variants in India</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- PYQs -->
+<section id="pyqs" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">Q</div>
+    <div style="flex:1"><h2 class="stitle">All PYQs — Pillar 4</h2><p class="ssub">2018 · 2020 · 2022 · 2023 — full answer frameworks</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="pyq open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span style="font-size:14px">📋</span>
+      <span class="pyq-hdr-t">PYQs — DNA Technology &amp; Molecular Methods</span>
+      <span class="pyq-hdr-c">5 questions · 2018–2023</span>
+      <span class="pyq-hdr-a">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <div class="pyq-card open">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y23">2023</span><span class="marks">20M</span>
+          <div class="pyq-q">Discuss the role of DNA technology and recombinant DNA in the study of human genetics and its applications.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>20M = comprehensive coverage. Cover: PCR → Sanger/NGS sequencing → recombinant DNA technology (restriction enzymes, cloning, insulin example) → DNA fingerprinting (STR profiling) → applications (forensics, medicine, population genetics, ancient DNA). Each must have a specific example. Don't just describe — explain the anthropological significance.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Introduction — the molecular revolution</div><div class="psd">DNA technology transforms human genetics from studying inherited phenotypes (blood groups, enzyme deficiencies) to directly reading, copying, and editing the genome. Watson & Crick (1953) provided the conceptual foundation; PCR (Mullis, 1983) and sequencing (Sanger, 1977) provided the tools.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">PCR — the enabling technology</div><div class="psd">Amplifies specific DNA sequences billions of times from nanogram quantities. Made possible by heat-stable Taq polymerase from Thermus aquaticus. 3 steps: denaturation (94°C), annealing (50–65°C), extension (72°C) — repeated 30–40 cycles. Applications: forensic amplification from trace evidence, disease diagnosis (COVID RT-PCR), ancient DNA analysis.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">DNA sequencing — reading the genetic text</div><div class="psd">Sanger (1977): dideoxy chain termination — reads 500–1000 bp at a time; used in Human Genome Project (completed 2003). NGS (from 2006): massively parallel sequencing — entire genome in hours for under $100. IndiGen Programme (CSIR, 2019): WGS of 1,029 Indians. GenomeIndia (DBT, 2020): 10,000 genomes target.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Recombinant DNA technology</div><div class="psd">Restriction enzymes (Nobel 1978) cut DNA at specific sequences. DNA ligase joins fragments. Vectors (plasmids, viruses) carry foreign genes into host cells. First pharmaceutical: recombinant human insulin (Humulin, Eli Lilly, 1982) produced in E. coli. Gene therapy: AAV vectors deliver therapeutic genes — Zolgensma for SMA, Luxturna for inherited blindness. CRISPR-Cas9 (Nobel 2020): programmable genome editing.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">DNA fingerprinting — individual identification</div><div class="psd">Alec Jeffreys (1984): minisatellite RFLP → individual-specific "fingerprint." STR profiling (current standard): 16+ microsatellite loci, multiplex PCR — probability of a match &lt; 1 in 10¹⁸. India: CDFD Hyderabad (est. 1995) by Dr. Lalji Singh. Applications: forensics (26/11 Mumbai), DVI (Tsunami 2004), paternity, immigration.</div></div></div>
+          <div class="pstep"><div class="psn">6</div><div><div class="pst">Ancient DNA and population genetics</div><div class="psd">Svante Pääbo (Nobel 2022): Neanderthal genome (2010) — 1–4% DNA in non-Africans; Denisovan genome (2010). Rakhigarhi study (2019): ancient DNA from Harappan site shows ANI/ASI ancestry framework for Indian populations; Bronze Age steppe migration introduced Indo-European ancestry into North India.</div></div></div>
+          <div class="pstep"><div class="psn">7</div><div><div class="pst">Anthropological significance — conclusion</div><div class="psd">DNA technology has transformed anthropology from descriptive to molecular — from skull measurements to genome sequences. It has confirmed African origin of modern humans, revealed archaic interbreeding, and mapped Indian population history with unprecedented precision. Ethical challenges: DNA databases, privacy (Puttaswamy judgment), CRISPR germline editing (He Jiankui controversy, 2018).</div><div class="pse">"DNA technology has given anthropology a time machine — allowing us to read the genetic text of our ancestors and trace human migration paths across the globe."</div></div></div>
+          <div class="kws"><span class="kw">Kary Mullis</span><span class="kw">Taq polymerase</span><span class="kw">Sanger sequencing</span><span class="kw">NGS</span><span class="kw">Humulin</span><span class="kw">Alec Jeffreys</span><span class="kw">STR profiling</span><span class="kw">Pääbo Nobel 2022</span><span class="kw">Rakhigarhi</span><span class="kw">CDFD</span><span class="kw">IndiGen</span></div>
+          <span class="stip">✓ Full marks: PCR mechanism + restriction enzymes + insulin example + STR forensics + Pääbo Nobel + India (CDFD, IndiGen, Rakhigarhi)</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y22">2022</span><span class="marks">15M</span>
+          <div class="pyq-q">Write a short note on DNA profiling and its applications in anthropology and forensics.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Definition → discovery (Jeffreys 1984) → method (STR profiling, multiplex PCR, capillary electrophoresis) → forensic applications (crime investigation, DVI, 26/11) → anthropological applications (paternity, kinship, population genetics, ancient DNA). India-specific examples mandatory for top scores.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Definition and discovery</div><div class="psd">DNA profiling = method of individual identification using hypervariable regions of the genome. Alec Jeffreys (1984, University of Leicester) discovered that minisatellite regions produce unique banding patterns — the DNA "fingerprint." First forensic use: Enderby murders (1986). India: Dr. Lalji Singh, CCMB/CDFD Hyderabad (1988).</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Current method: STR profiling</div><div class="psd">16+ STR (Short Tandem Repeat) loci amplified simultaneously by multiplex PCR using fluorescent primers. Products separated by capillary electrophoresis. Allele sizes at each locus recorded. Profile expressed as number string (e.g., D3S1358: 15,16 / vWA: 17,18...). Match probability &lt; 1 in 10¹⁸ for 16 loci.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Forensic applications</div><div class="psd">(a) Crime investigation — identify suspects from trace evidence (hair root, swab, blood). India: 26/11 Mumbai (2008), Nirbhaya case DNA evidence. (b) Disaster victim identification (DVI) — 2004 Tsunami, 1999 Kargil War, Uttarakhand floods. (c) Exoneration — 350+ wrongful convictions overturned by Innocence Project (USA). (d) Missing persons — reunifying families, identifying unidentified bodies. Indian Army DNA database.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Anthropological applications</div><div class="psd">(a) Paternity and kinship testing — courts routinely order DNA tests (Bhabani Prasad Jena v Convenor Secretary, SC 2010). (b) Population genetics — STR allele frequencies map genetic distances between populations. (c) Ancient DNA — amplifying STRs and SNPs from archaeological remains reveals migration routes. (d) Immigration — kinship verification for family reunification claims. (e) History — STR profiling of royal remains (e.g., Romanov family identified 1991).</div></div></div>
+          <div class="kws"><span class="kw">Alec Jeffreys</span><span class="kw">STR</span><span class="kw">Multiplex PCR</span><span class="kw">CDFD Hyderabad</span><span class="kw">DVI</span><span class="kw">26/11</span><span class="kw">DNA Bill 2019</span><span class="kw">Puttaswamy judgment</span></div>
+          <span class="stip">✓ Must include: Jeffreys 1984 + STR method + India-specific (CDFD, 26/11, DNA Bill 2019) + anthropological uses</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y20">2020</span><span class="marks">15M</span>
+          <div class="pyq-q">What is PCR? Discuss its applications in the study of genetic disorders.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>PCR definition → principle (3 steps with temperatures) → why Taq is used → applications specifically in GENETIC DISORDERS (not just forensics) → prenatal diagnosis, carrier testing, disease diagnosis, newborn screening enhancement. The "genetic disorders" focus distinguishes this from a general PCR question.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Definition and principle</div><div class="psd">PCR (Polymerase Chain Reaction, Mullis 1983) is an in vitro technique that amplifies a specific DNA segment exponentially using a heat-stable DNA polymerase and two flanking primers. Three steps per cycle: Denaturation (94°C) → Annealing (50–65°C, primers bind) → Extension (72°C, Taq polymerase copies the target). After 30 cycles: 2³⁰ = ~1 billion copies from a single template molecule.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Applications in genetic disorder diagnosis</div><div class="psd">(a) <strong>Prenatal diagnosis:</strong> PCR of DNA from CVS (10–12 weeks) or amniotic fluid cells (16–20 weeks) detects mutations — sickle-cell disease, cystic fibrosis, Huntington's disease, thalassaemia. (b) <strong>Carrier detection:</strong> ARMS-PCR (allele-specific) can distinguish normal, carrier, and affected genotypes for single-base substitutions (HbS, HbE mutations in thalassaemia). (c) <strong>Newborn screening enhancement:</strong> PCR detects specific mutations in dried blood spots, complementing enzyme assays (Guthrie test). (d) <strong>Cancer genetics:</strong> PCR detects BCR-ABL fusion transcript in CML (Philadelphia chromosome). (e) <strong>Infectious disease + genetics:</strong> HIV proviral DNA quantification (viral load monitoring), TB drug-resistance gene detection (GeneXpert). (f) <strong>Pharmacogenomics:</strong> PCR-based genotyping of CYP450 genes predicts drug metabolism — personalised medicine.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">India-specific application</div><div class="psd">PCR-based thalassaemia screening: India has ~42 million beta-thalassaemia carriers. The National Thalassaemia Control Programme uses PCR to identify the ~200 common Indian thalassaemia mutations. Kerala and Maharashtra have population-level carrier screening programmes using PCR before marriage — preventing ~90% of thalassaemia births where both parents are carriers.</div></div></div>
+          <div class="kws"><span class="kw">Taq polymerase</span><span class="kw">Denaturation 94°C</span><span class="kw">Annealing</span><span class="kw">ARMS-PCR</span><span class="kw">Prenatal diagnosis</span><span class="kw">Thalassaemia screening</span><span class="kw">CVS</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y18">2018</span><span class="marks">10M</span>
+          <div class="pyq-q">Advances in molecular anthropology and their significance.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>10M short note on molecular anthropology specifically — how DNA technology transformed our understanding of human evolution and population history. Not just methods — the DISCOVERIES they led to. Key: Out of Africa, interbreeding with Neanderthals/Denisovans, Indian population structure (ANI/ASI), mtDNA lineages, Y-chromosome lineages.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Molecular anthropology defined</div><div class="psd">The application of molecular genetics techniques — PCR, sequencing, SNP analysis — to anthropological questions about human origins, migration, diversity, and relationships with extinct hominins. Bridges physical anthropology with genomics.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Key advances and discoveries</div><div class="psd">(a) mtDNA "Mitochondrial Eve" (Cann, Stoneking, Wilson 1987) — PCR + Sanger sequencing of mtDNA from 147 individuals → common ancestor of all modern human mitochondria in Africa ~200,000 years ago → confirms Out of Africa hypothesis. (b) Y-chromosome "Adam" — Y-chromosome haplotypes trace patrilineal ancestry. R1a high in North Indian Brahmins and steppe pastoral populations. (c) Neanderthal genome (Pääbo, 2010): 1–4% Neanderthal DNA in non-Africans; 1.5–2% in South Asians. (d) Denisovan DNA (2010): 4–6% in Melanesians; EPAS1 Tibetan altitude adaptation from Denisovans. (e) Indian population structure (Reich et al., 2009): ANI (related to West Eurasians) + ASI (unique lineage) mixed ~4,000 years ago. (f) Rakhigarhi ancient DNA (2019): Harappan people had no steppe ancestry — the steppe migration (bringing Indo-European languages) came AFTER the Harappan civilisation's decline.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Anthropological significance</div><div class="psd">Molecular anthropology has settled major debates: Out of Africa vs Multiregional hypothesis (Out of Africa confirmed), existence of Denisovans as a separate species, timing and routes of human dispersal into South Asia, the relationship between Indo-European language spread and genetic ancestry. It has also shown that human evolution involved gene flow between populations — not isolated lineages.</div></div></div>
+          <div class="kws"><span class="kw">Mitochondrial Eve</span><span class="kw">Y-chromosome Adam</span><span class="kw">Out of Africa</span><span class="kw">Neanderthal interbreeding</span><span class="kw">ANI/ASI</span><span class="kw">Rakhigarhi</span><span class="kw">Pääbo Nobel 2022</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- QUIZ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--gbg);color:var(--g)">✓</div>
+    <div style="flex:1"><h2 class="stitle">Quiz — 10 questions · Pillar 4</h2></div>
+    <div class="sline"></div>
+  </div>
+  <div class="qwrap">
+    <div id="qa">
+      <div class="prog"><div class="prog-f" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--tx3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="qq" id="qt"></div>
+      <div class="qopts" id="qo"></div>
+      <div class="qfb" id="qf"></div>
+      <button class="qnxt" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div style="text-align:center;padding:24px">
+        <div class="qsbig" id="qfin"></div>
+        <div style="font-size:15px;color:var(--tx2);margin-top:6px" id="qpct"></div>
+        <div style="font-size:13px;color:var(--tx3);margin-top:4px" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="qnxt show" onclick="rst()">Retake</button>
+        <a href="p1-9-1-pillar3-biochem-immuno.html" class="btn ghost">← Pillar 3</a>
+        <a href="dashboard.html" class="btn ghost">Dashboard</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+function toggleSb(){document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')}
+function toggleTree(id){const c=document.getElementById(id);c.classList.toggle('open');c.previousElementSibling.classList.toggle('open')}
+function acc(h){h.parentElement.classList.toggle('open')}
+function togglePyq(h){h.parentElement.classList.toggle('open')}
+function togglePyqCard(h){h.parentElement.classList.toggle('open')}
+
+let curStep=0;
+function showStep(n){
+  document.querySelectorAll('.step-panel').forEach((p,i)=>p.classList.toggle('show',i===n));
+  document.querySelectorAll('.step-dot').forEach((d,i)=>{
+    d.classList.toggle('active',i===n);
+    d.classList.toggle('done',i<n);
+  });
+  curStep=n;
+}
+
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch,.tr a').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+
+const QS=[
+  {q:"Kary Mullis (Nobel 1993) developed PCR in 1983. What enzyme is essential to PCR, and why is it special?",o:["DNA Polymerase I from E. coli — because it has proofreading ability","Taq polymerase from Thermus aquaticus — because it is heat-stable and survives the 94°C denaturation step without being destroyed","RNA polymerase — because it copies DNA into RNA","Restriction endonuclease — because it cuts DNA at specific sequences"],a:1,e:"Taq polymerase (from the hot spring bacterium Thermus aquaticus) has an optimal activity at 72°C and survives repeated heating to 94°C. Before Taq, fresh polymerase had to be added after every denaturation step (destroyed the enzyme) — making PCR impractical. Taq made automated PCR thermocyclers possible."},
+  {q:"In a PCR reaction, the annealing step occurs at 50–65°C. What is the purpose of this step?",o:["To melt the double-stranded DNA apart","To allow the Taq polymerase to synthesise new DNA","To allow the short DNA primers to bind to their complementary sequences on the single-stranded template","To cool down the reaction after denaturation"],a:2,e:"Annealing: the temperature is lowered so that the specific primers (18–25 bp short DNA sequences) can bind to their complementary sequences at the ends of the target region. The annealing temperature must be optimal: too high = primers won't bind; too low = primers bind non-specifically. Optimal temperature is typically ~5°C below the primer melting temperature (Tm)."},
+  {q:"Alec Jeffreys discovered DNA fingerprinting in 1984. The first CRIMINAL conviction using DNA evidence in the world was:",o:["O.J. Simpson trial (1995)","The Enderby murders case (1986) — Colin Pitchfork convicted after mass screening of 4,000 men in Leicestershire, UK","The Romanov family identification (1991)","The O.J. Simpson trial (1995)"],a:1,e:"The Enderby murders (1986): Jeffreys' original RFLP-based DNA fingerprinting was used in two rape-murders in Leicestershire. It first exonerated an innocent suspect (Richard Buckland, who had confessed under pressure), then led to mass voluntary DNA screening of 4,000 local men. Colin Pitchfork was identified and convicted — the world's first criminal conviction using DNA evidence."},
+  {q:"In STR (Short Tandem Repeat) profiling, why is a match across 16 STR loci considered essentially conclusive individual identification?",o:["Because STRs are unique to each person like a conventional fingerprint","Because each STR locus has 2 alleles, and having the same alleles at 16 independent loci means the probability of a random match is less than 1 in 10¹⁸ — effectively unique","Because STRs are on sex chromosomes only","Because STRs cannot be shared between parent and child"],a:1,e:"At each STR locus, there are multiple alleles in the population (e.g., 5–20 different repeat numbers). Having the same alleles at 16 independent loci by chance is astronomically unlikely — probability ~10⁻¹⁸. The FBI's CODIS system uses 20 core STR loci. This is why DNA profiling is called 'the gold standard of forensic identification.'"},
+  {q:"Svante Pääbo won the Nobel Prize in Physiology or Medicine 2022. His key discovery was:",o:["Developing CRISPR-Cas9 gene editing","Sequencing the Neanderthal genome (2010) and discovering 1–4% Neanderthal DNA in non-African modern humans — proving interbreeding between modern humans and Neanderthals","Completing the Human Genome Project","Developing PCR for ancient DNA"],a:1,e:"Pääbo's landmark work: (1) 1997: Neanderthal mtDNA — showed Neanderthals distinct from modern humans. (2) 2010: Full Neanderthal nuclear genome — found 1–4% Neanderthal DNA in non-African modern humans (direct evidence of interbreeding ~60,000 years ago). (3) 2010: Denisovan genome from a finger bone — discovered an entirely new hominin species from genomic data alone. Nobel Prize 2022 for 'discoveries concerning genomes of extinct hominins and human evolution.'"},
+  {q:"The Rakhigarhi ancient DNA study (2019) had major implications for Indian population history. What did it find?",o:["Harappan people were genetically identical to modern North Indians","Harappan people had no steppe ancestry — their ancestry was a mix of Iranian farmers and South Asian hunter-gatherers; the Bronze Age steppe migration that brought Indo-European ancestry came after the Harappan civilisation's decline","Harappan people came from Central Asia","Harappan people are direct ancestors of modern Dravidian populations"],a:1,e:"Narasimhan et al. (2019) analysed ancient DNA from Rakhigarhi (Harappan site, ~4,500 years old). Found: no significant steppe ancestry in the Harappan genome. The Ancestral North Indians (ANI) ancestry came from a later steppe migration (~2,000 BCE), after the urban phase of the Indus Valley Civilisation had declined. This settled the debate about whether the Indo-European language introduction was simultaneous with the Harappan civilisation — it was not."},
+  {q:"Recombinant human insulin (Humulin) was first produced in 1982. What molecular biology steps were required?",o:["Simply growing human cells in a lab","Using restriction enzymes to cut the human insulin gene + DNA ligase to insert it into a plasmid vector + transforming E. coli + selecting colonies expressing insulin + scaling up fermentation","Using CRISPR to edit E. coli's own insulin gene","Using PCR to amplify insulin from blood and inject it directly"],a:1,e:"The complete recombinant DNA pipeline: (1) Isolate/synthesise human insulin gene. (2) Cut gene and plasmid with same restriction enzyme (compatible sticky ends). (3) Ligate (DNA ligase) → recombinant plasmid. (4) Transform into E. coli. (5) Select transformants (antibiotic resistance). (6) Verify insulin gene insert. (7) Express and purify insulin. (8) Scale up. Humulin (Eli Lilly/Genentech, 1982) replaced animal-derived insulin and was the first recombinant DNA pharmaceutical product."},
+  {q:"DNA fingerprinting in India — which institution was established in 1995 as the premier forensic DNA laboratory?",o:["AIIMS New Delhi","CDFD (Centre for DNA Fingerprinting and Diagnostics), Hyderabad — under Department of Biotechnology","CBI forensic lab, New Delhi","CCMB Hyderabad"],a:1,e:"CDFD (Centre for DNA Fingerprinting and Diagnostics), Hyderabad, established 1995 under DBT (Department of Biotechnology). India's premier institution for DNA fingerprinting, forensic genetics, and population genetics. Dr. Lalji Singh (who established DNA fingerprinting in India at CCMB in 1988) was closely associated with both CCMB and CDFD. CDFD provides forensic DNA analysis to courts, CBI, and state police."},
+  {q:"The DNA Technology (Use and Application) Regulation Bill, 2019 has been controversial. What is the main civil liberties concern?",o:["The bill allows too much funding for DNA research","Privacy concerns — mandatory collection from arrested persons, data retention even after acquittal, inadequate safeguards against misuse; and conflict with the Puttaswamy judgment (2017) recognising privacy as a fundamental right","The bill does not cover enough loci for forensic identification","The bill excludes paternity testing"],a:1,e:"The Bill proposes a National DNA Data Bank collecting profiles from: (1) crime suspects and criminals, (2) arrested (not yet convicted) persons, (3) missing persons. Concerns: privacy (SC's 2017 Puttaswamy judgment on Right to Privacy), potential misuse against minorities, data retention for acquitted persons violates presumption of innocence, inadequate independent oversight. The Bill passed Lok Sabha (2019) but is pending in Rajya Sabha. Civil liberties groups, opposition parties, and experts have raised these concerns."},
+  {q:"The EPAS1 gene variant that allows Tibetans to live at high altitude (low oxygen) was inherited from Denisovans. What does this illustrate about archaic introgression?",o:["Archaic human DNA is always harmful to modern humans","Denisovan interbreeding introduced functionally beneficial alleles into modern human populations — archaic introgression can confer adaptive advantages in specific environments","Modern humans and Denisovans never interbred","This is a Neanderthal allele, not Denisovan"],a:1,e:"The Tibetan EPAS1 variant (regulates HIF, haemoglobin production at altitude) is found almost exclusively in Tibetans and at high frequencies only in Denisovans — not other modern human populations. It is the strongest evidence that archaic introgression can confer adaptive advantages. Pääbo's group showed this allele was inherited from Denisovans and swept to high frequency in Tibetans because it dramatically improves survival at altitude. This is called 'adaptive introgression' — a mechanism of rapid adaptation by borrowing pre-adapted alleles from archaic relatives."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw()}
+function draw(){
+  if(qi>=QS.length){done();return}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='qopt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b)});
+  document.getElementById('qf').className='qfb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='qnxt';
+}
+function ans(i,btn){
+  document.querySelectorAll('.qopt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='qfb show ok';fb.textContent='✓ '+q.e;sc++}
+  else{btn.classList.add('wrong');document.querySelectorAll('.qopt')[q.a].classList.add('correct');fb.className='qfb show no';fb.textContent='✗ '+q.e}
+  document.getElementById('qn').className='qnxt show';
+}
+function nxt(){qi++;draw()}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% — '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review PCR, Jeffreys, and Pääbo basics.','Revisit STR profiling and India applications.','Good foundation in molecular methods.','Strong — ready for any DNA question.','Excellent — molecular anthropology mastered.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init()}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

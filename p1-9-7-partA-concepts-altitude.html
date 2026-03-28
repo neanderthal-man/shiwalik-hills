@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.7A — Ecological Anthropology &amp; High Altitude · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;--bmid:#2563eb;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#1d4ed8,#6d28d9,#0f766e,#b45309,#1d4ed8);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--b)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--bbg);border-left-color:var(--b)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--b)}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px 5px 22px;font-size:12px;color:var(--tx3);text-decoration:none}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--b);font-weight:500}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--b),var(--p),var(--t),var(--g));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--b);text-decoration:none}
+.part-nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);margin-bottom:32px}
+.part-btn{padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bdr);color:var(--tx2);background:var(--bg);transition:all .15s}
+.part-btn.active{background:var(--b);color:#fff;border-color:var(--b)}
+.part-btn:hover:not(.active){border-color:var(--b);color:var(--b);background:var(--bbg)}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:var(--b);background:var(--bbg);padding:3px 10px;border-radius:20px;margin-bottom:12px;border:1px solid var(--bbdr)}
+h1.cht{font-family:var(--fh);font-size:clamp(22px,4vw,34px);font-weight:600;line-height:1.2;margin-bottom:12px}
+h1.cht em{color:var(--b);font-style:italic}
+.ch-intro{font-size:15px;color:var(--tx2);line-height:1.85;max-width:640px;margin-bottom:28px;padding-bottom:24px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--bbdr),var(--pbdr),transparent) 1}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px}
+.cb{background:var(--bbg);color:var(--b);border:1px solid var(--bbdr)}
+.cg{background:var(--gbg);color:var(--g);border:1px solid var(--gbdr)}
+.co{background:var(--obg);color:var(--o);border:1px solid var(--obdr)}
+.cp{background:var(--pbg);color:var(--p);border:1px solid var(--pbdr)}
+.ct{background:var(--tbg);color:var(--t);border:1px solid var(--tbdr)}
+.cr{background:var(--rbg);color:var(--r);border:1px solid var(--rbdr)}
+.div{height:2px;background:linear-gradient(90deg,var(--bbg),var(--pbg),var(--tbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:14px}
+/* altitude timeline */
+.alt-steps{display:flex;flex-direction:column;gap:0;margin:16px 0;border-left:3px solid var(--b)}
+.alt-step{display:flex;gap:14px;padding:12px 0 12px 16px;border-bottom:1px dashed var(--bdr);position:relative}
+.alt-step:last-child{border-bottom:none}
+.alt-step::before{content:'';position:absolute;left:-8px;top:18px;width:12px;height:12px;border-radius:50%;border:2px solid var(--bg)}
+.alt-dot-i{background:var(--b)}
+.alt-dot-d{background:var(--g)}
+.alt-dot-g{background:var(--p)}
+.alt-time{font-size:11px;font-weight:700;color:var(--tx3);min-width:80px;flex-shrink:0;padding-top:2px}
+.alt-content{flex:1}
+.alt-title{font-size:13px;font-weight:600;margin-bottom:3px}
+.alt-desc{font-size:13px;color:var(--tx2);line-height:1.6}
+/* comparison grid */
+.comp-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:16px 0}
+@media(max-width:600px){.comp-grid{grid-template-columns:1fr}}
+.comp-card{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);padding:13px}
+.comp-head{font-size:13px;font-weight:600;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bdr)}
+.comp-item{display:flex;gap:6px;font-size:12px;color:var(--tx2);margin-bottom:5px;line-height:1.5}
+.comp-dot{width:5px;height:5px;border-radius:50%;flex-shrink:0;margin-top:7px}
+.sec-pt{display:inline-flex;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}.sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+  .comp-grid{grid-template-columns:1fr 1fr}
+}
+
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px; min-width: 0;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); flex-shrink: 0; }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')">☰</button>
+<div class="ovl" id="ovl" onclick="document.getElementById('sb').classList.toggle('open');this.classList.toggle('on')"></div>
+<div class="shell">
+
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Ecological Anthropology & High Altitude</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Topic 9.7 — Ecological Anthropology</div>
+    <div class="tr active"><a href="#top">Part A — Concepts &amp; High Altitude</a></div>
+    <div class="tr"><a href="p1-9-7-partB-heat-cold.html">Part B — Heat, Cold &amp; PYQs</a></div>
+    <div class="sb-lbl" style="margin-top:6px">On this page</div>
+    <a class="tch" href="#concepts">① Key concepts</a>
+    <a class="tch" href="#biocultural">Bio-cultural adaptation</a>
+    <a class="tch" href="#adapt-types">Adaptation vs acclimatisation</a>
+    <a class="tch" href="#eco-rules">Ecological rules (Bergmann, Allen)</a>
+    <a class="tch" href="#altitude">② High altitude — stresses</a>
+    <a class="tch" href="#immediate">Immediate responses</a>
+    <a class="tch" href="#accl-altitude">Acclimatisation (weeks)</a>
+    <a class="tch" href="#genetic-altitude">Genetic adaptation</a>
+    <a class="tch" href="#tibet-andes">Tibetan vs Andean solutions</a>
+    <a class="tch" href="#altitude-india">India — high altitude populations</a>
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-6-genetic-markers.html">← Topic 9.6</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">9.7 Part A of 2<br>Concepts · High Altitude</div>
+</nav>
+
+<main class="main" id="top">
+<div class="cbar"></div>
+<div class="bc"><a href="dashboard.html">Neanderthals</a><span>/</span><span>P1</span><span>/</span><span>9.7</span><span>/</span><span>Part A</span></div>
+
+<div class="part-nav">
+  <span style="font-size:12px;font-weight:600;color:var(--tx3);align-self:center">Topic 9.7:</span>
+  <a href="#top" class="part-btn active">Part A — Concepts &amp; High Altitude</a>
+  <a href="p1-9-7-partB-heat-cold.html" class="part-btn">Part B — Heat, Cold &amp; All PYQs</a>
+</div>
+
+<span class="ctag">Paper 1 · Topic 9.7 · Part A</span>
+<h1 class="cht">Ecological Anthropology —<br><em>Concepts &amp; High Altitude Adaptation</em></h1>
+<p class="ch-intro">How do humans survive and thrive in extreme environments that would kill an unprepared individual in hours? Topic 9.7 is among the highest-scoring topics in UPSC Anthropology — asked almost every year, often for 15–20M. Mastering the three-level framework (immediate physiological response → acclimatisation → genetic adaptation) is the key to full marks.</p>
+<div class="tags">
+  <span class="chip cb">Ecological Anthropology</span>
+  <span class="chip cg">Bio-cultural adaptation</span>
+  <span class="chip cp">High altitude — Tibetans vs Andeans</span>
+  <span class="chip co">EPAS1 Denisovan gene</span>
+  <span class="chip cr">Bergmann &amp; Allen rules</span>
+</div>
+
+<div class="call bv" style="margin-top:16px">
+  <span class="call-lbl">The three-level framework — use this structure in every UPSC answer on environmental adaptation</span>
+  Every human response to environmental stress operates at three levels:<br>
+  <strong>Level 1 — Immediate physiological response</strong> (seconds to hours): rapid, reversible, fully within normal physiological range<br>
+  <strong>Level 2 — Acclimatisation</strong> (days to weeks): gradual physiological adjustments that improve tolerance; reversible when stress removed<br>
+  <strong>Level 3 — Genetic adaptation</strong> (generations): heritable changes in allele frequencies selected by the environment; not reversible at the individual level<br><br>
+  This framework applies to ALL three environments (high altitude, hot desert, cold). Any UPSC question on "responses to environmental stress" expects all three levels — partial answers covering only one or two levels receive partial marks.
+</div>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 1: CONCEPTS ═══ -->
+<section id="concepts" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--bbg),#bfdbfe);color:#0C447C">①</div>
+    <div style="flex:1"><h2 class="stitle">Key Concepts of Ecological Anthropology <span class="sec-pt">📋 2018 · 2016</span></h2>
+    <p class="ssub">Adaptation · Adaptability · Acclimatisation · Bio-cultural adaptation — the foundational vocabulary</p></div>
+    <div class="sline"></div>
+  </div>
+</section>
+
+<section id="biocultural" style="scroll-margin-top:20px">
+  <h3 class="sub">Bio-cultural adaptation — the defining concept</h3>
+  <p class="pr">Ecological Anthropology studies how human populations interact with their environment — and how both biological and cultural responses work together to maintain survival and well-being. The central insight is that humans are unique in having <em>two adaptive systems working simultaneously</em>: biological evolution AND cultural innovation.</p>
+
+  <div class="viz-wrap">
+    <div class="viz-title">The bio-cultural adaptation model</div>
+    <svg width="100%" viewBox="0 0 680 220" style="display:block">
+      <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Environment -->
+      <rect x="260" y="8" width="160" height="44" rx="8" fill="#374151"/>
+      <text x="340" y="26" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#fff">ENVIRONMENT</text>
+      <text x="340" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#d1d5db">Stresses + Opportunities</text>
+
+      <!-- Two arrows down to biological and cultural -->
+      <line x1="290" y1="52" x2="175" y2="90" stroke="#6d28d9" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="390" y1="52" x2="505" y2="90" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr)"/>
+
+      <!-- Biological adaptation box -->
+      <rect x="60" y="90" width="230" height="78" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="175" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#3C3489">Biological Adaptations</text>
+      <text x="175" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">• Genetic (heritable alleles)</text>
+      <text x="175" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">• Acclimatisation (reversible)</text>
+      <text x="175" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">• Developmental (growth period)</text>
+
+      <!-- Cultural adaptation box -->
+      <rect x="390" y="90" width="230" height="78" rx="8" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="505" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#14532d">Cultural Adaptations</text>
+      <text x="505" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">• Technology (clothing, shelter)</text>
+      <text x="505" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">• Behaviour (migration, activity)</text>
+      <text x="505" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">• Social organisation (cooperation)</text>
+
+      <!-- Both arrows down to human survival -->
+      <line x1="175" y1="168" x2="270" y2="198" stroke="#6d28d9" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="505" y1="168" x2="410" y2="198" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr)"/>
+      <rect x="230" y="198" width="220" height="18" rx="8" fill="#1d4ed8"/>
+      <text x="340" y="211" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#fff">HUMAN SURVIVAL &amp; ADAPTATION</text>
+    </svg>
+  </div>
+
+  <div class="call bv">
+    <span class="call-lbl">Why the bio-cultural distinction is critical for UPSC answers</span>
+    Pure biological answers to environmental stress questions miss marks because humans never rely on biology alone. For every biological response to cold (vasoconstriction, shivering), there is a parallel cultural response (clothing, fire, shelter). The examiner expects both to be discussed together — with specific examples for each. The Tibetan solution to altitude is biological (EPAS1 gene) AND cultural (specific dietary practices, herding lifestyle, monastery networks for resource sharing).
+  </div>
+</section>
+
+<section id="adapt-types" style="scroll-margin-top:20px">
+  <h3 class="sub">Adaptation, adaptability, and acclimatisation — the essential distinctions</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Term</th><th>Definition</th><th>Mechanism</th><th>Timescale</th><th>Reversible?</th><th>Example</th></tr>
+      <tr>
+        <td><strong>Adaptation</strong><br><span style="font-size:11px;color:var(--tx3)">Genetic/evolutionary</span></td>
+        <td>Heritable changes in a population's gene pool that improve fitness in a specific environment — the result of natural selection over many generations</td>
+        <td>Natural selection changes allele frequencies. Beneficial alleles increase in frequency; deleterious ones decrease.</td>
+        <td>Generations (100s–1000s of years)</td>
+        <td>No — at the individual level. Yes — at the population level over many more generations if environment changes.</td>
+        <td>EPAS1 gene in Tibetans (altitude). Melanin genes (UV). Lactase persistence (dairy diet).</td>
+      </tr>
+      <tr>
+        <td><strong>Acclimatisation</strong><br><span style="font-size:11px;color:var(--tx3)">Physiological/reversible</span></td>
+        <td>Reversible physiological adjustments by an individual in response to environmental stress — develops over days to weeks; disappears when the stress is removed</td>
+        <td>Existing physiological systems modify their set-points and outputs (more RBCs, altered ventilation, metabolic shifts). No genetic change.</td>
+        <td>Days to weeks (up to ~6 weeks for full altitude acclimatisation)</td>
+        <td>Yes — fully reversible when environment normalises</td>
+        <td>Increased RBC production at altitude (returns to sea level after return). Sweat gland activation in heat (reduces after cold season).</td>
+      </tr>
+      <tr>
+        <td><strong>Adaptability</strong><br><span style="font-size:11px;color:var(--tx3)">Capacity/potential</span></td>
+        <td>The range and capacity of a population or individual to undergo acclimatisation — the physiological flexibility to respond to different environments</td>
+        <td>The repertoire of physiological responses available to the organism, determined partly by genetics and partly by developmental history</td>
+        <td>Inherent — present at all times</td>
+        <td>N/A — it is a capacity, not a response</td>
+        <td>Humans have high adaptability — can acclimatise to a wide range of temperatures, altitudes, and humidity levels. More adaptable than most other primates.</td>
+      </tr>
+      <tr>
+        <td><strong>Developmental acclimatisation</strong><br><span style="font-size:11px;color:var(--tx3)">Growth period response</span></td>
+        <td>Permanent or semi-permanent physiological changes resulting from exposure to environmental stress during the developmental period (childhood) — not reversible like adult acclimatisation</td>
+        <td>Environmental stresses during growth produce lasting changes in organ size, capacity, and function (e.g., lung volume, chest circumference)</td>
+        <td>During childhood/adolescence — permanent</td>
+        <td>No — largely permanent once development is complete</td>
+        <td>Andean children raised at altitude develop permanently larger lung volumes and chest circumferences than sea-level born Andeans.</td>
+      </tr>
+      <tr>
+        <td><strong>Phenotypic plasticity</strong><br><span style="font-size:11px;color:var(--tx3)">General term</span></td>
+        <td>The ability of one genotype to produce different phenotypes in response to different environmental conditions</td>
+        <td>Gene regulation, hormonal signalling, epigenetic changes allow the same genes to produce different outcomes in different environments</td>
+        <td>Variable — from minutes to years</td>
+        <td>Varies by trait</td>
+        <td>The cephalic index changes in immigrant children (Boas). Skin tanning. Muscle hypertrophy with exercise.</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="call pv">
+    <span class="call-lbl">The 2018 UPSC question — "Distinguish between adaptation, adaptability, and acclimatisation" — perfect answer structure</span>
+    Open with a conceptual triangle: adaptation (genetic, permanent population change), acclimatisation (physiological, individual, reversible), adaptability (capacity for both). Then differentiate systematically across: mechanism, timescale, reversibility, and level of biological organisation at which it operates (population vs individual). Use specific examples for each — altitude is the best domain to illustrate all three simultaneously.
+  </div>
+</section>
+
+<section id="eco-rules" style="scroll-margin-top:20px">
+  <h3 class="sub">Ecological rules governing human morphology</h3>
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Rule</th><th>Proposed by</th><th>Statement</th><th>Human application</th><th>Mechanism</th></tr>
+      <tr>
+        <td><strong>Bergmann's Rule</strong></td>
+        <td>Carl Bergmann (1847)</td>
+        <td>Within a warm-blooded species, body size increases in colder climates and decreases in warmer climates</td>
+        <td>Human populations at higher latitudes (Inuit, Northern Europeans) tend to have larger, stockier bodies. Tropical populations (Pygmies, some South Asians) tend to be smaller. Provides support from macroclimate comparisons — not perfect within-species.</td>
+        <td>Larger body has lower surface area-to-volume ratio → loses less heat per unit body volume → better heat conservation in cold. Smaller body has higher surface area-to-volume ratio → loses heat faster → better cooling in heat.</td>
+      </tr>
+      <tr>
+        <td><strong>Allen's Rule</strong></td>
+        <td>Joel Asaph Allen (1877)</td>
+        <td>Protruding body parts (limbs, nose, ears) are relatively shorter and smaller in cold climates and longer in hot climates</td>
+        <td>Inuit and Arctic peoples tend to have shorter limbs relative to trunk, smaller noses. Nilotic Africans (Maasai, Dinka) have very long limbs and narrow bodies. Nasal index: leptorrhine in cold climates (narrow nose), platyrrhine in hot humid climates.</td>
+        <td>Shorter appendages have less surface area → less heat loss from extremities in cold. Longer appendages in heat → more surface area for heat dissipation. Narrow nasal passages in cold → warm air before reaching lungs.</td>
+      </tr>
+      <tr>
+        <td><strong>Gloger's Rule</strong></td>
+        <td>Constantin Gloger (1833)</td>
+        <td>Species in warm, humid climates tend to be more heavily pigmented than those in cool, dry climates</td>
+        <td>Dark-skinned populations concentrated in equatorial regions (high UV). Light-skinned populations at high latitudes (low UV, need Vitamin D synthesis). The UV-latitude gradient of skin colour is consistent with Gloger's Rule.</td>
+        <td>Melanin absorbs UV radiation — protects against UV-induced DNA damage and folate degradation (needed for foetal development) in high-UV environments. Light skin allows UV penetration for Vitamin D synthesis in low-UV environments.</td>
+      </tr>
+      <tr>
+        <td><strong>Thomson's Rule</strong><br>(nasal adaptation)</td>
+        <td>Thomson &amp; Buxton (1923)</td>
+        <td>The nasal index correlates with climate — narrow noses in cold dry climates, broad noses in hot humid climates</td>
+        <td>Leptorrhine (&lt;70 NI): cold, dry climates — Europeans, Central Asians. Platyrrhine (&gt;85 NI): hot, humid climates — Sub-Saharan Africans. Mesorrhine: intermediate climates.</td>
+        <td>Narrow nasal passages increase the surface area for warming and humidifying inspired air in cold-dry climates. Wide passages allow more air volume through in hot-humid climates where warming is not needed. The nasal mucosa and turbinate bones are the primary heat exchangers.</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="call gv">
+    <span class="call-lbl">Limitations of ecological rules — they are trends, not laws</span>
+    All four ecological rules describe statistical trends across populations, not universal laws. Individual populations often deviate from them. For example: (1) Pygmies are small despite living in hot, humid rainforests — small body may be an adaptation to limited food availability, not just heat dissipation. (2) Tibetans are not especially large-bodied despite living at cold altitudes — altitude creates selection pressures that override Bergmann's prediction. (3) Australian Aboriginals are leptorrhine despite living in hot climates — possibly because the hot Australian interior is also very dry. These exceptions reveal that no single ecological factor determines morphology — multiple selection pressures operate simultaneously.
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ SECTION 2: HIGH ALTITUDE ═══ -->
+<section id="altitude" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--pbg),#ddd6fe);color:#3C3489">②</div>
+    <div style="flex:1"><h2 class="stitle">High Altitude Adaptation <span class="sec-pt">📋 2021 · 2019 · 2017 · 2014</span></h2>
+    <p class="ssub">The most tested environment in UPSC — the three-level response to hypoxia</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="call pv">
+    <span class="call-lbl">High altitude stresses — the environmental challenges</span>
+    High altitude (generally &gt;2,500m above sea level) poses multiple interacting stresses:<br><br>
+    <strong>Hypobaric hypoxia (the primary stress):</strong> Atmospheric pressure decreases with altitude. At 3,500m (elevation of Leh, India), barometric pressure is ~65% of sea level. Oxygen partial pressure (PO₂) falls proportionally → less O₂ available for pulmonary gas exchange. At 5,500m (Everest base camp), PO₂ is ~50% of sea level. At 8,848m (Everest summit), PO₂ is ~33%.<br><br>
+    <strong>Cold:</strong> Temperature decreases ~6.5°C per 1,000m elevation gain. High altitude populations face year-round cold.<br>
+    <strong>High UV radiation:</strong> Thinner atmosphere at altitude absorbs less UV → increased UV exposure → increased skin cancer risk and vitamin D production.<br>
+    <strong>Low humidity:</strong> High altitude air is dry → increased respiratory water loss → dehydration risk.<br>
+    <strong>Limited food resources:</strong> Agricultural productivity decreases above ~4,000m → nutritional challenges for permanent residents.
+  </div>
+</section>
+
+<section id="immediate" style="scroll-margin-top:20px">
+  <h3 class="sub">Level 1: Immediate physiological responses (within minutes to hours)</h3>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Immediate responses to acute altitude exposure — timeline of changes</div>
+    <svg width="100%" viewBox="0 0 680 280" style="display:block">
+      <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- Stimulus -->
+      <rect x="240" y="8" width="200" height="36" rx="8" fill="#3b0764"/>
+      <text x="340" y="23" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#fff">↓ PO₂ at high altitude</text>
+      <text x="340" y="38" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#e9d5ff">(arterial O₂ saturation falls below 95%)</text>
+
+      <!-- Carotid body detects low O2 -->
+      <line x1="340" y1="44" x2="340" y2="62" stroke="#c4b5fd" stroke-width="1.5" marker-end="url(#arr2)"/>
+      <rect x="220" y="62" width="240" height="28" rx="6" fill="#ede9fe" stroke="#c4b5fd" stroke-width="0.5"/>
+      <text x="340" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#6d28d9">Carotid &amp; aortic body chemoreceptors detect ↓O₂</text>
+
+      <!-- Three branches of response -->
+      <line x1="280" y1="90" x2="130" y2="118" stroke="#6d28d9" stroke-width="1" marker-end="url(#arr2)"/>
+      <line x1="340" y1="90" x2="340" y2="118" stroke="#6d28d9" stroke-width="1" marker-end="url(#arr2)"/>
+      <line x1="400" y1="90" x2="550" y2="118" stroke="#6d28d9" stroke-width="1" marker-end="url(#arr2)"/>
+
+      <!-- Response 1: Hyperventilation -->
+      <rect x="20" y="118" width="220" height="70" rx="6" fill="#dbeafe" stroke="#93c3f0" stroke-width="0.5"/>
+      <text x="130" y="136" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#0C447C">↑ Hyperventilation</text>
+      <text x="130" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">Respiratory rate ↑</text>
+      <text x="130" y="166" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#1d4ed8">Tidal volume ↑</text>
+      <text x="130" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Drives CO₂ out → respiratory alkalosis</text>
+
+      <!-- Response 2: HR increase -->
+      <rect x="220" y="118" width="240" height="70" rx="6" fill="#ffe4e6" stroke="#fca5a5" stroke-width="0.5"/>
+      <text x="340" y="136" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#881337">↑ Heart rate &amp; output</text>
+      <text x="340" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">HR increases immediately</text>
+      <text x="340" y="166" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Cardiac output ↑ ~25–30%</text>
+      <text x="340" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Pumps more blood per minute to compensate</text>
+
+      <!-- Response 3: Vasoconstriction -->
+      <rect x="440" y="118" width="230" height="70" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="555" y="136" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#14532d">Redistribution of blood flow</text>
+      <text x="555" y="152" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Blood to vital organs ↑</text>
+      <text x="555" y="166" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Peripheral vasoconstriction</text>
+      <text x="555" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Pulmonary vasoconstriction → pulmonary HTN</text>
+
+      <!-- AMS box -->
+      <rect x="20" y="210" width="640" height="62" rx="10" fill="#fff8e7" stroke="#fcd34d" stroke-width="0.5"/>
+      <text x="340" y="230" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#78350f">Acute Mountain Sickness (AMS) — the failure of immediate responses</text>
+      <text x="340" y="248" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">Headache, nausea, fatigue, dizziness, insomnia within 6–12 hrs of ascent to &gt;2,500m</text>
+      <text x="340" y="264" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">Cerebral oedema (HACE) · Pulmonary oedema (HAPE) — life-threatening if untreated · Treatment: descend, O₂, dexamethasone</text>
+    </svg>
+  </div>
+</section>
+
+<section id="accl-altitude" style="scroll-margin-top:20px">
+  <h3 class="sub">Level 2: Acclimatisation to altitude (days to weeks)</h3>
+  <p class="pr">Acclimatisation is the set of gradual physiological changes that develop over days to weeks of altitude residence, progressively improving oxygen delivery to tissues. These changes are the body "resetting its operating parameters" for the hypoxic environment.</p>
+
+  <div class="alt-steps">
+    <div class="alt-step">
+      <span class="alt-dot-i" style="position:absolute;left:-8px;top:18px;width:12px;height:12px;border-radius:50%;border:2px solid var(--bg);background:var(--b);display:block"></span>
+      <div class="alt-time">Hours 6–24</div>
+      <div class="alt-content">
+        <div class="alt-title">Renal bicarbonate excretion — correcting the alkalosis</div>
+        <div class="alt-desc">Hyperventilation blows off CO₂ → blood becomes alkaline (respiratory alkalosis). The kidneys compensate by excreting bicarbonate (HCO₃⁻) in the urine, lowering blood pH back toward normal. This "metabolic compensation" of respiratory alkalosis allows continued hyperventilation without excessive alkalosis — the first critical chemical adjustment.</div>
+      </div>
+    </div>
+    <div class="alt-step">
+      <span style="position:absolute;left:-8px;top:18px;width:12px;height:12px;border-radius:50%;border:2px solid var(--bg);background:var(--g);display:block"></span>
+      <div class="alt-time">Days 2–5</div>
+      <div class="alt-content">
+        <div class="alt-title">EPO surge → increased red blood cell production</div>
+        <div class="alt-desc">Hypoxia triggers the kidneys to produce more Erythropoietin (EPO). EPO signals bone marrow to accelerate red blood cell production. RBC count begins increasing within 2–3 days. After 4–6 weeks at altitude, haematocrit may rise from ~45% to ~55–60%. More RBCs = more haemoglobin = more O₂ carried per unit blood.</div>
+      </div>
+    </div>
+    <div class="alt-step">
+      <span style="position:absolute;left:-8px;top:18px;width:12px;height:12px;border-radius:50%;border:2px solid var(--bg);background:var(--b);display:block"></span>
+      <div class="alt-time">Days 3–7</div>
+      <div class="alt-content">
+        <div class="alt-title">2,3-DPG increase — improving O₂ release</div>
+        <div class="alt-desc">2,3-Diphosphoglycerate (2,3-DPG) is produced by RBCs and binds to deoxyhaemoglobin, reducing haemoglobin's oxygen affinity (right shift of the oxygen-haemoglobin dissociation curve). This means haemoglobin releases O₂ more readily to tissues. Higher 2,3-DPG at altitude helps tissues extract more O₂ from each blood delivery — a critical early acclimatisation mechanism.</div>
+      </div>
+    </div>
+    <div class="alt-step">
+      <span style="position:absolute;left:-8px;top:18px;width:12px;height:12px;border-radius:50%;border:2px solid var(--bg);background:var(--p);display:block"></span>
+      <div class="alt-time">Weeks 2–4</div>
+      <div class="alt-content">
+        <div class="alt-title">Cardiovascular normalisation + tissue adaptations</div>
+        <div class="alt-desc">Heart rate gradually returns toward normal (initial tachycardia resolves as more O₂ is available per RBC). Capillary density in muscle tissue increases (angiogenesis) → shorter diffusion distance from blood to mitochondria. Mitochondrial density in muscle increases → more efficient O₂ utilisation. Myoglobin concentration in muscles increases (binds and stores O₂ within muscle cells).</div>
+      </div>
+    </div>
+    <div class="alt-step">
+      <span style="position:absolute;left:-8px;top:18px;width:12px;height:12px;border-radius:50%;border:2px solid var(--bg);background:var(--g);display:block"></span>
+      <div class="alt-time">Weeks 4–6</div>
+      <div class="alt-content">
+        <div class="alt-title">Full acclimatisation — sustained performance at altitude</div>
+        <div class="alt-desc">Haematocrit reaches new equilibrium (~55–60%). Ventilation remains elevated but less distressing. Performance improves substantially from the nadir at first days. Newcomers can function effectively at altitude. BUT: still inferior performance compared to genetically adapted natives. The acclimatised newcomer is better than the unacclimatised newcomer — but never as well-adapted as a Tibetan or Andean.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="call ov">
+    <span class="call-lbl">Acclimatisation vs genetic adaptation — the key contrast</span>
+    Acclimatisation is impressive — it substantially improves altitude tolerance. But it has limits that genetic adaptation transcends. Key differences:<br><br>
+    <strong>Haematocrit:</strong> Acclimatised newcomers elevate haematocrit to ~55–60% → blood becomes viscous, increasing clot risk. Tibetan natives maintain near-normal haematocrit (~46%) despite altitude — their EPAS1 gene variant produces a <em>blunted</em> EPO response. They solved the problem differently — not by making more RBCs but by making each RBC deliver O₂ more efficiently.<br>
+    <strong>Heart rate:</strong> Acclimatised newcomers have persistent mild tachycardia at rest. Tibetans have normal resting HR at altitude.<br>
+    <strong>Exercise capacity:</strong> Full genetic adaptation enables sustained high-intensity exercise at altitude that even fully acclimatised newcomers cannot match.
+  </div>
+</section>
+
+<section id="genetic-altitude" style="scroll-margin-top:20px">
+  <h3 class="sub">Level 3: Genetic adaptation to altitude — the molecular story</h3>
+  <p class="pr">High-altitude populations that have lived at altitude for thousands to tens of thousands of generations show genetic adaptations — heritable changes in allele frequencies that improve altitude fitness beyond what acclimatisation can achieve.</p>
+
+  <div class="call pv">
+    <span class="call-lbl">The HIF pathway — understanding altitude genetics requires understanding this cascade</span>
+    <strong>HIF = Hypoxia Inducible Factor</strong> — the master regulator of the cellular response to low oxygen. Here's how it works:<br><br>
+    <strong>In normal O₂:</strong> HIF-1α (the active subunit) is produced but immediately hydroxylated by PHD (prolyl hydroxylase domain) enzymes → ubiquitinated by VHL protein → degraded in proteasome. HIF-1α never accumulates.<br><br>
+    <strong>In low O₂ (hypoxia):</strong> PHD enzymes require O₂ as a substrate — when O₂ is scarce, they can't hydroxylate HIF-1α → VHL can't bind → HIF-1α accumulates → enters nucleus → activates hundreds of hypoxia-response genes including: EPO (red blood cell production), VEGF (blood vessel growth), glycolytic enzymes, and many others.<br><br>
+    <strong>The altitude genetics punchline:</strong> Both Tibetans and Andeans have evolved genetic changes in this pathway — but in different genes, producing different solutions.
+  </div>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Gene</th><th>Function in HIF pathway</th><th>Population with adaptive variant</th><th>Effect of variant</th></tr>
+      <tr>
+        <td><strong>EPAS1</strong> (HIF-2α)</td>
+        <td>Encodes the HIF-2α transcription factor — activates EPO gene and other hypoxia-response genes</td>
+        <td><strong>Tibetans and Han Chinese</strong> (high-altitude populations)</td>
+        <td>Tibetan EPAS1 variant causes <em>reduced</em> HIF-2α activity → <em>blunted</em> EPO response → Tibetans do NOT have elevated haematocrit despite altitude. This prevents the dangerous polycythaemia of acclimatisation. The variant was inherited from Denisovans (~30,000–40,000 years ago) — the most dramatic example of adaptive introgression from archaic humans. Under the strongest positive selection signal detected in any human population (iHS score).</td>
+      </tr>
+      <tr>
+        <td><strong>EGLN1</strong> (PHD2)</td>
+        <td>Encodes the PHD2 enzyme — hydroxylates HIF-1α and HIF-2α, targeting them for degradation in normal O₂</td>
+        <td><strong>Tibetans</strong></td>
+        <td>Tibetan EGLN1 variants make PHD2 <em>more active</em> → more rapid HIF degradation even at moderate hypoxia → reduces EPO response. Works in synergy with EPAS1 variants to blunt the polycythaemic response to altitude.</td>
+      </tr>
+      <tr>
+        <td><strong>PPARA</strong></td>
+        <td>Peroxisome proliferator-activated receptor alpha — regulates fatty acid oxidation in the mitochondria</td>
+        <td><strong>Tibetans</strong></td>
+        <td>Tibetan PPARA variant enhances fatty acid metabolism → more efficient ATP production per O₂ molecule at altitude → greater metabolic efficiency under hypoxia</td>
+      </tr>
+      <tr>
+        <td><strong>EDNRB</strong></td>
+        <td>Endothelin receptor type B — regulates pulmonary vasoconstriction in response to hypoxia</td>
+        <td><strong>Andeans (Quechua)</strong></td>
+        <td>Andean EDNRB variant reduces hypoxic pulmonary vasoconstriction → lower risk of pulmonary hypertension and right heart strain at altitude. Different gene, different mechanism from Tibetan solution.</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<section id="tibet-andes" style="scroll-margin-top:20px">
+  <h3 class="sub">The two solutions to altitude — Tibetan vs Andean comparison</h3>
+  <p class="pr">Tibetans (~70,000 years at altitude) and Andeans (~15,000 years at altitude) both live successfully at high altitude — but through distinctly different genetic and physiological strategies. This comparison is essential for UPSC answers on high altitude adaptation.</p>
+
+  <div class="comp-grid">
+    <div class="comp-card" style="border-top:3px solid var(--p)">
+      <div class="comp-head" style="color:var(--p)">Tibetan Strategy</div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--p)"></span><span>Haematocrit: <strong>NORMAL</strong> (~45%) despite altitude — blunted EPO response</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--p)"></span><span>Key gene: <strong>EPAS1</strong> (Denisovan origin) + EGLN1</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--p)"></span><span>Resting ventilation: <strong>very high</strong> — hyperventilates continuously</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--p)"></span><span>O₂ saturation: lower than Andeans but maintained above critical threshold</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--p)"></span><span>Pulmonary vasculature: <strong>normal pressure</strong> — avoids pulmonary hypertension</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--p)"></span><span>Altitude: Tibetan Plateau 4,000–5,000m continuously inhabited</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--p)"></span><span>Time at altitude: ~70,000 years (since Out of Africa migration entered Tibet)</span></div>
+    </div>
+    <div class="comp-card" style="border-top:3px solid var(--g)">
+      <div class="comp-head" style="color:var(--g)">Andean Strategy</div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--g)"></span><span>Haematocrit: <strong>ELEVATED</strong> (~55–60%) — polycythaemia as the primary adaptation</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--g)"></span><span>Key gene: <strong>EDNRB</strong> (pulmonary vasoconstriction reduction)</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--g)"></span><span>Resting ventilation: moderate increase</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--g)"></span><span>O₂ saturation: <strong>higher</strong> than Tibetans — more RBCs carrying more O₂</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--g)"></span><span>Chest circumference: <strong>larger</strong> (developmental adaptation — children grow up with larger lungs)</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--g)"></span><span>Altitude: Andean highlands 3,500–4,500m</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--g)"></span><span>Time at altitude: ~15,000 years (peopling of the Americas)</span></div>
+    </div>
+    <div class="comp-card" style="border-top:3px solid var(--b)">
+      <div class="comp-head" style="color:var(--b)">Acclimatised Newcomer</div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--b)"></span><span>Haematocrit: elevated (~55–60%) but at risk of polycythaemia symptoms</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--b)"></span><span>No altitude-specific genetic variants</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--b)"></span><span>Resting HR: persistently elevated at high altitude</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--b)"></span><span>Chronic Mountain Sickness risk: higher than natives</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--b)"></span><span>Performance: significantly below altitude natives even after full acclimatisation</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--b)"></span><span>Time to acclimatise: 4–6 weeks for maximum benefit</span></div>
+      <div class="comp-item"><span class="comp-dot" style="background:var(--b)"></span><span>Reversible: fully returns to sea-level physiology on descent</span></div>
+    </div>
+  </div>
+
+  <div class="call tv">
+    <span class="call-lbl">The EPAS1 Denisovan connection — the most remarkable finding in human evolutionary genetics</span>
+    In 2014, Huerta-Sánchez et al. demonstrated that the Tibetan EPAS1 haplotype — the most strongly positively selected gene variant in any human population — was not present in any other modern human population except some Han Chinese. When they searched archaic human genomes, they found it in the Denisovan genome with 87% sequence identity.<br><br>
+    <strong>Implication:</strong> ~40,000–70,000 years ago, modern humans migrating into the Tibetan Plateau interbred with Denisovans (a separate hominin species known only from Siberian cave fragments). They acquired the EPAS1 variant that Denisovans had (presumably already adapted to high altitude over a much longer evolutionary history). This variant then underwent the strongest positive selection detected in any human genome — rising from rare to common in Tibetans in a remarkably short evolutionary time. It is the clearest and most dramatic example of how <em>adaptive introgression from archaic hominins helped modern humans colonise extreme environments</em>.
+  </div>
+</section>
+
+<section id="altitude-india" style="scroll-margin-top:20px">
+  <h3 class="sub">High altitude populations in India — the Ladakh and Himalayan context</h3>
+  <div class="call gv">
+    <span class="call-lbl">India's high altitude populations — military and anthropological significance</span>
+    India has significant high-altitude populations in Ladakh (average 3,000–4,500m), Spiti Valley, parts of Uttarakhand, Sikkim, and Arunachal Pradesh. Key population groups:<br><br>
+    <strong>Ladakhi Buddhists (Tibeto-Burman origin):</strong> Long-term high-altitude residents; genetic relatives of Tibetans; carry EPAS1 and related altitude-adaptive variants. Show similar physiological profiles to Tibetans (near-normal haematocrit, elevated ventilation).<br><br>
+    <strong>Dards of Ladakh:</strong> Indo-Aryan-speaking population who settled at altitude more recently. Show less genetic altitude adaptation than Tibeto-Burman groups — intermediate physiological profiles.<br><br>
+    <strong>Indian Army at Siachen (5,400m):</strong> Non-adapted soldiers posted to the world's highest battlefield — rely entirely on acclimatisation + cultural adaptations (warm clothing, supplemental oxygen, scheduled rotation). Studies on Indian Army soldiers at altitude have contributed significantly to Indian altitude physiology research (DIBER — Defence Institute of Bio-Energy Research, Haldwani).<br><br>
+    <strong>Cultural adaptations in Indian high-altitude populations:</strong> Yak-based pastoral economy (yak milk, meat, wool provide high-fat, high-protein diet essential for heat generation at altitude). Buddhist monastery networks for food storage and community support during harsh winters. Traditional herbal medicine for altitude sickness. Housing design — thick mud-brick walls for insulation.<br><br>
+    <strong>Annapurna Conservation Area and Himalayan biodiversity:</strong> High-altitude Indian populations are environmental stewards of critical Himalayan ecosystems — their traditional knowledge of plant species, water management, and seasonal migration patterns has been documented by ecological anthropologists as sophisticated bio-cultural adaptation systems.
+  </div>
+
+  <!-- Navigation to Part B -->
+  <div style="margin-top:32px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+    <div style="font-size:13px;color:var(--tx2);flex:1">Continue to <strong>Part B</strong> — hot desert adaptation, cold climate adaptation, all PYQs (2012–2021), and the 10-question quiz.</div>
+    <a href="p1-9-7-partB-heat-cold.html" style="padding:10px 22px;border-radius:8px;background:var(--b);color:#fff;text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap">Part B — Heat, Cold &amp; PYQs →</a>
+  </div>
+</section>
+
+
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-9-6-genetic-markers.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous</span>
+        <span class="chapter-nav-title">Genetic Markers & Physiological Variation</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-9-8-epidemiological-anthropology.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next</span>
+        <span class="chapter-nav-title">Epidemiological Anthropology</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+function acc(h){h.parentElement.classList.toggle('open')}
+</script>
+</body>
+</html>

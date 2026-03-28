@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9.4B — Structural, Autosomal Disorders, Imprinting &amp; PYQs · Neanderthals</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f3;--white:#fff;--bdr:#e2ddd4;--bdr2:#cdc8bc;
+  --tx:#1e1c18;--tx2:#4a4640;--tx3:#8a8478;
+  --fh:'Lora',Georgia,serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;
+  --p:#6d28d9;--pbg:#ede9fe;--pbdr:#c4b5fd;--pmid:#7c3aed;
+  --b:#1d4ed8;--bbg:#dbeafe;--bbdr:#93c3f0;
+  --g:#15803d;--gbg:#dcfce7;--gbdr:#86efac;
+  --o:#b45309;--obg:#fef3c7;--obdr:#fcd34d;
+  --r:#be123c;--rbg:#ffe4e6;--rbdr:#fca5a5;
+  --t:#0f766e;--tbg:#ccfbf1;--tbdr:#5eead4;
+  --pi:#be185d;--pibg:#fce7f3;--pibdr:#f9a8d4;
+  --rr:10px;--rl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;line-height:1.75}
+.rbar{height:4px;background:linear-gradient(90deg,#6d28d9,#1d4ed8,#be185d,#0f766e,#b45309,#6d28d9);background-size:300%;animation:rb 8s linear infinite}
+@keyframes rb{0%{background-position:0%}100%{background-position:300%}}
+.shell{display:flex;min-height:100vh}
+.sb{width:252px;background:var(--white);border-right:1px solid var(--bdr);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:4px}.sb::-webkit-scrollbar-thumb{background:var(--bdr2);border-radius:2px}
+.sb-brand{padding:14px 16px;border-bottom:1px solid var(--bdr);text-decoration:none;display:block}
+.sb-name{font-family:var(--fh);font-size:17px;font-weight:600;color:var(--p)}
+.sb-sub{font-size:11px;color:var(--tx3)}
+.sb-nav{flex:1;padding:6px 0 16px}
+.sb-lbl{font-size:10px;font-weight:700;color:var(--tx3);letter-spacing:1.2px;text-transform:uppercase;padding:10px 16px 4px}
+.tr{display:flex;align-items:center;border-left:3px solid transparent;transition:all .12s}
+.tr:hover{background:var(--bg)}
+.tr.active{background:var(--pbg);border-left-color:var(--p)}
+.tr a{flex:1;padding:8px 12px 8px 14px;font-size:13px;font-weight:500;color:var(--tx2);text-decoration:none;display:block}
+.tr.active a{color:var(--p)}
+.tch{display:flex;align-items:center;gap:7px;padding:5px 10px 5px 22px;font-size:12px;color:var(--tx3);text-decoration:none}
+.tch:hover{color:var(--tx2);background:var(--bg)}
+.tch.active{color:var(--p);font-weight:500}
+.sb-foot{padding:12px 16px;border-top:1px solid var(--bdr);font-size:11px;color:var(--tx3);line-height:1.5}
+.main{margin-left:252px;flex:1;padding:40px 52px 100px;max-width:calc(252px + 820px)}
+.cbar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--p),var(--b),var(--t),var(--g));margin-bottom:28px}
+.bc{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx3);margin-bottom:28px;flex-wrap:wrap}
+.bc a{color:var(--p);text-decoration:none}
+.part-nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);margin-bottom:32px}
+.part-btn{padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bdr);color:var(--tx2);background:var(--bg);transition:all .15s}
+.part-btn.active{background:var(--p);color:#fff;border-color:var(--p)}
+.part-btn:hover:not(.active){border-color:var(--p);color:var(--p);background:var(--pbg)}
+h2.stitle{font-family:var(--fh);font-size:21px;font-weight:600;margin-bottom:4px}
+.ssub{font-size:13px;color:var(--tx3);margin-bottom:18px}
+h3.sub{font-family:var(--fh);font-size:16px;font-weight:600;margin:28px 0 10px}
+p.pr{font-size:15px;color:var(--tx2);line-height:1.85;margin-bottom:14px}
+.call{border-radius:var(--rr);padding:13px 17px;margin:16px 0;font-size:14px;line-height:1.75;border-left:4px solid}
+.call-lbl{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px;display:block}
+.pv{background:var(--pbg);border-color:var(--p);color:#3b0764}.pv .call-lbl{color:var(--p)}
+.bv{background:var(--bbg);border-color:var(--b);color:#1e3a8a}.bv .call-lbl{color:var(--b)}
+.gv{background:var(--gbg);border-color:var(--g);color:#14532d}.gv .call-lbl{color:var(--g)}
+.ov{background:var(--obg);border-color:var(--o);color:#78350f}.ov .call-lbl{color:var(--o)}
+.rv{background:var(--rbg);border-color:var(--r);color:#881337}.rv .call-lbl{color:var(--r)}
+.tv{background:var(--tbg);border-color:var(--t);color:#134e4a}.tv .call-lbl{color:var(--t)}
+.piv{background:var(--pibg);border-color:var(--pi);color:#831843}.piv .call-lbl{color:var(--pi)}
+blockquote.sq{border-left:3px solid var(--p);margin:20px 0;padding:12px 20px;background:var(--white);border-radius:0 var(--rr) var(--rr) 0}
+blockquote.sq .qt{font-family:var(--fh);font-style:italic;font-size:15px;line-height:1.6;margin-bottom:5px}
+blockquote.sq .qa{font-size:12px;color:var(--tx3)}
+.tw{overflow-x:auto;margin:16px 0}
+table.ct{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--rr);overflow:hidden}
+table.ct th{padding:9px 13px;text-align:left;background:var(--bg);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);border-bottom:1px solid var(--bdr)}
+table.ct td{padding:9px 13px;border-bottom:1px solid var(--bdr);color:var(--tx2);vertical-align:top;line-height:1.55}
+table.ct tr:last-child td{border-bottom:none}
+table.ct tr:hover td{background:var(--bg)}
+.accl{display:flex;flex-direction:column;gap:7px;margin:14px 0}
+.aci{border:1px solid var(--bdr);border-radius:var(--rr);background:var(--white);overflow:hidden}
+.ach{display:flex;align-items:center;gap:10px;padding:11px 15px;cursor:pointer;user-select:none}
+.acd{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.acn{font-size:14px;font-weight:600;color:var(--tx);flex:1}
+.acv{font-size:11px;color:var(--tx3);transition:transform .2s;flex-shrink:0}
+.aci.open .acv{transform:rotate(180deg)}
+.acb{display:none;padding:12px 15px 14px;font-size:14px;color:var(--tx2);line-height:1.75;border-top:1px solid var(--bdr)}
+.aci.open .acb{display:block}
+.viz-wrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;margin:20px 0}
+.viz-title{font-size:14px;font-weight:600;margin-bottom:4px}
+.viz-sub{font-size:12px;color:var(--tx3);margin-bottom:14px}
+.div{height:2px;background:linear-gradient(90deg,var(--pbg),var(--bbg),var(--gbg),transparent);border-radius:1px;margin:40px 0}
+.sdiv{display:flex;align-items:center;gap:12px;margin:48px 0 20px}
+.sbadge{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:14px;font-weight:700;flex-shrink:0}
+.sline{flex:1;height:1px;background:var(--bdr)}
+.sec-pt{display:inline-flex;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--obg);color:var(--o);border:1px solid var(--obdr);vertical-align:middle;margin-left:8px;text-transform:uppercase}
+/* autosomal disorder cards */
+.auto-card{border:1px solid var(--bdr);border-radius:var(--rl);background:var(--white);margin-bottom:16px;overflow:hidden}
+.auto-head{padding:14px 18px 12px;border-bottom:1px solid var(--bdr);display:flex;align-items:flex-start;gap:14px;cursor:pointer;user-select:none}
+.auto-num{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:18px;font-weight:700;flex-shrink:0;color:#fff}
+.auto-title-block{flex:1}
+.auto-name{font-family:var(--fh);font-size:18px;font-weight:600;margin-bottom:2px}
+.auto-kary{font-family:monospace;font-size:12px;font-weight:700;padding:2px 9px;border-radius:20px;display:inline-block;margin-bottom:3px}
+.auto-freq{font-size:11px;color:var(--tx3)}
+.auto-chev{font-size:11px;color:var(--tx3);margin-top:8px;transition:transform .2s;flex-shrink:0}
+.auto-card.open .auto-chev{transform:rotate(180deg)}
+.auto-body{display:none;padding:16px 18px}
+.auto-card.open .auto-body{display:block}
+.feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+@media(max-width:520px){.feat-grid{grid-template-columns:1fr}}
+.feat-item{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:var(--tx2);line-height:1.6}
+.feat-dot{width:5px;height:5px;border-radius:50%;flex-shrink:0;margin-top:8px}
+/* structural type pills */
+.struct-type{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:8px;border:1px solid var(--bdr);background:var(--white);margin:4px;cursor:pointer;font-size:13px;font-weight:600;transition:all .15s}
+.struct-type:hover{transform:translateY(-1px);box-shadow:0 3px 10px rgba(0,0,0,.06)}
+/* imprinting diagram */
+.imp-row{display:flex;gap:10px;margin-bottom:12px;align-items:stretch}
+.imp-cell{flex:1;border-radius:8px;padding:10px 12px;font-size:12px;line-height:1.6}
+/* pyq */
+.pyq{margin:28px 0 0;border:1.5px solid var(--obdr);border-radius:var(--rl);background:var(--white);overflow:hidden}
+.pyq-hdr{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--obg);border-bottom:1px solid var(--obdr);cursor:pointer;user-select:none}
+.pyq-hdr-t{font-size:13px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.8px;flex:1}
+.pyq-hdr-c{font-size:11px;color:var(--tx3);background:var(--bg);padding:2px 8px;border-radius:20px}
+.pyq-hdr-a{font-size:10px;color:var(--tx3);transition:transform .2s}
+.pyq.open .pyq-hdr-a{transform:rotate(180deg)}
+.pyq-body{display:none}.pyq.open .pyq-body{display:block}
+.pyq-card{border-bottom:1px solid var(--bdr)}.pyq-card:last-child{border-bottom:none}
+.pyq-ch{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;cursor:pointer;user-select:none}
+.pyq-ch:hover{background:var(--bg)}
+.yr{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.y24{background:#1e3a5f;color:#bfdbfe}.y21{background:#3b0764;color:#ede9fe}.y20{background:#14532d;color:#dcfce7}.y18{background:#7f1d1d;color:#fee2e2}.y15{background:#134e4a;color:#ccfbf1}.y12{background:#78350f;color:#fef3c7}.y10{background:#374151;color:#f3f4f6}
+.marks{font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px;background:var(--rbg);color:var(--r);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.pyq-q{font-size:13px;font-weight:600;line-height:1.5;flex:1}
+.pyq-cv{font-size:10px;color:var(--tx3);transition:transform .2s;flex-shrink:0;margin-top:3px}
+.pyq-card.open .pyq-cv{transform:rotate(180deg)}
+.pyq-ans{display:none;padding:0 16px 14px;border-top:1px solid var(--bdr);background:var(--bg)}
+.pyq-card.open .pyq-ans{display:block}
+.en{margin:10px 0 12px;padding:10px 13px;background:var(--pbg);border:1px solid var(--pbdr);border-radius:8px;font-size:13px;color:#3b0764;line-height:1.6}
+.en-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--p);margin-bottom:4px;display:block}
+.pstep{display:flex;gap:10px;margin-bottom:12px}
+.psn{width:22px;height:22px;border-radius:50%;background:var(--o);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.pst{font-size:13px;font-weight:600;margin-bottom:2px}
+.psd{font-size:13px;color:var(--tx2);line-height:1.65}
+.pse{margin-top:6px;padding:7px 11px;background:var(--gbg);border-radius:7px;font-size:12px;color:var(--g);font-style:italic;border:1px solid var(--gbdr)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--bdr)}
+.kw{font-size:11px;padding:2px 9px;border-radius:20px;background:var(--bbg);color:var(--b);border:1px solid var(--bbdr);font-weight:500}
+.stip{display:inline-flex;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:#14532d;color:#dcfce7;margin-top:8px}
+/* quiz */
+.qwrap{background:var(--white);border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin:22px 0}
+.qq{font-size:15px;font-weight:600;line-height:1.5;margin-bottom:14px}
+.qopts{display:flex;flex-direction:column;gap:7px}
+.qopt{padding:10px 15px;border-radius:var(--rr);border:1px solid var(--bdr);background:var(--bg);font-size:14px;cursor:pointer;text-align:left;transition:all .15s;font-family:var(--fb);color:var(--tx)}
+.qopt:hover{border-color:var(--pmid);background:var(--pbg);color:var(--p)}
+.qopt.correct{background:#dcfce7;border-color:var(--gbdr);color:var(--g);font-weight:500}
+.qopt.wrong{background:var(--rbg);border-color:var(--rbdr);color:var(--r)}
+.qfb{display:none;margin-top:11px;padding:11px 15px;border-radius:var(--rr);font-size:14px;line-height:1.65}
+.qfb.show{display:block}
+.qfb.ok{background:#dcfce7;color:#14532d;border:1px solid var(--gbdr)}
+.qfb.no{background:var(--rbg);color:#881337;border:1px solid var(--rbdr)}
+.qnxt{display:none;margin-top:11px;padding:9px 20px;background:var(--p);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--fb)}
+.qnxt:hover{background:var(--pmid)}.qnxt.show{display:inline-block}
+.qsbig{font-family:var(--fh);font-size:52px;font-weight:600;color:var(--p)}
+.prog{height:3px;background:var(--bdr);border-radius:2px;margin:10px 0 16px;overflow:hidden}
+.prog-f{height:100%;background:var(--p);border-radius:2px;transition:width .3s}
+a.btn{display:inline-flex;align-items:center;gap:5px;padding:9px 18px;border-radius:var(--rr);font-size:13px;font-weight:600;text-decoration:none;background:var(--p);color:#fff;border:none;cursor:pointer;font-family:var(--fb)}
+a.btn.ghost{background:transparent;border:1px solid var(--bdr2);color:var(--tx2)}
+a.btn.ghost:hover{border-color:var(--p);color:var(--p);background:var(--pbg)}
+.ham{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:15px}
+.ovl{display:none;position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:40}
+.ovl.on{display:block}
+@media(max-width:780px){
+  .ham{display:block}.sb{transform:translateX(-100%);transition:transform .3s}
+  .sb.open{transform:translateX(0);box-shadow:4px 0 20px rgba(0,0,0,.1)}
+  .main{margin-left:0;padding:48px 18px 80px}
+  .feat-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="rbar"></div>
+<button class="ham" onclick="document.getElementById('sb').classList.toggle('open');document.getElementById('ovl').classList.toggle('on')">☰</button>
+<div class="ovl" id="ovl" onclick="document.getElementById('sb').classList.toggle('open');this.classList.toggle('on')"></div>
+<div class="shell">
+
+<nav class="sb" id="sb">
+  <a class="sb-brand" href="dashboard.html"><div class="sb-name" style="font-size:13px;line-height:1.3">Structural & Autosomal Disorders</div><div class="sb-sub">← Back to Dashboard</div></a>
+  <div class="sb-nav">
+    <div class="sb-lbl">Topic 9.4 — Chromosomal Aberrations</div>
+    <div class="tr"><a href="p1-9-4-partA-numerical-sex.html">Part A — Numerical &amp; Sex Chr.</a></div>
+    <div class="tr active"><a href="#top">Part B — Structural, Autosomal &amp; PYQs</a></div>
+    <div class="sb-lbl" style="margin-top:6px">On this page</div>
+    <a class="tch" href="#structural">Structural aberrations</a>
+    <a class="tch" href="#autosomal">Autosomal trisomies</a>
+    <a class="tch" href="#down">Down syndrome</a>
+    <a class="tch" href="#patau">Patau syndrome</a>
+    <a class="tch" href="#edwards">Edwards syndrome</a>
+    <a class="tch" href="#cri">Cri-du-chat</a>
+    <a class="tch" href="#imprinting">Genetic imprinting</a>
+    <a class="tch" href="#applications">Gene mapping &amp; profiling</a>
+    <a class="tch" href="#pyqs">All PYQs</a>
+    <a class="tch" href="#quiz">Quiz</a>
+    <div class="sb-lbl" style="margin-top:6px">Navigate</div>
+    <div class="tr"><a href="p1-9-4-partA-numerical-sex.html">← Part A</a></div>
+    <div class="tr"><a href="dashboard.html">Dashboard</a></div>
+  </div>
+  <div class="sb-foot">9.4 Part B of 2<br>Structural · Autosomal · PYQs · Quiz</div>
+</nav>
+
+<main class="main" id="top">
+<div class="cbar"></div>
+<div class="bc"><a href="dashboard.html">Neanderthals</a><span>/</span><span>Paper 1</span><span>/</span><span>9.4</span><span>/</span><span>Part B</span></div>
+
+<div class="part-nav">
+  <span style="font-size:12px;font-weight:600;color:var(--tx3);align-self:center">Topic 9.4:</span>
+  <a href="p1-9-4-partA-numerical-sex.html" class="part-btn">Part A — Numerical &amp; Sex Chromosome Disorders</a>
+  <a href="#top" class="part-btn active">Part B — Structural, Autosomal &amp; PYQs</a>
+</div>
+
+<!-- ═══ STRUCTURAL ABERRATIONS ═══ -->
+<section id="structural" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--bbg),#bfdbfe);color:#0C447C">①</div>
+    <div style="flex:1"><h2 class="stitle">Structural Chromosomal Aberrations <span class="sec-pt">📋 2018 · 2010</span></h2>
+    <p class="ssub">Deletions, duplications, inversions, and translocations — rearrangements that alter gene dosage or expression</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr">Structural aberrations arise from chromosome breakage followed by abnormal repair. A chromosome breaks — and the broken ends can re-join in the wrong configuration, producing deletions, duplications, inversions, or translocations. Unlike numerical aberrations (wrong number of whole chromosomes), structural aberrations alter specific segments of one or more chromosomes.</p>
+
+  <div class="viz-wrap">
+    <div class="viz-title">Types of structural chromosomal aberrations — mechanism and consequence</div>
+    <svg width="100%" viewBox="0 0 680 320" style="display:block">
+      <defs>
+        <marker id="arrs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </marker>
+      </defs>
+
+      <!-- DELETION -->
+      <text x="80" y="18" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#be123c">Deletion</text>
+      <rect x="30" y="28" width="100" height="20" rx="3" fill="#1d4ed8" opacity=".7"/>
+      <text x="80" y="42" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">A B C D E F</text>
+      <line x1="80" y1="48" x2="80" y2="62" stroke="#be123c" stroke-width="1.5" marker-end="url(#arrs)"/>
+      <text x="80" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#be123c">lose C</text>
+      <rect x="30" y="66" width="100" height="20" rx="3" fill="#1d4ed8" opacity=".5"/>
+      <text x="80" y="80" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">A B _ D E F</text>
+      <text x="80" y="100" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Segment lost →</text>
+      <text x="80" y="114" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">haploinsufficiency</text>
+      <text x="80" y="130" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Example:</text>
+      <text x="80" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Cri-du-chat del(5p)</text>
+      <text x="80" y="156" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">DiGeorge del(22q11)</text>
+      <text x="80" y="169" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Williams del(7q11)</text>
+
+      <!-- DUPLICATION -->
+      <text x="240" y="18" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#15803d">Duplication</text>
+      <rect x="190" y="28" width="100" height="20" rx="3" fill="#15803d" opacity=".7"/>
+      <text x="240" y="42" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">A B C D E F</text>
+      <line x1="240" y1="48" x2="240" y2="62" stroke="#15803d" stroke-width="1.5" marker-end="url(#arrs)"/>
+      <text x="240" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#15803d">copy C</text>
+      <rect x="180" y="66" width="120" height="20" rx="3" fill="#15803d" opacity=".5"/>
+      <text x="240" y="80" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">A B C C D E F</text>
+      <text x="240" y="100" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Extra copy → dosage</text>
+      <text x="240" y="114" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">increase; may be</text>
+      <text x="240" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">substrate for evolution</text>
+      <text x="240" y="145" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Example:</text>
+      <text x="240" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Charcot-Marie-Tooth dup(17p)</text>
+      <text x="240" y="171" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Some cancers (MYC amplification)</text>
+
+      <!-- INVERSION -->
+      <text x="420" y="18" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#6d28d9">Inversion</text>
+      <rect x="370" y="28" width="100" height="20" rx="3" fill="#6d28d9" opacity=".7"/>
+      <text x="420" y="42" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">A B C D E F</text>
+      <line x1="420" y1="48" x2="420" y2="62" stroke="#6d28d9" stroke-width="1.5" marker-end="url(#arrs)"/>
+      <text x="420" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="9" fill="#6d28d9">flip B-C-D</text>
+      <rect x="370" y="66" width="100" height="20" rx="3" fill="#6d28d9" opacity=".5"/>
+      <text x="420" y="80" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">A D C B E F</text>
+      <text x="420" y="100" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">Segment flipped →</text>
+      <text x="420" y="114" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">gene order changed</text>
+      <text x="420" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">No gain/loss if inv</text>
+      <text x="420" y="142" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#6d28d9">breakpoints avoid genes</text>
+      <text x="420" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Paracentric: within arm</text>
+      <text x="420" y="171" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Pericentric: includes centromere</text>
+
+      <!-- TRANSLOCATION -->
+      <text x="590" y="18" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#b45309">Translocation</text>
+      <rect x="548" y="28" width="84" height="20" rx="3" fill="#b45309" opacity=".7"/>
+      <text x="590" y="42" text-anchor="middle" font-family="monospace" font-size="9" fill="#fff">A B C D E F</text>
+      <rect x="548" y="52" width="84" height="20" rx="3" fill="#0f766e" opacity=".7"/>
+      <text x="590" y="66" text-anchor="middle" font-family="monospace" font-size="9" fill="#fff">G H I J K L</text>
+      <line x1="590" y1="72" x2="590" y2="88" stroke="#b45309" stroke-width="1.5" marker-end="url(#arrs)"/>
+      <text x="590" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="8" fill="#b45309">swap C ↔ J</text>
+      <rect x="548" y="92" width="84" height="20" rx="3" fill="#b45309" opacity=".5"/>
+      <text x="590" y="106" text-anchor="middle" font-family="monospace" font-size="9" fill="#fff">A B J D E F</text>
+      <rect x="548" y="116" width="84" height="20" rx="3" fill="#0f766e" opacity=".5"/>
+      <text x="590" y="130" text-anchor="middle" font-family="monospace" font-size="9" fill="#fff">G H C I K L</text>
+      <text x="590" y="150" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">Balanced: no loss/gain</text>
+      <text x="590" y="164" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">carrier may be normal</text>
+      <text x="590" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">Robertsonian: acrocentrics</text>
+      <text x="590" y="191" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10" fill="#8a8478">fuse — causes Down (14;21)</text>
+
+      <!-- Consequences row -->
+      <rect x="10" y="210" width="660" height="100" rx="10" fill="#f8f8f6" stroke="#e2ddd4" stroke-width="0.5"/>
+      <text x="340" y="232" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#4a4640">Consequences of structural aberrations</text>
+      <text x="120" y="254" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be123c">Deletion → haploinsufficiency</text>
+      <text x="120" y="268" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478">(only one copy of genes → not enough protein)</text>
+      <text x="340" y="254" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Inversion → position effects</text>
+      <text x="340" y="268" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478">(gene placed near wrong promoter/silencer)</text>
+      <text x="560" y="254" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#b45309">Translocation → gene fusion</text>
+      <text x="560" y="268" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#8a8478">(Philadelphia chr: BCR-ABL in CML)</text>
+      <text x="340" y="294" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#6d28d9">Carrier of balanced translocation: phenotypically normal BUT 25–50% of offspring may be unbalanced</text>
+    </svg>
+  </div>
+
+  <div class="call bv">
+    <span class="call-lbl">Robertsonian translocation — the special case that causes familial Down syndrome</span>
+    Robertsonian translocations occur when two acrocentric chromosomes (13–15, 21, 22) fuse at their centromeres, forming a single large chromosome. The most common: t(14;21) — chromosomes 14 and 21 fuse.<br><br>
+    <strong>A carrier of t(14;21):</strong> Has 45 chromosomes (the fused 14;21 counts as one). Phenotypically normal because all genetic material is present. BUT when making gametes, the translocated chromosome segregates abnormally → offspring may receive the 14;21 translocation chromosome PLUS a normal chromosome 21 → effectively 3 copies of chromosome 21 = Down syndrome.<br><br>
+    <strong>Risk for carrier parent:</strong> t(14;21) carrier mother → ~10–15% risk of Down syndrome child per pregnancy. t(14;21) carrier father → ~2–5% risk. This is <strong>familial Down syndrome</strong> — distinguishable from sporadic trisomy 21 because it occurs in younger mothers and runs in families.
+  </div>
+
+  <div class="tw">
+    <table class="ct">
+      <tr><th>Structural type</th><th>Mechanism</th><th>Genetic consequence</th><th>Human disorder example</th></tr>
+      <tr><td><strong>Terminal deletion</strong></td><td>Break at chromosome end; fragment lost</td><td>Haploinsufficiency for genes in deleted region</td><td>Cri-du-chat: del(5p) — loss of chromosome 5 short arm</td></tr>
+      <tr><td><strong>Interstitial deletion</strong></td><td>Two breaks within chromosome; internal segment lost, ends rejoin</td><td>Haploinsufficiency; smaller deletions detectable only by FISH or microarray</td><td>Prader-Willi/Angelman: del(15q11-13); DiGeorge: del(22q11)</td></tr>
+      <tr><td><strong>Paracentric inversion</strong></td><td>Two breaks in same arm; segment flipped; no centromere in inverted segment</td><td>Usually silent; crossing over within inversion → recombinant chromosomes with duplications/deletions</td><td>Inversions of chr 9 heterochromatin — common variant (1–3% population), considered normal</td></tr>
+      <tr><td><strong>Pericentric inversion</strong></td><td>Two breaks on both arms; segment including centromere flipped</td><td>Can alter arm ratio (p vs q); crossing over → unbalanced offspring</td><td>Pericentric inversion of chr 1 or 9 in various clinical contexts</td></tr>
+      <tr><td><strong>Reciprocal translocation</strong></td><td>Two different chromosomes break; segments swap</td><td>Balanced carrier: normal. Offspring: risk of unbalanced chromosomes</td><td>Philadelphia chromosome t(9;22)(q34;q11) — BCR-ABL fusion in CML (Chronic Myeloid Leukaemia)</td></tr>
+      <tr><td><strong>Robertsonian translocation</strong></td><td>Fusion of two acrocentric chromosomes at centromere; 45 chromosomes total</td><td>Carrier: normal phenotype. Risk of Down syndrome (trisomy 21) or Patau (trisomy 13) offspring</td><td>t(14;21) — familial Down syndrome; t(13;14) — familial Patau syndrome</td></tr>
+      <tr><td><strong>Ring chromosome</strong></td><td>Breaks at both ends; ends join forming a ring</td><td>Loss of terminal material; ring may be unstable in mitosis</td><td>Ring chromosome 13 → Patau-like features; ring X → Turner-like features</td></tr>
+      <tr><td><strong>Isochromosome</strong></td><td>Centromere divides transversely instead of longitudinally; two identical arms</td><td>One arm duplicated, other deleted</td><td>i(17q) — associated with medulloblastoma and other cancers. i(Xq) — common in Turner mosaics</td></tr>
+    </table>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ AUTOSOMAL TRISOMIES ═══ -->
+<section id="autosomal" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--pbg),#ddd6fe);color:#3C3489">②</div>
+    <div style="flex:1"><h2 class="stitle">Autosomal Trisomies — the four clinical syndromes <span class="sec-pt">📋 2021 · 2015 · 2010</span></h2>
+    <p class="ssub">Down, Patau, Edwards, and Cri-du-chat — the major autosomal chromosomal disorders</p></div>
+    <div class="sline"></div>
+  </div>
+  <p class="pr">Autosomal trisomies result from non-disjunction producing a gamete with an extra autosome. Most autosomal trisomies are incompatible with survival — the only autosomal trisomies found in liveborns are trisomy 21 (Down), trisomy 13 (Patau), and trisomy 18 (Edwards). Cri-du-chat is a structural aberration (deletion), not a trisomy.</p>
+</section>
+
+<!-- DOWN SYNDROME -->
+<section id="down" style="scroll-margin-top:20px">
+  <div class="auto-card open" onclick="this.classList.toggle('open')">
+    <div class="auto-head">
+      <div class="auto-num" style="background:#be123c">21</div>
+      <div class="auto-title-block">
+        <div class="auto-name" style="color:#be123c">Down Syndrome — Trisomy 21</div>
+        <span class="auto-kary" style="background:#ffe4e6;color:#be123c">47,XX,+21 or 47,XY,+21</span>
+        <div class="auto-freq">Most common autosomal trisomy in liveborns · 1 in 700–1,000 births · Jérôme Lejeune discovered trisomy 21 in 1959</div>
+      </div>
+      <div class="auto-chev">▼</div>
+    </div>
+    <div class="auto-body">
+      <div class="feat-grid">
+        <div class="feat-item"><span class="feat-dot" style="background:#be123c"></span><span><strong>Intellectual disability</strong> — IQ typically 35–70 (mild to moderate); highly variable</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#be123c"></span><span><strong>Flat facial profile</strong> — flat nasal bridge, small ears, upward-slanting eyes (epicanthal folds)</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#be123c"></span><span><strong>Hypotonia</strong> — decreased muscle tone at birth; "floppy infant"</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#be123c"></span><span><strong>Congenital heart defects</strong> — in ~40–50%; AVSD (atrioventricular septal defect) most common</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#be123c"></span><span><strong>Brushfield spots</strong> — white spots on iris periphery</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#be123c"></span><span><strong>Single palmar crease</strong> (simian crease) — one transverse crease across palm</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#be123c"></span><span><strong>Short stature</strong> — below average height throughout life</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#be123c"></span><span><strong>Early Alzheimer's disease</strong> — extra copy of APP gene on chr 21 → amyloid plaques by age 40–50</span></div>
+      </div>
+
+      <div class="call rv">
+        <span class="call-lbl">Three types of Down syndrome — crucial exam distinction</span>
+        <strong>Type 1 — Standard trisomy 21 (95%):</strong> Non-disjunction during meiosis (mostly maternal Meiosis I). All cells have 47 chromosomes. Risk increases with maternal age. ISCN: 47,XX,+21.<br><br>
+        <strong>Type 2 — Translocation Down (4%):</strong> Robertsonian translocation of chr 21 to another acrocentric (usually chr 14). Total chromosomes = 46, but extra chr 21 material is attached to chr 14. ISCN: 46,XX,rob(14;21). NO maternal age effect — occurs in younger mothers. FAMILIAL — carrier parent has 45 chromosomes. Risk recurrence: 10–15% (maternal carrier) or 2–5% (paternal carrier).<br><br>
+        <strong>Type 3 — Mosaic Down (1%):</strong> Non-disjunction after fertilisation (in early mitosis). Some cells are 46,XX; others are 47,XX,+21. Phenotype is milder and variable — depends on proportion of trisomic cells. Intelligence often higher than standard trisomy 21.
+      </div>
+
+      <div class="call gv">
+        <span class="call-lbl">Down syndrome in India — scale and policy</span>
+        India has ~32,000 Down syndrome births per year — among the highest globally. Contributing factors: (1) Delayed marriage and childbearing (average maternal age rising → more older mothers). (2) Limited access to prenatal screening (NIPT only available in urban centres). (3) Large population size.<br><br>
+        RBSK (Rashtriya Bal Swasthya Karyakram) includes Down syndrome in its screening checklist. India lacks a national newborn screening programme specifically for chromosomal disorders. The Down Syndrome Federation of India provides support and advocacy.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PATAU SYNDROME -->
+<section id="patau" style="scroll-margin-top:20px">
+  <div class="auto-card" onclick="this.classList.toggle('open')">
+    <div class="auto-head">
+      <div class="auto-num" style="background:#b45309">13</div>
+      <div class="auto-title-block">
+        <div class="auto-name" style="color:#b45309">Patau Syndrome — Trisomy 13</div>
+        <span class="auto-kary" style="background:#fef3c7;color:#b45309">47,XY,+13 or 47,XX,+13</span>
+        <div class="auto-freq">Frequency: 1 in 10,000–16,000 births · Very poor prognosis — 80–90% die within first year · Klaus Patau described 1960</div>
+      </div>
+      <div class="auto-chev">▼</div>
+    </div>
+    <div class="auto-body">
+      <div class="feat-grid">
+        <div class="feat-item"><span class="feat-dot" style="background:#b45309"></span><span><strong>Holoprosencephaly</strong> — failure of brain to divide into two hemispheres; cyclopia in severe cases</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#b45309"></span><span><strong>Cleft lip and palate</strong> — midline clefts of face common</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#b45309"></span><span><strong>Polydactyly</strong> — extra fingers/toes (postaxial — on little finger side)</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#b45309"></span><span><strong>Severe cardiac defects</strong> — ventricular septal defects, patent ductus arteriosus</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#b45309"></span><span><strong>Microcephaly</strong> — abnormally small head; profound intellectual disability</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#b45309"></span><span><strong>Microphthalmia/anophthalmia</strong> — small or absent eyes</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#b45309"></span><span><strong>Renal defects</strong> — cystic kidneys</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#b45309"></span><span><strong>Scalp defects</strong> (cutis aplasia) — skin absent at scalp vertex</span></div>
+      </div>
+      <div class="call ov" style="margin-top:10px">
+        <span class="call-lbl">Key memory hook</span>
+        <strong>Trisomy 13 = "13 = unlucky" → worst prognosis of the three autosomal trisomies:</strong> Holoprosencephaly + Polydactyly + Cleft lip/palate. 80–90% die in first year. Survivors have profound disabilities. The presence of holoprosencephaly (brain midline defect) is pathognomonic — seen in no other common trisomy.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDWARDS SYNDROME -->
+<section id="edwards" style="scroll-margin-top:20px">
+  <div class="auto-card" onclick="this.classList.toggle('open')">
+    <div class="auto-head">
+      <div class="auto-num" style="background:#1d4ed8">18</div>
+      <div class="auto-title-block">
+        <div class="auto-name" style="color:#1d4ed8">Edwards Syndrome — Trisomy 18</div>
+        <span class="auto-kary" style="background:#dbeafe;color:#1d4ed8">47,XY,+18 or 47,XX,+18</span>
+        <div class="auto-freq">Frequency: 1 in 5,000–8,000 births · 3× more common in females · &lt;10% survive first year · John Edwards described 1960</div>
+      </div>
+      <div class="auto-chev">▼</div>
+    </div>
+    <div class="auto-body">
+      <div class="feat-grid">
+        <div class="feat-item"><span class="feat-dot" style="background:#1d4ed8"></span><span><strong>Clenched fists with overlapping fingers</strong> — index finger overlaps 3rd, 5th overlaps 4th; highly distinctive sign</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#1d4ed8"></span><span><strong>Rocker-bottom feet</strong> — convex soles</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#1d4ed8"></span><span><strong>Cardiac defects</strong> — in ~90%; VSD, PDA are most common</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#1d4ed8"></span><span><strong>Prominent occiput</strong> — back of head protrudes</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#1d4ed8"></span><span><strong>Micrognathia</strong> — small jaw</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#1d4ed8"></span><span><strong>Omphalocele</strong> — abdominal organs herniate through navel in some</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#1d4ed8"></span><span><strong>Single umbilical artery</strong> — normal umbilical cord has 2 arteries; Edwards often has only 1</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#1d4ed8"></span><span><strong>Profound intellectual disability</strong></span></div>
+      </div>
+      <div class="call bv" style="margin-top:10px">
+        <span class="call-lbl">Key memory hook for Edwards syndrome</span>
+        <strong>Edwards = "18 = E = Fist":</strong> The hallmark sign is the <em>clenched fist with overlapping fingers</em> — seen on prenatal ultrasound and at birth. Combined with rocker-bottom feet, this is diagnostic. Prognosis: 50% die within first week; &lt;10% survive first year. Most deaths from cardiac and respiratory complications.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CRI-DU-CHAT -->
+<section id="cri" style="scroll-margin-top:20px">
+  <div class="auto-card" onclick="this.classList.toggle('open')">
+    <div class="auto-head">
+      <div class="auto-num" style="background:#0f766e">5p</div>
+      <div class="auto-title-block">
+        <div class="auto-name" style="color:#0f766e">Cri-du-chat Syndrome</div>
+        <span class="auto-kary" style="background:#ccfbf1;color:#0f766e">46,XX,del(5p) or 46,XY,del(5p)</span>
+        <div class="auto-freq">Structural aberration (deletion), NOT a trisomy · Frequency: 1 in 25,000–50,000 births · Jérôme Lejeune described 1963</div>
+      </div>
+      <div class="auto-chev">▼</div>
+    </div>
+    <div class="auto-body">
+      <div class="feat-grid">
+        <div class="feat-item"><span class="feat-dot" style="background:#0f766e"></span><span><strong>High-pitched cat-like cry</strong> — in infancy; due to laryngeal/neurological abnormality. <em>Cri-du-chat</em> = French for "cry of the cat"</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#0f766e"></span><span><strong>Microcephaly</strong> — small head</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#0f766e"></span><span><strong>Intellectual disability</strong> — moderate to severe</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#0f766e"></span><span><strong>Hypertelorism</strong> — widely spaced eyes</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#0f766e"></span><span><strong>Epicanthal folds</strong> and downward-slanting eyes</span></div>
+        <div class="feat-item"><span class="feat-dot" style="background:#0f766e"></span><span><strong>Low birth weight</strong> — failure to thrive</span></div>
+      </div>
+      <div class="call tv" style="margin-top:10px">
+        <span class="call-lbl">Why Cri-du-chat is a structural aberration — not a trisomy</span>
+        Cri-du-chat results from DELETION of part of chromosome 5 short arm (5p). The total chromosome count is 46 (normal number) — but chromosome 5 is shorter than normal. It is caused by a chromosomal break, not non-disjunction. The size of the deletion determines severity — larger deletions → more severe. The cat-cry is caused by a small, specific deletion in band 5p15.3 — it is the pathognomonic feature even when the deletion is tiny.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<div class="call pv" style="margin-top:24px">
+  <span class="call-lbl">Quick comparison — all four autosomal disorders</span>
+  <div class="tw" style="margin:8px 0 0">
+    <table class="ct">
+      <tr><th>Disorder</th><th>Chromosome involved</th><th>ISCN</th><th>Frequency</th><th>Pathognomonic feature</th><th>Survival</th></tr>
+      <tr><td><strong style="color:#be123c">Down</strong></td><td>Trisomy 21</td><td>47,XX,+21</td><td>1:700–1,000</td><td>Flat face, simian crease, Brushfield spots</td><td>Normal lifespan with care</td></tr>
+      <tr><td><strong style="color:#b45309">Patau</strong></td><td>Trisomy 13</td><td>47,XX,+13</td><td>1:10,000–16,000</td><td>Holoprosencephaly, polydactyly, cleft lip</td><td>80–90% die in year 1</td></tr>
+      <tr><td><strong style="color:#1d4ed8">Edwards</strong></td><td>Trisomy 18</td><td>47,XX,+18</td><td>1:5,000–8,000</td><td>Clenched fists with overlapping fingers, rocker-bottom feet</td><td>&lt;10% survive year 1</td></tr>
+      <tr><td><strong style="color:#0f766e">Cri-du-chat</strong></td><td>Deletion 5p (structural)</td><td>46,XX,del(5p)</td><td>1:25,000–50,000</td><td>High-pitched cat-like cry</td><td>Survive — severe disability</td></tr>
+    </table>
+  </div>
+</div>
+
+<div class="div"></div>
+
+<!-- ═══ GENETIC IMPRINTING ═══ -->
+<section id="imprinting" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--pibg),#f5b8d4);color:#831843">③</div>
+    <div style="flex:1"><h2 class="stitle">Genetic Imprinting in Human Disease</h2>
+    <p class="ssub">When the parent of origin of an allele determines whether it is expressed — epigenetic gene silencing</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <p class="pr"><strong>Genomic imprinting</strong> is an epigenetic phenomenon in which certain genes are expressed from only one parental allele — either the maternally-inherited or the paternally-inherited copy — regardless of the allele's sequence. The silenced allele is "imprinted" through DNA methylation and chromatin modifications established in the germline.</p>
+
+  <div class="call piv">
+    <span class="call-lbl">Why imprinting matters — Mendel's laws cannot explain it</span>
+    Standard Mendelian genetics says it should not matter which parent an allele came from — an allele behaves the same whether inherited from mother or father. Imprinting violates this: for ~100 human genes, parental origin determines expression. This means the same deletion of chromosome 15q11-13 causes <strong>completely different diseases</strong> depending on whether it is inherited from the mother (Angelman syndrome) or the father (Prader-Willi syndrome).
+  </div>
+
+  <!-- IMPRINTING DIAGRAM: PWS vs AS -->
+  <div class="viz-wrap">
+    <div class="viz-title">Prader-Willi vs Angelman Syndrome — the imprinting paradigm</div>
+    <div class="viz-sub">Same chromosomal region (15q11-13), same type of change — completely different diseases depending on parent of origin</div>
+    <svg width="100%" viewBox="0 0 680 240" style="display:block">
+      <defs><marker id="arri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+      <!-- NORMAL top row -->
+      <text x="340" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#4a4640">Normal: Paternal chr 15 expresses PWS genes; Maternal chr 15 expresses Angelman gene (UBE3A)</text>
+
+      <!-- Father's chr 15 (paternal) -->
+      <rect x="140" y="34" width="160" height="30" rx="6" fill="#bbf7d0" stroke="#86efac" stroke-width="1"/>
+      <text x="220" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#14532d">Father's chr 15</text>
+      <text x="220" y="63" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">PWS genes: ACTIVE ✓ | UBE3A: silenced</text>
+
+      <!-- Mother's chr 15 (maternal) -->
+      <rect x="380" y="34" width="160" height="30" rx="6" fill="#fce7f3" stroke="#f9a8d4" stroke-width="1"/>
+      <text x="460" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="500" fill="#be185d">Mother's chr 15</text>
+      <text x="460" y="63" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">PWS genes: silenced | UBE3A: ACTIVE ✓</text>
+
+      <!-- Arrow to child -->
+      <line x1="220" y1="64" x2="200" y2="90" stroke="#15803d" stroke-width="1.5" marker-end="url(#arri)"/>
+      <line x1="460" y1="64" x2="480" y2="90" stroke="#be185d" stroke-width="1.5" marker-end="url(#arri)"/>
+
+      <!-- DIVIDER -->
+      <line x1="10" y1="96" x2="670" y2="96" stroke="#e2ddd4" stroke-width="1" stroke-dasharray="5 3"/>
+      <text x="340" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="600" fill="#4a4640">Disease scenarios — what happens when the 15q11-13 region is deleted or has uniparental disomy (UPD)</text>
+
+      <!-- PWS -->
+      <rect x="10" y="128" width="320" height="102" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="0.5"/>
+      <text x="170" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#14532d">Prader-Willi Syndrome (PWS)</text>
+      <text x="170" y="164" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">Cause: PATERNAL deletion of 15q11-13</text>
+      <text x="170" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">OR maternal uniparental disomy (both chr 15 from mother)</text>
+      <text x="170" y="194" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">PWS genes (father's copy) → ABSENT</text>
+      <text x="170" y="208" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#14532d">Features: Neonatal hypotonia → Hyperphagia</text>
+      <text x="170" y="222" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#15803d">→ Obesity → Hypogonadism → Mild ID</text>
+
+      <!-- AS -->
+      <rect x="350" y="128" width="320" height="102" rx="10" fill="#fce7f3" stroke="#f9a8d4" stroke-width="0.5"/>
+      <text x="510" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="600" fill="#831843">Angelman Syndrome (AS)</text>
+      <text x="510" y="164" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">Cause: MATERNAL deletion of 15q11-13</text>
+      <text x="510" y="178" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">OR paternal uniparental disomy (both chr 15 from father)</text>
+      <text x="510" y="194" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#4a4640">UBE3A gene (mother's copy) → ABSENT</text>
+      <text x="510" y="208" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" font-weight="500" fill="#831843">Features: Severe ID · "Happy puppet"</text>
+      <text x="510" y="222" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11" fill="#be185d">· Seizures · No speech · Abnormal gait</text>
+    </svg>
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--pi)"></span><span class="acn">Mechanisms of imprinting — how genes "know" which parent they came from</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>DNA methylation:</strong> Methyl groups (-CH₃) are added to cytosine residues (typically CpG sites) in the DNA. Methylation silences gene expression. Imprinted genes have differential methylation marks — the maternal copy is methylated at certain sites (silenced); the paternal copy is unmethylated (active), or vice versa.<br><br>
+        <strong>Imprinting control regions (ICRs):</strong> Specific DNA sequences whose methylation status is set in the germline (established in sperm or egg independently) and maintained through all somatic cell divisions after fertilisation. The ICR "remembers" which parent it came from.<br><br>
+        <strong>Non-coding RNA:</strong> Many imprinted regions produce long non-coding RNAs (lncRNAs) that silence neighbouring genes in cis. The H19/IGF2 imprinting cluster uses this mechanism — H19 (ncRNA) from maternal allele silences IGF2; paternal allele expresses IGF2.<br><br>
+        <strong>Uniparental disomy (UPD):</strong> A condition where both copies of a chromosome pair are inherited from the same parent (instead of one from each). If an imprinted gene is on that chromosome, both copies may be silenced — disease results even though the DNA sequence is normal.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--pi)"></span><span class="acn">Beckwith-Wiedemann syndrome — overgrowth and cancer predisposition</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Gene region:</strong> 11p15.5 — containing IGF2 (insulin-like growth factor 2, a growth promoter) and H19 (a tumour suppressor lncRNA).<br><br>
+        <strong>Normal imprinting:</strong> IGF2 expressed from paternal allele only. H19 expressed from maternal allele only.<br><br>
+        <strong>Beckwith-Wiedemann:</strong> Disruption of imprinting → both copies of IGF2 expressed (biallelic IGF2 expression) → excess growth factor → overgrowth syndrome.<br><br>
+        <strong>Features:</strong> Macroglossia (enlarged tongue), gigantism, omphalocele, ear creases/pits, neonatal hypoglycaemia, asymmetric overgrowth (hemihyperplasia). Increased risk of embryonal tumours — Wilms' tumour (kidney), hepatoblastoma, rhabdomyosarcoma — due to loss of H19 tumour suppressor activity. Risk ~7.5% of developing childhood cancer.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ GENE MAPPING & APPLICATIONS ═══ -->
+<section id="applications" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:linear-gradient(135deg,var(--tbg),#99f6e4);color:#085041">④</div>
+    <div style="flex:1"><h2 class="stitle">Gene Mapping, DNA Profiling &amp; Genome Study <span class="sec-pt">📋 2020 · Syllabus 9.4(d)</span></h2>
+    <p class="ssub">The methodological toolkit for studying human genetic disease at the molecular level</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="call tv">
+    <span class="call-lbl">Note — cross-reference with Topic 9.1 Pillar 4</span>
+    DNA profiling, gene mapping, and genome study are covered in detail in Topic 9.1 Pillar 4. Here we focus specifically on their applications in the context of chromosomal and genetic disease (the 9.4(d) syllabus angle). For full methodological treatment (PCR, sequencing, STR profiling, NGS), refer to 9.1 Pillar 4.
+  </div>
+
+  <div class="accl">
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">Gene mapping — locating disease genes on chromosomes</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Linkage mapping:</strong> Genes that are close together on the same chromosome tend to be inherited together (genetic linkage). By studying inheritance of a disease with known DNA markers in families, the approximate chromosomal location of the disease gene can be determined. LOD score ≥ 3 = statistically significant linkage (1000:1 odds the genes are linked).<br><br>
+        <strong>Physical mapping:</strong> Directly determining the physical location of a gene on a chromosome. Methods: FISH (fluorescent probe hybridises to chromosome) → visualises location. Radiation hybrid mapping. Cytogenetic mapping (observing deletions/translocations that consistently accompany a disease).<br><br>
+        <strong>Positional cloning:</strong> Using chromosomal location to identify the gene without prior knowledge of its function. Used to discover CFTR (cystic fibrosis, chr 7), BRCA1 (breast cancer, chr 17), HD (Huntington's, chr 4). The strategy: map to chromosome → narrow region → identify genes in region → test for mutations in patients → identify the gene.<br><br>
+        <strong>GWAS (Genome-Wide Association Study):</strong> Tests ~1 million SNPs across the genome in cases vs controls. SNPs statistically associated with the disease point to the genomic region (and likely the gene) causing the disease. Used for complex diseases: type 2 diabetes, schizophrenia, coronary artery disease. Limitation: most GWAS hits explain only a small fraction of the genetic risk ("missing heritability problem").
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">Human Genome Project — the reference map of our DNA</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Goals:</strong> Determine the complete DNA sequence of the human genome (3.2 billion base pairs) and identify all human genes.<br><br>
+        <strong>Timeline:</strong> Initiated 1990 (Francis Collins, NIH + international consortium). First draft published 2001 (Nature, Science). "Completion" announced 2003 (50th anniversary of Watson-Crick). True complete sequence (including repetitive regions) only achieved 2022 by Telomere-to-Telomere (T2T) consortium.<br><br>
+        <strong>Key findings:</strong><br>
+        • Human genome contains ~20,000–25,000 protein-coding genes (far fewer than expected — less than a mouse, much less than rice)<br>
+        • Only ~2% of genome encodes proteins; ~98% is non-coding (was called "junk DNA" — now known to have regulatory functions)<br>
+        • Any two humans share ~99.9% of DNA sequence; the 0.1% difference (~3 million base pairs) is the basis of human diversity<br>
+        • ~8% of the human genome consists of endogenous retroviruses (ancient viral sequences integrated into our genome)<br><br>
+        <strong>Impact on disease:</strong> The reference genome allowed all subsequent disease gene discovery, GWAS, cancer genomics, pharmacogenomics, and ancient DNA comparison.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">Genetic screening — applications in chromosomal disease</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Prenatal chromosomal screening:</strong><br>
+        • First trimester combined screening: maternal age + nuchal translucency ultrasound + PAPP-A + free β-hCG blood test → risk score for Down syndrome, Patau, Edwards<br>
+        • NIPT (Non-Invasive Prenatal Testing): cell-free foetal DNA from maternal blood → detects trisomy 21, 18, 13, sex chromosome aneuploidy with >99% sensitivity from 10 weeks<br>
+        • CVS (10–12 weeks) or Amniocentesis (16–20 weeks): direct karyotyping of foetal cells — definitive diagnosis<br>
+        • Chromosomal Microarray (CMA): detects copy number variants (deletions/duplications) smaller than visible by standard karyotyping — recommended for all abnormal ultrasound findings<br><br>
+        <strong>Pre-implantation Genetic Testing (PGT):</strong> Chromosome analysis of embryos created by IVF before transfer into the uterus. PGT-A: screens all 24 chromosomes for aneuploidies. PGT-M: tests for specific single-gene mutations. PGT-SR: detects structural rearrangements.<br><br>
+        <strong>India context:</strong> PCPNDT Act (1994) restricts sex determination but does NOT prohibit chromosomal testing for medical indications. NIPT is available in urban centres at ₹8,000–20,000. Down syndrome screening is not universally offered under public health programmes.
+      </div>
+    </div>
+    <div class="aci">
+      <div class="ach" onclick="acc(this)"><span class="acd" style="background:var(--t)"></span><span class="acn">DNA profiling and its role in identifying chromosomal disorder carriers</span><span class="acv">▼</span></div>
+      <div class="acb">
+        <strong>Beyond forensics:</strong> STR-based DNA profiling (Topic 9.1 Pillar 4) has clinical applications in chromosomal disease:<br><br>
+        <strong>1. Distinguishing deletion from UPD in imprinting disorders:</strong> In Prader-Willi syndrome, ~70% have deletion of 15q11-13 (detectable by FISH/microarray), ~25% have maternal UPD (both chr 15 from mother — no deletion). DNA profiling with STR markers on chr 15 distinguishes these: in UPD, both copies of the STR markers on chr 15 are inherited from the same parent (identical in origin).<br><br>
+        <strong>2. Identifying the parental origin of non-disjunction:</strong> STR analysis of chromosome 21 markers in Down syndrome reveals whether the extra chromosome came from the mother (Meiosis I or II failure) or father. This has epidemiological importance — confirms that 95% of trisomy 21 is of maternal origin.<br><br>
+        <strong>3. Chimerism detection after bone marrow transplant:</strong> STR profiling of donor vs recipient DNA — tracks how much of the patient's bone marrow is now donor-derived. Important for monitoring leukaemia treatment success.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- ═══ PYQs ═══ -->
+<section id="pyqs" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--obg);color:var(--o)">Q</div>
+    <div style="flex:1"><h2 class="stitle">All PYQs — Topic 9.4</h2><p class="ssub">2010–2024 · Full answer frameworks</p></div>
+    <div class="sline"></div>
+  </div>
+
+  <div class="pyq open">
+    <div class="pyq-hdr" onclick="togglePyq(this)">
+      <span style="font-size:14px">📋</span>
+      <span class="pyq-hdr-t">PYQs — Chromosomal Aberrations</span>
+      <span class="pyq-hdr-c">6 questions · 2010–2024</span>
+      <span class="pyq-hdr-a">▼</span>
+    </div>
+    <div class="pyq-body">
+
+      <div class="pyq-card open">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y21">2021</span><span class="marks">10M</span>
+          <div class="pyq-q">"Chromosomal aberrations can play havoc with human body and mind." Elucidate.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>This is a "evaluate the statement" question. Accept the premise → give both types (numerical + structural) → focus on the "body and mind" framing: physical (cardiac, skeletal, growth) AND cognitive/behavioural (intellectual disability, language delay, psychiatric). India examples for max marks. Draw a karyotype or ISCN notation in margin.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Accept and frame the statement</div><div class="psd">Chromosomal aberrations — changes in chromosome number or structure — disrupt hundreds of genes simultaneously, producing multi-system effects that affect both physical development ("body") and neurological/cognitive function ("mind"). They are distinct from single-gene mutations in their scale and severity.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Numerical aberrations — body effects</div><div class="psd"><strong>Down syndrome (47,XX/XY,+21):</strong> Congenital heart defects (40–50%), hypotonia, short stature, characteristic facial features, Alzheimer's predisposition. <strong>Turner syndrome (45,X):</strong> Webbed neck, coarctation of aorta, primary amenorrhoea, streak gonads — body ravaged by absent ovarian function and cardiac anomalies. <strong>Klinefelter (47,XXY):</strong> Hypogonadism, gynaecomastia, infertility — profound bodily consequences.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Numerical aberrations — mind effects</div><div class="psd"><strong>Down syndrome:</strong> IQ 35–70 (mild-moderate intellectual disability); early Alzheimer's from extra APP gene copy on chr 21. <strong>Klinefelter:</strong> Language delay, reading difficulties. <strong>Triple X (47,XXX):</strong> Mild cognitive delay in some. <strong>XYY (47,XYY):</strong> Mild IQ reduction, impulsivity, ADHD — once wrongly labelled "criminal chromosome" (Witkin 1976 refuted this — no inherent aggression).</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Structural aberrations — devastating combined effects</div><div class="psd"><strong>Cri-du-chat del(5p):</strong> Microcephaly + severe intellectual disability + characteristic cat-cry (laryngeal abnormality). <strong>Down via translocation t(14;21):</strong> Same phenotype as trisomy Down — proving it is the extra chr 21 gene dosage causing all effects. <strong>Prader-Willi del(15q11):</strong> Neonatal hypotonia → hyperphagia → morbid obesity — body and mind equally devastated. <strong>Angelman del(15q11) maternal:</strong> "Happy puppet" — profound ID + epilepsy + absent speech — mind completely disrupted.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">Anthropological angle + India</div><div class="psd">India has ~32,000 Down syndrome births/year. Chromosomal disorders constitute the single largest category of birth defects by cause. The "body and mind" destruction is both biological and social — intellectual disability from chromosomal aberrations still carries stigma in India, limiting educational opportunities and social inclusion. RBSK includes chromosomal disorder screening — connecting cytogenetics to national health policy.</div><div class="pse">"Each chromosome is a library of thousands of genes — when a chromosome is duplicated, deleted, or rearranged, the damage is not a single book but an entire wing of the library."</div></div></div>
+          <div class="kws"><span class="kw">Numerical vs structural</span><span class="kw">Down + APP gene</span><span class="kw">Turner + coarctation</span><span class="kw">PWS/Angelman imprinting</span><span class="kw">Witkin 1976 XYY refutation</span><span class="kw">RBSK</span><span class="kw">India 32,000 Down births</span></div>
+          <span class="stip">✓ "Body AND mind" framing must be explicit throughout — don't just list features, connect each to physical vs cognitive impact</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y20">2020</span><span class="marks">10M</span>
+          <div class="pyq-q">Discuss the numerical aberrations of sex chromosomes and their associated genetic disorders.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Focus specifically on NUMERICAL (non-disjunction) and SEX CHROMOSOMES. Cover all 4: Turner (45,X), Klinefelter (47,XXY), Triple X (47,XXX), XYY (47,XYY). Each needs: ISCN notation, mechanism, key features, Barr body count, treatment. Add Barr body rule and Lyon hypothesis for full marks.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Mechanism — non-disjunction</div><div class="psd">All sex chromosome numerical aberrations result from non-disjunction — failure of chromosomes to separate properly during meiosis. Lyon hypothesis (1961): all X chromosomes beyond one are inactivated (Barr bodies). Rule: Barr bodies = X chromosomes − 1.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Turner syndrome (45,X) — 0 Barr bodies</div><div class="psd">45,X — monosomy X. Short stature (&lt;150cm), webbed neck, primary amenorrhoea, streak gonads, coarctation of aorta. Usually infertile. Normal intelligence but visuospatial difficulties. Ford et al. 1959. Treatment: GH therapy (height), oestrogen (puberty).</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Klinefelter syndrome (47,XXY) — 1 Barr body</div><div class="psd">47,XXY. Tall, eunuchoid body, small testes, azoospermia (infertile), gynaecomastia, reduced testosterone. Normal to mild intellectual disability. 1:500–1,000 males. Jacobs & Strong 1959. Treatment: testosterone replacement; TESE+ICSI for fertility.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Triple X (47,XXX) — 2 Barr bodies</div><div class="psd">Tall, mostly normal phenotype, usually fertile, 2 Barr bodies. May have mild learning difficulties. Often undiagnosed. "Superfemale" — a deprecated term. Majority indistinguishable from 46,XX women.</div></div></div>
+          <div class="pstep"><div class="psn">5</div><div><div class="pst">XYY syndrome (47,XYY) — 0 Barr bodies</div><div class="psd">47,XYY. Tall (&gt;180cm), severe acne, usually fertile. Always paternal non-disjunction (Meiosis II). Witkin (1976): the criminality link is NOT valid — any increased conviction rates explained by lower education, NOT aggression. A key example of genetic determinism fallacy in anthropology.</div></div></div>
+          <div class="kws"><span class="kw">Lyon hypothesis 1961</span><span class="kw">Barr bodies = X chromosomes − 1</span><span class="kw">45,X · 47,XXY · 47,XXX · 47,XYY</span><span class="kw">Ford 1959</span><span class="kw">Witkin 1976</span></div>
+          <span class="stip">✓ All 4 disorders + ISCN notation + Barr body count + Witkin XYY refutation = full marks</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y18">2018</span><span class="marks">10M</span>
+          <div class="pyq-q">Discuss the structural anomalies of autosomes citing suitable diagrams.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>"Diagrams" = draw simple chromosome rearrangement sketches. Cover all 4 structural types (deletion, duplication, inversion, translocation) — define each, draw a simple chromosome diagram, give a human example. Robertsonian translocation + Down syndrome connection is the highlight.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Deletion — loss of a chromosomal segment</div><div class="psd">A segment is removed from a chromosome. If terminal: the broken end is lost. If interstitial: two breaks occur and the segment between falls out. Result: haploinsufficiency for genes in deleted region. Example: Cri-du-chat syndrome — del(5p); loss of chr 5 short arm → cat-cry, microcephaly, severe ID. ISCN: 46,XX,del(5p).</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Duplication — extra copy of a segment</div><div class="psd">A chromosomal segment is present in two copies on the same chromosome. Results in gene dosage increase. Often better tolerated than deletions. Example: Charcot-Marie-Tooth disease type 1A — duplication of PMP22 gene on chr 17p11.2 → extra myelin protein → progressive nerve degeneration.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Inversion — segment reversed in orientation</div><div class="psd">Two breaks occur in the same chromosome; the segment between is flipped 180°. Paracentric: within one arm. Pericentric: includes the centromere. If both breakpoints avoid genes, carrier is phenotypically normal but has increased risk of abnormal offspring (from crossing over within the inversion loop). Example: Paracentric inversion of chr 9 — common population variant, generally benign.</div></div></div>
+          <div class="pstep"><div class="psn">4</div><div><div class="pst">Translocation — segment moves to new location + Robertsonian type</div><div class="psd">Reciprocal: two chromosomes exchange segments. Carrier may be balanced (normal phenotype, 45 or 46 chromosomes with normal content). Robertsonian: two acrocentric chromosomes fuse at centromere — carrier has 45 chromosomes but full genetic content. Critical: Robertsonian t(14;21) carrier → 10–15% risk of Down syndrome child (trisomy 21 equivalent). ISCN: 46,XX,rob(14;21). Philadelphia chromosome t(9;22) → BCR-ABL fusion → CML (cancer).</div></div></div>
+          <div class="kws"><span class="kw">Deletion · Duplication · Inversion · Translocation</span><span class="kw">Cri-du-chat del(5p)</span><span class="kw">Robertsonian t(14;21)</span><span class="kw">Familial Down syndrome</span><span class="kw">Philadelphia chr</span></div>
+          <span class="stip">✓ Draw 4 simple chromosome diagrams showing each type of rearrangement — examiner explicitly asks for diagrams</span>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y15">2015</span><span class="marks">10M</span>
+          <div class="pyq-q">What are chromosomal aberrations? Cite suitable examples.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Definition → classification (numerical + structural) → 2 examples each with ISCN notation and key features. 150–180 words for 10M. This is the broadest version — cover all types briefly rather than any one in depth.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Definition</div><div class="psd">Chromosomal aberrations are heritable changes in chromosome number or structure, large enough to be visible under a microscope after karyotyping. They disrupt hundreds of genes simultaneously — unlike single-gene mutations — producing severe multi-system phenotypes.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Numerical aberrations — examples</div><div class="psd"><strong>Trisomy 21 (Down syndrome, 47,XX/XY,+21):</strong> Extra chr 21 from maternal non-disjunction. Flat face, cardiac defects, intellectual disability. 1:700–1,000 births. <strong>Monosomy X (Turner syndrome, 45,X):</strong> Missing one sex chromosome. Short stature, webbed neck, streak gonads, primary amenorrhoea.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Structural aberrations — examples</div><div class="psd"><strong>Deletion: Cri-du-chat (46,XX,del(5p)):</strong> Loss of chromosome 5 short arm → cat-like cry, microcephaly, severe ID. <strong>Translocation: Familial Down (46,XX,rob(14;21)):</strong> Chromosome 21 fused to 14 → clinically identical to trisomy 21 Down syndrome but runs in families and has no maternal age effect.</div></div></div>
+          <div class="kws"><span class="kw">Numerical vs structural</span><span class="kw">ISCN notation</span><span class="kw">Non-disjunction mechanism</span><span class="kw">Karyotyping</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y12">2012</span><span class="marks">10M</span>
+          <div class="pyq-q">Klinefelter and Turner syndromes.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Equal coverage of both. Each: karyotype (ISCN notation) → mechanism (non-disjunction + which meiotic stage) → key clinical features → Barr body count → discovery → treatment. End with comparison table.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Turner syndrome (45,X)</div><div class="psd">Karyotype: 45,X (monosomy X). Mechanism: non-disjunction — egg loses X chromosome (mostly maternal Meiosis I failure). Frequency: 1:2,500 female births. Barr bodies: 0. Features: Short stature (&lt;150cm), webbed neck, low posterior hairline, shield chest, primary amenorrhoea, streak gonads, coarctation of aorta (30%), normal verbal intelligence but visuospatial deficits. Discovery: Henry Turner 1938 (clinical); Ford et al. 1959 (karyotype). Treatment: Growth hormone (height); oestrogen replacement (puberty); donor-egg IVF (fertility).</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Klinefelter syndrome (47,XXY)</div><div class="psd">Karyotype: 47,XXY. Mechanism: non-disjunction — either XX egg + Y sperm (maternal) or X egg + XY sperm (paternal). Equally maternal and paternal in origin. Frequency: 1:500–1,000 male births. Barr bodies: 1. Features: Tall, eunuchoid body proportions (arm span > height), small firm testes, azoospermia (infertile), gynaecomastia (50%), reduced testosterone, mild language delay. Discovery: Harry Klinefelter 1942 (clinical); Jacobs and Strong 1959 (karyotype). Treatment: Testosterone replacement from puberty; testicular sperm extraction (TESE) + ICSI for biological parenthood.</div></div></div>
+          <div class="pstep"><div class="psn">3</div><div><div class="pst">Contrast</div><div class="psd">Turner: female (45 chromosomes), short, infertile, no Barr bodies, cardiac defects. Klinefelter: male (47 chromosomes), tall, infertile, 1 Barr body, gynaecomastia. Both are numerical sex chromosome aberrations from non-disjunction, but they are phenotypically opposite — Turner lacks a sex chromosome, Klinefelter has one extra.</div></div></div>
+          <div class="kws"><span class="kw">45,X vs 47,XXY</span><span class="kw">Barr bodies 0 vs 1</span><span class="kw">Ford 1959 vs Jacobs & Strong 1959</span><span class="kw">Coarctation vs gynaecomastia</span><span class="kw">Lyon hypothesis</span></div>
+        </div>
+      </div>
+
+      <div class="pyq-card">
+        <div class="pyq-ch" onclick="togglePyqCard(this)">
+          <span class="yr y10">2010</span><span class="marks">10M</span>
+          <div class="pyq-q">Describe chromosomal deletions and numerical fluctuations with suitable examples.</div>
+          <span class="pyq-cv">▼</span>
+        </div>
+        <div class="pyq-ans">
+          <div class="en"><span class="en-l">What the examiner wants</span>Two distinct parts: (1) Deletions — define, types (terminal/interstitial), mechanism, Cri-du-chat as main example, Prader-Willi/DiGeorge as secondary. (2) Numerical fluctuations — this means aneuploidy (trisomy + monosomy); non-disjunction mechanism; Down syndrome + Turner as examples.</div>
+          <div class="pstep"><div class="psn">1</div><div><div class="pst">Chromosomal deletions</div><div class="psd">A deletion is the loss of a chromosomal segment due to a break (or two breaks) followed by loss of the intervening fragment. Terminal deletion: one break at chromosome end. Interstitial deletion: two breaks with loss of middle segment. Result: haploinsufficiency — only one functional copy of affected genes.<br><br>Example 1: Cri-du-chat — del(5p) — large terminal deletion of chromosome 5 short arm. Infant cry resembles a cat (laryngeal abnormality). Microcephaly, hypertelorism, severe intellectual disability. ISCN: 46,XX,del(5p).<br>Example 2: Prader-Willi syndrome — del(15q11-13) of paternal chromosome 15. Neonatal hypotonia, hyperphagia leading to morbid obesity, hypogonadism, mild ID. Note: same region deleted on maternal chromosome causes Angelman syndrome — genomic imprinting.</div></div></div>
+          <div class="pstep"><div class="psn">2</div><div><div class="pst">Numerical fluctuations (aneuploidy)</div><div class="psd">Aneuploidy = abnormal chromosome number (not a multiple of the haploid set). Caused by non-disjunction — failure of chromosomes to separate during meiosis I or II. Monosomy (2n−1): loss of one chromosome. Example: Turner syndrome (45,X) — missing one sex chromosome. Trisomy (2n+1): extra chromosome. Example: Down syndrome (47,XX/XY,+21) — extra chromosome 21; intellectual disability, cardiac defects. Paternal non-disjunction: XYY syndrome (47,XYY) — always from failed Meiosis II in spermatogenesis.</div></div></div>
+          <div class="kws"><span class="kw">Terminal vs interstitial deletion</span><span class="kw">del(5p) Cri-du-chat</span><span class="kw">del(15q11) PWS vs Angelman</span><span class="kw">Non-disjunction</span><span class="kw">Monosomy vs trisomy</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+
+<!-- QUIZ -->
+<section id="quiz" style="scroll-margin-top:20px">
+  <div class="sdiv">
+    <div class="sbadge" style="background:var(--gbg);color:var(--g)">✓</div>
+    <div style="flex:1"><h2 class="stitle">Quiz — 10 questions · Topic 9.4</h2></div>
+    <div class="sline"></div>
+  </div>
+  <div class="qwrap">
+    <div id="qa">
+      <div class="prog"><div class="prog-f" id="qp" style="width:0%"></div></div>
+      <div style="font-size:12px;color:var(--tx3);margin-bottom:16px;display:flex;justify-content:space-between"><span id="qc">Question 1 of 10</span><span id="ql">Score: 0</span></div>
+      <div class="qq" id="qt"></div>
+      <div class="qopts" id="qo"></div>
+      <div class="qfb" id="qf"></div>
+      <button class="qnxt" id="qn" onclick="nxt()">Next →</button>
+    </div>
+    <div id="qr" style="display:none">
+      <div style="text-align:center;padding:24px">
+        <div class="qsbig" id="qfin"></div>
+        <div style="font-size:15px;color:var(--tx2);margin-top:6px" id="qpct"></div>
+        <div style="font-size:13px;color:var(--tx3);margin-top:4px" id="qmsg"></div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="qnxt show" onclick="rst()">Retake</button>
+        <a href="p1-9-4-partA-numerical-sex.html" class="btn ghost">← Part A</a>
+        <a href="dashboard.html" class="btn ghost">Dashboard</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+function acc(h){h.parentElement.classList.toggle('open')}
+function togglePyq(h){h.parentElement.classList.toggle('open')}
+function togglePyqCard(h){h.parentElement.classList.toggle('open')}
+
+window.addEventListener('scroll',()=>{
+  const secs=document.querySelectorAll('section[id]');let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id});
+  document.querySelectorAll('.tch').forEach(l=>{const h=l.getAttribute('href');if(h)l.classList.toggle('active',h==='#'+cur)});
+},{passive:true});
+
+const QS=[
+  {q:"In an Aa × Aa cross for achondroplasia, you observe a 2:1 ratio of achondroplastic to normal liveborn offspring (instead of the expected 3:1). What does this deviation tell you?",o:["The disease is X-linked, not autosomal","The expected 3:1 ratio is wrong — it should always be 2:1","The AA homozygous dominant genotype is lethal (stillborn) — the 'missing' quarter are AA individuals who die before birth. This is homozygous dominant lethality, and the 2:1 ratio is diagnostic of this.","The parents are not truly heterozygous"],a:2,e:"Classic achondroplasia genetics: FGFR3 gene. Aa = achondroplastic dwarf (survives). AA = severe skeletal dysplasia (lethal, stillborn). aa = normal height. In Aa × Aa cross: expected 1AA:2Aa:1aa, but the AA class never appears in liveborns. Observed ratio = 2Aa:1aa = 2:1. Whenever you see a 2:1 phenotypic ratio in an autosomal dominant × autosomal dominant cross, immediately suspect homozygous dominant lethality."},
+  {q:"Mary Lyon's hypothesis (1961) states that in every female somatic cell, all X chromosomes beyond one are randomly inactivated. How many Barr bodies would you expect in a cell from a 48,XXXY individual?",o:["0 Barr bodies","1 Barr body","2 Barr bodies","3 Barr bodies"],a:2,e:"Lyon's rule: Barr bodies = number of X chromosomes − 1. For 48,XXXY: there are 3 X chromosomes → 3 − 1 = 2 Barr bodies. The Y chromosome does not count for Barr body calculation. Compare: 47,XXY (Klinefelter) has 2 Xs → 1 Barr body. 47,XXX (Triple X) has 3 Xs → 2 Barr bodies. 45,X (Turner) has 1 X → 0 Barr bodies."},
+  {q:"A mother carries a balanced Robertsonian translocation t(14;21). She has 45 chromosomes but appears phenotypically normal. What is the approximate risk of her having a child with Down syndrome?",o:["Essentially zero — she is normal","25% — standard Mendelian risk","10–15% risk per pregnancy for Down syndrome (compared to ~2–5% risk if the father is the carrier)","50% risk — because balanced translocation carriers transmit the rearrangement to half their children"],a:2,e:"Robertsonian translocation t(14;21) carriers have 45 chromosomes (the fused 14;21 chromosome counts as one). They are phenotypically normal because all genetic material is present. But during meiosis, the translocation chromosome can segregate with the normal chromosome 21, producing a gamete with both the fused 14;21 AND a normal 21 — effectively 3 copies of chromosome 21 (= Down syndrome). The maternal carrier risk is ~10–15% (higher than paternal ~2–5%). This is familial Down syndrome — younger mothers, no maternal age effect, runs in families. Distinguishable from sporadic trisomy 21 by karyotyping the parents."},
+  {q:"The same deletion of chromosomal region 15q11-13 causes Prader-Willi syndrome when inherited from the father, but Angelman syndrome when inherited from the mother. What phenomenon explains this?",o:["X-linked inheritance — the genes are on the X chromosome","Autosomal dominant with variable penetrance","Genomic imprinting — certain genes in this region are expressed only from the paternal copy (PWS genes) or only from the maternal copy (UBE3A/Angelman gene), so the effect of a deletion depends entirely on which parent's chromosome it occurs on","Simple Mendelian dominance — paternal genes are dominant over maternal genes"],a:2,e:"Genomic imprinting: certain genes are 'marked' in the germline to be expressed only from one parental chromosome. In 15q11-13: the PWS cluster genes are expressed only from the paternal chromosome (maternal copy silenced). UBE3A is expressed only from the maternal chromosome (paternal copy silenced in neurons). Delete the paternal chromosome → PWS genes absent → Prader-Willi (hypotonia, hyperphagia, obesity). Delete the maternal chromosome → UBE3A absent → Angelman (profound ID, seizures, 'happy puppet'). Same deletion, completely different disease — Mendel's laws cannot explain it."},
+  {q:"Turner syndrome (45,X) causes short stature and gonadal dysgenesis, yet the normal female (46,XX) inactivates one X chromosome anyway. Why does losing the second X matter if it would just be inactivated?",o:["Because the Y chromosome is needed for normal female development","Because both X chromosomes are briefly active during early embryonic development, particularly for gonadal development. Losing one X before X-inactivation is complete disrupts the gonadal development window, producing streak gonads. Additionally, some genes on the X escape inactivation and require two active copies.","Because X-inactivation doesn't actually happen — Lyon's hypothesis is wrong","Because Turner syndrome females retain no X chromosome at all"],a:1,e:"This is the key intellectual puzzle in Turner syndrome. The answer has two parts: (1) Both X chromosomes are active during early embryogenesis, especially during the critical window of gonadal development (~6–8 weeks). Losing one X disrupts this window → streak gonads. (2) Approximately 15–25% of X-linked genes escape inactivation and are expressed from both X chromosomes in normal females. These genes (e.g., SHOX gene — responsible for height) need two active copies. In 45,X, only one copy exists → haploinsufficiency for these escapee genes → short stature, cardiac abnormalities etc."},
+  {q:"XYY syndrome (47,XYY) was historically called 'criminal chromosome syndrome.' What did Witkin et al. (1976) demonstrate about this claim?",o:["That XYY males are indeed more violent than XY males","That XYY males had higher crime conviction rates, and this was due to higher testosterone levels causing aggression","That XYY males had slightly higher conviction rates, but this was entirely explained by lower educational attainment and socioeconomic disadvantage — not by increased aggression. The 'criminal chromosome' label was scientifically unfounded.","That XYY males are actually more law-abiding than XY males"],a:2,e:"Witkin et al. (1976) studied a birth cohort of 4,139 Danish men. XYY men did have slightly higher criminal conviction rates, but: (1) The crimes were predominantly non-violent property crimes — not aggressive crimes. (2) When socioeconomic status and educational level were controlled for, the difference in conviction rates was almost entirely explained by lower IQ and educational attainment (XYY men average ~10 IQ points below XY). (3) No evidence of inherent aggression or violence. This is a landmark anthropological example of how genetic determinism fails — a biological finding (extra Y chromosome) was wrongly extrapolated to complex social behaviour."},
+  {q:"Down syndrome occurs in three forms. A 28-year-old mother has a child with Down syndrome. Karyotyping of the child shows 46,XX,rob(14;21). What type of Down syndrome is this, and what are the implications?",o:["Standard trisomy 21 — no special family testing needed","Mosaic Down syndrome — mild phenotype expected","Translocation Down syndrome — the child has Robertsonian translocation. The maternal grandmother or mother may be a balanced carrier (45 chromosomes). Family karyotyping is essential — the mother may have 10–15% recurrence risk per pregnancy. This explains why Down syndrome occurred in a young mother (no maternal age effect for translocation type).","Trisomy 21 from Meiosis II non-disjunction — father responsible"],a:2,e:"The three types: (1) Standard trisomy 21 (95%): 47 chromosomes, maternal non-disjunction, maternal age effect. (2) Translocation Down (4%): 46 chromosomes — chr 21 fused to another (usually chr 14). NO maternal age effect — occurs in young mothers. FAMILIAL. Carrier parent has 45 chromosomes. (3) Mosaic Down (1%): 46/47 mix, milder phenotype. In this case, 46,XX,rob(14;21) = translocation type. The mother or grandmother may be a balanced carrier (45,XX,rob(14;21)) with 10–15% recurrence risk. Full family karyotyping is mandatory."},
+  {q:"What is the Philadelphia chromosome, and why is it anthropologically and clinically significant?",o:["A chromosomal deletion associated with Down syndrome","A translocation t(9;22)(q34;q11) producing the BCR-ABL fusion oncogene — associated with Chronic Myeloid Leukaemia (CML). It was the first chromosomal abnormality consistently associated with a specific cancer, proving that chromosomal aberrations can drive malignancy.","A pericentric inversion of chromosome 9, a common population variant","A ring chromosome associated with intellectual disability"],a:1,e:"The Philadelphia chromosome: t(9;22)(q34;q11) — a balanced reciprocal translocation. The ABL proto-oncogene from chr 9 fuses with the BCR gene on chr 22. The BCR-ABL fusion gene produces a constitutively active tyrosine kinase that drives uncontrolled cell proliferation → CML. Discovered by Nowell and Hungerford (1960) in Philadelphia — the first chromosomal rearrangement proven to cause cancer. Clinical significance: imatinib (Gleevec) specifically inhibits the BCR-ABL tyrosine kinase → first targeted cancer therapy → paradigm shift in oncology. Present in ~95% of CML patients."},
+  {q:"In Edwards syndrome (trisomy 18), what is the most pathognomonic (uniquely diagnostic) physical sign?",o:["Brushfield spots on the iris","Cat-like cry in infancy","Clenched fists with overlapping fingers (index finger overlaps the 3rd, and 5th finger overlaps the 4th) combined with rocker-bottom feet","Webbed neck and primary amenorrhoea"],a:2,e:"Clenched fists with overlapping fingers is the hallmark of Edwards syndrome. Specifically: the index finger crosses over the 3rd finger, and the 5th (little) finger crosses over the 4th. This is seen on prenatal ultrasound and at birth. Combined with rocker-bottom feet (convex soles), it is diagnostic of trisomy 18. Cardiac defects occur in ~90%. Prognosis is very poor — 50% die in the first week; less than 10% survive the first year. Differentiating features from other trisomies: Down syndrome has flat face + simian crease; Patau has holoprosencephaly + polydactyly + cleft lip; Edwards has the overlapping fingers + rocker-bottom feet."},
+  {q:"Non-disjunction in Meiosis I versus Meiosis II produce different sets of aneuploid gametes. In Meiosis I non-disjunction (both homologs go to same cell), what gametes are produced?",o:["2 normal gametes + 2 aneuploid gametes","All 4 gametes are aneuploid — 2 disomic (both homologs) + 2 nullisomic (neither homolog). No normal gametes are produced.","1 trisomic gamete + 3 normal gametes","2 trisomic + 2 monosomic gametes"],a:1,e:"Meiosis I non-disjunction: both members of a homologous pair fail to separate. They BOTH go to one secondary oocyte/spermatocyte, and NEITHER goes to the other. After Meiosis II (which divides normally): the cell that received BOTH homologs → 2 disomic gametes (XX or YY for sex chromosomes). The cell that received NEITHER homolog → 2 nullisomic gametes (O — empty). Result: ALL 4 gametes are abnormal. Compare with Meiosis II non-disjunction (sister chromatids fail to separate): only the cell with the non-disjunction produces 2 abnormal gametes (one disomic XX, one nullisomic O); the other cell divides normally → 2 normal gametes. So Meiosis II ND gives 2 abnormal + 2 normal gametes."}
+];
+
+let qi=0,sc=0;
+function init(){qi=0;sc=0;document.getElementById('qa').style.display='block';document.getElementById('qr').style.display='none';draw()}
+function draw(){
+  if(qi>=QS.length){done();return}
+  const q=QS[qi];
+  document.getElementById('qc').textContent=`Question ${qi+1} of ${QS.length}`;
+  document.getElementById('ql').textContent=`Score: ${sc}`;
+  document.getElementById('qp').style.width=((qi/QS.length)*100)+'%';
+  document.getElementById('qt').textContent=(qi+1)+'. '+q.q;
+  const o=document.getElementById('qo');o.innerHTML='';
+  q.o.forEach((txt,i)=>{const b=document.createElement('button');b.className='qopt';b.textContent=txt;b.onclick=()=>ans(i,b);o.appendChild(b)});
+  document.getElementById('qf').className='qfb';document.getElementById('qf').textContent='';
+  document.getElementById('qn').className='qnxt';
+}
+function ans(i,btn){
+  document.querySelectorAll('.qopt').forEach(b=>b.onclick=null);
+  const q=QS[qi],fb=document.getElementById('qf');
+  if(i===q.a){btn.classList.add('correct');fb.className='qfb show ok';fb.textContent='✓ '+q.e;sc++}
+  else{btn.classList.add('wrong');document.querySelectorAll('.qopt')[q.a].classList.add('correct');fb.className='qfb show no';fb.textContent='✗ '+q.e}
+  document.getElementById('qn').className='qnxt show';
+}
+function nxt(){qi++;draw()}
+function done(){
+  document.getElementById('qa').style.display='none';document.getElementById('qr').style.display='block';
+  const p=Math.round((sc/QS.length)*100);
+  document.getElementById('qfin').textContent=sc+'/'+QS.length;
+  document.getElementById('qpct').textContent=p+'% — '+(sc>=9?'A+':sc>=7?'A':sc>=5?'B':'C');
+  const m=['Review chromosomal aberration basics.','Revisit Barr body rule and imprinting.','Good — core cytogenetics solid.','Strong — ready for any 9.4 question.','Excellent — chromosomal genetics mastered.'];
+  document.getElementById('qmsg').textContent=m[Math.min(Math.floor(sc/2),4)];
+}
+function rst(){init()}
+window.addEventListener('load',init);
+</script>
+</body>
+</html>

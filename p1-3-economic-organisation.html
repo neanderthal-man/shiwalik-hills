@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Economic Organisation — UPSC Anthropology Paper 1</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* ── CHAPTER NAV ── */
+.chapter-nav-bar {
+  display: flex; align-items: stretch; gap: 0;
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; margin: 40px 0 20px;
+  background: var(--bg2);
+}
+.chapter-nav-btn {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 16px 20px; text-decoration: none;
+  color: var(--text); transition: background .15s;
+  gap: 4px;
+}
+.chapter-nav-btn:hover { background: var(--white); }
+.chapter-nav-btn.prev { border-right: 1px solid var(--border); }
+.chapter-nav-btn.next { align-items: flex-end; text-align: right; }
+.chapter-nav-btn.disabled { opacity: .35; pointer-events: none; }
+.chapter-nav-label { font-size: 10px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent); }
+.chapter-nav-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.chapter-nav-arrow { font-size: 18px; color: var(--accent); }
+.chapter-nav-dash { display: flex; align-items: center; justify-content: center;
+  padding: 0 14px; font-size: 20px; color: var(--text3);
+  border-right: 1px solid var(--border); }
+@media(max-width:540px) {
+  .chapter-nav-bar { flex-direction: column; }
+  .chapter-nav-btn.prev { border-right: none; border-bottom: 1px solid var(--border); }
+  .chapter-nav-btn.next { align-items: flex-start; text-align: left; }
+}
+</style>
+</head>
+<body class="p1-theme">
+<button class="ham" onclick="toggleSidebar()">☰</button>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar">
+    <a class="sidebar-brand" href="dashboard.html">
+      <div class="brand-name" style="font-size:13px;line-height:1.3">Economic Organisation</div>
+      <div class="brand-sub">← Back to Dashboard</div>
+    </a>
+    <div class="sidebar-nav">
+      <a class="nav-link" href="dashboard.html">← All Units</a>
+      <div class="nav-section-label">CONTENT</div>
+      <a class="nav-link pillar-nav-link" href="#p1"><span class="pillar-dot" style="background:#52b788"></span>Economic Anthropology: Foundations</a>
+      <a class="nav-link pillar-nav-link" href="#p2"><span class="pillar-dot" style="background:#3b82f6"></span>Modes of Production</a>
+      <a class="nav-link pillar-nav-link" href="#p3"><span class="pillar-dot" style="background:#f59e0b"></span>Exchange Systems & Reciprocity</a>
+      <a class="nav-link pillar-nav-link" href="#p4"><span class="pillar-dot" style="background:#ef4444"></span>Market Exchange & Peasant Economy</a>
+      <a class="nav-link pillar-nav-link" href="#p5"><span class="pillar-dot" style="background:#8b5cf6"></span>Property, Land & Economic Change</a>
+      <div class="nav-divider-line"></div>
+      <a class="nav-link" href="#overview">Chapter Overview</a>
+      <a class="nav-link" href="#pyq">Past Year Questions</a>
+      <a class="nav-link" href="#quiz">Practice Quiz</a>
+      <div class="nav-section-label">EXAM FREQUENCY</div>
+      <div class="freq-bar-wrap"><span class="freq-label">Kula Ring & Exchange</span><div class="freq-bar"><div class="freq-fill" style="width:95%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Gift Theory (Mauss)</span><div class="freq-bar"><div class="freq-fill" style="width:90%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Formal vs Substantive</span><div class="freq-bar"><div class="freq-fill" style="width:85%"></div></div></div>
+      <div class="freq-bar-wrap"><span class="freq-label">Peasant Economy</span><div class="freq-bar"><div class="freq-fill" style="width:75%"></div></div></div>
+    </div>
+    <div class="sidebar-footer">Paper 1 · Unit 3</div>
+  </nav>
+
+  <main class="main-content">
+    <div class="chapter-accent-bar"></div>
+    <div class="breadcrumb u1"><a href="dashboard.html">Dashboard</a> › Paper 1 › Economic Organisation</div>
+
+    <section id="overview">
+      <span class="chapter-tag">Paper 1 · Unit 3</span>
+      <h1 class="chapter-title">Economic Organisation<br><em>Modes of Production · Exchange · Reciprocity · Gift Economy · Peasant Economy</em></h1>
+      <p class="chapter-intro">Economic anthropology bridges the gap between abstract economic theory and lived human experience in diverse societies. From the ceremonial exchanges of the Kula Ring to the redistribution networks of peasant communities, this unit examines how societies organize production, distribute resources, and construct meaning through economic relationships. These topics appear with extremely high frequency in UPSC Anthropology Papers and form the theoretical backbone for understanding social organization.</p>
+      <div class="tag-row">
+        <span class="chip">Economic Systems</span>
+        <span class="chip">Exchange Theory</span>
+        <span class="chip">Reciprocity</span>
+        <span class="chip c-gold">⭐ High PYQ Frequency</span>
+        <span class="chip">Gift Economy</span>
+        <span class="chip">Peasant Studies</span>
+      </div>
+      <div class="callout green">💡 <strong>How to use this page:</strong> Work through each pillar systematically. Pay special attention to Malinowski's Kula Ring and Mauss's gift theory — these are questions that repeat almost every 3-4 years. For the quiz, focus on distinguishing between types of reciprocity and understanding Polanyi's framework. When answering PYQs, always cite specific ethnographic examples and scholar names with dates.</div>
+    </section>
+
+    <!-- PILLAR 1 -->
+    <section id="p1a">
+      <div class="pillar-divider" id="p1"><span class="pillar-badge p1c">PILLAR 1</span><span>Economic Anthropology: Foundations & Approaches</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Definition, Scope & Historical Development of Economic Anthropology</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">ECONOMIC<br>ANTHROPOLOGY</div>
+          <div class="v-def-body">The subdiscipline that examines how different societies <strong>organize production, distribution, and consumption</strong> of goods and services — concerned not just with <em>what</em> people produce, but the <strong>social, cultural, and symbolic dimensions</strong> of economic behavior, meaning, and relationships.</div>
+        </div>
+
+        <div class="v-section">Scope of Economic Anthropology</div>
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">Labor & Production</div><div class="v-card-body">How labor is organized; who produces what and for whom</div></div>
+          <div class="v-card c2"><div class="v-card-head">Property Rights</div><div class="v-card-body">Who owns resources, land, tools; communal vs individual claims</div></div>
+          <div class="v-card c3"><div class="v-card-head">Exchange & Distribution</div><div class="v-card-body">How goods circulate — gifts, barter, markets, redistribution</div></div>
+          <div class="v-card c4"><div class="v-card-head">Consumption & Meaning</div><div class="v-card-body">Cultural meanings attached to goods; what counts as "wealth"</div></div>
+          <div class="v-card c5"><div class="v-card-head">Economy–Society Link</div><div class="v-card-body">How economics connects with kinship, religion, and politics</div></div>
+          <div class="v-card c6"><div class="v-card-head">Market Integration</div><div class="v-card-body">How communities respond to globalization and capitalism</div></div>
+        </div>
+
+        <div class="v-section">Historical Development</div>
+        <div class="v-timeline">
+          <div class="v-tl-item"><div class="v-tl-dot"></div><div class="v-tl-content"><strong>Early 20th Century</strong> — Malinowski's fieldwork among Trobriand Islanders showed production and exchange inseparable from kinship and ritual. Western market logic cannot explain all economies.</div></div>
+          <div class="v-tl-item"><div class="v-tl-dot"></div><div class="v-tl-content"><strong>Mid-20th Century</strong> — Great Formalist vs Substantivist debate: Is economic rationality universal (Firth) or embedded in social structures (Polanyi)?</div></div>
+          <div class="v-tl-item"><div class="v-tl-dot"></div><div class="v-tl-content"><strong>Contemporary</strong> — Focus on globalization, inequality, neoliberal markets and how communities maintain alternative economic practices.</div></div>
+        </div>
+
+        <div class="v-highlight">💡 Unlike mainstream economics (which assumes profit-maximizing individuals), economic anthropology asks: <em>What meanings do people attach to production? What social relationships are embedded in exchange?</em></div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Structure answers as: (1) definition emphasizing socio-cultural embeddedness; (2) scope (3–4 areas); (3) historical emergence via Malinowski; (4) major theoretical debates (substantivism vs formalism). Avoid reducing it to "study of non-Western economies."</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 The Substantivist vs Formalist Debate: Core Issues</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head" style="background:#047857">⚖️ SUBSTANTIVIST</div>
+            <div class="v-compare-body">
+              <strong>Champion:</strong> Karl Polanyi, Marshall Sahlins<br><br>
+              <strong>Core Claim:</strong> Economic systems are <em>embedded in</em> social, religious, and political institutions<br><br>
+              <strong>Human Nature:</strong> Behavior governed by kinship duty, religious mandate, political authority — NOT rational self-interest<br><br>
+              <strong>On Market Logic:</strong> Market logic is NOT universal; it is specific to modern industrial capitalism<br><br>
+              <strong>Method:</strong> Study economy in social context; understand how it serves social functions (solidarity, rank, religion)<br><br>
+              <strong>On Gift Exchange:</strong> Gifts fulfill social obligations — kinship, ritual, solidarity
+            </div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head" style="background:#1d4ed8">📊 FORMALIST</div>
+            <div class="v-compare-body">
+              <strong>Champion:</strong> Raymond Firth, neoclassical economists<br><br>
+              <strong>Core Claim:</strong> Economic principles (optimization, rational choice) are <em>universally applicable</em><br><br>
+              <strong>Human Nature:</strong> All humans are rational actors maximizing interests (which may include status, power, social bonds)<br><br>
+              <strong>On Market Logic:</strong> Cost-benefit logic applies everywhere — even gift exchange is strategic<br><br>
+              <strong>Method:</strong> Use mathematical modeling and supply-demand analysis across all cultures<br><br>
+              <strong>On Gift Exchange:</strong> Gifts are strategic — build networks, acquire prestige, create collectible debts
+            </div>
+          </div>
+        </div>
+
+        <div class="v-highlight">🔑 <strong>Key Difference:</strong> Substantivists say <em>social structure determines economy</em>; Formalists say <em>rational actors operate within cultural contexts</em>. The Kula Ring exemplifies this perfectly — social obligation (substantivist) vs reputation-building strategy (formalist).</div>
+
+        <div class="v-highlight" style="background:#fef9c3;border-color:#fde68a;">💡 <strong>Contemporary Synthesis:</strong> Most anthropologists now accept both: economic behavior is constrained by culture AND actors make strategic choices within those constraints.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> For 10-mark question: (1) Substantivist definition + Polanyi's embeddedness; (2) Formalist position + universal rationality; (3) concrete example showing both readings (Kula Ring or potlatch); (4) contemporary synthesis. Never treat it as simple right vs wrong — show philosophical sophistication.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Polanyi's Substantivism and the Concept of Embeddedness</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">EMBEDDEDNESS<br>(Polanyi)</div>
+          <div class="v-def-body">The economy is not an autonomous sphere governed by its own logic, but rather <strong>integrated into the social fabric</strong> — economic decisions are made in pursuit of social goals (kinship bonds, status, ritual obligations, loyalty to chief), not individual profit. — <em>The Great Transformation</em> (1944)</div>
+        </div>
+
+        <div class="v-section">Polanyi's Argument</div>
+        <div class="v-flow">
+          <div class="v-step"><div class="v-step-num">1</div><div class="v-step-body"><strong>Pre-Market Economies:</strong> Economic activity inseparable from kinship obligations, religious practices, and political authority. Production fulfills social roles (son provides for parents; chief maintains followers).</div></div>
+          <div class="v-step"><div class="v-step-num">2</div><div class="v-step-body"><strong>Market Disembeddedness:</strong> Industrial capitalism created a <em>disembedded</em> economy — money becomes universal value, labor becomes commodity, actors pursue profit over social status.</div></div>
+          <div class="v-step"><div class="v-step-num">3</div><div class="v-step-body"><strong>Three Modes of Integration:</strong> Polanyi identified how goods move in ALL societies — reciprocity, redistribution, and market exchange. Most use combinations; one dominates.</div></div>
+        </div>
+
+        <div class="v-section">Polanyi's Three Modes of Economic Integration</div>
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">🔄 Reciprocity</div><div class="v-card-body">Two-way gift exchange with ongoing obligation. Dominant in <strong>egalitarian/foraging societies</strong>. Requires symmetric social relations.</div></div>
+          <div class="v-card c3"><div class="v-card-head">⬆️ Redistribution</div><div class="v-card-body">Centralized collection & reallocation by chief/state. Dominant in <strong>chiefdoms and early states</strong>. Requires asymmetric power.</div></div>
+          <div class="v-card c2"><div class="v-card-head">💰 Market Exchange</div><div class="v-card-body">Supply/demand pricing, money-mediated, impersonal transactions. Specific to <strong>industrial capitalism</strong>. Historically recent.</div></div>
+        </div>
+
+        <div class="v-highlight">⭐ <strong>UPSC Key Quote:</strong> "Economies are embedded in social relations" — Karl Polanyi, <em>The Great Transformation</em> (1944). Disembeddedness created capitalism's efficiency AND its alienation/inequality.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Master this phrase: "Economies are embedded in social relations." Always cite <em>The Great Transformation</em> (1944). Use Kula Ring or potlatch to illustrate embeddedness concretely.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Firth's Formalist Critique: Economics and Rationality in Malay Fishing Communities</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">FIRTH'S<br>FORMALISM</div>
+          <div class="v-def-body">Raymond Firth — researching Malay fishermen, Tikopia, Maori — argued that even in non-Western societies, people are <strong>rational economic actors</strong> who calculate costs/benefits, adapt to market conditions, and pursue advantage. Cultural values provide <em>context</em>, not <em>determinants</em>, of behavior. — <em>We, the Tikopia</em> (1936)</div>
+        </div>
+
+        <div class="v-section">Firth's Key Insights</div>
+        <div class="v-points">
+          <div class="v-point"><strong>Rational Choice Within Culture:</strong> A Malay fisherman decides whether to fish today or perform a ceremony by weighing alternative uses of time and resources — classic cost-benefit.</div>
+          <div class="v-point"><strong>Traditional ≠ Unchanging:</strong> Within cultural constraints, individuals make choices about production, adoption of new techniques, and trading partners. Tradition is context, not constraint.</div>
+          <div class="v-point"><strong>Economic Principles Are Universal:</strong> Optimization theory and supply/demand models apply in pre-capitalist societies. Rationality exists alongside cultural values.</div>
+          <div class="v-point"><strong>Strategic Gift-Giving:</strong> Exchange looks culturally different but underlying logic of rational choice is the same — gifts build networks, acquire prestige, create debts.</div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Formalist Strength</div>
+            <div class="v-compare-body">Allows comparison across cultures; develops general principles; acknowledges individual agency within social contexts; doesn't infantilize non-Western peoples as tradition-bound automatons</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Formalist Criticism</div>
+            <div class="v-compare-body">Imposes Western assumptions about motivation (material gain maximization) on different worldviews; may miss that generosity can be valued over accumulation; culturally specific rationality concept</div>
+          </div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Use Firth to counter substantivism. Key phrase: "Firth argued that economic rationality is universal — people calculate costs and benefits even in non-Western societies." For balance, cite both Firth AND Polanyi, showing contemporary synthesis.</div>
+
+        </div>
+      </div>
+
+      <!-- Scholar card for Pillar 1 -->
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#4c1d95">KPO</div>
+        <div>
+          <div class="scholar-name">Karl Polanyi</div>
+          <div class="scholar-tag">Hungarian-British Economic Historian · 1886-1964 — <em>The Great Transformation</em> (1944)</div>
+          <div class="scholar-text">Polanyi revolutionized economic anthropology by arguing that market economies are historically contingent, not universal. His concept of "embeddedness" — that pre-market economies are embedded in social relations — became foundational to substantivist anthropology. He identified three modes of integration (reciprocity, redistribution, market exchange) that structure how goods and services move through societies, providing a framework used by anthropologists across the discipline.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Quote Polanyi when asked about economic embeddedness or the differences between market and non-market economies. Say: "Polanyi argued that 'economies are embedded in social relations' and identified three modes of economic integration." For a 15-mark question on economic systems, cite his framework and apply it to specific societies.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">RAF</div>
+        <div>
+          <div class="scholar-name">Raymond Firth</div>
+          <div class="scholar-tag">New Zealand Anthropologist · 1901-2002 — <em>We, the Tikopia</em> (1936), formalist economics</div>
+          <div class="scholar-text">Firth pioneered the formalist approach in economic anthropology, arguing that rationality and cost-benefit calculation operate in all human societies. Through decades of fieldwork among Polynesian and Malay communities, he demonstrated that "traditional" peoples are not trapped by custom but rather make strategic economic choices within cultural contexts. His work showed that economic principles are universal even if their application varies culturally.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Use Firth to present the formalist counter to substantivism. Say: "Firth argued that economic rationality is universal, and even in non-Western societies people calculate costs and benefits strategically." For the substantivist-formalist debate question, cite Firth's evidence that traditional societies adapt economically and are not bound by unchanging custom.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 2 -->
+    <section id="p2a">
+      <div class="pillar-divider" id="p2"><span class="pillar-badge p2c">PILLAR 2</span><span>Modes of Production: Marx, History, and Human Society</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Karl Marx's Contribution to Understanding Economic Systems</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">MODE OF<br>PRODUCTION</div>
+          <div class="v-def-body">Marx's framework: the combination of <strong>productive forces</strong> (tools, labor, knowledge) and <strong>relations of production</strong> (who owns resources, who controls labor) that forms the economic base on which social superstructure (kinship, politics, ideology) is built.</div>
+        </div>
+
+        <div class="v-section">Marx's Historical Stages (with critiques)</div>
+        <div class="v-timeline">
+          <div class="v-tl-item"><div class="v-tl-dot"></div><div class="v-tl-content"><strong>Primitive Communism</strong> — Earliest societies; communal property; egalitarian relations of production. No class conflict.</div></div>
+          <div class="v-tl-item"><div class="v-tl-dot"></div><div class="v-tl-content"><strong>Ancient Slavery</strong> — Greek/Roman economies; slave labor; owner vs slave class division.</div></div>
+          <div class="v-tl-item"><div class="v-tl-dot"></div><div class="v-tl-content"><strong>Feudalism</strong> — Medieval; lords own land, serfs work it; tribute and labor obligations.</div></div>
+          <div class="v-tl-item"><div class="v-tl-dot"></div><div class="v-tl-content"><strong>Capitalism</strong> — Industrial; wage labor; capitalists own means of production; profit motive dominates. [⚠️ Schema criticized as Eurocentric by anthropologists]</div></div>
+        </div>
+
+        <div class="v-section">Key Marxist Questions for Anthropologists</div>
+        <div class="v-points">
+          <div class="v-point"><strong>Who controls means of production?</strong> (land, tools, resources — who owns them, who is excluded)</div>
+          <div class="v-point"><strong>What are relations of production?</strong> (social relationships organizing labor and resource control — egalitarian? feudal? capitalist?)</div>
+          <div class="v-point"><strong>How is surplus extracted?</strong> (goods beyond subsistence needs — who produces it, who takes it, how is this justified?)</div>
+          <div class="v-point"><strong>How does the system reproduce itself?</strong> (ideologically — religion, law, culture — legitimizing the production relations)</div>
+        </div>
+
+        <div class="v-highlight">⚠️ <strong>Critical Note:</strong> Marx's historical stages are Eurocentric and don't fit non-Western societies well. Use his framework of productive forces + relations of production as analytical tools, not as rigid historical sequence.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Don't overuse Marx. Cite his framework, then show how specific societies diverge from his model. Say: "While Marx identified capitalism as a distinct mode, anthropological evidence shows diverse production systems that don't fit his schema."</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Foraging (Hunting-Gathering) Economies: Production and Organization</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-section">Core Characteristics of Foraging Economies</div>
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">Low Population Density</div><div class="v-card-body">Small bands move seasonally to follow resources; no permanent settlements required</div></div>
+          <div class="v-card c2"><div class="v-card-head">Egalitarian Organization</div><div class="v-card-body">No permanent leaders or classes; decisions consensual; no coercive authority</div></div>
+          <div class="v-card c3"><div class="v-card-head">Communal Property</div><div class="v-card-body">Land and resources collectively owned; access unrestricted by birth or status</div></div>
+          <div class="v-card c4"><div class="v-card-head">Immediate Return</div><div class="v-card-body">Food consumed soon after acquisition; minimal storage; minimal debt or deferred exchange</div></div>
+          <div class="v-card c5"><div class="v-card-head">Simple Productive Forces</div><div class="v-card-body">Digging sticks, spears, nets + deep environmental knowledge. Egalitarian relations of production.</div></div>
+          <div class="v-card c6"><div class="v-card-head">Demand Sharing</div><div class="v-card-body">Anyone can demand goods from anyone; hoarding is shameful; leveling mechanisms prevent accumulation</div></div>
+        </div>
+
+        <div class="v-highlight">⭐ <strong>Sahlins' "Original Affluent Society" (1972):</strong> Foragers were affluent because they had <em>modest wants and ample leisure</em> — worked fewer hours than agriculturalists, shared widely, satisfied with simple possessions. Challenges evolutionary assumption that scarcity is natural.</div>
+
+        <div class="v-section">Division of Labor in Foraging Societies</div>
+        <div class="v-table">
+          <table>
+            <thead><tr><th>Group</th><th>Primary Activity</th><th>% of Diet (Typical)</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Adult Men</td><td>Hunt large game</td><td>20–40%</td><td>Prestige but no coercive power</td></tr>
+              <tr><td>Adult Women</td><td>Gather plants, hunt small animals</td><td>60–80%</td><td>Critical subsistence providers</td></tr>
+              <tr><td>Children</td><td>Gradually acquire skills</td><td>—</td><td>Learning by participation</td></tr>
+              <tr><td>Elders</td><td>Knowledge transmission, decision-making</td><td>—</td><td>Elevated status through knowledge</td></tr>
+              <tr><td>Shamans/Healers</td><td>Ritual, medicine</td><td>—</td><td>Prestige, no coercive authority</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-sites">
+          <div class="v-site"><div class="v-site-name">!Kung San (Kalahari)</div><div class="v-site-detail">Classic case: ~15 hrs/week work; sharing norms enforced; egalitarianism maintained through ridicule of boastful hunters</div></div>
+          <div class="v-site"><div class="v-site-name">Aboriginal Australians</div><div class="v-site-detail">Rich material culture; complex ceremony; territorial rights transmitted through Dreaming tracks</div></div>
+          <div class="v-site"><div class="v-site-name">Pacific Coast Peoples</div><div class="v-site-detail">Rich marine resources → sedentary villages, complex art, hereditary rank — showing foraging ≠ uniformly simple</div></div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Don't make all foragers sound identical — variation by environment is key. Structure: (1) characteristics; (2) communal property; (3) Sahlins's affluent society; (4) variation examples. For UPSC: foraging societies developed non-capitalist solutions to economic organization.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Pastoral, Horticultural, and Agricultural Modes of Production</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-table">
+          <table>
+            <thead>
+              <tr><th>Feature</th><th>🐄 Pastoral</th><th>🌿 Horticultural</th><th>🌾 Agricultural</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Subsistence Base</strong></td><td>Herding domesticated animals</td><td>Hand-tool cultivation, slash-and-burn</td><td>Intensive plow/irrigation farming</td></tr>
+              <tr><td><strong>Mobility</strong></td><td>Regular seasonal movement</td><td>Semi-sedentary; plot rotation</td><td>Sedentary; permanent villages/cities</td></tr>
+              <tr><td><strong>Environments</strong></td><td>Grasslands, steppes, deserts, tundra</td><td>Tropical forests, hills</td><td>Fertile plains, river valleys</td></tr>
+              <tr><td><strong>Property in Land</strong></td><td>Communal grazing rights; animals individually owned</td><td>Communal forest; family garden plots</td><td>Private/family land; strong tenure rights</td></tr>
+              <tr><td><strong>Population Density</strong></td><td>Low-medium</td><td>Low-medium</td><td>High; supports cities</td></tr>
+              <tr><td><strong>Social Stratification</strong></td><td>Varies; wealth = herd size; some pastoralists develop nobles</td><td>Range from egalitarian to ranked chiefdoms</td><td>Strong stratification; classes; states</td></tr>
+              <tr><td><strong>Surplus & Redistribution</strong></td><td>Delayed return; animals as capital</td><td>Moderate surplus enables ritual specialization</td><td>Large surplus supports non-producers (priests, warriors, artisans)</td></tr>
+              <tr><td><strong>Examples</strong></td><td>Bedouin, Maasai, Mongols, Nuer</td><td>Yanomami, Trobriand Islanders, many Pacific peoples</td><td>Indian peasants, Chinese rice farmers, European feudal serfs</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-highlight">🔑 <strong>Key Pattern:</strong> Pastoral → animal property creates ranking. Horticulture → moderate surplus enables ritual complexity. Agriculture → large surplus → states → stratification → writing, metallurgy, empire — but also unprecedented inequality.</div>
+
+        <div class="v-mnemonic">🧠 <strong>Memory:</strong> <strong>P–H–A</strong> = Progressive intensification: Pastoral (mobile, animal-based) → Horticultural (hand tools, slash-burn) → Agricultural (plow, sedentary, state-forming). Each step: ↑ population density, ↑ surplus, ↑ inequality, ↑ complexity.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Emphasize how each mode creates different property relations and different inequality. The connection: agriculture → surplus → states → stratification. These are NOT locked categories — societies transition, combine modes, vary within types.</div>
+
+        </div>
+      </div>
+
+      <!-- Scholar card for Pillar 2 -->
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">MES</div>
+        <div>
+          <div class="scholar-name">Marshall Sahlins</div>
+          <div class="scholar-tag">American Anthropologist · 1930-2021 — <em>Stone Age Economics</em> (1972), "original affluent society"</div>
+          <div class="scholar-text">Sahlins fundamentally reframed understanding of foraging economies with the concept of the "original affluent society" — arguing that hunter-gatherers were affluent not because of abundance but because of modest wants and ample leisure time. He demonstrated that foraging is not a desperate struggle for survival but a relatively secure subsistence strategy with significant free time. His work challenged evolutionary assumptions that progress from foraging to agriculture was necessary improvement and showed the economic rationality of different subsistence strategies.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Sahlins when discussing foraging economies or economic systems: "Sahlins argued that foraging societies were 'original affluent societies' with modest wants and ample leisure." For a comparative question on economic systems, use his concept to challenge Western assumptions about scarcity. Say: "Unlike capitalist societies focused on accumulation, foraging societies achieved affluence through limiting consumption and maximizing leisure."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 3 -->
+    <section id="p3a">
+      <div class="pillar-divider" id="p3"><span class="pillar-badge p3c">PILLAR 3</span><span>Exchange Systems: Reciprocity, Redistribution & The Kula Ring</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 The Kula Ring: Malinowski's Foundational Ethnography</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">KULA RING</div>
+          <div class="v-def-body">Ceremonial exchange system among Trobriand Islanders and Melanesian neighbors, documented by Malinowski in <em>Argonauts of the Western Pacific</em> (1922). Two valuables — <strong>armshells (mwali)</strong> and <strong>necklaces (soulava)</strong> — circulate in <strong>opposite directions</strong> around a ring of islands. Not barter, but prestige-building relationship exchange.</div>
+        </div>
+
+        <div class="v-section">How the Kula Ring Works</div>
+        <div class="v-flow">
+          <div class="v-step"><div class="v-step-num">1</div><div class="v-step-body"><strong>Two Valuables, Opposite Directions:</strong> Armshells (mwali) circulate <em>clockwise</em>; necklaces (soulava) circulate <em>counter-clockwise</em> across the island ring.</div></div>
+          <div class="v-step"><div class="v-step-num">2</div><div class="v-step-body"><strong>No Practical Utility:</strong> Neither armshells nor necklaces are eaten, worn regularly, or used in production. Value is entirely social and symbolic.</div></div>
+          <div class="v-step"><div class="v-step-num">3</div><div class="v-step-body"><strong>Long Canoe Voyages:</strong> Men undertake dangerous sea expeditions to distant islands, requiring sophisticated navigation and building of trading partnerships over years or decades.</div></div>
+          <div class="v-step"><div class="v-step-num">4</div><div class="v-step-body"><strong>Story Circulates with Valuables:</strong> "This armshell traveled through thirty islands; I got it from chief X — now I give it to you." Each piece carries its history, accumulating prestige with each holder.</div></div>
+          <div class="v-step"><div class="v-step-num">5</div><div class="v-step-body"><strong>Accompanying Gimwali (Barter):</strong> Alongside the ceremonial Kula exchange, participants also conduct practical barter (gimwali) for utilitarian goods — food, pots, tools. But the two systems are kept strictly separate.</div></div>
+        </div>
+
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">Social Function</div><div class="v-card-body">Creates & maintains long-distance partnerships; establishes trust between communities</div></div>
+          <div class="v-card c2"><div class="v-card-head">Prestige Function</div><div class="v-card-body">Famous valuables increase giver's renown; accumulating Kula partners = status</div></div>
+          <div class="v-card c3"><div class="v-card-head">Political Function</div><div class="v-card-body">Chiefs with most Kula partners = greatest influence; exchange = political power</div></div>
+          <div class="v-card c4"><div class="v-card-head">Economic Function</div><div class="v-card-body">Kula voyages enable practical trade (gimwali) that couldn't otherwise occur between distant islands</div></div>
+        </div>
+
+        <div class="v-highlight">⭐ <strong>Why the Kula Ring Matters:</strong> Proves that exchange is NOT primarily about acquiring useful goods but about <em>creating and maintaining social relationships, accumulating prestige, and validating status</em>. The economy is embedded in social meaning. — Polanyi's substantivism in action.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> This is the #1 most-asked topic. Structure: (1) definition; (2) two objects, two directions; (3) no practical utility; (4) prestige accumulation function; (5) gimwali distinction. Always cite Malinowski's <em>Argonauts of the Western Pacific</em> (1922). Use to illustrate the debate between substantivist (social obligation) vs formalist (strategic reputation-building) readings.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Marcel Mauss and the Theory of the Gift: Obligation and Reciprocity</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">MAUSS'S<br>GIFT THEORY</div>
+          <div class="v-def-body">Marcel Mauss, <em>The Gift</em> (1925, <em>Essai sur le don</em>): Gifts are not freely given but <strong>obligate the recipient and create chains of reciprocal debt</strong>. Gifts carry the "hau" (spirit) of the giver, compelling return. Exchange creates and maintains social bonds through obligation.</div>
+        </div>
+
+        <div class="v-section">The Three Obligations of Gift Exchange</div>
+        <div class="v-flow">
+          <div class="v-step"><div class="v-step-num">1</div><div class="v-step-body"><strong>Obligation to Give:</strong> Generosity is a social virtue; refusing to give signals breakdown of relationship, hostility, or contemptible greed.</div></div>
+          <div class="v-step"><div class="v-step-num">2</div><div class="v-step-body"><strong>Obligation to Receive:</strong> Refusing a gift is an insult — it refuses the relationship itself. You must accept what is offered to maintain social bonds.</div></div>
+          <div class="v-step"><div class="v-step-num">3</div><div class="v-step-body"><strong>Obligation to Reciprocate:</strong> Failing to return a gift creates inferiority and dependence. You must give back (not necessarily immediately, not necessarily equivalently) to restore balance.</div></div>
+        </div>
+
+        <div class="v-highlight">🌀 <strong>HAU (Spirit of the Gift):</strong> Polynesian concept used by Mauss — a gift retains the spiritual essence of the giver. When you give, you give part of yourself; the recipient must return it because it compels them. This reveals that gift exchange is not purely economic but <em>embedded in spiritual and social reality</em>.</div>
+
+        <div class="v-section">Key Examples</div>
+        <div class="v-sites">
+          <div class="v-site"><div class="v-site-name">Potlatch (Pacific Northwest)</div><div class="v-site-detail">Chiefs give away vast quantities of goods (blankets, food, copper plates) — conspicuous generosity demonstrates power. Rival chiefs must give even more or lose status. Destroyed by Canadian government 1885 as "wasteful."</div></div>
+          <div class="v-site"><div class="v-site-name">Kula Ring (Trobriand)</div><div class="v-site-detail">Armshells and necklaces exchanged ceremonially — each piece carries history of holders, accumulating prestige. Demonstrates all three obligations in action.</div></div>
+          <div class="v-site"><div class="v-site-name">Polynesian Hau</div><div class="v-site-detail">Forest gifts in Māori society — if you give me forest game and I give it to a third person, the hau of the forest demands something be returned to you. The spirit travels with the gift.</div></div>
+        </div>
+
+        <div class="v-highlight">⭐ <strong>Key Insight:</strong> Gifts appear freely given but are actually the <em>strongest obligations</em>. Western assumption that gifts are voluntary with no expectation of return is culturally specific. Gift exchange maintains reciprocal relationships because the flow of gifts <em>IS</em> the flow of social relationship itself.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Always cite <em>The Gift</em> (1925) and "hau." For any question on gift exchange or reciprocity, state the three obligations clearly. Apply to modern examples: birthday gifts, dowry, bride-price — all carry Mauss's logic of obligation.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Sahlins's Reciprocity Types: Generalized, Balanced, and Negative</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-highlight">⭐ <strong>Sahlins's Typology</strong> (<em>Stone Age Economics</em>, 1972): Reciprocity varies by <strong>social distance between exchangers</strong> and <strong>time between giving and returning</strong>. Three fundamental types:</div>
+
+        <div class="v-table">
+          <table>
+            <thead>
+              <tr><th>Type</th><th>Social Distance</th><th>Time for Return</th><th>Equivalence</th><th>Logic</th><th>Example</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Generalized</strong></td><td>Close kin (family)</td><td>Indefinite / Never required</td><td>Not tracked</td><td>Relationship > material balance; long-term sharing</td><td>Parents giving to children; sibling sharing; hospitality</td></tr>
+              <tr><td><strong>Balanced</strong></td><td>Distant kin / Neighbors</td><td>Months to a year</td><td>Roughly equivalent</td><td>Relationship valued but explicit expectation of return</td><td>Kula partners; trade partnerships; labor exchange</td></tr>
+              <tr><td><strong>Negative</strong></td><td>Strangers / Potential enemies</td><td>Immediate (or never)</td><td>Seek advantage</td><td>Getting maximum from transaction; self-interest</td><td>Barter haggling; dowry disputes; raid; warfare</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-highlight">🔑 <strong>Kinship-Distance Correlation:</strong> The closer the social relationship, the more generous the giving (generalized). The more distant or hostile the relationship, the more calculating and competitive (negative). Reciprocity type maps onto social structure.</div>
+
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">Generalized: "Give and Forget"</div><div class="v-card-body">No accounting, no time limit. If return never comes, giver may slowly distance but won't demand. Foundation of family solidarity.</div></div>
+          <div class="v-card c3"><div class="v-card-head">Balanced: "Give and Expect"</div><div class="v-card-body">Explicit expectation of equivalent return within reasonable time. Failure to reciprocate damages relationship and reputation.</div></div>
+          <div class="v-card c5"><div class="v-card-head">Negative: "Get the Better Deal"</div><div class="v-card-body">Includes not just haggling but also theft, raid, and warfare — all are forms of "getting things from others" without giving equivalent back.</div></div>
+        </div>
+
+        <div class="v-mnemonic">🧠 <strong>Memory:</strong> <strong>G–B–N</strong> (Generous-Balanced-Negative) = Close → Distant. As social distance increases, generosity decreases and calculation increases.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Always cite Sahlins and <em>Stone Age Economics</em> (1972). The three-type framework is the standard answer for any reciprocity question. Show you understand the social distance correlation — it's not just about exchange but about the relationship itself.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Polanyi's Three Forms of Exchange: Reciprocity, Redistribution, Market</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-section">Polanyi's Three Modes of Economic Integration</div>
+        <div class="v-cards">
+          <div class="v-card c1">
+            <div class="v-card-head">🔄 Reciprocity</div>
+            <div class="v-card-body">
+              <strong>Nature:</strong> Two-way, gift-like exchange creating mutual obligation<br>
+              <strong>Social Requirement:</strong> Symmetric social relations (both parties are social equals or kin)<br>
+              <strong>Time:</strong> "I give now; you give later" — no immediate accounting<br>
+              <strong>Dominant In:</strong> Foraging bands, egalitarian societies<br>
+              <strong>Example:</strong> Kula Ring, !Kung San sharing, family gifts
+            </div>
+          </div>
+          <div class="v-card c3">
+            <div class="v-card-head">⬆️ Redistribution</div>
+            <div class="v-card-body">
+              <strong>Nature:</strong> Goods flow up to a central authority, then redistributed outward<br>
+              <strong>Social Requirement:</strong> Asymmetric relations — authority to concentrate + distribute<br>
+              <strong>Time:</strong> Tax/tribute → storage → redistribution for public use<br>
+              <strong>Dominant In:</strong> Chiefdoms, early states, temple economies<br>
+              <strong>Example:</strong> Hawaiian chiefdoms, Aztec tribute, modern taxation
+            </div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">💰 Market Exchange</div>
+            <div class="v-card-body">
+              <strong>Nature:</strong> Buy/sell at supply-demand prices; money-mediated; impersonal<br>
+              <strong>Social Requirement:</strong> Disembedded economy; money as universal exchange medium<br>
+              <strong>Time:</strong> Immediate; once paid, parties owe nothing more<br>
+              <strong>Dominant In:</strong> Industrial capitalism (historically recent!)<br>
+              <strong>Example:</strong> Supermarket, stock exchange, wage labor
+            </div>
+          </div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">In Practice</div>
+            <div class="v-compare-body">Most societies use <em>combinations</em> of all three. Even modern capitalism retains reciprocal gift exchange (family gifts, Christmas) and redistribution (taxation, welfare). The question is: which mode <strong>dominates</strong>?</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Historical Sequence</div>
+            <div class="v-compare-body">Reciprocity emerged first (foraging bands). Redistribution emerged with chiefly societies. Market exchange is historically most recent — specific to conditions of industrial production + wage labor + disembeddedness.</div>
+          </div>
+        </div>
+
+        <div class="v-highlight">⭐ <strong>Polanyi's Critical Point:</strong> Market exchange is NOT natural or universal — it is a historically contingent product of specific conditions. This challenges the assumption that "free markets" are the inevitable endpoint of human economic evolution.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Apply this framework by asking: "Which mechanisms operate in this society, and in what proportion?" Use specific examples: forager bands (reciprocity dominant), Polynesian chiefdom (redistribution dominant), modern India (market dominant, but reciprocity in family, redistribution through state welfare).</div>
+
+        </div>
+      </div>
+
+      <!-- Scholar card for Pillar 3 -->
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">BMA</div>
+        <div>
+          <div class="scholar-name">Bronislaw Malinowski</div>
+          <div class="scholar-tag">Polish-British Ethnographer · 1884-1942 — <em>Argonauts of the Western Pacific</em> (1922), Kula Ring</div>
+          <div class="scholar-text">Malinowski's ethnography of Trobriand Islander exchange systems, especially the Kula Ring, revolutionized anthropological understanding of non-Western economics. His work demonstrated that exchange was fundamentally about creating and maintaining relationships, not acquiring practical goods — challenging economic assumptions. He showed that the Kula's valuables (armshells, necklaces) had no utility but high prestige value, revealing that economic systems are embedded in social, ritual, and prestige considerations.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Malinowski for the Kula Ring and gift exchange. Say: "Malinowski documented the Kula Ring among the Trobriand Islanders, showing that exchange of valuables creates long-distance relationships and validates prestige status." For any question on exchange systems, reference <em>Argonauts of the Western Pacific</em> (1922). Use Kula as the exemplary case of prestige-driven, relationship-creating exchange system.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#4c1d95">MMA</div>
+        <div>
+          <div class="scholar-name">Marcel Mauss</div>
+          <div class="scholar-tag">French Sociologist · 1872-1950 — <em>The Gift</em> (Essai sur le don, 1925)</div>
+          <div class="scholar-text">Mauss's brief but foundational essay on gift exchange revealed that gifts obligate recipients through three mechanisms: obligation to give, obligation to receive, and obligation to reciprocate. His concept of hau (spirit of the gift) showed gift exchange as spiritually compelled reciprocal obligation, not freely given. His work became central to understanding potlatch, Kula, and all gift economies, demonstrating that gift exchange maintains social bonds and validates status across cultures.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Mauss when asked about gift exchange or obligation: "Mauss argued that gifts create three obligations: to give, receive, and reciprocate." Use potlatch examples: "A potlatching chief demonstrates wealth and status by giving away goods, which obligates others to reciprocate or lose prestige." For theoretical questions on exchange, cite Mauss on the obligatory nature of gifts and hau concept.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 4 -->
+    <section id="p4a">
+      <div class="pillar-divider" id="p4"><span class="pillar-badge p4c">PILLAR 4</span><span>Market Exchange, Money & Peasant Economies</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Market Exchange vs Non-Market Economies: Characteristics and Implications</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head" style="background:#047857">🏪 MARKET ECONOMIES</div>
+            <div class="v-compare-body">
+              <strong>Price Mechanism:</strong> Fluctuates by supply/demand — not fixed by authority or tradition<br><br>
+              <strong>Money:</strong> Universal exchange medium; any good can be traded for any other<br><br>
+              <strong>Transactions:</strong> Impersonal — buyer/seller have no relationship beyond the deal<br><br>
+              <strong>Orientation:</strong> Profit maximization; competition; accumulation<br><br>
+              <strong>Transaction Logic:</strong> Transaction is the <em>end</em> — once paid, parties owe nothing<br><br>
+              <strong>Value:</strong> Commodified — everything has a monetary price; labor = wage
+            </div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head" style="background:#1d4ed8">🎁 NON-MARKET ECONOMIES</div>
+            <div class="v-compare-body">
+              <strong>Price Mechanism:</strong> Customary values — a bride is worth X cows; traditional equivalences<br><br>
+              <strong>Money:</strong> May exist (as prestige objects, bride-wealth) but does NOT create market exchange<br><br>
+              <strong>Transactions:</strong> Embedded in social relationships; creates ongoing obligations<br><br>
+              <strong>Orientation:</strong> Social status, kinship duty, ritual fulfillment, group solidarity<br><br>
+              <strong>Transaction Logic:</strong> Transaction is the <em>beginning</em> of a relationship — creates obligation<br><br>
+              <strong>Value:</strong> Socially constructed — objects have symbolic value tied to social context
+            </div>
+          </div>
+        </div>
+
+        <div class="v-highlight">🔑 <strong>Key Insight:</strong> Buying a coffee in a market café is anonymous — once paid, done. Exchanging gifts with a Trobriand trading partner creates <em>ongoing obligation and relationship</em>. The presence of money does NOT automatically create market exchange — money exists in non-market economies too (as bride-wealth, prestige objects, tribute).</div>
+
+        <div class="v-points">
+          <div class="v-point"><strong>Spheres of Exchange:</strong> Many societies have separate spheres where only certain goods can be exchanged for certain others. Breach of sphere boundaries (converting prestige goods to food) violates social norms.</div>
+          <div class="v-point"><strong>Conversion & Profit:</strong> Entrepreneurs in non-market economies gain by converting between spheres at favorable rates — this is how individual profit-seeking enters non-market systems.</div>
+          <div class="v-point"><strong>Market Penetration:</strong> When market exchange enters non-market economies, it disrupts social relationships by commodifying things that were previously embedded in social meaning (land, labor, traditional goods).</div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> The key contrast: in markets, exchange ends the relationship; in non-markets, exchange begins and maintains it. Use this when discussing gift exchange, reciprocity, or the impact of market penetration on traditional societies.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Peasant Economies: Definition, Characteristics, and Social Organization</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">PEASANT<br>ECONOMY</div>
+          <div class="v-def-body">Rural agricultural producers who own small plots and produce primarily for <strong>subsistence</strong> while contributing surplus to landowners/states through rent, taxation, or tribute. <em>Partially integrated into markets, partially self-sufficient.</em> — Wolf, <em>Peasants</em> (1966)</div>
+        </div>
+
+        <div class="v-section">Key Characteristics</div>
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">Subsistence First</div><div class="v-card-body">Family farm must feed itself; market participation is secondary to survival ("safety first" principle)</div></div>
+          <div class="v-card c2"><div class="v-card-head">Land-Based Livelihoods</div><div class="v-card-body">Cultivate same plot across generations; localized ecological knowledge embedded in practice</div></div>
+          <div class="v-card c3"><div class="v-card-head">Family Labor</div><div class="v-card-body">Not wage laborers; household supplies labor; seasonal wage work may supplement income</div></div>
+          <div class="v-card c4"><div class="v-card-head">Multi-Resource Management</div><div class="v-card-body">Farming + herding + fishing + forest products combined; diversification reduces risk</div></div>
+          <div class="v-card c5"><div class="v-card-head">Dependency Relationships</div><div class="v-card-body">Dependent on landlords for land rights, merchants for credit, states for tax demands — structural subordination</div></div>
+          <div class="v-card c6"><div class="v-card-head">Reciprocal Labor Exchanges</div><div class="v-card-body">Shared ceremonies, rotating labor groups (like India's <em>parma/seeri</em>), community solidarity mechanisms</div></div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Peasant vs Farmer</div>
+            <div class="v-compare-body">Farmer: produces primarily for market profit; cash-crop oriented; uses hired labor. Peasant: subsistence-first, family labor, partially outside market.</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Peasant vs Serf/Slave</div>
+            <div class="v-compare-body">Serf/slave: no land rights; completely coerced. Peasant: owns or has use-rights to land (insecure and conditional, but real).</div>
+          </div>
+        </div>
+
+        <div class="v-highlight">📚 <strong>Wolf's Analysis</strong> (<em>Peasants</em>, 1966): Peasants exist at the intersection of subsistence and market, local and global. Their "fund of rent" (surplus extracted by landlords/states) constrains their "fund of replacement" (subsistence reproduction). When rent extraction is too high, peasants enter crisis — the basis of peasant revolts.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Distinguish peasant from farmer (commercial orientation) and serf (coercion, no land rights). Always cite Wolf. Key point: peasant economy is DUAL — subsistence logic + market integration simultaneously.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Bride-Price, Bride-Wealth, and Dowry: Economic and Social Dimensions</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head" style="background:#047857">💰 BRIDE-PRICE (Bride-Wealth)</div>
+            <div class="v-compare-body">
+              <strong>Direction:</strong> Groom's family → Bride's family<br><br>
+              <strong>Medium:</strong> Cattle, goods, prestige items (not usually money)<br><br>
+              <strong>Logic:</strong> Compensation for bride's labor and reproductive capacity leaving the lineage; establishes husband's rights<br><br>
+              <strong>Timing:</strong> Spread over time — creates ongoing economic relationship between families<br><br>
+              <strong>Common In:</strong> Sub-Saharan Africa, Melanesia, parts of Asia<br><br>
+              <strong>Signal:</strong> High bride-price = valuable women; indicates women's productive/reproductive worth<br><br>
+              <strong>Function:</strong> Creates alliances between lineages; bonds families through economic obligation
+            </div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head" style="background:#1d4ed8">👰 DOWRY</div>
+            <div class="v-compare-body">
+              <strong>Direction:</strong> Bride's family → Groom's family (through bride)<br><br>
+              <strong>Medium:</strong> Property, goods, cash — bride's share of family inheritance<br><br>
+              <strong>Logic:</strong> Establishes bride's status in new household; protects her interests; pre-mortem inheritance<br><br>
+              <strong>Timing:</strong> Given at marriage, establishes new household<br><br>
+              <strong>Common In:</strong> Europe, Mediterranean, India, East Asia (historically)<br><br>
+              <strong>Signal:</strong> Large dowry = valuable alliance; indicates family wealth and bride's quality<br><br>
+              <strong>Function:</strong> Obliges groom's family to treat bride well; protects female property rights
+            </div>
+          </div>
+        </div>
+
+        <div class="v-highlight">⚠️ <strong>Critical Distinction:</strong> Bride-price systems emphasize women's VALUE (high price = valuable); dowry systems can incentivize female devaluation when sons receive property and daughters cost the family. India's dowry deaths linked to this economic logic — dowry becomes not bride's inheritance but groom's extortion.</div>
+
+        <div class="v-points">
+          <div class="v-point"><strong>Both Are Economic Alliance Systems:</strong> Not simple "buying a bride." Both create economic relationships between families, establish rights and obligations, and are embedded in kinship politics.</div>
+          <div class="v-point"><strong>Hypergamy and Dowry:</strong> In societies with hypergamy (women marry up), dowry is paid to secure a higher-status groom. Higher-status grooms command higher dowry, creating stratified marriage markets.</div>
+          <div class="v-point"><strong>Brideservice:</strong> Alternative to bride-price — groom works for bride's family for a period instead of paying goods. Found in some foraging societies (e.g., !Kung San).</div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Never treat bride-price as "buying" women — explain its social logic (compensation, alliance, rights). Apply Mauss's gift theory: both systems create obligations between families. Connect India's dowry system to female infanticide and dowry deaths — economic anthropology meets social problems.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 The Green Revolution and Agricultural Economic Change</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-section">The Green Revolution: Agricultural Transformation</div>
+        <div class="v-flow">
+          <div class="v-step"><div class="v-step-num">1</div><div class="v-step-body"><strong>Technological Introduction (1960s–70s):</strong> High-yield crop varieties (HYVs), chemical fertilizers, pesticides, irrigation technology introduced in Asia, Africa, Latin America. Dramatically increased food production.</div></div>
+          <div class="v-step"><div class="v-step-num">2</div><div class="v-step-body"><strong>Subsistence → Market Shift:</strong> Agriculture transformed from subsistence-oriented (traditional seeds, organic methods) to <em>capital-intensive, market-oriented production dependent on purchased inputs</em>.</div></div>
+          <div class="v-step"><div class="v-step-num">3</div><div class="v-step-body"><strong>New Dependencies Created:</strong> Peasants became dependent on commercial seed companies (hybrid seeds require annual repurchase), fertilizer dealers, pesticide suppliers, and banks for credit.</div></div>
+          <div class="v-step"><div class="v-step-num">4</div><div class="v-step-body"><strong>Stratification Accelerated:</strong> Wealthy peasants with good land and credit access increased yields and expanded. Poor peasants fell into debt and lost land. Landless laborers faced mechanization displacing jobs.</div></div>
+          <div class="v-step"><div class="v-step-num">5</div><div class="v-step-body"><strong>Social Relations Transformed:</strong> Traditional patron-client relationships weakened; reciprocal labor exchanges replaced by wage labor; ceremonies declined as time was commodified.</div></div>
+        </div>
+
+        <div class="v-section">Social Consequences</div>
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">↑ Inequality</div><div class="v-card-body">Rich peasants → capitalist farmers. Poor peasants → landless laborers or urban migrants. Rural class polarization.</div></div>
+          <div class="v-card c2"><div class="v-card-head">Seed Dependency</div><div class="v-card-body">Traditional seed varieties lost. Hybrid seeds require annual purchase. Biodiversity reduced. Corporate control of food system.</div></div>
+          <div class="v-card c3"><div class="v-card-head">Social Erosion</div><div class="v-card-body">Community labor exchange, ceremonies, and traditional festivals declined as market logic replaced reciprocal norms.</div></div>
+          <div class="v-card c4"><div class="v-card-head">Environmental Costs</div><div class="v-card-body">Chemical runoff, soil degradation, groundwater depletion, loss of agricultural biodiversity — ecological costs externalized.</div></div>
+          <div class="v-card c5"><div class="v-card-head">Gender Effects</div><div class="v-card-body">Women often excluded from new agricultural technologies and credit; men gained more control; women's work devalued as unpaid.</div></div>
+          <div class="v-card c6"><div class="v-card-head">"Peasant Economy Crisis"</div><div class="v-card-body">Traditional peasant self-sufficiency undermined; market dependence without market rewards for most. Wolf's "peasantry squeezed from both sides."</div></div>
+        </div>
+
+        <div class="v-highlight">💡 <strong>Anthropological Assessment:</strong> The Green Revolution increased yields but created a <em>dependent, stratified, ecologically fragile</em> agriculture. Modernization theory saw it as pure progress; critical anthropologists saw it as the subsumption of peasant economy into global capitalism with unequal benefits.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Balance both sides: (1) increased food production, averted famines; (2) created inequality, dependency, ecological damage, social erosion. Connect to modernization vs dependency theory debate. For India specifically: Punjab Green Revolution = high yields but also farmer debt crisis and rural inequality.</div>
+
+        </div>
+      </div>
+
+      <!-- Scholar card for Pillar 4 -->
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">ERW</div>
+        <div>
+          <div class="scholar-name">Eric Wolf</div>
+          <div class="scholar-tag">Austrian-American Anthropologist · 1923-1999 — <em>Peasants</em> (1966), peasant studies pioneer</div>
+          <div class="scholar-text">Wolf's groundbreaking work on peasantries established that peasants are not isolated traditional communities but integrated into and subordinated within wider political-economic systems. He rejected romanticized views of peasant life and showed how peasants navigate states, markets, and landowners. His framework emphasized that peasant economies must be understood in relation to larger systems of power and extraction, not as autonomous cultural units. His work transformed anthropological and historical understanding of rural societies globally.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Wolf when discussing peasants: "Wolf emphasized that peasantries are integrated into wider systems and subordinated, not autonomous communities." Use his point that peasant adaptations vary — some resist modernization, some embrace market opportunities, most occupy an ambiguous position. For historical questions on peasant transitions, reference his work showing peasants are active agents responding to constraints, not passive tradition-bearers.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLAR 5 -->
+    <section id="p5a">
+      <div class="pillar-divider" id="p5"><span class="pillar-badge p5c">PILLAR 5</span><span>Property, Land Tenure & Economic Systems in Transition</span></div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Property Concepts: Communal, Individual, and Contested Ownership</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-section">Types of Property Systems</div>
+        <div class="v-cards">
+          <div class="v-card c1">
+            <div class="v-card-head">🌍 Communal Property</div>
+            <div class="v-card-body">Resources owned collectively by group (lineage, village, community); members access by need or status. Examples: hunting territories, fallow garden land, shared pastures. Typical of: foraging bands, horticultural societies.</div>
+          </div>
+          <div class="v-card c2">
+            <div class="v-card-head">👤 Individual Property</div>
+            <div class="v-card-body">Resources owned by persons/families who can exclude others and transfer ownership. Varies: some restrict to moveable goods (tools, animals), others allow land ownership. Associated with: states, agriculture, stratification.</div>
+          </div>
+          <div class="v-card c3">
+            <div class="v-card-head">📜 Usufruct Rights</div>
+            <div class="v-card-body">Right to use and benefit from land without owning it. Common in many African/Asian societies: land remains lineage property, families have heritable use-rights. Hybrid between communal and individual.</div>
+          </div>
+          <div class="v-card c4">
+            <div class="v-card-head">🏛️ State/Public Property</div>
+            <div class="v-card-body">Resources owned by political authority (state, king, temple); distributed through administrative decision or tribute. Typical of: early states, chiefdoms, modern nationalized industries.</div>
+          </div>
+          <div class="v-card c5">
+            <div class="v-card-head">💰 Commodity Property</div>
+            <div class="v-card-body">Fully alienable property — can be bought, sold, rented, used as collateral. Land, labor, even intellectual products become commodities. Specific to: capitalist economies.</div>
+          </div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Communal Property: Advantages</div>
+            <div class="v-compare-body">Sustainable resource use; community bonds maintained; non-commodified access; protection from market dispossession; maintained by social governance</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Individual Property: Advantages</div>
+            <div class="v-compare-body">Encourages investment and improvement; enables specialization; creates tradeable assets; motivates long-term care; enables market transactions</div>
+          </div>
+        </div>
+
+        <div class="v-highlight">⚠️ <strong>Colonial Dispossession:</strong> Colonial powers declared indigenous communal lands "unclaimed" or "wasteland" — denying communal property rights. This expropriation was anthropologically fraudulent: land <em>was</em> owned, by communities using customary tenure systems. Loss of communal property = loss of subsistence base, cultural identity, and economic autonomy.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Property is not natural — it is culturally constructed and politically enforced. For any question on land or property: (1) show diversity of systems; (2) connect property type to social organization; (3) address colonial transformation of communal property. Link to tribals and forest rights in India.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Land Tenure Systems: Concepts, Variability, and Implications</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">LAND<br>TENURE</div>
+          <div class="v-def-body">The system of rights and relationships governing <strong>land use and inheritance</strong> — specifying who can use land, under what conditions, for what duration, with what obligations attached. Varies tremendously across cultures and has profound implications for inequality, investment, and social organization.</div>
+        </div>
+
+        <div class="v-table">
+          <table>
+            <thead>
+              <tr><th>Tenure Type</th><th>Ownership</th><th>Use Rights</th><th>Transfer</th><th>Common In</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Shifting Cultivation</strong></td><td>Communal forest</td><td>Family clears & uses plot 2–5 yrs, then fallows</td><td>Rotational; no permanent ownership</td><td>Horticultural tropical societies</td></tr>
+              <tr><td><strong>Lineage Tenure</strong></td><td>Lineage/clan</td><td>Families get plots; reverts to lineage if abandoned</td><td>Heritable within lineage; not sellable outside</td><td>West Africa, parts of Asia, India tribals</td></tr>
+              <tr><td><strong>Feudal Tenure</strong></td><td>King → Lords → Peasants (hierarchy)</td><td>Peasants use in exchange for labor/tribute obligation</td><td>By grant, not purchase; tied to service obligations</td><td>Medieval Europe, Japan, India's zamindari</td></tr>
+              <tr><td><strong>Individual Freehold</strong></td><td>Individual/family fully</td><td>Full use, alienation, subletting rights</td><td>Freely bought, sold, mortgaged, inherited</td><td>Modern capitalist economies, post-colonial land reform</td></tr>
+              <tr><td><strong>Common Property</strong></td><td>Community collectively</td><td>Members share access by rules of governance</td><td>Cannot be sold; managed by community assembly</td><td>Historical commons, many tribal lands</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">Insecure Tenure → Problems</div>
+            <div class="v-compare-body">Discourages long-term investment; farmers won't improve land they might lose; uncertainty undermines productivity; creates vulnerability to dispossession</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">Freehold Tenure → Problems</div>
+            <div class="v-compare-body">Leads to inequality and land concentration as wealthy buy from desperate sellers; commodifies social relations to land; enables absentee landlordism and land speculation</div>
+          </div>
+        </div>
+
+        <div class="v-highlight">⚠️ <strong>Colonial Imposition:</strong> Colonial governments imposed individual freehold tenure on communal tenure societies, converting community lands to "empty" taxable property. This disrupted traditional systems and enabled land acquisition by settlers and companies. India: British zamindari system, land revenue settlements — transformed customary tenure, impoverished peasants.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Connect tenure types to social outcomes: feudal tenure → peasant dependency; freehold → inequality and concentration; communal → sustainability but vulnerable to enclosure. India examples: Permanent Settlement (1793) → zamindari → peasant immiseration.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Commons, Common Property Resources, and Sustainability</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-def">
+          <div class="v-def-term">THE COMMONS</div>
+          <div class="v-def-body">Resources (pasture, forests, water, fisheries) owned or managed <strong>collectively</strong> with rules determining access, use rights, and responsibilities. Unlike purely individual property (closed) or open-access (unregulated), commons are <em>regulated collective property</em> governed by community assemblies.</div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">❌ "Tragedy of the Commons" (Hardin, 1968)</div>
+            <div class="v-compare-body">
+              <strong>Claim:</strong> Individuals rationally overuse commonly owned resources → degradation → "tragedy"<br><br>
+              <strong>Logic:</strong> Each herder gains full benefit of adding cattle but shares cost of overgrazing → individually rational, collectively destructive<br><br>
+              <strong>Policy Implication:</strong> Commons must be privatized or state-managed to prevent overuse<br><br>
+              <strong>⚠️ Problem:</strong> Hardin was describing <em>open access</em> (no rules) not genuine commons (which have community rules)
+            </div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">✅ Ostrom's Rebuttal (Nobel Prize 2009)</div>
+            <div class="v-compare-body">
+              <strong>Finding:</strong> Documented commons worldwide that sustained themselves for centuries through social rules and sanctioning<br><br>
+              <strong>Conditions for Success:</strong> Clear boundaries, rules adapted to local context, user participation in rule-making, monitoring, graduated sanctions, conflict resolution mechanisms<br><br>
+              <strong>Real Tragedy:</strong> Commons fail when converted to open-access or privatized without proper transition — destroying community governance<br><br>
+              <strong>Policy Implication:</strong> Support community governance, not automatic privatization
+            </div>
+          </div>
+        </div>
+
+        <div class="v-highlight">🔑 <strong>The Actual "Tragedy":</strong> Historical destruction of commons by colonial and capitalist expansion — declaring communal lands "wasteland" to be privatized or nationalized. This removed community governance, left resources unregulated, and destroyed non-commodified livelihoods. Loss of commons = loss of community autonomy.</div>
+
+        <div class="v-points">
+          <div class="v-point"><strong>Ecological Advantage:</strong> Community governance produces sustainable use — overuse signals detected early; collective interest in long-term resource health; rules enforced by social sanctions (shame, exclusion).</div>
+          <div class="v-point"><strong>Social Advantage:</strong> Non-commodified access; community bonds maintained through shared governance; equitable distribution based on need; protection of poorest community members.</div>
+          <div class="v-point"><strong>India Examples:</strong> Village commons (panchayat land), forest commons (van panchayat), fisheries (traditional fishing rights) — being eroded by privatization and state acquisition.</div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> Always distinguish commons (governed collective property) from open-access (ungoverned). Cite Ostrom's Nobel Prize research showing commons sustainability. Connect to tribal forest rights in India — the Forest Rights Act (2006) was partly a response to dispossession of communal forest rights.</div>
+
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <div class="acc-head" onclick="acc(this)"><span>🔍 Modernization, Dependency Theory, and World-Systems Analysis</span><span class="acc-arrow">▼</span></div>
+        <div class="acc-body">
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head" style="background:#047857">📈 MODERNIZATION THEORY (1960s–70s)</div>
+            <div class="v-compare-body">
+              <strong>Core Argument:</strong> Traditional societies will and should develop toward Western industrial capitalism through linear stages<br><br>
+              <strong>View of Traditional Economies:</strong> Stagnant, inefficient — need Western technology, institutions, and values<br><br>
+              <strong>Solution:</strong> Development aid, technology transfer, market integration, institutional reform ("modernize")<br><br>
+              <strong>Key Thinkers:</strong> Rostow (<em>Stages of Economic Growth</em>, 1960); Parsons; early World Bank<br><br>
+              <strong>Criticisms:</strong> Assumes Western model is universal and desirable; ignores how colonialism impoverished regions; produced inequality and disruption of livelihoods
+            </div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head" style="background:#7c2d12">🔗 DEPENDENCY THEORY (1960s–80s)</div>
+            <div class="v-compare-body">
+              <strong>Core Argument:</strong> Poor countries are not "underdeveloped" but deliberately kept dependent by global capitalist systems<br><br>
+              <strong>View of Traditional Economies:</strong> Disrupted and impoverished by colonialism and neocolonial trade structures<br><br>
+              <strong>Solution:</strong> Structural change — delinking from dependent relationships; alternative development paths<br><br>
+              <strong>Key Thinkers:</strong> Frank (<em>Development of Underdevelopment</em>); Wallerstein (World Systems Theory); ECLA scholars<br><br>
+              <strong>Criticisms:</strong> Overly deterministic; downplays local agency; doesn't fully explain East Asian development success
+            </div>
+          </div>
+        </div>
+
+        <div class="v-section">World Systems Theory (Wallerstein)</div>
+        <div class="v-cards">
+          <div class="v-card c1"><div class="v-card-head">Core Nations</div><div class="v-card-body">Wealthy industrialized countries; produce high-value manufactured goods; benefit most from global trade. (USA, Europe, Japan)</div></div>
+          <div class="v-card c3"><div class="v-card-head">Semi-Periphery</div><div class="v-card-body">Intermediate countries; some industry + some raw material export; can move up or down. (Brazil, China historically, India)</div></div>
+          <div class="v-card c5"><div class="v-card-head">Periphery</div><div class="v-card-body">Poor countries supplying raw materials and cheap labor; kept subordinate by trade structures and debt. (many African, Latin American nations)</div></div>
+        </div>
+
+        <div class="v-highlight">⭐ <strong>Key Insight of Dependency Theory:</strong> Underdevelopment is not a starting point but a <em>product</em> — it was created by how colonialism restructured economies to extract raw materials for metropolitan benefit, leaving post-colonial states with dependent, commodity-exporting economies that perpetuated inequality.</div>
+
+        <div class="v-mnemonic">🧠 <strong>Contrast:</strong> Modernization theory sees traditional societies as backward (need to "catch up"). Dependency theory sees them as deliberately held back (need to "break free"). Both see change needed — but from different directions.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> For development questions: (1) state both theories; (2) contrast their diagnoses (backwardness vs structural exploitation); (3) cite Wallerstein's World Systems Theory as synthesis; (4) apply to India — colonial economy vs post-independence development planning. Always link to specific anthropological examples of how development projects affected peasant/tribal communities.</div>
+
+        </div>
+      </div>
+
+      <!-- Scholar cards for Pillar 5 -->
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#065f46">EOS</div>
+        <div>
+          <div class="scholar-name">Elinor Ostrom</div>
+          <div class="scholar-tag">American Political Economist · 1933-2012 — Commons governance and sustainability</div>
+          <div class="scholar-text">Ostrom's empirical research on commons governance demonstrated that the "tragedy of the commons" was not inevitable but contingent on governance. She showed that communities successfully manage common resources through institutional arrangements including clear boundaries, participatory decision-making, and graduated sanctions. Her work proved that commons can be sustainable without privatization or state control, challenging both market and bureaucratic solutions to resource management. Her work has been central to contemporary debates on indigenous resource management and environmental sustainability.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Cite Ostrom when discussing commons and sustainability: "Ostrom showed that commons can be sustainably managed through appropriate governance institutions." Use her work to critique both privatization and centralized state management as automatic solutions. Reference her concept of "polycentric governance" where multiple scales of management coordinate. For environmental anthropology questions, use her evidence that indigenous and community commons management often outperforms market or state management.</div>
+        </div>
+      </div>
+
+      <div class="scholar-row">
+        <div class="scholar-avatar" style="background:#7c2d12">IRW</div>
+        <div>
+          <div class="scholar-name">Immanuel Wallerstein</div>
+          <div class="scholar-tag">American Sociologist · 1930-2019 — World-systems theory, global inequ­ality</div>
+          <div class="scholar-text">Wallerstein developed world-systems theory to explain persistent global inequality as structurally embedded in capitalist world economy. He identified core, peripheral, and semi-peripheral positions that maintain asymmetric relationships and unequal development. His framework transformed how anthropologists and other social scientists understand development and inequality — as products of global structure, not local characteristics. World-systems analysis remains central to understanding how local economies are connected to and shaped by global capitalist processes.</div>
+          <div class="scholar-use">📌 <strong>Exam Use:</strong> Use Wallerstein for questions on global inequality, development, or colonialism: "Wallerstein's world-systems theory explains persistent inequality through structural positions in the global economy — core countries dominate peripheral countries." Show you understand that local economic changes (peasant commercialization, indigenous dispossession) are connected to global systems. For development questions, reference his critique of modernization theory and explanation of how capitalism maintains inequalities.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PYQ SECTION -->
+    <section id="pyq">
+      <div class="pillar-divider"><span class="pillar-badge p1c">PYQ</span><span>Past Year Questions — Economic Organisation</span></div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Malinowski's Kula Ring: Exchange System and Its Significance (2019, 2015, 2010, 2007)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge yYYYY">Multiple Years</span>
+              <span>"Examine the Kula Ring exchange system among the Trobriand Islanders and explain its anthropological significance."</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiners expect comprehensive understanding of the Kula as a non-market exchange system based on prestige and relationship, not utility. They want you to show how Malinowski's analysis revolutionized understanding of non-Western economies. Key points: describe the system's mechanics, explain why valuables circulate despite having no practical use, discuss the social functions, and draw broader anthropological conclusions about embedded economies.</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition and Mechanics of Kula Ring (3 marks):</strong> Define as ceremonial exchange of valuables (armshells and necklaces) among Trobriand Islanders and neighboring island groups. Explain that armshells move clockwise, necklaces move counter-clockwise around the geographic ring. Note that individuals accumulate valuables and pass them to trading partners in distant villages. Emphasize that valuables have no practical utility but high prestige value.</li>
+                <li><strong>Key Characteristic: No Practical Utility (2 marks):</strong> Explain that armshells and necklaces are not worn regularly, not eaten, not used in production. Yet they circulate through the system and are highly valued. This contrasts with barter or market exchange where goods exchanged have practical value. The valuables represent prestige, status, and the giver's far-reaching connections.</li>
+                <li><strong>Social Functions and Purposes (4 marks):</strong> Discuss that Kula creates and maintains long-distance relationships between trading partners. Partnerships involve mutual obligation and trust — partners expect future exchange. Kula demonstrates that exchange is fundamentally about relationships, not accumulation of goods. Through Kula, a person demonstrates generosity (willingness to give up valuables), power (ability to obligate others), and status (possession of significant valuables). The system redistributes prestige and establishes rank among participants.</li>
+                <li><strong>Malinowski's Anthropological Contribution (3 marks):</strong> Explain that Malinowski demonstrated that non-Western economies are not primitive or irrational but reflect sophisticated social organization. The Kula proved that exchange systems serve social functions (relationship-building, status validation) alongside or instead of practical resource distribution. This challenged Western economic assumptions and established that economies are embedded in kinship, ritual, and prestige considerations. Kula became the paradigm case for gift exchange in anthropology.</li>
+                <li><strong>Broader Theoretical Significance (3 marks):</strong> Discuss how Kula analysis supported substantivist arguments that economies are embedded in social relations and not determined by supply-demand logic. The Kula showed that production and exchange decisions are driven by social obligations, not profit. This framework could be applied to understanding other non-market systems (reciprocity, redistribution, gift economies).</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Kula Ring</span><span>Trobriand Islanders</span><span>armshells</span><span>necklaces</span><span>ceremonial exchange</span><span>prestige</span><span>relationship-building</span><span>non-market exchange</span><span>Malinowski</span><span>Argonauts of the Western Pacific (1922)</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> To score 13-15/15 marks, demonstrate comprehensive knowledge of Kula mechanics AND anthropological significance. Don't just describe what happens; explain why it matters for understanding economies. Cite Malinowski's specific work and year (1922). Discuss how Kula challenged Western assumptions. If possible, connect to broader exchange theory (Polanyi, Mauss, Sahlins). Use specific examples: mention that valuables have names and histories that circulate with them. Show you understand that Kula is not irrational but rational within a different logic (prestige, relationships, not profit).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Formal vs Substantive Approaches in Economic Anthropology (2018, 2014)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge yYYYY">2018, 2014</span>
+              <span>"Discuss the substantivist-formalist debate in economic anthropology. Which approach better explains non-Western economies?"</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiners want to see that you understand the theoretical foundations of economic anthropology and can present both perspectives fairly. They expect you to grasp the core philosophical differences: whether economic behavior is determined by social structure or whether individuals are rational agents. A strong answer shows nuance — not declaring one side "right" but recognizing truth in both and how the debate has advanced the discipline.</div>
+              <ol class="pyq-steps">
+                <li><strong>Substantivist Approach Definition and Key Scholars (3 marks):</strong> Define substantivism as the position that economies are embedded in social relations and subordinate to kinship, politics, and religion. Economic behavior is determined by social structure, not individual choice. Cite Karl Polanyi and his concept of embeddedness from <em>The Great Transformation</em> (1944). Explain that substantivists argue market exchange is historically specific (capitalist, not universal). In pre-market societies, reciprocal and redistributive mechanisms dominate and serve social goals (maintaining relationships, validating status, fulfilling ritual obligations).</li>
+                <li><strong>Formalist Approach Definition and Key Scholars (3 marks):</strong> Define formalism as the position that economic principles (rational choice, cost-benefit calculation, optimization) are universal and apply across all societies. Economic rationality exists in all human societies; it's not unique to capitalism. Cite Raymond Firth as the leading formalist anthropologist. Formalists argue that even in "traditional" societies, individuals calculate, choose strategically, and respond to incentives. Culture and tradition provide context for decisions but do not determine them. Economic analysis using supply-demand logic, mathematical modeling, and comparative economics should work universally.</li>
+                <li><strong>Core Philosophical Differences (3 marks):</strong> Explain that substantivists see the economy as dependent variable (determined by social structure) while formalists see it as independent (operating according to its own logic). Substantivists emphasize cultural particularity and the impossibility of universal economic principles; formalists emphasize universal human rationality. Substantivists are pessimistic about applying Western economic methods to non-Western contexts; formalists are optimistic that economic science is universal. The debate reflects deeper questions about human nature and whether culture determines behavior or whether rationality is universal.</li>
+                <li><strong>Supporting Evidence and Examples (3 marks):</strong> Use the Kula Ring as an example both sides analyze differently. Substantivists see it as gift exchange determined by social obligation (you must reciprocate because the gift obligates you). Formalists see it as rational reputation-building (strategic givers build networks and prestige). Use potlatch to show similar disagreement. Substantivists see it as redistribution to maintain chiefly status through obligation; formalists see it as rational competitive display. Use market integration examples: substantivists see peasants forced into markets by capitalism; formalists see peasants making rational choices to participate in markets.</li>
+                <li><strong>Contemporary Synthesis and Anthropological Value (3 marks):</strong> Discuss that most contemporary anthropologists recognize both positions have merit. Economic behavior is both socially embedded AND involves rational choice. Individuals make strategic decisions within cultural constraints. Social structure shapes options and incentives, but people respond actively. The debate's value lies in forcing economists to consider social context and forcing anthropologists to see decision-making and adaptation in traditional societies. Neither pure substantivism nor pure formalism is satisfactory; the challenge is understanding how structure and agency interact in economic systems.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>substantivism</span><span>formalism</span><span>Polanyi</span><span>embeddedness</span><span>Firth</span><span>rationality</span><span>social structure</span><span>agency</span><span>Kula Ring</span><span>potlatch</span><span>non-market economies</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> To score 13-15/15 marks, demonstrate sophisticated understanding that this is not a simple right-vs-wrong debate but represents different theoretical assumptions. Don't declare a winner; instead show how each perspective illuminates different aspects of economic behavior. Cite specific scholars and works with years. Use multiple ethnographic examples to illustrate how each approach analyzes the same phenomena differently. Discuss how the debate has evolved and what contemporary anthropology has learned from both positions. Show you understand the philosophical assumptions underlying each approach.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Marcel Mauss and the Theory of the Gift (2017, 2013)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge yYYYY">2017, 2013</span>
+              <span>"Examine Marcel Mauss's theory of gift exchange. How does the gift create obligation and what are its social functions?"</span>
+              <span class="pyq-marks">10-15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiners expect you to understand Mauss's three obligations (to give, receive, reciprocate) and the concept of hau. They want concrete examples of how gifts create obligation and maintain relationships. Show you understand that gift exchange is not about charity or generosity but about creating bonds and obligations that structure social relationships.</div>
+              <ol class="pyq-steps">
+                <li><strong>Mauss's Core Theory: The Three Obligations (4 marks):</strong> Explain that Mauss identified three obligations created by gifts: the obligation to give (generosity is valued and expected), the obligation to receive (refusing a gift insults the giver and rejects relationship), and the obligation to reciprocate (failing to return a gift establishes inferiority and dependence). These three obligations bind together communities and structure relationships over time. The gift is not neutral but compels action from the recipient.</li>
+                <li><strong>The Concept of Hau: Spirit of the Gift (3 marks):</strong> Discuss Mauss's concept of hau (spiritual essence or spirit) found in gifts, particularly in Maori gift exchange. When you give a gift, you give part of yourself (your spirit, essence, hau). The recipient must return it because it compels them — the hau of the giver in the gift creates obligation. This spiritual dimension explains why gifts are not freely given but create binding obligation. Even if the giver doesn't consciously expect return, the hau magically compels it.</li>
+                <li><strong>The Potlatch as Exemplary Case (4 marks):</strong> Use the Pacific Northwest Coast potlatch as the primary example. Chiefs gathered wealth and gave it away in public ceremonial feasts. This demonstrated wealth, generosity, and power. Recipients were obligated to reciprocate or lose status. The potlatching chief was saying: "I have so much I can afford to give it away; I am powerful enough to put others in my debt." The system demonstrated status not through accumulation but through giving and creation of obligation. Failure to potlatch back more generously meant loss of prestige and chiefly status.</li>
+                <li><strong>Social Functions of Gift Exchange (2 marks):</strong> Explain that gift exchange maintains relationships, creates mutual obligation, validates status, and distributes resources. Unlike market exchange which ends with the transaction, gift exchange begins relationships. The flow of gifts represents the flow of relationships themselves. Gift systems redistribute wealth while validating status and creating bonds between groups.</li>
+                <li><strong>Anthropological Significance (2 marks):</strong> Discuss that Mauss revolutionized understanding of gift exchange by showing it's not altruistic giving but obligation-creating, relationship-structuring transaction. His theory applies across cultures and historical periods. Gift exchange is not primitive barter but sophisticated social technology. The insight that gifts obligate and create bonds is fundamental to understanding how non-market societies function and maintain solidarity.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>gift exchange</span><span>Mauss</span><span>obligation to give</span><span>obligation to receive</span><span>obligation to reciprocate</span><span>hau</span><span>potlatch</span><span>prestige</span><span>redistribution</span><span>relationship maintenance</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> To score full marks, demonstrate deep understanding of Mauss's theory with specific examples. Cite <em>The Gift</em> (Essai sur le don, 1925) with the year. Explain that gift exchange is not about material goods but about obligation and relationship. Use potlatch extensively as the exemplary case. Connect to other concepts: Kula Ring is a form of gift exchange; reciprocity is operationalized through gifts; Mauss's theory supports substantivism. Show you understand the revolutionary insight: what looks like generosity is actually a sophisticated system creating and maintaining social bonds and obligations.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Reciprocity as a Form of Exchange with Examples (2016, 2012)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge yYYYY">2016, 2012</span>
+              <span>"Explain the concept of reciprocity in economic anthropology. Discuss different types and provide examples from non-Western societies."</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiners want you to define reciprocity, distinguish Sahlins's types (generalized, balanced, negative), and provide ethnographic examples. They expect you to understand that reciprocity is not simple altruism but complex obligation-creating exchange that structures societies and maintains relationships.</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition of Reciprocity (2 marks):</strong> Define reciprocity as two-way exchange between parties with an ongoing relationship. Unlike market exchange where the transaction is the end, reciprocal exchange creates relationships. Goods and services flow both directions, with time gaps between giving and returning. Reciprocity requires trust and social relationship between parties. It is the dominant exchange form in egalitarian societies and appears alongside redistribution and market exchange in more complex societies.</li>
+                <li><strong>Sahlins's Typology: Three Types of Reciprocity (4 marks):</strong> Explain generalized reciprocity (between close kin, indefinite return, gift-like) — parents give to children without expecting specific return; family members share unconditionally. Balanced reciprocity (between distant kin or partners, equivalent return within moderate time frame) — trading partners give and expect return of similar value within months or a year; relationship is valuable but not family-intimate. Negative reciprocity (between parties without relationship/trust, attempt to gain advantage) — barter with strangers, haggling, negotiation. Note that reciprocity type correlates with social distance and relationship quality.</li>
+                <li><strong>Examples of Reciprocal Exchange (3 marks):</strong> Use Kula Ring as example of balanced reciprocity (delayed return, relationship-creating). Use potlatch as example of generalized/prestige reciprocity (gives without explicit return expectation, but recipients understand obligation to reciprocate). Use foraging band gift exchange as generalized reciprocity (sharing within close kin without accounting). Use peasant bride-price as balanced reciprocity between families (payment creates alliance). Use market haggling as negative reciprocity (strangers trying to gain advantage). Each example illustrates how reciprocity type reflects social relationships.</li>
+                <li><strong>Anthropological Significance (1 mark):</strong> Explain that reciprocity is not primitive trade but sophisticated system of relationship maintenance and obligation. Understanding reciprocity types reveals social structure — who you practice generalized reciprocity with are your closest kin; who you practice balanced reciprocity with are more distant allies. Reciprocity maintains solidarity in egalitarian societies by binding people together through gift obligations.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>reciprocity</span><span>Sahlins</span><span>generalized reciprocity</span><span>balanced reciprocity</span><span>negative reciprocity</span><span>gift exchange</span><span>kinship distance</span><span>obligation</span><span>Kula Ring</span><span>potlatch</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> To score 9-10/10 marks, provide clear definitions and use specific ethnographic examples for each reciprocity type. Cite Sahlins (Stone Age Economics, 1972). Explain the correlation between reciprocity type and social distance/relationship quality. Show you understand reciprocity is not altruism but obligation-creating exchange. Use at least two good examples (Kula, potlatch, foraging sharing). Connect to broader theory: reciprocity is one of Polanyi's three forms of exchange; it's the dominant mechanism in non-market societies.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Peasant Economy: Characteristics and Features (2015, 2011)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge yYYYY">2015, 2011</span>
+              <span>"Define peasant economy and discuss its main characteristics. How is it integrated into wider economic systems?"</span>
+              <span class="pyq-marks">10 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiners want you to define peasants precisely (not just "rural poor"), list key characteristics, and discuss how peasant economies relate to larger political-economic systems. They expect you to show peasants are not isolated traditional communities but integrated and often subordinated within state and market systems.</div>
+              <ol class="pyq-steps">
+                <li><strong>Definition of Peasant Economy (2 marks):</strong> Define peasants as rural agricultural producers who own or have use-rights to small plots of land, produce primarily for subsistence while contributing surplus to landowners/states through taxation/rent/tribute, and are partially integrated into market systems while retaining autonomy and traditional practices. Peasants differ from farmers (who produce primarily for market profit), from serfs/slaves (who have no land rights), and from foragers/horticulturalists (who don't produce agricultural surplus regularly).</li>
+                <li><strong>Key Characteristics of Peasant Economies (4 marks):</strong> List: (1) subsistence orientation (family farm must feed itself first); (2) land-based livelihoods (cultivating same plot, place-based knowledge); (3) multi-resource management (farming, herding, fishing, forest products combined); (4) family labor (not wage labor, though seasonal work may supplement); (5) limited cash needs (producing most consumption directly); (6) dependence on authorities (landowners for land rights, states for taxation, merchants for credit). Peasant societies are typically village-based with kin and neighbors, participate in ceremonies, and have detailed local ecological knowledge.</li>
+                <li><strong>Integration into Wider Systems: Subordination and Dependency (2 marks):</strong> Explain that peasants are not isolated but integrated into and subordinated within state and market systems. States extract surplus through taxation; landowners extract through rent; merchants profit through trade and credit. Eric Wolf emphasized this: peasants exist in relation to states and classes that control them. Peasants are not autonomous but constrained by these wider relationships. Peasant economies are vulnerable to external demands (increased taxation, crop failure, market price changes) that can push families into debt and landlessness.</li>
+                <li><strong>Peasant Moral Economy: Scott's Concept (2 marks):</strong> Discuss James Scott's "moral economy of the peasant" — peasants operate according to reciprocity norms, expecting landlords to provide security and subsistence access in exchange for labor/tribute. When landlords violate this mutual obligation (demanding excessive surplus, failing to redistribute in crisis), peasants rebel. Peasant resistance is not from absolute deprivation but from violated subsistence guarantees. This concept shows peasants are not passive but have principles guiding their economic behavior.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>peasant economy</span><span>subsistence orientation</span><span>land tenure</span><span>family labor</span><span>subordination</span><span>integration</span><span>taxation</span><span>moral economy</span><span>Scott</span><span>Wolf</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> To score 9-10/10 marks, provide clear definition distinguishing peasants from farmers and other rural groups. List characteristics systematically. Emphasize integration/subordination within wider systems — this is key to UPSC understanding. Cite Wolf on peasant position and Scott on moral economy. Use Indian peasants as example if you can. Show you understand peasant economies are not stagnant but dynamic — peasants adapt, resist, and strategize within constraints. Discuss how peasants differ from capitalist farmers who aim to maximize profit.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pyq-section">
+        <div class="pyq-header" onclick="togglePyq(this)"><span>📋 PYQ: Polanyi's Three Forms of Exchange (2014)</span><span>▼</span></div>
+        <div class="pyq-body">
+          <div class="pyq-card">
+            <div class="pyq-card-head" onclick="togglePyqCard(this)">
+              <span class="pyq-year-badge yYYYY">2014</span>
+              <span>"Explain Polanyi's three forms of economic integration. How does understanding these forms illuminate different types of societies?"</span>
+              <span class="pyq-marks">15 marks</span>
+            </div>
+            <div class="pyq-card-body">
+              <div class="examiner-pattern">📌 <strong>Examiner Pattern:</strong> Examiners expect comprehensive understanding of Polanyi's framework with clear definitions of each form, examples, and discussion of how the forms relate to social organization. They want you to show that different exchange forms are associated with different levels of political complexity and social stratification.</div>
+              <ol class="pyq-steps">
+                <li><strong>Reciprocity: Definition and Social Context (3 marks):</strong> Define reciprocity as two-way exchange between parties with ongoing relationship, creating mutual obligation. Reciprocity appears in egalitarian societies (bands, tribes) where relationships are symmetric and personal. Examples: Kula Ring (balanced reciprocity with distant partners), gift exchange within families (generalized reciprocity), potlatch (prestige reciprocity). Reciprocity requires trust, social equality between parties, and personal knowledge of exchange partners. Market prices don't determine value; customary equivalences do.</li>
+                <li><strong>Redistribution: Definition and Social Context (3 marks):</strong> Define redistribution as centralized collection and reallocation of goods by a central authority (chief, temple, state). Goods flow from producers to a center through taxation, tribute, or offering, and the center then reallocates (to followers, for public works, for ceremonial redistribution). Redistribution requires asymmetric power relations (authority to command collection and reallocation) and appears in chiefdoms and states. Examples: chiefdom redistribution (chief collects and reallocates resources to followers), state taxation and redistribution, temple systems collecting offerings and redistributing to ritual participants.</li>
+                <li><strong>Market Exchange: Definition and Social Context (3 marks):</strong> Define market exchange as buying and selling at prices determined by supply and demand, mediated by money, between parties with no ongoing relationship. Market exchange requires disembeddedness from social relations (transaction is neutral, anonymous), price mechanisms (competitive pricing based on supply/demand), and profit orientation. Market exchange is specific to industrial capitalism and increasingly globalized but not universal historically. Examples: modern commodity markets, wage labor, capitalist agriculture.</li>
+                <li><strong>Historical Emergence and Relationship to Social Organization (3 marks):</strong> Explain that the three forms have different historical emergence. Reciprocity emerged first in human societies (egalitarian level). Redistribution emerged with chiefly/state level societies that could concentrate power. Market exchange is specific to industrial capitalism. Most societies use combinations, though one typically dominates at a given historical moment. Understanding which form dominates tells you about social organization: reciprocity dominates = egalitarian; redistribution dominates = ranked/stratified; market dominates = capitalist/disembedded.</li>
+                <li><strong>Polanyi's Contribution and Critique of Capitalism (3 marks):</strong> Explain that Polanyi argued market exchange is not natural or inevitable but historically specific. Pre-market economies used reciprocal and redistributive mechanisms that embedded economy in social relations. Market economy is unique in being disembedded and driven by profit and supply-demand. This critique of capitalism as historically contingent rather than inevitable was revolutionary. His framework allows anthropologists to analyze any economy by asking which mechanism dominates and what this reveals about social organization.</li>
+              </ol>
+              <div class="pyq-keywords">
+                <span>Polanyi</span><span>reciprocity</span><span>redistribution</span><span>market exchange</span><span>economic integration</span><span>embeddedness</span><span>social organization</span><span>political complexity</span><span>Kula Ring</span><span>chiefdom</span><span>state</span><span>capitalism</span>
+              </div>
+              <div class="score-tip">💯 <strong>Score Tip:</strong> To score 13-15/15 marks, demonstrate comprehensive understanding of all three forms with clear definitions and examples. Cite Polanyi and <em>The Great Transformation</em> (1944). Show how the three forms relate to different levels of social organization (reciprocity=egalitarian, redistribution=ranked, market=capitalist). Use multiple ethnographic examples for each form. Discuss how most societies use combinations but one dominates. Emphasize Polanyi's revolutionary insight that market exchange is not universal but historically contingent. Show you understand this framework as analytical tool for understanding any economy.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz">
+      <div class="pillar-divider"><span class="pillar-badge p1c">QUIZ</span><span>Practice Questions — Economic Organisation</span></div>
+      <div class="quiz-container">
+        <div class="quiz-nav">
+          <button onclick="showQ(qi-1)">← Prev</button>
+          <span id="qctr">1/5</span>
+          <button onclick="showQ(qi+1)">Next →</button>
+        </div>
+        <div id="qbox"></div>
+      </div>
+    </section>
+  
+    
+    <!-- Fishing & Swiddening Subsistence Economies -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span>🐟 Fishing &amp; Swiddening Economies — Subsistence Strategies</span><span class="acc-arrow">▼</span></div>
+      <div class="acc-body">
+        <div class="v-def">The UPSC syllabus explicitly lists subsistence strategies including <strong>fishing</strong> and <strong>swiddening</strong> (slash-and-burn cultivation) alongside hunting-gathering, pastoralism, horticulture, and agriculture. Each represents a distinct ecological adaptation with characteristic social organisation, property systems, and exchange patterns.</div>
+
+        <div class="v-highlight"><strong>FISHING ECONOMIES</strong></div>
+        <div class="v-table">
+          <div class="v-table-head"><div>Dimension</div><div>Characteristics</div><div>Examples</div></div>
+          <div class="v-table-row"><div><strong>Ecosystem</strong></div><div>Coastal, riverine, and lacustrine environments; oceans, rivers, lakes, estuaries</div><div>Pacific Northwest Coast (salmon), Inuit (Arctic Ocean), San Francisco Bay, Alaskan coastal communities</div></div>
+          <div class="v-table-row"><div><strong>Technology</strong></div><div>Nets, hooks, traps, harpoons, weirs, canoes. More complex than HG — investment in boats and gear enables surplus accumulation</div><div>Kwakwaka'wakw: ocean-going canoes, salmon weirs; Trobriand Islanders: outrigger canoes for reef fishing</div></div>
+          <div class="v-table-row"><div><strong>Property</strong></div><div>No private ownership of water bodies; fishing rights shared within community or kin group. Access rights to specific fishing spots often hereditary</div><div>Pacific Northwest: salmon fishing locations inherited within lineages; Nuer: fishing rights in seasonal pools communal</div></div>
+          <div class="v-table-row"><div><strong>Social Organisation</strong></div><div>Can support larger, more sedentary populations than HG. Rich marine environments (Pacific Northwest) enabled dense settlements, complex hierarchy, stratification, and elaborate material culture</div><div>Pacific Northwest Coast: chiefs, commoners, slaves; ceremonial feasting (potlatch); complex property systems. Trobrianders: fishing integrated with horticultural economy and Kula exchange</div></div>
+          <div class="v-table-row"><div><strong>Division of Labour</strong></div><div>Typically gender-based: men fish (deep water, dangerous conditions), women process (cleaning, drying, smoking, preservation)</div><div>Inuit: men hunt seals on ice, women process seal products; Norse: men fish cod, women salt and dry fish</div></div>
+          <div class="v-table-row"><div><strong>Indian Examples</strong></div><div>Fishing communities along coastlines and rivers have distinct cultural identities and hereditary fishing rights</div><div>Koli (Maharashtra/Gujarat coast): hereditary fisherfolk, distinctive boat types. Mukkuvar (Kerala): sea-fishing caste with specific rights. Riverine fishing communities: Bind (UP), Nishad</div></div>
+        </div>
+
+        <div class="v-highlight"><strong>SWIDDENING (SLASH-AND-BURN) ECONOMIES</strong></div>
+        <div class="v-def"><strong>Swiddening</strong> (also called shifting cultivation, slash-and-burn, or jhum cultivation) is a form of rotational agriculture in which farmers clear a plot of land by cutting and burning vegetation, cultivate it for 2-3 seasons, then leave it fallow for 10-20 years while moving to a new plot. The burning releases nutrients trapped in vegetation into soil — natural fertilisation without purchased inputs. Roy Rappaport's classic study of the <strong>Tsembaga Maring</strong> of Papua New Guinea (<em>Pigs for the Ancestors</em>, 1968) demonstrated how swiddening is integrated into complex ritual-ecological systems.</div>
+
+        <div class="v-table">
+          <div class="v-table-head"><div>Dimension</div><div>Characteristics</div><div>Examples</div></div>
+          <div class="v-table-row"><div><strong>Ecosystem</strong></div><div>Tropical and subtropical forests where soil fertility is rapidly depleted under continuous cultivation. Works with forest regeneration cycles</div><div>Amazon Basin, Southeast Asia, Northeast India (Nagaland, Manipur, Mizoram), Central Africa</div></div>
+          <div class="v-table-row"><div><strong>Process</strong></div><div>1. Select plot; 2. Clear vegetation (men's work); 3. Dry and burn (releases nutrients); 4. Plant (often women); 5. Harvest; 6. Leave fallow 10-20 years; 7. Move to new plot. Cycle repeats.</div><div>Naga jhum: forest cleared in February, burned in March, planted April-May. Fallow period allows forest regeneration and fertility recovery</div></div>
+          <div class="v-table-row"><div><strong>Ecological Function</strong></div><div>Mimics forest disturbance ecology. Maintains biodiversity (multi-crop polyculture). Sustainable at low population densities. Problematic under population pressure</div><div>Harold Conklin's study of Hanunoo (Philippines): 430+ crop varieties in a single swidden — biodiversity far exceeds monoculture farms</div></div>
+          <div class="v-table-row"><div><strong>Property</strong></div><div>Land communally owned; temporary use rights during cultivation; reverts to community during fallow. No private land ownership</div><div>Naga tribes: community land; individual families have use rights during cultivation season but cannot sell land</div></div>
+          <div class="v-table-row"><div><strong>Social Organisation</strong></div><div>Small villages (less than 500). Egalitarian or mildly ranked. Cooperation essential for forest clearing. Close integration of ritual, ecology, and economy</div><div>Tsembaga Maring: pig festivals regulate swidden cycles. Karens (Myanmar): swidden cycles tied to village ritual calendar</div></div>
+          <div class="v-table-row"><div><strong>Indian Examples</strong></div><div>Jhum cultivation practised by many NE India tribes</div><div>Naga tribes: jhum + terraced rice. Mizo: jhum in hills. Garo: swidden in Meghalaya. Gondi: podu cultivation in Chhattisgarh/MP hills. Listed as Schedule V area rights under FRA 2006</div></div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">✅ Advantages of Swiddening</div>
+            <div class="v-point">Sustainable at low densities — forests regenerate during long fallow</div>
+            <div class="v-point">High biodiversity — polyculture reduces pest/disease risk</div>
+            <div class="v-point">Low input costs — no fertiliser, irrigation, or machinery needed</div>
+            <div class="v-point">Resilient — failure of one crop doesn't mean starvation</div>
+            <div class="v-point">Preserves traditional ecological knowledge</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">⚠️ Problems Under Pressure</div>
+            <div class="v-point">Population growth → shorter fallow periods → soil degradation</div>
+            <div class="v-point">State governments classify as "wasteful" and try to settle swiddeners</div>
+            <div class="v-point">Forest Departments declare jhum lands "reserved forests" — criminalises practice</div>
+            <div class="v-point">Climate change disrupts rainfall patterns that swiddening depends on</div>
+            <div class="v-point">Young people abandon jhum for wage labour → loss of ecological knowledge</div>
+          </div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip (UPSC 2021 10M — "Modes of subsistence"):</strong> "For fishing: distinguish sedentary maritime fishing (Pacific Northwest — enabled complexity, hierarchy, potlatch) from mobile subsistence fishing (Inuit). Key point: fish is highly perishable without processing — smoking/drying technology is as important as fishing itself. For swiddening: emphasise it is NOT primitive or destructive — it is a sophisticated ecological management system. Roy Rappaport's Tsembaga study (Pigs for the Ancestors, 1968) is the key citation. Harold Conklin's Hanunoo study (430+ crop varieties) shows swiddening's biodiversity advantage. India examples: Naga jhum, Garo, Mizo. Always link to Forest Rights Act 2006 for contemporary relevance."</div>
+      </div>
+    </div>
+    <!-- Pastoralism in India — UPSC 2019 -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span>🐄 Pastoralism in India — Nomadic &amp; Transhumant Herders — UPSC 2019</span><span class="acc-arrow">▼</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Pastoralism</strong> is an economy based on the herding of domesticated animals (cattle, goats, sheep, camels, buffalo, horses, reindeer) for subsistence. India has a rich tradition of pastoral communities, broadly divided into <strong>nomadic pastoralists</strong> (who follow circular annual migration routes) and <strong>transhumant pastoralists</strong> (who move seasonally between fixed altitude zones — summer highlands, winter lowlands). Indian pastoralists are deeply integrated into wider agrarian economies, supplying milk, wool, and draught animals in exchange for grain.</div>
+
+        <div class="v-table">
+          <div class="v-table-head"><div>Community</div><div>Location</div><div>Animals</div><div>Migration Pattern</div><div>Key Features</div></div>
+          <div class="v-table-row"><div><strong>Toda</strong></div><div>Nilgiri Hills, Tamil Nadu</div><div>Sacred buffalo (dairy)</div><div>Seasonal movement within Nilgiris; no long-distance migration</div><div>Buffalo dairy as ritual economy; priestly class cares for sacred buffalo; studied by Rivers (1906). Women excluded from dairy activities — men's sacred domain.</div></div>
+          <div class="v-table-row"><div><strong>Gaddi</strong></div><div>Himachal Pradesh (Bharmour, Chamba)</div><div>Sheep, goat</div><div>Transhumant: summer in high Himalayan pastures (bugyals), winter descent to Kangra/Mandi foothills</div><div>Move 200-300 km twice yearly. Wool is main product. HP government has Gaddi Welfare Board. Shift from pastoralism to settled agriculture underway.</div></div>
+          <div class="v-table-row"><div><strong>Gujjar-Bakarwal</strong></div><div>J&K, Himachal, Uttarakhand</div><div>Cattle, goat, buffalo</div><div>Transhumant: summer in Kashmir/Himalayan meadows (margs), winter in Jammu foothills/Punjab plains</div><div>Scheduled Tribe in J&K and HP. Bakarwals are goat-herders; Gujjars are buffalo-herders. Van Gujjars (UP/Uttarakhand) live in reserved forests year-round with their buffaloes. Major conflicts with Forest Departments.</div></div>
+          <div class="v-table-row"><div><strong>Raika/Rabari</strong></div><div>Rajasthan, Gujarat</div><div>Camel, sheep, cattle</div><div>Long-distance nomadic routes across Rajasthan and into Madhya Pradesh, Gujarat. Route varies by rainfall and pasture availability</div><div>Raika are camel herders — state animal of Rajasthan. Ilse Köhler-Rollefson's research: Raika camel breeding now threatened by closure of traditional pastures and lack of markets. Rabari: sheep and cattle herders in Gujarat/Rajasthan.</div></div>
+          <div class="v-table-row"><div><strong>Dhangar</strong></div><div>Maharashtra (Deccan)</div><div>Sheep</div><div>Seasonal migration from Deccan plateau (summer) to Konkan coast (winter), following post-harvest stubble</div><div>Provide manure to farmers in exchange for grain and fodder — integrated agro-pastoral economy. Symbol of farmer-pastoralist symbiosis. OBC status in Maharashtra.</div></div>
+          <div class="v-table-row"><div><strong>Kuruma / Golla</strong></div><div>Andhra Pradesh, Karnataka, Telangana</div><div>Sheep, goat</div><div>Semi-nomadic routes through Deccan Plateau</div><div>Among the largest pastoral communities in South India. Wool, milk, and meat production. Many have partially settled due to enclosures of common grazing lands.</div></div>
+        </div>
+
+        <div class="v-highlight"><strong>Transhumance vs. Nomadic Pastoralism:</strong> <strong>Transhumance</strong> = regular seasonal movement between fixed altitude zones (altitude-based, predictable routes). Common in Himalayan and Alpine regions — Gaddi, Gujjar-Bakarwal. <strong>Nomadic pastoralism</strong> = movement across open plains following rainfall and pasture — routes less fixed, responsive to climate. Common in arid zones — Raika (Rajasthan), Maasai (East Africa), Bedouin (Arabia). In India, most "nomadic" pastoralists are actually semi-nomadic or transhumant — they have permanent winter and summer bases even if routes vary.</div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">⚙️ Features of Indian Pastoralism</div>
+            <div class="v-point">Integration with agriculture: pastoralists supply milk, wool, draught animals; receive grain and fodder from farmers</div>
+            <div class="v-point">Common property resources: traditional grazing lands (gauchar, commons) essential but increasingly encroached</div>
+            <div class="v-point">Pastoral mobility requires cross-state movement — conflicts with state borders and Forest Act provisions</div>
+            <div class="v-point">Toda: unique in that pastoral activity (buffalo) is ritually elevated — priestly specialisation around dairy</div>
+            <div class="v-point">Gender division: men herd, women milk/process (Gaddi, Gujjar) — except Toda where men control dairy</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">⚠️ Threats to Indian Pastoralism</div>
+            <div class="v-point">Enclosure of common grazing lands (gauchar): converted to agriculture, real estate, and infrastructure</div>
+            <div class="v-point">Forest Acts: traditional forest grazing routes declared illegal in Reserved Forests</div>
+            <div class="v-point">Sedentarisation pressure: government schemes encourage settlement, children's education requires stability</div>
+            <div class="v-point">Changing markets: synthetic fibres reduce wool demand; commercial dairy undercuts traditional milk sales</div>
+            <div class="v-point">Climate change: glacier retreat and irregular rainfall disrupt traditional pasture calendars</div>
+          </div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip (UPSC 2019, 10M — "Pastoralism in India"):</strong> "Five key points: (1) Distinction: transhumance (Himalayan — Gaddi, Gujjar-Bakarwal) vs. nomadic (arid zone — Raika, Rabari); (2) Toda as unique case — sacred buffalo, gender-exclusive dairy, Nilgiris; (3) Integration with agriculture — Dhangar manure-grain exchange is perfect example of farmer-pastoralist symbiosis; (4) Common property resources and their enclosure; (5) State pressure — Forest Acts, sedentarisation schemes, loss of pasture. Always include specific communities with their regions and animals. This question specifically asks about India so avoid Maasai/Bedouin — use only Indian examples throughout."</div>
+      </div>
+    </div>
+    <!-- Globalization and Indigenous Economic Systems — UPSC 2023 -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span>🌐 Globalisation &amp; Indigenous Economic Systems — UPSC 2023 (15 Marks)</span><span class="acc-arrow">▼</span></div>
+      <div class="acc-body">
+        <div class="v-def"><strong>Globalisation</strong> (Anthony Giddens: "the intensification of worldwide social relations which link distant localities in such a way that local happenings are shaped by events occurring many miles away") has profoundly disrupted indigenous economic systems worldwide. <strong>Indigenous economic systems</strong> are traditional ways of producing, distributing, and consuming goods and services specific to a particular culture — embedded in kinship, ritual, ecological knowledge, and reciprocal obligation rather than price and profit. The encounter between global capitalism and indigenous economies produces complex outcomes: disruption, adaptation, resistance, and occasionally revitalisation.</div>
+
+        <div class="v-table">
+          <div class="v-table-head"><div>Dimension of Impact</div><div>Process</div><div>Case Study</div></div>
+          <div class="v-table-row"><div><strong>Land Dispossession</strong></div><div>Global demand for agricultural commodities, minerals, and timber drives encroachment on indigenous territories. Legal systems often fail to recognise communal customary land rights</div><div>Kayapo (Brazil): soybean farming and cattle ranching expansion destroyed forest homeland, eliminated traditional HG and swidden practices (Megan Moodie). Dongria Kondh (India): Vedanta bauxite mining project threatened sacred Niyamgiri mountain and forest economy</div></div>
+          <div class="v-table-row"><div><strong>Wage Labour Integration</strong></div><div>Cash income becomes necessary for goods previously obtained through reciprocal exchange; men leave communities for wage work; subsistence practices abandoned</div><div>Inuit (Northern Canada): wage labour and cash income replaced traditional hunting/fishing. Shari Brotman: climate change + wage labour = decline of Arctic subsistence practices</div></div>
+          <div class="v-table-row"><div><strong>Commodification of Resources</strong></div><div>Common property resources (forests, pastures, fishing grounds) converted to private property or commercial extraction; community access rights eliminated</div><div>Sami (Northern Europe): reindeer herding disrupted by industrial development, commodification of reindeer meat/antlers (Stephan Dudeck). Indian tribal forests: conversion from community commons to Forest Department reserves</div></div>
+          <div class="v-table-row"><div><strong>Cultural Homogenisation</strong></div><div>Global media, education systems, and consumer culture erode cultural practices and ecological knowledge embedded in traditional economies</div><div>Tribal youth abandoning swidden for urban wage labour → loss of 430+ crop varieties knowledge (Hanunoo). Toda buffalo rituals declining as younger Toda members adopt urban lifestyles</div></div>
+          <div class="v-table-row"><div><strong>Market Integration (Positive)</strong></div><div>Indigenous artisanal and cultural products gain global markets; income rises; craft traditions preserved or revitalised</div><div>Maithil women (Bihar): Madhubani painting globalised through e-commerce and international exhibitions → economic independence + cultural heritage preservation. Bastar tribal art: global market recognition</div></div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">⚠️ Negative Impacts of Globalisation</div>
+            <div class="v-point">Land dispossession and displacement from traditional territories</div>
+            <div class="v-point">Destruction of subsistence economies → food insecurity and dependence</div>
+            <div class="v-point">Loss of traditional ecological knowledge and biodiversity management</div>
+            <div class="v-point">Common property enclosure → pastoralists, fisherfolk, forest dwellers lose access</div>
+            <div class="v-point">Wage labour dependency → disrupts community solidarity and reciprocal obligations</div>
+            <div class="v-point">Cultural homogenisation → erosion of indigenous identity and practices</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">✅ Indigenous Responses &amp; Positive Outcomes</div>
+            <div class="v-point"><strong>Cultural preservation</strong>: documentation of traditional knowledge, revival of crafts</div>
+            <div class="v-point"><strong>Market integration</strong>: selling artisanal products through fair trade, e-commerce</div>
+            <div class="v-point"><strong>Legal mobilisation</strong>: Forest Rights Act 2006 (India), UNDRIP 2007 (global)</div>
+            <div class="v-point"><strong>Political activism</strong>: Dongria Kondh Supreme Court victory (2013), Kayapo anti-dam campaigns</div>
+            <div class="v-point"><strong>Technology adoption</strong>: social media for cultural outreach and rights advocacy</div>
+            <div class="v-point"><strong>Eco-tourism</strong>: indigenous communities monetise cultural heritage and natural landscapes</div>
+          </div>
+        </div>
+
+        <div class="v-highlight"><strong>Theoretical Frameworks:</strong>
+        <br>• <strong>World-Systems Theory (Wallerstein)</strong>: Indigenous economies occupy peripheral positions in the global capitalist system; core nations extract value from periphery through unequal exchange. Globalisation intensifies this structural inequality.
+        <br>• <strong>Dependency Theory (Frank)</strong>: Colonial patterns persist post-independence; "development of underdevelopment" — integration into global markets impoverishes rather than develops peripheral communities.
+        <br>• <strong>Cultural Imperialism (Tomlinson)</strong>: Western consumer culture displaces local cultures through media and markets; indigenous ways of life are devalued and marginalised.
+        <br>• <strong>Hybridity (Bhabha, Appadurai)</strong>: Indigenous communities are not passive victims — they selectively adopt, adapt, and resist globalisation, creating hybrid economic and cultural forms.</div>
+
+        <div class="v-cards">
+          <div class="v-card"><strong>India — Forest Rights Act 2006</strong><br>Recognised community rights over forest land and resources. Reversed colonial-era "terra nullius" assumption. Gave tribal communities legal protection against displacement. Partial implementation — continues to be contested.</div>
+          <div class="v-card"><strong>UNDRIP 2007</strong><br>UN Declaration on Rights of Indigenous Peoples: right to self-determination, control over traditional territories, free prior informed consent (FPIC) before development projects. India abstained from initial vote — later endorsed. Not legally binding.</div>
+          <div class="v-card"><strong>Madhubani/Maithil Case</strong><br>Women artists of Bihar gained global market access via e-commerce platforms. Income doubled while preserving traditional painting skills. Shows globalisation can revitalise traditional economies when communities control the terms of engagement.</div>
+          <div class="v-card"><strong>Kayapo Resistance</strong><br>Brazilian indigenous community successfully blocked Belo Monte Dam using smartphones, social media, and international networks (Sting's advocacy). Demonstrates use of global communication tools in anti-globalisation resistance.</div>
+        </div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip (UPSC 2023 15M — "Discuss the impact of globalisation on the economic systems of indigenous communities"; UPSC 2013 20M — "Discuss the impact of globalization on tribal economy"):</strong> "Structure: (1) Define globalisation + indigenous economic systems; (2) Negative impacts — table with land dispossession, wage labour, commodification, cultural homogenisation + case studies (Kayapo, Inuit, Sami); (3) Positive adaptations — Maithil Madhubani, eco-tourism, legal rights; (4) Theoretical framework — Wallerstein's world-systems, Appadurai's hybridity; (5) India-specific: FRA 2006, Dongria Kondh Niyamgiri victory, tribal art markets. Show nuance: indigenous communities are active agents, not passive victims."</div>
+      </div>
+    </div>
+    <!-- Jajmani System — India's Caste-based Exchange Economy -->
+    <div class="acc-item">
+      <div class="acc-head" onclick="acc(this)"><span>🏺 Jajmani System — India's Caste-based Patron-Client Exchange</span><span class="acc-arrow">▼</span></div>
+      <div class="acc-body">
+        <div class="v-def">The <strong>Jajmani system</strong> (<em>jajman</em> = patron/landowner) is a traditional caste-based economic institution of rural India in which servicing castes (<em>kamins/praja</em>) provide hereditary occupational services to dominant landowning castes (<em>jajmans</em>) in exchange for grain, land use, clothing, and protection. First systematically studied by <strong>William Wiser</strong> in <em>The Hindu Jajmani System</em> (1936) based on fieldwork in Karimpur village (UP). It represents Polanyi's <em>redistributive exchange</em> embedded in caste and ritual relations — a non-market economy operating through obligation, not price.</div>
+
+        <div class="v-table">
+          <div class="v-table-head"><div>Concept</div><div>Explanation</div><div>Example</div></div>
+          <div class="v-table-row"><div><strong>Jajman (patron)</strong></div><div>High-caste landowning family who is entitled to receive services from multiple kamin castes. They distribute grain at harvest as payment. The relationship is hereditary — passed from father to son.</div><div>Brahmin or Rajput landowning family in UP village receives services from Barber, Potter, Carpenter, Washerwoman, Sweeper — all as jajmani obligations</div></div>
+          <div class="v-table-row"><div><strong>Kamin/Praja (service caste)</strong></div><div>Lower-caste specialist who provides hereditary occupational services. Each family has exclusive rights to serve specific jajman families. Rights can be sold or transferred.</div><div>Nai (barber): provides haircuts, barbering at ceremonies. Kumhar (potter): pots for the household. Dhobi (washerman): laundry. Lohar (blacksmith): tools. Chamars: leather goods and footwear.</div></div>
+          <div class="v-table-row"><div><strong>Baluta (payment)</strong></div><div>Annual payment in grain (often at harvest), supplemented by cloth, food at ceremonies, use of land, and ritual gifts. Not a wage but an entitlement based on relationship.</div><div>Barber receives 5-10 kg wheat per harvest per jajman family + meals at weddings + annual cloth gift. Blacksmith receives grain + right to use some land.</div></div>
+          <div class="v-table-row"><div><strong>Ritual Dimension</strong></div><div>Jajmani relations are sanctified by ritual — kamins must serve at birth, marriage, and death ceremonies. The priest (pujari) is the most ritually essential kamin. Failure to serve is a ritual as well as economic breach.</div><div>Barber must shave the corpse before cremation — no barber = cremation cannot proceed. Potter must supply vessels for death feast. These obligations cannot be bought out with money.</div></div>
+          <div class="v-table-row"><div><strong>Hereditary Rights</strong></div><div>A kamin family's right to serve specific jajman families is inheritable property — can be sold, mortgaged, or divided. Creates stable long-term economic security but also caste lock-in.</div><div>Barber family's right to serve 50 jajman families in a village can be sold to another barber family for cash — creating a market in "jajmani rights"</div></div>
+        </div>
+
+        <div class="v-compare">
+          <div class="v-compare-col">
+            <div class="v-compare-head">📖 Wiser's View — Harmonious Integration</div>
+            <div class="v-point">Wiser saw jajmani as mutually beneficial: security for kamins, reliable services for jajmans</div>
+            <div class="v-point">Each caste fulfilled a function necessary for village life — organic solidarity</div>
+            <div class="v-point">Non-market system protected lower castes from price fluctuations and market uncertainty</div>
+            <div class="v-point">Long-term relationship → quality of service and mutual investment</div>
+            <div class="v-point">Ceremonial gifts and ritual inclusion created bonds beyond mere economic exchange</div>
+          </div>
+          <div class="v-compare-col">
+            <div class="v-compare-head">⚠️ Critiques — Exploitation &amp; Decline</div>
+            <div class="v-point">Harold Gould, Oscar Lewis, Pauline Kolenda: jajmani system is exploitative — grain payments often inadequate; kamins trapped in servitude by caste birth</div>
+            <div class="v-point">Power imbalance: jajman can withhold payment, harass, or replace kamin — kamin cannot leave without losing livelihood</div>
+            <div class="v-point">Reinforces caste hierarchy and untouchability — Dalits as kamins, upper castes as jajmans</div>
+            <div class="v-point">Green Revolution cash economy and urban wage labour offer exit options — jajmani rapidly declining since 1960s</div>
+            <div class="v-point">MGNREGA, urban migration, education — all undermine hereditary obligation-based work</div>
+          </div>
+        </div>
+
+        <div class="v-highlight"><strong>Jajmani as Substantivist Case Study:</strong> Polanyi's substantivism (economy embedded in social relations) finds its perfect Indian illustration in the jajmani system. Exchange is not governed by price or market but by caste obligation, ritual necessity, and hereditary relationship. The barber does not negotiate a wage — he fulfils a dharmic obligation and receives his share of the village product. This is redistribution in Polanyi's framework: the village as a whole produces, and each caste receives its customary share. Formalists would counter that jajmans and kamins do make rational calculations — kamins accumulate jajmani rights as assets, jajmans compete for good service castes. Both readings illuminate different aspects of the system.</div>
+
+        <div class="acc-eg">🎯 <strong>Examiner Tip:</strong> "Jajmani system is an India-specific answer to any question on: (1) non-market exchange systems; (2) redistribution vs. market; (3) caste and economy; (4) substantivism vs. formalism applied to India; (5) patron-client relationships. Always cite Wiser's study of Karimpur (1936). Present both sides: Wiser's harmonious view AND Gould/Lewis's exploitation critique. Connect to Polanyi: jajmani = redistribution embedded in caste/ritual. Mention its decline post-Green Revolution and MGNREGA as contemporary relevance. For any question on Indian economic anthropology, jajmani system is a must-include example."</div>
+      </div>
+    </div>
+    <div class="chapter-nav-bar">
+      <a class="chapter-nav-btn prev" href="p1-2-5-kinship.html">
+        <span class="chapter-nav-arrow">←</span>
+        <span class="chapter-nav-label">Previous Chapter</span>
+        <span class="chapter-nav-title">Kinship</span>
+      </a>
+      <div class="chapter-nav-dash">·</div>
+      <a class="chapter-nav-btn next" href="p1-4-political-organisation.html">
+        <span class="chapter-nav-arrow">→</span>
+        <span class="chapter-nav-label">Next Chapter</span>
+        <span class="chapter-nav-title">Political Organisation</span>
+      </a>
+    </div>
+  </main>
+</div>
+
+<script>
+sessionStorage.setItem('lastPage', location.pathname.split('/').pop());
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('on');}
+function acc(h){h.closest('.acc-item').classList.toggle('open');}
+function togglePyq(h){h.closest('.pyq-section').classList.toggle('open');}
+function togglePyqCard(h){h.closest('.pyq-card').classList.toggle('open');}
+const QUIZ=[
+  {q:"Which scholar is best known for the concept of the Kula Ring?",opts:["Marcel Mauss","Bronislaw Malinowski","Karl Polanyi","Marshall Sahlins"],a:1,exp:"Bronislaw Malinowski documented the Kula Ring among Trobriand Islanders in his work 'Argonauts of the Western Pacific' (1922). The Kula is a ceremonial exchange of valuables (armshells and necklaces) that circulate in opposite directions around island groups, serving primarily to create and maintain relationships rather than distribute practical goods."},
+  {q:"In Polanyi's framework, which form of economic exchange is characterized by centralized collection and reallocation of resources?",opts:["Reciprocity","Redistribution","Market Exchange","Gift Exchange"],a:1,exp:"Redistribution is centralized collection of goods by an authority (chief, state) and reallocation to followers or for public use. This mechanism appears in chiefdoms and states where power is concentrated. Reciprocity is two-way between equals; market exchange involves buying/selling at supply-demand prices; gift exchange is particular form of reciprocity."},
+  {q:"What is the key contribution of Marcel Mauss's theory of the gift?",opts:["Gifts are freely given without obligation","Gifts create three obligations: to give, receive, and reciprocate","Gifts are primarily economic transactions","Gifts have no social significance"],a:1,exp:"Mauss argued that gifts create three obligations: the obligation to give (generosity is valued), the obligation to receive (refusing is an insult), and the obligation to reciprocate (failing to return establishes inferiority). Gifts are not freely given but create binding obligations that maintain relationships and social bonds."},
+  {q:"According to Marshall Sahlins, how many types of reciprocity are there, and which involves exchanges with strangers or enemies?",opts:["Two types; balanced reciprocity","Three types; negative reciprocity","Two types; generalized reciprocity","Three types; balanced reciprocity"],a:1,exp:"Sahlins identified three types: (1) Generalized reciprocity (close kin, indefinite return), (2) Balanced reciprocity (distant kin, equivalent return within moderate time), (3) Negative reciprocity (strangers/enemies, haggling, attempts to gain advantage). Negative reciprocity includes barter, negotiation, and potentially aggressive acquisition."},
+  {q:"What is the main feature of the substantivist position in economic anthropology?",opts:["Economies operate on universal rational choice principles","Economies are embedded in and determined by social relations","Market mechanisms apply universally across cultures","Economic behavior is individual, not social"],a:0,exp:"Substantivism, championed by Karl Polanyi, argues that economies are embedded in social relations and subordinate to kinship, politics, and religion. Economic behavior is determined by social structure rather than by universal rationality. Formalists, by contrast, argue that rational economic principles apply universally. The substantivist view emphasizes social embeddedness; the formalist view emphasizes universal rationality."}
+];
+let qi=0;
+function showQ(i){if(i<0||i>=QUIZ.length)return;qi=i;const Q=QUIZ[qi];document.getElementById('qctr').textContent=(qi+1)+'/'+QUIZ.length;document.getElementById('qbox').innerHTML='<div class="quiz-q">'+Q.q+'</div><div class="quiz-opts">'+Q.opts.map((o,j)=>'<button class="quiz-opt" onclick="checkAns(this,'+j+','+Q.a+')">'+o+'</button>').join('')+'</div><div class="quiz-exp" id="qexp" style="display:none">'+Q.exp+'</div>';}
+function checkAns(btn,chosen,correct){const opts=btn.parentElement.querySelectorAll('.quiz-opt');opts.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===chosen)b.classList.add('wrong');});document.getElementById('qexp').style.display='block';}
+document.addEventListener('DOMContentLoaded',()=>showQ(0));
+</script>
+</body>
+</html>
